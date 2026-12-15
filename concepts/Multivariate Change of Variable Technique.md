@@ -73,14 +73,14 @@ f_{x}(A^{-1}y)
 = \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 $$
 
-The [[Partial Derivative]] of a [[Matrix]] by a vector with respect to a vector is included in the [[Matrix Gradient Identities]]
+The [[Partial Derivative]] of the [[Matrix]]-vector product $A^{-1}y$ with respect to the vector $y$ is $A^{-1}$ (see [[Matrix Gradient Identities]]), so the absolute value of its [[Matrix Determinant|Determinant]] is
 
 $$
-\det\left\lvert
+\left\lvert \det\left(
 \frac{ \partial }{ \partial y } A^{-1}y
-\right\rvert
-=\det \lvert A^{-1} \rvert
-=\left\lvert \frac{1}{ad-bc} \right\rvert
+\right) \right\rvert
+=\lvert \det (A^{-1}) \rvert
+=\frac{1}{\lvert ad-bc \rvert}
 $$
 
 The final solution can then be evaluated as shown
@@ -88,8 +88,8 @@ The final solution can then be evaluated as shown
 $$
 \begin{align}
 f(y)
-&= f(x) \left\lvert
-\frac{ \partial }{ \partial y } A^{-1}y \right\rvert \\
+&= f_{x}(A^{-1}y) \left\lvert \det\left(
+\frac{ \partial }{ \partial y } A^{-1}y \right) \right\rvert \\
 &= \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 \lvert ad - bc \rvert^{-1}
 \end{align}
