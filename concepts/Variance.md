@@ -17,7 +17,7 @@ $$
 = \mathbb{E}_{X, X}[x^2] - \mathbb{E}_{X}[x]^2
 $$
 
-Alternatively, if the [[Mean]] of the [[Random Variable]] $\mu$ is known, then the [[Variance]] can be defined as the following
+Equivalently, with $\mu = \mathbb{E}_{X}[x]$ the [[Mean]] of the [[Random Variable]], the [[Variance]] is the expected squared deviation from the [[Mean]]
 
 $$
 \mathbb{V}_{X}[x] := \mathbb{E}_{X}[(x-\mu)^2]
