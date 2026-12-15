@@ -22,5 +22,5 @@ An [[Entity-Relationship Data Model]] is a [[Data Model]] and collection of obje
 
 ## References
 
-[^1]: Database System Concepts, p. 8
-[^2]: Database System Concepts, p. 244
+[^1]: Database System Concepts, Ch. 1.3.1, p. 8
+[^2]: Database System Concepts, Ch. 6.2, p. 244

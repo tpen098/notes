@@ -13,4 +13,4 @@ A [[Many-to-one Mapping Cardinality|Many-to-one]] [[Mapping Cardinality]] associ
 
 ## References
 
-[^1]: Database System Concepts, p. 252
+[^1]: Database System Concepts, Ch. 6.4, p. 252

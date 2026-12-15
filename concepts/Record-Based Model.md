@@ -18,5 +18,5 @@ A [[Record-Based Model]] is a [[Data Model]] that is structured in fixed-format 
 
 ## References
 
-[^1]: Database System Concepts, p. 8
+[^1]: Database System Concepts, Ch. 1.3.1, p. 8
 

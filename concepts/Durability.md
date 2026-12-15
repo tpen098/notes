@@ -13,4 +13,4 @@ date modified: Friday, August 21st 2026, 9:48:49 pm
 
 ## References
 
-[^1]: Database System Concepts, p. 20
+[^1]: Database System Concepts, Ch. 1.6.3, p. 20

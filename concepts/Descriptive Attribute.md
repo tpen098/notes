@@ -47,5 +47,5 @@ erDiagram
 
 ## References
 
-[^1]: Database System Concepts, p. 248
-[^2]: Database System Concepts, p. 248
+[^1]: Database System Concepts, Ch. 6.2.2, p. 248
+[^2]: Database System Concepts, Ch. 6.2.2, p. 248

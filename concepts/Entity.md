@@ -12,5 +12,5 @@ An [[Entity]] is a distinctly identifiable item. [^1] It is represented by a [[S
 
 ## References
 
-[^1]: Database System Concepts, p. 243
-[^2]: Database System Concepts, p. 245
+[^1]: Database System Concepts, Ch. 6.1.2, p. 243
+[^2]: Database System Concepts, Ch. 6.2.1, p. 245

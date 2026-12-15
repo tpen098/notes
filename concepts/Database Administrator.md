@@ -23,4 +23,4 @@ The [[Database Administrator]] is the person who has central control over both t
 	- Monitoring jobs and performance
 
 ## References
-[^1]: Database System Concepts, pp. 24-25.
+[^1]: Database System Concepts, Ch. 1.8.2, pp. 24-25

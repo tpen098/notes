@@ -23,4 +23,4 @@ This is responsible for performing failure recovery, ensuring both [[Atomicity]]
 
 ## References
 
-[^1]: Database System Concepts, pp. 20-21
+[^1]: Database System Concepts, Ch. 1.6.3, pp. 20-21

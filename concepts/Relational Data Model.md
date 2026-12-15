@@ -33,5 +33,5 @@ Notice that the two [[Relational Data Model|Relations]] have a common column `de
 
 ## References
 
-[^1]: Database System Concepts, p. 8
-[^2]: Database System Concepts, pp. 9-10
+[^1]: Database System Concepts, Ch. 1.3.1, p. 8
+[^2]: Database System Concepts, Ch. 1.3.2, pp. 9-10

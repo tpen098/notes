@@ -27,4 +27,4 @@ Writes specialized [[Database Application|Database Applications]] that do not fi
 > This category comes from earlier editions of Database System Concepts; the 7th edition (p. 24) says there are four types but lists only the three above.
 
 ## References
-[^1]: Database System Concepts, p. 24
+[^1]: Database System Concepts, Ch. 1.8.1, p. 24

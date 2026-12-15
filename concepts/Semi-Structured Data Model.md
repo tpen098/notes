@@ -19,4 +19,4 @@ A [[Semi-Structured Data Model]] is a [[Data Model]] that permits the specificat
 
 ## References
 
-[^1]: Database System Concepts, p. 8
+[^1]: Database System Concepts, Ch. 1.3.1, p. 8

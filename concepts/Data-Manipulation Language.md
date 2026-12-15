@@ -21,4 +21,4 @@ The [[Data-Manipulation Language]] is provided by a [[Database-Management System
 
 ## References
 
-[^1]: Database System Concepts, p. 13
+[^1]: Database System Concepts, Ch. 1.4, p. 13

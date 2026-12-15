@@ -13,4 +13,4 @@ A [[Relationship]] is an association among [[Entity|Entities]]. [^1]
 
 ## References
 
-[^1]: Database System Concepts, p. 246
+[^1]: Database System Concepts, Ch. 6.2.2, p. 246
