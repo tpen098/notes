@@ -9,9 +9,9 @@ date modified: Sunday, August 16th 2026, 11:01:00 pm
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Conditional Probability Density Function]] $p(x|y)$ is defined as the [[Probability]] of $a_{i} \leq X \leq b_{i}$ given that $a_{j} \leq Y \leq b_{j}$ is guaranteed.
+Given [[Random Variable|Random Variables]] $X, Y$, the [[Conditional Probability Density Function]] $p(x|y)$ is the density of $X$ given that $Y = y$ is observed. It is not itself a [[Probability]]; probabilities are obtained by integrating it, e.g. $P(a \leq X \leq b | Y = y) = \int_{a}^{b} p(x|y) \, dx$.
 
-From the [[concepts/Product Rule|Product Rule]], the [[Conditional Probability Density Function]] can be defined using the [[Joint Probability Density Function]] and [[Marginal Probability Density Function]] as shown
+From the [[concepts/Product Rule|Product Rule]], the [[Conditional Probability Density Function]] can be defined using the [[Joint Probability Density Function]] and [[Marginal Probability Density Function]] as shown (for $p(y) > 0$)
 
 $$
 p(x|y) = \frac{p(x, y)}{p(y)}
