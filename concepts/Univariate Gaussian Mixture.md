@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:41:52 pm
 
 ## Univariate Gaussian Mixture Form
 
-Consider the following mixture of two, univariate [[Gaussian Distribution|Gaussian Distributions]] with different parameters $(\mu_{1}, \sigma_{1}^2) \neq (\mu_{2}, \sigma_{2}^2)$, but using the same scalar $0 < \alpha < 1$
+Consider the following [[Mixture Model|mixture]] of two, univariate [[Gaussian Distribution|Gaussian Distributions]] with different parameters $(\mu_{1}, \sigma_{1}^2) \neq (\mu_{2}, \sigma_{2}^2)$, but using the same scalar $0 < \alpha < 1$
 
 $$
 p(x) = \alpha p_{1} (x) + (1 - \alpha)p_{2}(x)
