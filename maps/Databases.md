@@ -85,8 +85,8 @@ Database systems, data models, schemas, database languages, the database engine 
 - [One-to-many Mapping Cardinality](../concepts/One-to-many%20Mapping%20Cardinality.md): an $A$ entity relates to many $B$ entities; each $B$ to one $A$ at most
 - [Many-to-one Mapping Cardinality](../concepts/Many-to-one%20Mapping%20Cardinality.md): each $A$ entity relates to at most one $B$; a $B$ to many $A$
 - [Many-to-many Mapping Cardinality](../concepts/Many-to-many%20Mapping%20Cardinality.md): entities on both sides may relate to any number of entities
-- [Total Participation](../concepts/Total%20Participation.md): total participation: every entity of the set takes part in the relationship
-- [Partial Participation](../concepts/Partial%20Participation.md): partial participation: some entities may take part in no relationship
+- [Total Participation](../concepts/Total%20Participation.md): every entity of the set takes part in the relationship
+- [Partial Participation](../concepts/Partial%20Participation.md): some entities may take part in no relationship
 - [Weak Entity Set](../concepts/Weak%20Entity%20Set.md): entity set whose existence depends on an identifying entity set
 - [Strong Entity Set](../concepts/Strong%20Entity%20Set.md): entity set that is not weak
 - [Identifying Entity Set](../concepts/Identifying%20Entity%20Set.md): entity set that owns a weak entity set
