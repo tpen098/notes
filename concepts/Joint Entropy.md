@@ -18,7 +18,7 @@ H(X_1, \ldots, X_n) =
   (\bar{X_1} \times \ldots \times \bar{X_n})
 }
 P(x_1, \ldots, x_n)
-log P(x_1, \ldots, x_n)
+\log P(x_1, \ldots, x_n)
 $$
 
 > [!tip]
@@ -26,10 +26,10 @@ $$
 
 ## General Bounds
 
-The maximum value of the [[Joint Entropy]] is the sum of the [[Entropy]] values of the individual [[Random Variable|Random Variables]] $X_i$ if and only if their [[Probability|Probabilities]] are [[Statistical Independence|Statistically Independent]]
+The [[Joint Entropy]] is at most the sum of the [[Entropy]] values of the individual [[Random Variable|Random Variables]] $X_i$, with equality if and only if their [[Probability|Probabilities]] are [[Statistical Independence|Statistically Independent]]
 
 $$
-H(X_{1}, \dots, X_{N}) \leq \sum H(X)
+H(X_{1}, \dots, X_{N}) \leq \sum_{i=1}^{N} H(X_{i})
 $$
 
 ## Definition Using Conditional Entropy
