@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:39:32 pm
 
 ## Definition
 
-Given a real-valued [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$, [[Unconstrained Optimization]] is defined as the minimization of the [[Function]] $f$ with respect to its arguments $\theta$. [^1]
+Given a real-valued [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$, [[Unconstrained Optimization]] is defined as the minimization of the [[Function]] $f$ with respect to its arguments $\theta$, e.g. with [[Gradient Descent]]. [^1]
 
 $$
 \min_{\theta} f(\theta)
