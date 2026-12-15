@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:20:32 pm
 
 ## Naive User
 
-Unsophisticated users who interact with the system using predefined user interfaces such as web or mobile applications. [^1]
+Unsophisticated users who interact with the system using predefined user interfaces such as web or mobile [[Database Application|applications]]. [^1]
 
 ## Application Programmer
 
