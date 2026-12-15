@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:08:09 pm
 
 ## Statement
 
-The following mapping is called a [[Metric]]
+The following mapping on a [[Vector Space]] $V$ is called a [[Metric]] if it satisfies the properties below
 
 $$
 \begin{align}
