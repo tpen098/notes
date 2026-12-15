@@ -16,7 +16,7 @@ Consider a [[Vector Space]] $V$ with $k \in \mathbb{N}$ and $x_1, \ldots, x_k \i
 If only the trivial solution exists $\lambda_1 = \ldots = \lambda_k = 0$, then the vectors are [[Linear Independence|Linearly Independent]]
 
 > [!tip]
-> A practical way to check if vectors are linearly independent is to use [[Elementary Transformations#Gaussian Elimination|Gaussian Elimination]]. Write all the vectors as columns of a new matrix. All the vectors are linearly independent if and only if all columns are pivot columns.
+> A practical way to check if vectors are linearly independent is to use [[Elementary Transformations#Gaussian Elimination|Gaussian Elimination]]. Write all the vectors as columns of a new matrix. All the vectors are linearly independent if and only if all columns are [[Matrix#Pivot|pivot columns]].
 
 ## References
 
