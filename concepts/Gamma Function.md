@@ -2,7 +2,7 @@
 aliases:
   - Gamma Functions
 tags:
-  - mathematics
+  - mathematics/functions
 date created: Tuesday, August 18th 2026, 9:18:54 pm
 date modified: Sunday, August 23rd 2026, 11:51:34 am
 ---

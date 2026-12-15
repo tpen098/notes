@@ -4,7 +4,7 @@ aliases:
   - Injective
   - One-to-One
 tags:
-  - mathematics
+  - mathematics/functions
 date created: Wednesday, March 13th 2024, 11:35:47 am
 date modified: Friday, August 21st 2026, 9:45:07 am
 ---

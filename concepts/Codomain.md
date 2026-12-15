@@ -6,7 +6,7 @@ aliases:
   - Output
   - Outputs
 tags:
-  - mathematics
+  - mathematics/functions
 date created: Thursday, October 20th 2022, 4:19:13 pm
 date modified: Tuesday, August 18th 2026, 9:30:41 pm
 ---

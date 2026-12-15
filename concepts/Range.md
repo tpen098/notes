@@ -2,7 +2,7 @@
 aliases:
   - Ranges
 tags:
-  - mathematics
+  - mathematics/functions
 date created: Wednesday, March 13th 2024, 11:23:49 am
 date modified: Wednesday, March 13th 2024, 11:32:07 am
 ---

@@ -11,7 +11,7 @@ aliases:
   - Natural Logarithm Functions
   - Natural Logarithms
 tags:
-  - mathematics
+  - mathematics/functions
 date created: Friday, March 15th 2024, 12:59:21 pm
 date modified: Friday, March 15th 2024, 1:20:03 pm
 ---
