@@ -28,6 +28,6 @@ $$
 
 Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [[Covariance|Covariance Matrices]] for the [[Variance]] of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[[Covariance|Covariance Matrices]] between $x$ and $y$.
 
-## Definition
+## References
 
 1. Mathematics for Machine Learning, pp. 198-199
