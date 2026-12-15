@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 11:51:52 am
 
 # Definition
 
-Given a problem $Q$, and an input $x$, determine whether $Q$ will halt on $x$
+Given a problem $Q$, and an input $x$, determine whether $Q$ will halt on $x$ [^1]
 
 ## Unsolvability
 
@@ -20,5 +20,9 @@ Using [[Proof by Contradiction]]:
 	- Does not halt if $A(P_{b}, P_{b})$ returns True
 	- Halts if $A(P_{b}, P_{b})$ returns False
 3. Running $B(B)$ leads to a contradiction:
-	- If $A$ predicts $B$ will halt such that $A(P_{b}, P_{b}) = A(B, B)$ is True, then $B$ actually does halts by its definition
+	- If $A$ predicts $B$ will halt such that $A(P_{b}, P_{b}) = A(B, B)$ is True, then $B$ actually does not halt by its definition
 	- If $A$ predicts $B$ will not halt such that $A(P_{b}, P_{b}) = A(B, B)$ is False, then $B$ actually halts by its definition
+
+## References
+
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 11.3, pp. 403-404
