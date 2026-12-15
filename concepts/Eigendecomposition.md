@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:22:34 pm
 
 ## Statement
 
-A [[Square Matrix]] $A$ can be factored into the following
+A [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ can be factored into the following if and only if it is [[Diagonalizable]] (i.e. not [[Defective]])
 
 $$
 A = PDP^{-1}
@@ -77,7 +77,7 @@ A^k = (PDP^{-1})^k = PD^kP^{-1}
 $$
 
 > [!note] Inverse Powers
-> This also works for finding the Inverse of the Eigendecomposition
+> This also works for finding the Inverse of the Eigendecomposition, $A^{-1} = PD^{-1}P^{-1}$, provided all [[Eigenvalue Equation|Eigenvalues]] are nonzero (see [[Diagonal Matrix#Inverse of a Diagonal Matrix]])
 
 ## References
 
