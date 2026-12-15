@@ -20,7 +20,7 @@ graph TB;
     C-->F((f))
 ```
 
-The result of the Breadth-First Traversal will be as follows
+The result of the Pre-Order Traversal will be as follows [^1]
 
 ```c++
 output = a, b, d, e, c, f
@@ -59,3 +59,7 @@ While the stack is not empty:
 
 **Time :** $O(nodes)$
 **Space :** $O(nodes)$ from the function stack
+
+## References
+
+[^1]: Data Structures (Quiwa), Session 6.2, p. 149
