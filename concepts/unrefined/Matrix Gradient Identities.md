@@ -10,6 +10,8 @@ date modified: Friday, August 21st 2026, 1:25:33 pm
 
 # Matrix Gradient Identities
 
+Useful identities for computing a [[Matrix Gradient]], involving the [[Matrix Transpose]], [[Matrix Trace]], [[Matrix Determinant]], [[Matrix Inverse]] and the [[Dot Product]].
+
 ## Transpose of a Matrix Gradient
 
 $$
