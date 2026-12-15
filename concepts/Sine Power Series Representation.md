@@ -1,6 +1,7 @@
 ---
 aliases: [Sine Power Series Representations]
 tags: [calculus]
+status: refined
 date created: Thursday, October 20th 2022, 5:43:19 pm
 date modified: Friday, August 21st 2026, 2:53:59 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Generating Sets]
 tags: [linear-algebra]
+status: refined
 date created: Thursday, September 15th 2022, 9:43:54 pm
 date modified: Thursday, August 20th 2026, 6:58:51 pm
 ---

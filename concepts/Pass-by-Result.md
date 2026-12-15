@@ -1,6 +1,7 @@
 ---
 aliases: [Pass-by-Result Parameter Passing, Pass-by-Result Parameter Passing Method]
 tags: [language]
+status: refined
 date created: Saturday, October 3rd 2026, 2:40:47 pm
 date modified: Saturday, October 3rd 2026, 2:50:28 pm
 ---

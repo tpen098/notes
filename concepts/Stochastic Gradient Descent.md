@@ -1,6 +1,7 @@
 ---
 aliases: [SGD]
 tags: [optimization, machine-learning]
+status: refined
 date created: Tuesday, November 15th 2022, 1:49:56 pm
 date modified: Friday, August 21st 2026, 3:16:51 pm
 ---

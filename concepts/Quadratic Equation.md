@@ -7,6 +7,7 @@ aliases:
   - Quadratic Formulas
 tags:
   - mathematics/algebra
+status: refined
 date created: Friday, March 15th 2024, 9:43:53 am
 date modified: Friday, March 15th 2024, 10:42:57 am
 ---

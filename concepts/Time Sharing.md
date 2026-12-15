@@ -1,6 +1,7 @@
 ---
 aliases: [Time Switching, Concurrency]
 tags: [computer-organization]
+status: refined
 date created: Saturday, August 15th 2026, 10:18:56 pm
 date modified: Friday, August 21st 2026, 3:38:39 pm
 ---

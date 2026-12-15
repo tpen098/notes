@@ -3,6 +3,7 @@ aliases:
   - Power Sets
 tags:
   - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 6:48:40 pm
 date modified: Sunday, August 16th 2026, 4:32:09 pm
 ---

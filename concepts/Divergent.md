@@ -1,6 +1,7 @@
 ---
 aliases: [Diverge, Divergent Series, Diverges]
 tags: [mathematics/sequences-series]
+status: refined
 date created: Friday, March 15th 2024, 11:41:06 am
 date modified: Sunday, August 23rd 2026, 11:50:42 am
 ---

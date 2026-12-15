@@ -1,6 +1,7 @@
 ---
 aliases: [Machine Domains]
 tags: [computer-organization, computational-thinking]
+status: refined
 date created: Sunday, August 23rd 2026, 12:27:08 pm
 date modified: Sunday, August 23rd 2026, 12:29:49 pm
 ---

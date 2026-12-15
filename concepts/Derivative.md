@@ -1,6 +1,7 @@
 ---
 aliases: [Derivatives, Differentiation, Differentiating]
 tags: [calculus]
+status: refined
 date created: Thursday, October 20th 2022, 4:24:41 pm
 date modified: Sunday, August 16th 2026, 11:31:47 pm
 ---

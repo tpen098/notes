@@ -6,6 +6,7 @@ aliases:
   - Query Languages
 tags:
   - database
+status: refined
 date created: Friday, August 21st 2026, 8:33:09 pm
 date modified: Friday, August 21st 2026, 8:34:28 pm
 ---

@@ -2,6 +2,7 @@
 tags:
   - linear-algebra
   - calculus
+status: refined
 aliases:
   - Matrix Gradient Identity
 date created: Monday, September 12th 2022, 3:27:48 pm

@@ -1,6 +1,7 @@
 ---
 aliases: [Conditional CDF]
 tags: [statistics-probability]
+status: refined
 date created: Wednesday, November 2nd 2022, 12:59:55 pm
 date modified: Sunday, August 16th 2026, 10:58:52 pm
 ---

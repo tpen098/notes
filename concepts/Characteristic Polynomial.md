@@ -1,6 +1,7 @@
 ---
 aliases: [Characteristic Polynomials]
 tags: [linear-algebra]
+status: refined
 date created: Monday, October 17th 2022, 6:34:48 pm
 date modified: Sunday, August 16th 2026, 9:38:37 pm
 ---

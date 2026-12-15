@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Symmetric Positive Semidefinite Matrix]
 date created: Wednesday, October 19th 2022, 2:46:50 pm
 date modified: Friday, August 21st 2026, 3:34:13 pm

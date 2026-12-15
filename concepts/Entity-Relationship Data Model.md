@@ -10,6 +10,7 @@ aliases:
   - Entity-Relationship Data
 tags:
   - database
+status: refined
 date created: Friday, August 21st 2026, 5:41:08 pm
 date modified: Monday, August 31st 2026, 9:49:27 pm
 ---

@@ -5,6 +5,7 @@ aliases:
 tags:
   - mathematics
   - constants
+status: refined
 date created: Friday, March 15th 2024, 12:17:38 pm
 date modified: Thursday, August 13th 2026, 9:04:38 pm
 ---

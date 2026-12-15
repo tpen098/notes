@@ -1,6 +1,7 @@
 ---
 aliases: [Random Variable Angles]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 7:26:26 pm
 date modified: Sunday, August 23rd 2026, 11:55:13 am
 ---

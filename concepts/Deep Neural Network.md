@@ -1,5 +1,6 @@
 ---
 tags: [machine-learning]
+status: refined
 aliases: [Deep Neural Networks]
 date created: Monday, September 12th 2022, 3:27:48 pm
 date modified: Sunday, August 16th 2026, 11:28:42 pm

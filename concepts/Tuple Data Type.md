@@ -1,6 +1,7 @@
 ---
 aliases: [Tuple Data Types, Tuple Type, Tuple Types, Tuple, Tuples]
 tags: [language, data-type]
+status: refined
 date created: Wednesday, August 26th 2026, 7:37:01 pm
 date modified: Wednesday, August 26th 2026, 7:41:47 pm
 ---

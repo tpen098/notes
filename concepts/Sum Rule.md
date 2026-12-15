@@ -3,6 +3,7 @@ aliases:
   - Marginalization
 tags:
   - statistics-probability
+status: refined
 date created: Sunday, August 16th 2026, 3:58:49 pm
 date modified: Friday, August 21st 2026, 3:31:09 pm
 ---

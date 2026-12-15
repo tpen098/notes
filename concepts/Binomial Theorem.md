@@ -6,6 +6,7 @@ aliases:
   - Binomial Theorems
 tags:
   - mathematics/algebra
+status: refined
 date created: Wednesday, March 13th 2024, 12:09:17 pm
 date modified: Tuesday, August 18th 2026, 9:24:31 pm
 ---

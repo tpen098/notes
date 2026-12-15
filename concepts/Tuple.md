@@ -1,6 +1,7 @@
 ---
 aliases: [Ordered Pair, Ordered Pairs, Tuples]
 tags: [mathematics, data-type]
+status: refined
 date created: Tuesday, March 12th 2024, 8:59:34 pm
 date modified: Wednesday, September 30th 2026, 11:15:17 pm
 ---

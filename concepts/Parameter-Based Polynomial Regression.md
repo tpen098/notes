@@ -1,6 +1,7 @@
 ---
 aliases: [Parameter-Based Polynomial Regressions]
 tags: [machine-learning]
+status: refined
 date created: Saturday, November 26th 2022, 5:42:52 pm
 date modified: Friday, August 21st 2026, 2:26:46 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Hessian Matrices]
 tags: [linear-algebra, calculus]
+status: refined
 date created: Sunday, August 16th 2026, 1:18:43 pm
 date modified: Thursday, August 20th 2026, 7:13:27 pm
 ---

@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Symmetric Positive Definite Matrix]
 date created: Tuesday, September 20th 2022, 2:41:12 pm
 date modified: Sunday, August 23rd 2026, 11:56:14 am

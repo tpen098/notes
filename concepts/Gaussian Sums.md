@@ -1,6 +1,7 @@
 ---
 aliases: [Gaussian Sum]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 9:21:39 pm
 date modified: Thursday, August 20th 2026, 6:57:26 pm
 ---

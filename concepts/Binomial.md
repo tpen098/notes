@@ -3,6 +3,7 @@ aliases:
   - Binomials
 tags:
   - mathematics/algebra
+status: refined
 date created: Wednesday, March 13th 2024, 1:03:41 pm
 date modified: Wednesday, March 13th 2024, 2:00:32 pm
 ---

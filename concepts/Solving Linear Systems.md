@@ -1,6 +1,7 @@
 ---
 aliases: [Solving a Linear System]
 tags: [linear-algebra]
+status: refined
 date created: Monday, September 12th 2022, 3:27:47 pm
 date modified: Friday, August 21st 2026, 3:12:35 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Explicit Heap-Dynamic Variables]
 tags: [language]
+status: refined
 date created: Thursday, October 1st 2026, 6:12:16 pm
 date modified: Thursday, October 1st 2026, 6:19:12 pm
 ---

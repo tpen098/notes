@@ -5,6 +5,7 @@ aliases:
   - Geometric Sequences
 tags:
   - mathematics/sequences-series
+status: refined
 date created: Friday, March 15th 2024, 11:32:52 am
 date modified: Friday, March 15th 2024, 11:38:05 am
 ---

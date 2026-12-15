@@ -1,6 +1,7 @@
 ---
 aliases: [Schemas, Database Schema, Database Schemas]
 tags: [database]
+status: refined
 date created: Friday, August 21st 2026, 8:18:15 pm
 date modified: Friday, August 21st 2026, 8:21:34 pm
 ---

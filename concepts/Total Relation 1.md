@@ -1,6 +1,7 @@
 ---
 aliases: [Total Participation, Total Relations, Total Participations, Total]
 tags: [database]
+status: refined
 date created: Wednesday, September 2nd 2026, 2:53:30 pm
 date modified: Wednesday, September 2nd 2026, 2:55:23 pm
 ---

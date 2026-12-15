@@ -1,6 +1,7 @@
 ---
 aliases: [MLE, Parameter-Based Linear Regressions]
 tags: [statistics-probability, machine-learning]
+status: refined
 date created: Saturday, November 26th 2022, 12:57:11 pm
 date modified: Friday, August 21st 2026, 2:26:21 pm
 ---

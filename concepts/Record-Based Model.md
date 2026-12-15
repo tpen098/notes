@@ -6,6 +6,7 @@ aliases:
   - Record-Based Data
 tags:
   - database
+status: refined
 date created: Friday, August 21st 2026, 5:38:25 pm
 date modified: Friday, August 21st 2026, 5:40:31 pm
 ---

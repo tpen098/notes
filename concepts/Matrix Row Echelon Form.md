@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [REF, REF Matrix, Matrix Row Echelon Forms]
 date created: Wednesday, October 19th 2022, 12:20:58 pm
 date modified: Sunday, August 23rd 2026, 12:18:09 pm

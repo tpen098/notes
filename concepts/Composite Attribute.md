@@ -4,6 +4,7 @@ aliases:
   - Composite
 tags:
   - database
+status: refined
 date created: Wednesday, September 2nd 2026, 1:49:17 pm
 date modified: Wednesday, September 2nd 2026, 1:52:33 pm
 ---

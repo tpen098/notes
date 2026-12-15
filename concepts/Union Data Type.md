@@ -1,6 +1,7 @@
 ---
 aliases: [Union Data Types, Union Type, Union Types, Union, Unions]
 tags: [language, data-type]
+status: refined
 date created: Wednesday, August 26th 2026, 7:40:28 pm
 date modified: Wednesday, August 26th 2026, 7:42:19 pm
 ---

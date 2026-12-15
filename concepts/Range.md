@@ -3,6 +3,7 @@ aliases:
   - Ranges
 tags:
   - mathematics/functions
+status: refined
 date created: Wednesday, March 13th 2024, 11:23:49 am
 date modified: Wednesday, March 13th 2024, 11:32:07 am
 ---

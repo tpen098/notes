@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Kernel, Null Space, Kernels, Null Spaces]
 date created: Friday, September 16th 2022, 1:18:06 pm
 date modified: Friday, August 21st 2026, 9:58:02 am

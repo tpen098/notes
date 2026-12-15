@@ -1,6 +1,7 @@
 ---
 aliases: [Ordered Bases]
 tags: [linear-algebra]
+status: refined
 date created: Wednesday, October 19th 2022, 2:18:48 pm
 date modified: Friday, August 21st 2026, 2:17:56 pm
 ---

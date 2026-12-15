@@ -1,6 +1,7 @@
 ---
 aliases: [Relational Data Models, Relational Model, Relational Models, Relational Data, Relation, Relations]
 tags: [database]
+status: refined
 date created: Friday, August 21st 2026, 5:18:36 pm
 date modified: Friday, August 21st 2026, 5:56:14 pm
 ---

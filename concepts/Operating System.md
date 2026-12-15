@@ -1,6 +1,7 @@
 ---
 aliases: [Operating Systems, OS, Supervisor, Supervisors, Master Control Program, Master Control Programs, MCP, Virtual Machine, Virtual Machines, Resource Manager, Resource Managers]
 tags: [computer-organization, needs-work]
+status: refined
 date created: Saturday, August 15th 2026, 8:58:57 pm
 date modified: Friday, August 21st 2026, 9:37:31 am
 ---

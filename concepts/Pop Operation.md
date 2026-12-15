@@ -1,6 +1,7 @@
 ---
 aliases: [Pop, Pop Operations, Pops]
 tags: [computational-thinking]
+status: refined
 date created: Friday, March 15th 2024, 4:03:23 pm
 date modified: Sunday, August 23rd 2026, 11:54:37 am
 ---

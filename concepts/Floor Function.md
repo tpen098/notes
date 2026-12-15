@@ -3,6 +3,7 @@ aliases:
   - Floor Functions
 tags:
   - mathematics/functions
+status: refined
 date created: Friday, March 15th 2024, 12:43:44 pm
 date modified: Friday, March 15th 2024, 12:45:58 pm
 ---

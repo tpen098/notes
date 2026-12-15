@@ -7,6 +7,7 @@ aliases:
   - Semi-Structured Models
 tags:
   - database
+status: refined
 date created: Friday, August 21st 2026, 5:43:45 pm
 date modified: Friday, August 21st 2026, 5:46:29 pm
 ---

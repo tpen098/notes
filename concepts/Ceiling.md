@@ -5,6 +5,7 @@ aliases:
   - Ceils
 tags:
   - mathematics/numbers
+status: refined
 date created: Thursday, March 14th 2024, 3:26:11 pm
 date modified: Friday, March 15th 2024, 12:27:36 pm
 ---

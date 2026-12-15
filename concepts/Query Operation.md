@@ -1,6 +1,7 @@
 ---
 aliases: [Queries, Query, Query Operations]
 tags: [computational-thinking]
+status: refined
 date created: Thursday, March 14th 2024, 11:33:51 am
 date modified: Sunday, August 23rd 2026, 12:07:06 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Allocations, Allocated, Allocate]
 tags: [language]
+status: refined
 date created: Wednesday, September 30th 2026, 11:24:54 pm
 date modified: Thursday, October 1st 2026, 6:17:19 pm
 ---

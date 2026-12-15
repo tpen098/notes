@@ -5,6 +5,7 @@ aliases:
   - Converges
 tags:
   - mathematics/sequences-series
+status: refined
 date created: Friday, March 15th 2024, 11:46:47 am
 date modified: Friday, March 15th 2024, 1:24:17 pm
 ---

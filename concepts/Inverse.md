@@ -3,6 +3,7 @@ aliases:
   - Inverses
 tags:
   - mathematics/functions
+status: refined
 date created: Wednesday, March 13th 2024, 11:40:36 am
 date modified: Wednesday, March 13th 2024, 11:42:40 am
 ---

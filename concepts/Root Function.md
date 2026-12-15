@@ -7,6 +7,7 @@ aliases:
   - Third Root Functions
 tags:
   - mathematics/functions
+status: refined
 date created: Friday, March 15th 2024, 12:48:45 pm
 date modified: Friday, March 15th 2024, 12:56:13 pm
 ---

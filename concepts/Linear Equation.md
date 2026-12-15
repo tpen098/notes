@@ -3,6 +3,7 @@ aliases:
   - Linear Equations
 tags:
   - mathematics/algebra
+status: refined
 date created: Friday, March 15th 2024, 9:41:53 am
 date modified: Friday, March 15th 2024, 9:43:50 am
 ---

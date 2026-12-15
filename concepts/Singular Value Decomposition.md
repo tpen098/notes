@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [SVD, Reduced SVD, Reduced Singular Value Decomposition, Singular Value Decompositions, Reduced Singular Value Decompositions]
 date created: Wednesday, October 19th 2022, 7:04:18 pm
 date modified: Friday, August 21st 2026, 2:54:56 pm

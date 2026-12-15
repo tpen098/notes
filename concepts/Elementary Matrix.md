@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Elementary Matrices]
 date created: Monday, September 12th 2022, 3:27:48 pm
 date modified: Thursday, August 20th 2026, 6:24:27 pm

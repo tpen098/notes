@@ -6,6 +6,7 @@ aliases:
   - Modulus
 tags:
   - mathematics/numbers
+status: refined
 date created: Friday, March 15th 2024, 11:53:29 am
 date modified: Friday, March 15th 2024, 12:42:13 pm
 ---

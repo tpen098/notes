@@ -3,6 +3,7 @@ aliases:
   - Partial Orders
 tags:
   - mathematics/relations
+status: refined
 date created: Wednesday, March 13th 2024, 10:47:29 am
 date modified: Wednesday, March 13th 2024, 10:51:32 am
 ---

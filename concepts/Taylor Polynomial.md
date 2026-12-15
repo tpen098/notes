@@ -1,6 +1,7 @@
 ---
 aliases: [Taylor Polynomials]
 tags: [calculus]
+status: refined
 date created: Thursday, October 20th 2022, 5:14:40 pm
 date modified: Friday, August 21st 2026, 3:35:48 pm
 ---

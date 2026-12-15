@@ -6,6 +6,7 @@ aliases:
   - One-to-One Correspondences
 tags:
   - mathematics/functions
+status: refined
 date created: Wednesday, March 13th 2024, 11:39:00 am
 date modified: Wednesday, March 13th 2024, 11:40:32 am
 ---

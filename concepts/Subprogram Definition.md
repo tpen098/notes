@@ -1,6 +1,7 @@
 ---
 aliases: [Subprogram Definitions]
 tags: [language]
+status: refined
 date created: Saturday, October 3rd 2026, 2:12:32 pm
 date modified: Saturday, October 3rd 2026, 2:13:51 pm
 ---

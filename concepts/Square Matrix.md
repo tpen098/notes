@@ -1,6 +1,7 @@
 ---
 tags:
   - linear-algebra
+status: refined
 aliases:
   - Square Matrices
 date created: Wednesday, October 19th 2022, 12:26:46 pm

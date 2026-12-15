@@ -3,6 +3,7 @@ aliases:
   - Minimum Operations
 tags:
   - computational-thinking
+status: refined
 date created: Thursday, March 14th 2024, 12:31:32 pm
 date modified: Thursday, March 14th 2024, 12:50:32 pm
 ---

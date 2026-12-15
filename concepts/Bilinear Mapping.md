@@ -5,6 +5,7 @@ aliases:
 tags:
   - mathematics
   - linear-algebra
+status: refined
 date created: Tuesday, September 20th 2022, 1:14:00 pm
 date modified: Tuesday, August 18th 2026, 9:22:16 pm
 ---

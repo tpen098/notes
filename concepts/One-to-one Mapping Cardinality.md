@@ -1,6 +1,7 @@
 ---
 aliases: [One-to-one, One-to-one Mapping Cardinalities, One-to-one Mapping, One-to-one Mappings]
 tags: [database]
+status: refined
 date created: Wednesday, September 2nd 2026, 2:01:54 pm
 date modified: Wednesday, September 2nd 2026, 2:25:25 pm
 ---

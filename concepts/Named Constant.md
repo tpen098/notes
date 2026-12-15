@@ -3,6 +3,7 @@ aliases:
   - Named Constants
 tags:
   - language
+status: refined
 date created: Saturday, October 3rd 2026, 12:40:23 pm
 date modified: Saturday, October 3rd 2026, 12:41:30 pm
 ---

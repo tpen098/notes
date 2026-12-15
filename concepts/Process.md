@@ -1,6 +1,7 @@
 ---
 aliases: [Processes, Machine State, Machine States]
 tags: [computer-organization]
+status: refined
 date created: Saturday, August 15th 2026, 10:13:19 pm
 date modified: Sunday, August 23rd 2026, 12:06:51 pm
 ---
