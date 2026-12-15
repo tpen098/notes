@@ -13,7 +13,7 @@ date modified: Wednesday, September 30th 2026, 9:25:33 pm
 
 ## Process
 
-The process is defined as the following:
+The main phases of [[Compilation]] and program execution are shown below (Optimization is optional; the Symbol Table serves as a database for the whole process): [^2]
 
 ```mermaid
 
@@ -30,7 +30,7 @@ flowchart TD
 	I[["Results"]]
 	J[["Input Data"]]
 	
-	A --> B -- Lexical Analyzer --> C -- Parse Trees --> D -- Intermediate Code --> G -- Machine Language --> H --> I
+	A --> B -- Lexical Units --> C -- Parse Trees --> D -- Intermediate Code --> G -- Machine Language --> H --> I
 	
 	B --> E
 	E --> D
@@ -40,4 +40,5 @@ flowchart TD
 ```
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 1, p. 47
+[^1]: Concepts of Programming Languages, Ch. 1.7.1, p. 47
+[^2]: Concepts of Programming Languages, Ch. 1.7.1, Figure 1.3, pp. 48-49
