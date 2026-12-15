@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:57:41 pm
 
 ## Definition
 
-A [[Function]] is considered [[Smooth]] $f \in \mathbb{C}^{\infty}$ if $f$ is continuously differentiable infinitely many times.
+A [[Function]] is considered [[Smooth]] $f \in \mathcal{C}^{\infty}$ if $f$ is continuously differentiable infinitely many times.
 
 ## References
 
