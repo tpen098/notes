@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:03:36 pm
 
 ## Statement
 
-Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R})$. The [[Matrix Transpose]] of $A$ is the $n \times m$ [[Matrix|matrix]] $A^{\top}=[a{ij}^{\top} = a_{ji}]$
+Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R})$. The [[Matrix Transpose]] of $A$ is the $n \times m$ [[Matrix|matrix]] $A^{\top}=[a_{ij}^{\top} = a_{ji}]$
 
 $$
 A = \begin{bmatrix}
@@ -51,6 +51,6 @@ A [[Matrix]] and its [[Matrix Transpose|Transpose]] have the same [Eigenvalues](
 
 ## References
 
-1. Elementary Linear Algebra, Ch. 2, pp. 67-70)
+1. Elementary Linear Algebra, Ch. 2, pp. 67-70
 2. Mathematics for Machine Learning, Ch.2, p. 25
 3. Mathematics for Machine Learning, Ch.3, p. 106
