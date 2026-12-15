@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:37:18 pm
 
 ---
 
-A [[Quadratic Program]] is a special case of the [[Constrained Optimization]] wherein a quadratic [[Function]] $\dfrac{1}{2}\theta ^{\top}Q\theta+c^{\top}\theta$, [[Convex]] because $Q \in \mathbb{R}^{d \times d}$ is [[Symmetric Positive Definite]], is minimized, with the constraint that the [[Matrix]] $A \in \mathbb{R}^{m \times d}$ [[Matrix Multiplication|Multiplied]] by $\theta$ must be less than or equal to the [[Vector Space|Vector]] $b\in \mathbb{R}^m$, as shown below
+A [[Quadratic Program]] is a special case of the [[Constrained Optimization]] wherein a quadratic [[Function]] $\dfrac{1}{2}\theta ^{\top}Q\theta+c^{\top}\theta$, [[Convex]] because $Q \in \mathbb{R}^{d \times d}$ is [[Symmetric Positive Definite]], is minimized, with the constraint that the [[Matrix]] $A \in \mathbb{R}^{m \times d}$ [[Matrix Multiplication|Multiplied]] by $\theta$ must be less than or equal to the [[Vector Space|Vector]] $b\in \mathbb{R}^m$, as shown below. Its dual is derived in [[Quadratic Program Lagrangian Duality]]
 
 $$
 \begin{align}
