@@ -32,6 +32,6 @@ An [[Algorithm]] has five important properties to consider [^2]
 
 ## References
 
-[^1]: Introduction to the Design and Analysis of Algorithms, p. 3
+[^1]: Introduction to the Design and Analysis of Algorithms, Ch. 1.1, p. 3
 
-[^2]: Data Structures, p. 5
+[^2]: Data Structures, Session 1.3, p. 5

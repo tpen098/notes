@@ -13,4 +13,4 @@ The [[Push Operation]] $PUSH(S, x)$ or [[Push Operation|Enqueue Operation]] $ENQ
 
 ## References
 
-[^1]: The Algorithm Design Manual, pp. 75-76
+[^1]: The Algorithm Design Manual, Ch. 3.2, pp. 75-76

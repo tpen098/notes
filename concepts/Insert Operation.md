@@ -13,4 +13,4 @@ An [[Insert Operation]] $INSERT(S, x)$ is a [[Modifying Operation]] on the [[Dyn
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250

@@ -13,4 +13,4 @@ A [[Query Operation]] is an operation that returns information from a [[Data Str
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250

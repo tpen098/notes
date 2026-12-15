@@ -13,4 +13,4 @@ The [[Successor Operation]] $SUCCESSOR(S, x)$ is a [[Query Operation]] that, giv
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250
