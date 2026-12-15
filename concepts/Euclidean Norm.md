@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:31:09 pm
 
 ## Definition
 
-The [[Euclidean Norm]] is a [[Norm]] of $x \in \mathbb{R}^n$ is defined as the following
+The [[Euclidean Norm]] of $x \in \mathbb{R}^n$ is a [[Norm]] defined as the following
 
 $$
 \lVert x \rVert_2 =
