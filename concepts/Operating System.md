@@ -13,7 +13,7 @@ The layer or body of software responsible for programs to run conveniently, shar
 
 ## History
 
-Initially, [[Operating System|Operating Systems]] did not do much and were basically a set of libraries of commonly used [[Function|Functions]]. [^2]
+Initially, [[Operating System|Operating Systems]] did not do much and were basically a set of libraries of commonly used [[Subprogram|Functions]]. [^2]
 
 ## References
 
