@@ -1,5 +1,5 @@
 ---
-aliases: [Matrix Inverses, Regular, Nonsingular, Inverse, Invertible]
+aliases: [Matrix Inverses, Regular, Nonsingular, Invertible]
 tags: [linear-algebra]
 status: refined
 date created: Monday, September 12th 2022, 3:27:48 pm
