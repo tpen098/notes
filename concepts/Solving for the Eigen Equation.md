@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:59:21 pm
 
 ## Solving for the Eigen Spectrum
 
-To obtain the [[Eigen Spectrum]] of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$, simply find the roots of the [Characteristic Polynomial](Characteristic%20Polynomial.md).
+To obtain the [[Eigen Spectrum]] of a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, simply find the roots of the [Characteristic Polynomial](Characteristic%20Polynomial.md).
 
 $$
 \begin{align}

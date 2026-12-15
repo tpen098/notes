@@ -203,7 +203,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [[Matrix Determinant|Determinant]] of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
+The [[Matrix Determinant|Determinant]] of a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 det(A) = \prod_{i=1}^{n}\lambda_i

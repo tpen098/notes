@@ -45,7 +45,7 @@ $$
 
 ## Linear Independence
 
-The [Eigenvectors](Eigenvalue%20Equation.md) $x_1, x_2, \ldots, x_n$ of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_1, \lambda_2, \ldots, \lambda_n$ are [Linearly Independent](Linear%20Independence.md)
+The [Eigenvectors](Eigenvalue%20Equation.md) $x_1, x_2, \ldots, x_n$ of a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_1, \lambda_2, \ldots, \lambda_n$ are [Linearly Independent](Linear%20Independence.md)
 
 > [!NOTE]
 > [Eigenvectors](Eigenvalue%20Equation.md) of a [Matrix](Matrix.md) with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) form a [Basis](Basis.md) for $\mathbb{R}^n$
