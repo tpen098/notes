@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 11:51:52 am
 
 # Definition
 
-Given a problem $Q$, and an input $x$, determine whether $Q$ will halt on $x$ [^1]
+Given a program $Q$, and an input $x$, determine whether $Q$ will halt on $x$ or continue working indefinitely. No [[Algorithm]] solves this problem. [^1] [^2]
 
 ## Unsolvability
 
@@ -25,4 +25,5 @@ Using [[Proof by Contradiction]]:
 
 ## References
 
-[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 11.3, pp. 403-404
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 11.3, p. 403
+[^2]: Data Structures (Quiwa), Session 1, p. 1
