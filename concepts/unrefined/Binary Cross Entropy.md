@@ -15,6 +15,6 @@ The [[Binary Cross Entropy]] is the [[Categorical Cross Entropy]] of the ground 
 
 $$
 H(y, \hat{y}) =
--\sum_{x \in X}
-y_{i}\log(\hat{y}_{i}) +(1-y_{i})\log(1-\hat{y}_{i})
+-\sum_{i}
+\left[ y_{i}\log(\hat{y}_{i}) +(1-y_{i})\log(1-\hat{y}_{i}) \right]
 $$
