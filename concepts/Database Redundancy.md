@@ -9,7 +9,7 @@ date modified: Monday, August 31st 2026, 9:37:36 pm
 
 ## Definition
 
-[[Database Redundancy]] is the repetition on information within the [[Schema]]. The biggest problem posed by [[Database Redundancy]] is that copies for the same piece of information can become inconsistent if not uniformly updated. [^1]
+[[Database Redundancy]] is the repetition of information within the [[Schema]]. The biggest problem posed by [[Database Redundancy]] is that copies for the same piece of information can become inconsistent if not uniformly updated. [^1]
 
 ## References
 
