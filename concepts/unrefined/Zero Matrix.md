@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:05:43 pm
 
 ## Definition
 
-A [[Zero Matrix]] $\bf{0}_{m \times n}$ is a [[Matrix]] wherein the all the elements are zero-valued.
+A [[Zero Matrix]] $\bf{0}_{m \times n}$ is a [[Matrix]] wherein all the elements are zero-valued.
 
 $$
 0_{m \times n} = \begin{bmatrix}
