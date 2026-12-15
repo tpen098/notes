@@ -7,9 +7,9 @@ date modified: Friday, August 21st 2026, 2:58:41 pm
 
 # Solving for Singular Value Decomposition
 
-## Conversion to a Symmetric, Positive Definite Matrix
+## Conversion to a Symmetric, Positive Semidefinite Matrix
 
-Convert the given [[Matrix]] $A$ to a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $S$.
+Convert the given [[Matrix]] $A$ to a [[Symmetric, Positive Semidefinite|Symmetric Positive Semidefinite Matrix]] $S$.
 
 $$
 S = A^{\top}A
@@ -54,7 +54,7 @@ A =
 \end{bmatrix}
 $$
 
-### Conversion to a Symmetric, Positive Definite Matrix
+### Conversion to a Symmetric, Positive Semidefinite Matrix
 
 $$
 A^{\top}A =
@@ -137,13 +137,13 @@ u_1 &= \dfrac{1}{\sigma_1} Av_1
 \\
 u_2 &= \dfrac{1}{\sigma_2} A v_2
 =
-\dfrac{1}{\sigma_1}
+\dfrac{1}{\sigma_2}
 \begin{bmatrix}
 	1 & 0 & 1 \\ -2 & 1 & 0
 \end{bmatrix}
 \begin{bmatrix}
 	0 \\
-	-\dfrac{1}{\sqrt{5}} \\
+	\dfrac{1}{\sqrt{5}} \\
 	\dfrac{2}{\sqrt{5}} \\
 \end{bmatrix}
 =
