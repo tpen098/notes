@@ -10,7 +10,7 @@ date modified: Thursday, August 20th 2026, 6:26:03 pm
 ## Gaussian Elimination
 
 1. Find the leftmost nonzero column of the [[Matrix|matrix]]
-2. If the pivot is not on the first row then interchange rows to bring it to the top
+2. If the [[Matrix#Pivot|pivot]] is not on the first row then interchange rows to bring it to the top
 3. Add suitable multiples of the first row to the rows below it to turn all entries below the pivot to zero
 4. Ignore this row and redo the process for rows below until the matrix is in [[Matrix Row Echelon Form]]
 
