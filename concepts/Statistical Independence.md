@@ -17,7 +17,7 @@ p(y|x) = p(y)
 p(x|y) = p(x)
 $$
 
-Mathematically, this is if and only if the following holds
+Mathematically, this is if and only if the following holds [^2]
 
 $$
 p(x, y) = p(x)p(y)
@@ -46,3 +46,4 @@ $$
 ## References
 
 [^1]: Mathematics for Machine Learning, pp. 194-195
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1188; C.3, p. 1192
