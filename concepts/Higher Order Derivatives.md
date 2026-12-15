@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 7:14:03 pm
 
 ## Definition
 
-[[Derivative|Derivatives]] or [[Partial Derivative|Partial Derivatives]] may be applied repeatedly or in cascade as long as the [[Function]] is _differentiable_
+[Derivatives](Derivative.md) or [Partial Derivatives](Partial%20Derivative.md) may be applied repeatedly or in cascade as long as the [Function](Function.md) is _differentiable_
 
 $$
 \frac{ \partial^n f}{ \partial x_n^{a_{n}} \partial x_{n-1}^{a_{n-1}} \dots \partial x_{1}^{a_{1}} }

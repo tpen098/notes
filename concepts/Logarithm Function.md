@@ -18,7 +18,7 @@ date modified: Friday, March 15th 2024, 1:20:03 pm
 
 ## Definition
 
-The [[Logarithm Function]] $\log_{a} x$ is the [[Inverse]] [[Function]] of the [[Exponential Function]] that, given a [[Variable]] [[Function|Argument]] $x$, returns the [[Exponent]] $y$ needed for a [[Exponent|Base]] $a$ to equal $x$ [^1]
+The [Logarithm Function](Logarithm%20Function.md) $\log_{a} x$ is the [Inverse](Inverse.md) [Function](Function.md) of the [Exponential Function](Exponential%20Function.md) that, given a [Variable](Variable.md) [Argument](Function.md) $x$, returns the [Exponent](Exponent.md) $y$ needed for a [Base](Exponent.md) $a$ to equal $x$ [^1]
 
 $$
 f(x) = \log_{a} x = y \iff f'(x) = x = a^{y}
@@ -26,7 +26,7 @@ $$
 
 ## Common Definition
 
-The usual definition of the [[Logarithm Function]] is the [[Logarithm Function|Common Logarithm Function]], which is a [[Logarithm Function]] with [[Exponent|Base]] $10$ [^2]
+The usual definition of the [Logarithm Function](Logarithm%20Function.md) is the [Common Logarithm Function](Logarithm%20Function.md), which is a [Logarithm Function](Logarithm%20Function.md) with [Base](Exponent.md) $10$ [^2]
 
 $$
 f(x) = \log_{10}x = \log x
@@ -34,7 +34,7 @@ $$
 
 ## Natural Definition
 
-Another common variant of the [[Logarithm Function]] is the [[Logarithm Function|Natural Logarithm Function]], which is a [[Logarithm Function]] with [[Exponent|Base]] being [[Euler's Number|Euler Number]] $e$ [^3]
+Another common variant of the [Logarithm Function](Logarithm%20Function.md) is the [Natural Logarithm Function](Logarithm%20Function.md), which is a [Logarithm Function](Logarithm%20Function.md) with [Base](Exponent.md) being [Euler Number](Euler%27s%20Number.md) $e$ [^3]
 
 $$
 f(x) = \log_{e} x = \ln x
@@ -44,7 +44,7 @@ $$
 
 ### Product Arguments and Logarithm Addition
 
-The [[Logarithm Function|Logarithm]] of a product of two [[Real Number|Real Numbers]] $ab$ is the sum of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
+The [Logarithm](Logarithm%20Function.md) of a product of two [Real Numbers](Real%20Number.md) $ab$ is the sum of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
 
 $$
 \log_{a}(xy) = \log_{a} x + \log_{a} y
@@ -52,7 +52,7 @@ $$
 
 ### Quotient Arguments and Logarithm Difference
 
-The [[Logarithm Function|Logarithm]] of a quotient of two [[Real Number|Real Numbers]] $\dfrac{a}{b}$ is the difference of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
+The [Logarithm](Logarithm%20Function.md) of a quotient of two [Real Numbers](Real%20Number.md) $\dfrac{a}{b}$ is the difference of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
 
 $$
 \log_{a} \dfrac{x}{y} = \log_{a} x - \log_{b} y
@@ -60,7 +60,7 @@ $$
 
 ### Argument Powers and Scaling
 
-The [[Exponent]] of an [[Function|Argument]] $c$ can be removed from the [[Function|Argument]] to be a scaling factor of the [[Logarithm Function|Logarithm]] [^4]
+The [Exponent](Exponent.md) of an [Argument](Function.md) $c$ can be removed from the [Argument](Function.md) to be a scaling factor of the [Logarithm](Logarithm%20Function.md) [^4]
 
 $$
 \log_{a}(x^{c}) = c \log_{a} x
@@ -68,7 +68,7 @@ $$
 
 ### Change of Base Formula
 
-Given a [[Logarithm Function|Logarithm]] with [[Exponent|Base]] $a$, the [[Exponent|Base]] can be changed to $b$ by dividing it with a [[Logarithm Function|Logarithm]] with [[Exponent|Base]] $a$ and [[Function|Argument]] $b$ [^4]
+Given a [Logarithm](Logarithm%20Function.md) with [Base](Exponent.md) $a$, the [Base](Exponent.md) can be changed to $b$ by dividing it with a [Logarithm](Logarithm%20Function.md) with [Base](Exponent.md) $a$ and [Argument](Function.md) $b$ [^4]
 
 $$
 \log_{a} x 
@@ -76,7 +76,7 @@ $$
 = \log_{b} x
 $$
 
-An extension of this rule is that if $a =1$ and $x = a$, then the formula can be reinterpreted such that inverting the [[Exponent|Base]] and the [[Function|Argument]] can be done by getting the [[Reciprocal]] first [^4]
+An extension of this rule is that if $a =1$ and $x = a$, then the formula can be reinterpreted such that inverting the [Base](Exponent.md) and the [Argument](Function.md) can be done by getting the [Reciprocal](Reciprocal.md) first [^4]
 
 $$
 \log_{b} a = \dfrac{1}{\log_{a} b}

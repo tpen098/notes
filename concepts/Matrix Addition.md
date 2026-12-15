@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:25:33 am
 
 ## Statement
 
-Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The sum of $A$ and $B$ is the [[Matrix]] $C = [c_{ij} = a_{ij} + b_{ij}]$
+Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The sum of $A$ and $B$ is the [Matrix](Matrix.md) $C = [c_{ij} = a_{ij} + b_{ij}]$
 
 $$
 A = \begin{bmatrix}

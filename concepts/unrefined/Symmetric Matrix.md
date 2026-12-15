@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:03:53 pm
 
 ## Definition
 
-A [[Square Matrix]] is a [[Symmetric Matrix]] if the [[Matrix]] is equal to its [[Matrix Transpose]].
+A [Square Matrix](Square%20Matrix.md) is a [Symmetric Matrix](Symmetric%20Matrix.md) if the [Matrix](../Matrix.md) is equal to its [Matrix Transpose](../Matrix%20Transpose.md).
 
 $$A = A^{\top}$$
 

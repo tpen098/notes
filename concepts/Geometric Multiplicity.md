@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:41:18 am
 
 ## Definition
 
-Let a [[Square Matrix]] $A$ have an [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$, then the geometric multiplicity of $\lambda_i$ is the number of [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md) associated with $\lambda_i$.
+Let a [Square Matrix](unrefined/Square%20Matrix.md) $A$ have an [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$, then the geometric multiplicity of $\lambda_i$ is the number of [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md) associated with $\lambda_i$.
 
 ## Minimum Geometric Multiplicity
 

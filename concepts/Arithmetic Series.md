@@ -8,7 +8,7 @@ date modified: Friday, March 15th 2024, 11:31:13 am
 
 ## Definition
 
-The [[Arithmetic Series]] is the [[Partial Sum]] of an [[Arithmetic Sequence]] up to $n$ [[Function|Values]] [^1]
+The [Arithmetic Series](Arithmetic%20Series.md) is the [Partial Sum](Partial%20Sum.md) of an [Arithmetic Sequence](Arithmetic%20Sequence.md) up to $n$ [Values](Function.md) [^1]
 
 $$
 \begin{align}

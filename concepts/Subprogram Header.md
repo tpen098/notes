@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 2:27:53 pm
 
 ## Definition
 
-A [[Subprogram Header]] is a part of the [[Subprogram Definition]] that specifies a [[Block]] as a [[Subprogram]] of some kind, provides a [[Name]] for the [[Subprogram]], and specifies the list of [[Subprogram Parameter|Subprogram Parameters]]. [^1]
+A [Subprogram Header](Subprogram%20Header.md) is a part of the [Subprogram Definition](Subprogram%20Definition.md) that specifies a [Block](Block.md) as a [Subprogram](Subprogram.md) of some kind, provides a [Name](Name.md) for the [Subprogram](Subprogram.md), and specifies the list of [Subprogram Parameters](Subprogram%20Parameter.md). [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 9, p. 391

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:00:34 am
 
 ## Definition
 
-The [[Loss Function]] can be defined using the [[Dot Product]] [^1]
+The [Loss Function](unrefined/Loss%20Function.md) can be defined using the [Dot Product](Dot%20Product.md) [^1]
 
 $$
 \begin{align}
@@ -22,7 +22,7 @@ $$
 
 ## Normalization
 
-The [[Least Squares Error|L2 Loss]] can sometimes be factored by $\frac{1}{n}$ to normalize the [[Loss Function]] by the number of samples.
+The [L2 Loss](Least%20Squares%20Error.md) can sometimes be factored by $\frac{1}{n}$ to normalize the [Loss Function](unrefined/Loss%20Function.md) by the number of samples.
 
 $$
 \begin{align}
@@ -38,7 +38,7 @@ $$
 
 ## Square Root Application
 
-The [[Root Function|Square Root Function]] may be applied to the entirety of the [[Least Squares Error|L2 Loss]] to normalize the magnitude of the [[Loss Function]]. The analysis is unchanged.
+The [Square Root Function](Root%20Function.md) may be applied to the entirety of the [L2 Loss](Least%20Squares%20Error.md) to normalize the magnitude of the [Loss Function](unrefined/Loss%20Function.md). The analysis is unchanged.
 
 $$
 \begin{align}

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:19:04 pm
 
 ## Definition
 
-If the following condition is satisfied, then the [[Basis]] is an [[Orthogonal Basis]]
+If the following condition is satisfied, then the [Basis](Basis.md) is an [Orthogonal Basis](Orthogonal%20Basis.md)
 
 $$
 \langle b_i, b_j \rangle = 0\text{ for } i \neq j

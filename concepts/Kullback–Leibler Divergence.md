@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:58:20 am
 
 ## Definition
 
-The [[Kullback–Leibler Divergence]] or [[Kullback–Leibler Divergence|Relative Entropy]] between two [[Probability|Probability Distribution]] [[Function|Functions]] $P(x), G(x)$ that are defined in the same [[Sample Space]] is defined as the [[Mean]] of the [[Entropy]] of $P(x)$ minus $Q(x)$
+The [Kullback–Leibler Divergence](Kullback%E2%80%93Leibler%20Divergence.md) or [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) between two [Probability Distribution](Probability.md) [Functions](Function.md) $P(x), G(x)$ that are defined in the same [Sample Space](Sample%20Space.md) is defined as the [Mean](Mean.md) of the [Entropy](Entropy.md) of $P(x)$ minus $Q(x)$
 
 $$
 D_{KL}(P\mid\mid Q)
@@ -17,7 +17,7 @@ D_{KL}(P\mid\mid Q)
 $$
 
 > [!NOTE] Lower Bounds
-> The [[Gibbs’ Inequality]] states that the [[Kullback–Leibler Divergence|Relative Entropy]] is always greater or equal to zero.
+> The [Gibbs’ Inequality](Gibbs%E2%80%99%20Inequality.md) states that the [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) is always greater or equal to zero.
 
 ## References
 

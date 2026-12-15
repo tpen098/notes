@@ -9,19 +9,19 @@ date modified: Wednesday, March 13th 2024, 12:03:10 pm
 
 ## Definition
 
-A [[Permutation]] of a finite [[Set]] $S$ is a [[Finite Sequence]] of all of the [[Set Membership|Elements]] of $S$, with each [[Set Membership|Element]] only appearing once [^1]
+A [Permutation](Permutation.md) of a finite [Set](Set.md) $S$ is a [Finite Sequence](Finite%20Sequence.md) of all of the [Elements](Set%20Membership.md) of $S$, with each [Element](Set%20Membership.md) only appearing once [^1]
 
 > [!example]
-> Given a [[Set]] $S = \{ a, b, c \}$ then $S$ has six possible [[Permutation|Permutations]] 
+> Given a [Set](Set.md) $S = \{ a, b, c \}$ then $S$ has six possible [Permutations](Permutation.md) 
 > 
 > $$
 > abc, acb, bac, bca, cab, cba
 > $$ 
 
-Furthermore, a [[Permutation]] can have a length $k$ smaller than the [[Set Cardinality|Cardinality]] of the [[Set]] $n = \lvert S \rvert$ [^1]
+Furthermore, a [Permutation](Permutation.md) can have a length $k$ smaller than the [Cardinality](Set%20Cardinality.md) of the [Set](Set.md) $n = \lvert S \rvert$ [^1]
 
 > [!example]
-> Given a [[Set]] $S = \{ a, b, c \}$ then $S$ has twelve possible [[Permutation|Permutations]] of length $k=2$
+> Given a [Set](Set.md) $S = \{ a, b, c \}$ then $S$ has twelve possible [Permutations](Permutation.md) of length $k=2$
 > 
 > $$
 > ab, ac, ad, ba, bc, bd, ca, cb, cd, da, db, dc
@@ -29,7 +29,7 @@ Furthermore, a [[Permutation]] can have a length $k$ smaller than the [[Set Card
 
 ## Possible Variations
 
-For a given [[Set]] $S$ of length $n$, the number of possible [[Permutation|Permutations]] $p$ with length $k$ is defined as the following [^1]
+For a given [Set](Set.md) $S$ of length $n$, the number of possible [Permutations](Permutation.md) $p$ with length $k$ is defined as the following [^1]
 
 $$
 p = \frac{n!}{(n - k)!}

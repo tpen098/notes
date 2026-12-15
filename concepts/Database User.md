@@ -13,15 +13,15 @@ Unsophisticated users who interact with the system using predefined user interfa
 
 ## Application Programmer
 
-Computer professionals who write application [[Program|Programs]]. [^1]
+Computer professionals who write application [Programs](Program.md). [^1]
 
 ## Sophisticated User
 
-Interacts with the system without writing [[Program|Programs]]. They make direct requests using [[Query Language|Query Languages]] or Data Analysis Tools. [^1]
+Interacts with the system without writing [Programs](Program.md). They make direct requests using [Query Languages](Query%20Language.md) or Data Analysis Tools. [^1]
 
 ## Specialized User
 
-Writes specialized [[Database Application|Database Applications]] that do not fit the traditional data-processing framework. They store information like graphic data, audio, or video. [^1]
+Writes specialized [Database Applications](Database%20Application.md) that do not fit the traditional data-processing framework. They store information like graphic data, audio, or video. [^1]
 
 ## References
 [^1]: Database System Concepts, p. 24

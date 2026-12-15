@@ -13,7 +13,7 @@ date modified: Friday, March 15th 2024, 9:41:52 am
 
 ## Definition
 
-An [[Equation]] is a statement that two [[concepts/Expression|Expressions]] are equal [^1]
+An [Equation](Equation.md) is a statement that two [Expressions](Expression.md) are equal [^1]
 
 $$
 \text{expression 1} = \text{expression 2}
@@ -21,7 +21,7 @@ $$
 
 ## Solution
 
-The values of the [[Variable|Variables]] in the [[Equation|Equations]] that make the equality true are called the [[Equation|Roots]] or [[Equation|Solutions]] of the [[Equation]]. [^1]
+The values of the [Variables](Variable.md) in the [Equations](Equation.md) that make the equality true are called the [Roots](Equation.md) or [Solutions](Equation.md) of the [Equation](Equation.md). [^1]
 
 ## References
 

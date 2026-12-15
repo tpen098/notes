@@ -9,7 +9,7 @@ date modified: Friday, March 15th 2024, 12:43:17 pm
 
 ## Definition
 
-The [[Absolute Value Function]] is a [[Function]] that returns the [[Absolute Value]] of the [[Function|Argument]] [[Variable]] $x$ [^1]
+The [Absolute Value Function](Absolute%20Value%20Function.md) is a [Function](Function.md) that returns the [Absolute Value](Absolute%20Value.md) of the [Argument](Function.md) [Variable](Variable.md) $x$ [^1]
 
 $$
 f(x) = \lvert x \rvert 

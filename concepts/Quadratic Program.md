@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:37:18 pm
 
 ---
 
-A [[Quadratic Program]] is a special case of the [[Constrained Optimization]] wherein a quadratic, [[Convex]] [[Function]] $\dfrac{1}{2}\theta ^{\top}Q\theta+c^{\top}\theta$ is minimized, with the constraint that the [[Matrix]] $A \in \mathbb{R}^{m \times d}$ [[Matrix Multiplication|Multiplied]] by $\theta$ must be less than or greater [[Vector Space|Vector]] $b\in \mathbb{R}^m$, as shown below
+A [Quadratic Program](Quadratic%20Program.md) is a special case of the [Constrained Optimization](Constrained%20Optimization.md) wherein a quadratic, [Convex](unrefined/Convex.md) [Function](Function.md) $\dfrac{1}{2}\theta ^{\top}Q\theta+c^{\top}\theta$ is minimized, with the constraint that the [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times d}$ [Multiplied](unrefined/Matrix%20Multiplication.md) by $\theta$ must be less than or greater [Vector](Vector%20Space.md) $b\in \mathbb{R}^m$, as shown below
 
 $$
 \begin{align}

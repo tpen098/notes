@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 5:38:05 pm
 
 ## Definition
 
-The [[Syntax]] defines which [[String|Strings]] from a [[Language]]'s [[Language|Alphabet]] are included in the [[Language]]. [^1]
+The [Syntax](Syntax.md) defines which [Strings](String.md) from a [Language](Language.md)'s [Alphabet](Language.md) are included in the [Language](Language.md). [^1]
 
 ## References
 

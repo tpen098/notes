@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:34:23 pm
 
 ## Definition
 
-A [[Static Variable]] are [[Program Variable|Program Variables]] whose [[Memory]] is in [[Binding|Static Bind]] [^1]
+A [Static Variable](Static%20Variable.md) are [Program Variables](Program%20Variable.md) whose [Memory](unrefined/Memory.md) is in [Static Bind](Binding.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 5, pp. 231-232

@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:15:05 pm
 
 ---
 
-The [[Standard Deviation]] $\sigma(x)$ is defined as the [[Root|Square Root]] of the [[Variance]] [^1]
+The [Standard Deviation](Standard%20Deviation.md) $\sigma(x)$ is defined as the [Square Root](Root.md) of the [Variance](Variance.md) [^1]
 
 ## References
 

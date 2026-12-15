@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:45:06 pm
 
 ## Statement
 
-Consider an [[Inner Product#Inner Product Space|Inner Product Space]] $(V, \langle \cdot, \cdot \rangle)$. The following is the distance between $x, y \in V$
+Consider an [Inner Product Space](Inner%20Product.md#Inner%20Product%20Space) $(V, \langle \cdot, \cdot \rangle)$. The following is the distance between $x, y \in V$
 
 $$
 d(x, y)
@@ -20,7 +20,7 @@ d(x, y)
 $$
 
 > [!Note]
-> If the [[Dot Product]] is used as the [[Inner Product]], then the distance is called [[Distance|Euclidean Distance]].
+> If the [Dot Product](Dot%20Product.md) is used as the [Inner Product](Inner%20Product.md), then the distance is called [Euclidean Distance](Distance.md).
 
 ## References
 

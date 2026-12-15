@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:22:26 pm
 
 ## Definition
 
-A [[Many-to-many Mapping Cardinality|Many-to-many]] [[Mapping Cardinality]] associates an [[Entity]] in [[Entity Set]] $A$ with one or more [[Entity|Entities]] in [[Entity Set]] $B$ and vice versa. [^1]
+A [Many-to-many](Many-to-many%20Mapping%20Cardinality.md) [Mapping Cardinality](Mapping%20Cardinality.md) associates an [Entity](Entity.md) in [Entity Set](Entity%20Set.md) $A$ with one or more [Entities](Entity.md) in [Entity Set](Entity%20Set.md) $B$ and vice versa. [^1]
 
 ## References
 [^1]: Database System Concepts, p. 253

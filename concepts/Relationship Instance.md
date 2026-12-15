@@ -9,15 +9,15 @@ date modified: Wednesday, September 2nd 2026, 1:42:33 pm
 
 ## Definition
 
-A [[Relationship Instance]] in an [[Entity-Relationship Data Model|Entity-Relationship Model]] [[Schema]] represents an association between named [[Entity|Entities]] in a system being modeled [^1]
+A [Relationship Instance](Relationship%20Instance.md) in an [Entity-Relationship Model](Entity-Relationship%20Data%20Model.md) [Schema](Schema.md) represents an association between named [Entities](Entity.md) in a system being modeled [^1]
 
 ## Representation
 
-Visually, a [[Relationship Instance]] can be represented using a diamond, linking [[Entity Set|Entity Sets]]. [^1] See the following image for an example:
+Visually, a [Relationship Instance](Relationship%20Instance.md) can be represented using a diamond, linking [Entity Sets](Entity%20Set.md). [^1] See the following image for an example:
 
-![[Relationship Instance.png]]
+![Relationship Instance](Relationship%20Instance.png)
 
-Alternatively, the [[Relationship Instance]] can be represented using the following wherein the expected count is already illustrated.
+Alternatively, the [Relationship Instance](Relationship%20Instance.md) can be represented using the following wherein the expected count is already illustrated.
 
 ```mermaid
 erDiagram

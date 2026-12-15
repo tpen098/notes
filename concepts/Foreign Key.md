@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:46:49 pm
 
 ## Definition
 
-Given a [[Set]] of [[Attribute|Attributes]] $A$ called [[Foreign Key|Foreign Keys]], the values of $A$ for each [[Tuple]] in [[Relational Data Model|Relation]] $r_{1}$ must also be values of [[Primary Key|Primary Keys]] $B$ of [[Relational Data Model|Relation]] $r_{2}$. In this case, $r_{1}$ is called the [[Foreign Key|Referencing Relation]] and $r_{2}$ is the [[Foreign Key|Referenced Relation]]. [^1]
+Given a [Set](Set.md) of [Attributes](Attribute.md) $A$ called [Foreign Keys](Foreign%20Key.md), the values of $A$ for each [Tuple](Tuple.md) in [Relation](Relational%20Data%20Model.md) $r_{1}$ must also be values of [Primary Keys](Primary%20Key.md) $B$ of [Relation](Relational%20Data%20Model.md) $r_{2}$. In this case, $r_{1}$ is called the [Referencing Relation](Foreign%20Key.md) and $r_{2}$ is the [Referenced Relation](Foreign%20Key.md). [^1]
 
 ## References
 [^1]: Database System Concepts, p. 45

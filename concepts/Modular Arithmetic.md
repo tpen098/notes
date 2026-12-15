@@ -13,7 +13,7 @@ date modified: Thursday, March 14th 2024, 3:30:07 pm
 
 ## Definition
 
-For any [[Integer]] $a$, and any positive [[Integer]] $n$, the [[Modular Arithmetic]] $a \text{ mod } n$ results in the remainder of the quotient $\dfrac{a}{n}$. It is also defined as $a$ minus the product of $n$ and the [[Floor]] of $\dfrac{a}{n}$ [^1]
+For any [Integer](Integer.md) $a$, and any positive [Integer](Integer.md) $n$, the [Modular Arithmetic](Modular%20Arithmetic.md) $a \text{ mod } n$ results in the remainder of the quotient $\dfrac{a}{n}$. It is also defined as $a$ minus the product of $n$ and the [Floor](Floor.md) of $\dfrac{a}{n}$ [^1]
 
 $$
 a \text{ mod } n = a - n \left\lfloor  \frac{a}{n}  \right\rfloor 

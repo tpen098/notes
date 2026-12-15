@@ -9,7 +9,7 @@ date modified: Tuesday, August 18th 2026, 9:36:09 pm
 
 ## Definition
 
-Given a [[Real Number]] $a$, called the [[Exponent|Base]], and [[Rational Number]] $n$, called the [[Exponent]], the $n-th$ [[Exponent|Power]] of $a$ as demonstrated by the following [[concepts/Expression|Expressions]] [^1]
+Given a [Real Number](Real%20Number.md) $a$, called the [Base](Exponent.md), and [Rational Number](Rational%20Number.md) $n$, called the [Exponent](Exponent.md), the $n-th$ [Power](Exponent.md) of $a$ as demonstrated by the following [Expressions](Expression.md) [^1]
 
 $$
 \begin{align}
@@ -25,7 +25,7 @@ $$
 
 ### Exponent Addition
 
-Given two expressions with the same [[Exponent|Base]] $a$ and two different [[Exponent|Exponents]] $m, n$, the product can be reinterpreted as an expression with the same [[Exponent|Base]] $a$ but the [[Exponent]] is the sum of the original [[Exponent|Exponents]] [^1]
+Given two expressions with the same [Base](Exponent.md) $a$ and two different [Exponents](Exponent.md) $m, n$, the product can be reinterpreted as an expression with the same [Base](Exponent.md) $a$ but the [Exponent](Exponent.md) is the sum of the original [Exponents](Exponent.md) [^1]
 
 $$
 a^{m} a^{n} = a^{m + n}
@@ -33,7 +33,7 @@ $$
 
 ### Exponent Subtraction
 
-Given two expressions with the same [[Exponent|Base]] $a$ and two different [[Exponent|Exponents]] $m, n$, the quotient can be reinterpreted as an [[concepts/Expression]] with the same [[Exponent|Base]] $a$ but the [[Exponent]] is the difference of the original [[Exponent|Exponents]] [^1]
+Given two expressions with the same [Base](Exponent.md) $a$ and two different [Exponents](Exponent.md) $m, n$, the quotient can be reinterpreted as an [Expression](Expression.md) with the same [Base](Exponent.md) $a$ but the [Exponent](Exponent.md) is the difference of the original [Exponents](Exponent.md) [^1]
 
 $$
 \frac{a^{m}}{a^{n}} = a^{m - n}
@@ -41,7 +41,7 @@ $$
 
 ### Recursive Exponent
 
-Given an [[Exponent|Exponential]] $a^{n}$, raising this [[concepts/Expression]] by a [[Exponent|Power]] $m$ can be reinterpreted as the same [[Exponent|Base]] $a$ raised to the product of the two original [[Exponent|Exponents]] [^1]
+Given an [Exponential](Exponent.md) $a^{n}$, raising this [Expression](Expression.md) by a [Power](Exponent.md) $m$ can be reinterpreted as the same [Base](Exponent.md) $a$ raised to the product of the two original [Exponents](Exponent.md) [^1]
 
 $$
 (a^{n})^{m} = a^{mn}
@@ -49,7 +49,7 @@ $$
 
 ### Exponent Distribution
 
-Given an [[Exponent|Exponential]] $(ab)^n$, this can be reinterpreted as the product or quotient of two [[Exponent|Exponential]] wherein the [[Exponent]] is distributed to the two components [^1]
+Given an [Exponential](Exponent.md) $(ab)^n$, this can be reinterpreted as the product or quotient of two [Exponential](Exponent.md) wherein the [Exponent](Exponent.md) is distributed to the two components [^1]
 
 $$
 \begin{align}
@@ -60,7 +60,7 @@ $$
 
 ### Negative Exponent
 
-Given a quotient of two [[Real Number|Real Numbers]] $a, b$, raised to a negative [[Exponent]] $-n$, the result can be reinterpreted as the [[Reciprocal]] of the quotient with the same [[Exponent]] (but now positive) [^1]
+Given a quotient of two [Real Numbers](Real%20Number.md) $a, b$, raised to a negative [Exponent](Exponent.md) $-n$, the result can be reinterpreted as the [Reciprocal](Reciprocal.md) of the quotient with the same [Exponent](Exponent.md) (but now positive) [^1]
 
 $$
 \left( \frac{a}{b} \right)^{-n} = \left( \frac{b}{a} \right)^{n}

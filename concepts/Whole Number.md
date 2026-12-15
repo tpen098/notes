@@ -10,14 +10,14 @@ date modified: Wednesday, March 13th 2024, 9:15:31 am
 
 ## Definition
 
-The [[Whole Number|Set of Whole Numbers]] is the [[Set]] of [[Natural Number]] including the number zero [^1]
+The [Set of Whole Numbers](Whole%20Number.md) is the [Set](Set.md) of [Natural Number](Natural%20Number.md) including the number zero [^1]
 
 $$
 \mathbb{W} = \{ 0, 1, 2, 3, \dots \}
 $$
 
 > [!note] Difference with Whole Number
-> In some text, the [[Natural Number|Set of Natural Numbers]] includes the number zero as well but use the version that exclude it and define the [[Whole Number|Set of Whole Numbers]] in case it's necessary.
+> In some text, the [Set of Natural Numbers](Natural%20Number.md) includes the number zero as well but use the version that exclude it and define the [Set of Whole Numbers](Whole%20Number.md) in case it's necessary.
 
 ## References
 

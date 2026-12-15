@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:44:47 pm
 
 ## Statement
 
-With respect to the following standard [[Basis]]
+With respect to the following standard [Basis](Basis.md)
 
 $$
 \left \{ 
@@ -27,7 +27,7 @@ $$
 \text{ of } \mathbb{R}^2
 $$
 
-The following [[Rotation]] [[Matrix|matrix]] performs a [[Basis Change]] into the rotated coordinates $R(\theta)$
+The following [Rotation](Rotation.md) [matrix](Matrix.md) performs a [Basis Change](Basis%20Change.md) into the rotated coordinates $R(\theta)$
 
 $$
 R(\theta)

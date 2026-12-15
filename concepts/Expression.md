@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:51:38 pm
 
 ## Definition
 
-The combination of [[Variable|Variables]] using operations or [[Function|Functions]] results in an [[concepts/Expression|Algebraic Expression]] [^1]
+The combination of [Variables](Variable.md) using operations or [Functions](Function.md) results in an [Algebraic Expression](Expression.md) [^1]
 
 ## References
 

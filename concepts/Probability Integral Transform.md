@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:31:58 pm
 
 ## Definition
 
-Given a continuous [[Random Variable]] $X$ with a strictly [[Monotonicity|Monotonic]] [[Cumulative Distribution Function]] $F_{X}(x)$, then the [[Random Variable]] $Y$ is defined as $Y := F_{X}(X)$ has a [[Uniform Distribution]]
+Given a continuous [Random Variable](Random%20Variable.md) $X$ with a strictly [Monotonic](Monotonicity.md) [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) $F_{X}(x)$, then the [Random Variable](Random%20Variable.md) $Y$ is defined as $Y := F_{X}(X)$ has a [Uniform Distribution](unrefined/Uniform%20Distribution.md)
 
 ## References
 

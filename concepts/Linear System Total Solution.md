@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:53:56 am
 
 ## Definition
 
-The [[Linear System Total Solution|Total Solution]] of a [[Linear System]] is the sum of its [[Linear System Particular Solution]] and [[Linear System General Solution]].
+The [Total Solution](Linear%20System%20Total%20Solution.md) of a [Linear System](Linear%20System.md) is the sum of its [Linear System Particular Solution](Linear%20System%20Particular%20Solution.md) and [Linear System General Solution](Linear%20System%20General%20Solution.md).
 
 $$
 x \in \mathbb{R}^n,

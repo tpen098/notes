@@ -12,7 +12,7 @@ date modified: Tuesday, August 18th 2026, 9:01:41 pm
 
 ## Definition
 
-Let a [[Square Matrix]] $A$ have an [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$, then the [[Algebraic Multiplicity]] of the [[Eigenvalue Equation|Eigenvalue]] is the number of times the [[Equation|Root]] appears in the [Characteristic Polynomial](Characteristic%20Polynomial.md).
+Let a [Square Matrix](unrefined/Square%20Matrix.md) $A$ have an [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$, then the [Algebraic Multiplicity](Algebraic%20Multiplicity.md) of the [Eigenvalue](Eigenvalue%20Equation.md) is the number of times the [Root](Equation.md) appears in the [Characteristic Polynomial](Characteristic%20Polynomial.md).
 
 ## References
 

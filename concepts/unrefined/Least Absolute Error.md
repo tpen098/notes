@@ -19,7 +19,7 @@ date modified: Friday, August 21st 2026, 9:59:33 am
 
 ## Definition
 
-The [[Loss Function]] can be defined using the [[Manhattan Norm]]
+The [Loss Function](Loss%20Function.md) can be defined using the [Manhattan Norm](../Manhattan%20Norm.md)
 
 $$
 \begin{align}
@@ -31,7 +31,7 @@ $$
 
 ## Normalization
 
-The [[Least Absolute Error|L1 Loss]] can sometimes be factored by $\frac{1}{n}$ to normalize the [[Loss Function]] by the number of samples.
+The [L1 Loss](Least%20Absolute%20Error.md) can sometimes be factored by $\frac{1}{n}$ to normalize the [Loss Function](Loss%20Function.md) by the number of samples.
 
 $$
 \begin{align}

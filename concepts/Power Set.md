@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 4:32:09 pm
 
 ## Definition
 
-Given a [[Set]] $\mathcal{S}$, its [[Power Set]] $2^{\mathcal{S}}$ is the [[Set Collection]] of all possible [[Subset|Subsets]] of [[Set]] $\mathcal{S}$ [^1]
+Given a [Set](Set.md) $\mathcal{S}$, its [Power Set](Power%20Set.md) $2^{\mathcal{S}}$ is the [Set Collection](Set%20Collection.md) of all possible [Subsets](Subset.md) of [Set](Set.md) $\mathcal{S}$ [^1]
 
 ## References
 

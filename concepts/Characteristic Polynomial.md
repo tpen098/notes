@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 9:38:37 pm
 
 ## Definition
 
-For $\lambda \in \mathbb{R}$ and a [[Square Matrix]] $A \in \mathbb{R}^{m \times n}$, is defined as the the following.
+For $\lambda \in \mathbb{R}$ and a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{m \times n}$, is defined as the the following.
 
 $$
 \begin{align}

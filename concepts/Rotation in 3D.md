@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:45:14 pm
 
 ## Statement
 
-With respect to the following standard [[Basis]]
+With respect to the following standard [Basis](Basis.md)
 
 $$
 \left \{
@@ -33,7 +33,7 @@ $$
 $$
 
 > [!NOTE] Intuition
-> There are three [[Rotation]] [[Matrix|matrices]], one for every [[Basis]] such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
+> There are three [Rotation](Rotation.md) [matrices](Matrix.md), one for every [Basis](Basis.md) such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
 
 ## Rotation About the $e_1$ Axis
 
@@ -73,7 +73,7 @@ $$
 
 ## Generalization
 
-The three rotation matrices can be generalized into one [[Transformation Matrix]] as follows
+The three rotation matrices can be generalized into one [Transformation Matrix](Transformation%20Matrix.md) as follows
 
 $$
 	R = R_3 R_2 R_1

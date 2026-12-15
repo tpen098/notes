@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 10:20:02 am
 
 ## Definition
 
-A [[Lower Triangular Matrix]] is a [[Matrix]] wherein all elements to the right and above the diagonal components are zero.
+A [Lower Triangular Matrix](Lower%20Triangular%20Matrix.md) is a [Matrix](../Matrix.md) wherein all elements to the right and above the diagonal components are zero.
 
 $$
 A = [a_{ij}]:

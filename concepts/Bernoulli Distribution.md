@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 4:00:23 pm
 
 ## Definition
 
-The [[Bernoulli Distribution]] is a [[Probability Mass Function]] for a single binary [[Random Variable]] $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents $X=1$
+The [Bernoulli Distribution](Bernoulli%20Distribution.md) is a [Probability Mass Function](Probability%20Mass%20Function.md) for a single binary [Random Variable](Random%20Variable.md) $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents $X=1$
 
 $$
 p(x|\mu) = \mu^x (1-\mu)^{1-x}
@@ -19,7 +19,7 @@ $$
 
 ## Mean
 
-The [[Mean]] of a [[Bernoulli Distribution]] is equal to its describing parameter $\mu$ as shown in the following
+The [Mean](Mean.md) of a [Bernoulli Distribution](Bernoulli%20Distribution.md) is equal to its describing parameter $\mu$ as shown in the following
 
 $$
 \mathbb{E}[x] = \mu
@@ -27,7 +27,7 @@ $$
 
 ## Variance
 
-The [[Variance]] of a [[Bernoulli Distribution]] is equal to the product of parameter $\mu$ by $(1-\mu)$ as shown in the following
+The [Variance](Variance.md) of a [Bernoulli Distribution](Bernoulli%20Distribution.md) is equal to the product of parameter $\mu$ by $(1-\mu)$ as shown in the following
 
 $$
 \mathbb{V}[x] = \mu (1-\mu)
@@ -35,13 +35,13 @@ $$
 
 ## Exponential Family Representation
 
-Consider a [[Bernoulli Distribution]] described as the following
+Consider a [Bernoulli Distribution](Bernoulli%20Distribution.md) described as the following
 
 $$
 p(x|\mu) = \mu^x (1-\mu)^{1-x}, x \in \{ 0, 1 \}
 $$
 
-The expression can be rewritten as a member of the [[Exponential Family]] as shown in the following
+The expression can be rewritten as a member of the [Exponential Family](Exponential%20Family.md) as shown in the following
 
 $$
 \begin{align}
@@ -53,7 +53,7 @@ p(x|\mu)
 \end{align}
 $$
 
-The properties of the [[Exponential Family]] are listed as follows
+The properties of the [Exponential Family](Exponential%20Family.md) are listed as follows
 
 $$
 \begin{align}
@@ -66,7 +66,7 @@ $$
 
 ### Sigmoid Function
 
-The original $\mu$ parameter relates to $\theta$ using the [[Sigmoid Activation Function]] as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}^D$ to the limits of $\mu \in [0, 1]$
+The original $\mu$ parameter relates to $\theta$ using the [Sigmoid Activation Function](unrefined/Sigmoid%20Activation%20Function.md) as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}^D$ to the limits of $\mu \in [0, 1]$
 
 $$
 \mu = \frac{1}{1+\exp(-\theta)}

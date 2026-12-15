@@ -9,11 +9,11 @@ date modified: Sunday, August 23rd 2026, 11:54:47 am
 
 ## Definition
 
-Given a discrete [[Target Space]], the [[Probability Mass Function]] is a [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$ that defines the [[Probability]] $f(x_{i}) = P(X =x_{i})$ that a [[Random Variable]] $X$ will take a particular value $x \in \mathcal{T}$.
+Given a discrete [Target Space](Target%20Space.md), the [Probability Mass Function](Probability%20Mass%20Function.md) is a [Function](Function.md) $f: \mathbb{R}^D \to \mathbb{R}$ that defines the [Probability](Probability.md) $f(x_{i}) = P(X =x_{i})$ that a [Random Variable](Random%20Variable.md) $X$ will take a particular value $x \in \mathcal{T}$.
 
 ## Properties
 
-All outputs of the [[Probability Mass Function]] is within the range $[0, 1]$ and the sum of all possible outputs equal exactly $1$.
+All outputs of the [Probability Mass Function](Probability%20Mass%20Function.md) is within the range $[0, 1]$ and the sum of all possible outputs equal exactly $1$.
 
 $$
 \begin{align}

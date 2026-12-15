@@ -9,12 +9,12 @@ date modified: Friday, August 21st 2026, 3:01:41 pm
 
 ## Definition
 
-The [[Event Space]] is the space of potential results of the experiment. Alternatively, it is the collection of [[Subset|Subsets]] of $\Omega$.
+The [Event Space](Event%20Space.md) is the space of potential results of the experiment. Alternatively, it is the collection of [Subsets](Subset.md) of $\Omega$.
 
-A [[Subset]] $A$ of the [[Sample Space]] called an [[Event Space|Event]] is in the [[Event Space]] $\mathcal{A}$ if, at the end of the experiment, it can be observed if a particular [[Sample Space|Outcome]] $\omega \in \Omega$.
+A [Subset](Subset.md) $A$ of the [Sample Space](Sample%20Space.md) called an [Event](Event%20Space.md) is in the [Event Space](Event%20Space.md) $\mathcal{A}$ if, at the end of the experiment, it can be observed if a particular [Outcome](Sample%20Space.md) $\omega \in \Omega$.
 
 > [!NOTE] Discrete Probability Distributions
-> For Discrete Probability Distributions, the [[Event Space]] $\mathcal{A}$ is often the [[Power Set]] of the [[Sample Space]] $\Omega$.
+> For Discrete Probability Distributions, the [Event Space](Event%20Space.md) $\mathcal{A}$ is often the [Power Set](Power%20Set.md) of the [Sample Space](Sample%20Space.md) $\Omega$.
 
 ## References
 

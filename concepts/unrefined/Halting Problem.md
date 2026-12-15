@@ -11,7 +11,7 @@ Given a problem $Q$, and an input $x$, determine whether $Q$ will halt on $x$
 
 ## Unsolvability
 
-Using [[Proof by Contradiction]]:
+Using [Proof by Contradiction](Proof%20by%20Contradiction.md):
 
 1. Assume a program $A$ that takes a program $P_{a}$ and input $x_{a}$.
 	- Returns True if the code eventually halts

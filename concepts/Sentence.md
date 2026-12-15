@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 5:31:47 pm
 
 ## Definition
 
-A [[Sentence]] is a [[String]] $s$ of a [[Language]] $L$. [^1]
+A [Sentence](Sentence.md) is a [String](String.md) $s$ of a [Language](Language.md) $L$. [^1]
 
 ## References
 

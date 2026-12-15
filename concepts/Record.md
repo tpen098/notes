@@ -9,10 +9,10 @@ date modified: Wednesday, September 30th 2026, 11:16:32 pm
 
 ## Definition
 
-A [[Record]] is a mapping or a [[Function]] from an [[Function|Input]] known as a [[Record|Key]] or [[Record|Field]] to a [[Function|Output]] or [[Record|Satellite Data]] [^1]. A [[Record]] can be an aggregate of elements with different [[Data Type|Data Types]]. [^2]
+A [Record](Record.md) is a mapping or a [Function](Function.md) from an [Input](Function.md) known as a [Key](Record.md) or [Field](Record.md) to a [Output](Function.md) or [Satellite Data](Record.md) [^1]. A [Record](Record.md) can be an aggregate of elements with different [Data Types](Data%20Type.md). [^2]
 
 > [!tip] Similar Data Type
-> You can think of [[Record|Records]] as [[Associative Array|Associative Arrays]] wherein the value can be more than one.
+> You can think of [Records](Record.md) as [Associative Arrays](Associative%20Array.md) wherein the value can be more than one.
 
 ## References
 

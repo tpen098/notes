@@ -9,7 +9,7 @@ date modified: Wednesday, March 13th 2024, 11:42:40 am
 
 ## Definition
 
-Given a [[Bijection|Bijective]] [[Function]] $f: A \to B$, the [[Inverse]] $f^{-1}$ is defined as the [[Function]] $f^{-1}: B \to A$ [^1]
+Given a [Bijective](Bijection.md) [Function](Function.md) $f: A \to B$, the [Inverse](Inverse.md) $f^{-1}$ is defined as the [Function](Function.md) $f^{-1}: B \to A$ [^1]
 
 $$
 f^{-1}(b) = a \iff f(a) = b

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:31:25 pm
 
 ## Definition
 
-Given a continuous [[Target Space]], the [[Probability Density Function]] is the [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$ that defines the [[Probability]] that a [[Random Variable]] $X$ will take a value $x \in \mathcal{T}$ within the range $[a, b]$.
+Given a continuous [Target Space](Target%20Space.md), the [Probability Density Function](Probability%20Density%20Function.md) is the [Function](Function.md) $f: \mathbb{R}^D \to \mathbb{R}$ that defines the [Probability](Probability.md) that a [Random Variable](Random%20Variable.md) $X$ will take a value $x \in \mathcal{T}$ within the range $[a, b]$.
 
 $$
 P(a \leq X \leq b)
@@ -18,7 +18,7 @@ $$
 
 ## Properties
 
-All outputs of the [[Probability Density Function]] are non-negative and the integral of all possible outputs equal exactly $1$.
+All outputs of the [Probability Density Function](Probability%20Density%20Function.md) are non-negative and the integral of all possible outputs equal exactly $1$.
 
 $$
 \begin{align}
@@ -28,7 +28,7 @@ $$
 $$
 
 > [!NOTE] Probability Density Function at a Point
-> The value for a point is zero because the [[Integral]] ends are equal $a=b$
+> The value for a point is zero because the [Integral](unrefined/Integral.md) ends are equal $a=b$
 
 ## References
 

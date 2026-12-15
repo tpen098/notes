@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:55:24 pm
 
 ## Univariate Probability Density Function
 
-A continuous, univariate [[Random Variable]] with a [[Gaussian Distribution]] has the following [[Probability Density Function]]
+A continuous, univariate [Random Variable](Random%20Variable.md) with a [Gaussian Distribution](Gaussian%20Distribution.md) has the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 p(x|\mu, \sigma^2)
@@ -17,11 +17,11 @@ p(x|\mu, \sigma^2)
 \exp\left( -\frac{(x-\mu)^2}{2\sigma^2} \right)
 $$
 
-Where $\mu \in \mathbb{R}$ is the [[Mean]], and $\sigma^2 \in \mathbb{R}$ is the [[Standard Deviation]] squared, or the [[Variance]].
+Where $\mu \in \mathbb{R}$ is the [Mean](Mean.md), and $\sigma^2 \in \mathbb{R}$ is the [Standard Deviation](Standard%20Deviation.md) squared, or the [Variance](Variance.md).
 
 ## Multivariate Probability Density Function
 
-A continuous, multivariate [[Random Variable]] with a [[Gaussian Distribution]] has the following [[Probability Density Function]]
+A continuous, multivariate [Random Variable](Random%20Variable.md) with a [Gaussian Distribution](Gaussian%20Distribution.md) has the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 p(x|\mu, \Sigma) =
@@ -30,11 +30,11 @@ p(x|\mu, \Sigma) =
 \exp\left( -\frac{1}{2}(x-\mu)^{\top}\Sigma^{-1})(x-\mu) \right)
 $$
 
-Where $\mu \in \mathbb{R}^D$ is the [[Mean]] vector, and $\Sigma$ is the [[Covariance|Covariance Matrix]] of the [[Random Variable]] with itself.
+Where $\mu \in \mathbb{R}^D$ is the [Mean](Mean.md) vector, and $\Sigma$ is the [Covariance Matrix](Covariance.md) of the [Random Variable](Random%20Variable.md) with itself.
 
 ## Notation
 
-The [[Probability Density Function]] can be written as follows
+The [Probability Density Function](Probability%20Density%20Function.md) can be written as follows
 
 $$
 p(x) \sim \mathcal{N}(x|\mu, \Sigma)
@@ -44,7 +44,7 @@ $$
 
 ## Exponential Family Representation
 
-Consider a univariate [[Gaussian Distribution]] $\mathcal{N}(x|\mu, \sigma^2)$ and a [[Fisher-Neyman Theorem|Sufficient Statistic]] as shown
+Consider a univariate [Gaussian Distribution](Gaussian%20Distribution.md) $\mathcal{N}(x|\mu, \sigma^2)$ and a [Sufficient Statistic](Fisher-Neyman%20Theorem.md) as shown
 
 $$
 \phi(x) =
@@ -53,7 +53,7 @@ x \\ x^2 \\
 \end{bmatrix}
 $$
 
-Then the [[Gaussian Distribution]] can be defined as member of the [[Exponential Family]] as shown in the following
+Then the [Gaussian Distribution](Gaussian%20Distribution.md) can be defined as member of the [Exponential Family](Exponential%20Family.md) as shown in the following
 
 $$
 \begin{align}

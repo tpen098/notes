@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:15:17 pm
 
 ## Definition
 
-A [[Tuple]] $\mathcal{T}$ is an ordered [[Set]] of [[Set Membership|Elements]] $(t_{1}, t_{2}, \dots, t_{n})$, formally defined as a [[Set Collection]] of [[Set|Sets]] that include each [[Set Membership|Element]] incrementally as shown [^1]
+A [Tuple](Tuple.md) $\mathcal{T}$ is an ordered [Set](Set.md) of [Elements](Set%20Membership.md) $(t_{1}, t_{2}, \dots, t_{n})$, formally defined as a [Set Collection](Set%20Collection.md) of [Sets](Set.md) that include each [Element](Set%20Membership.md) incrementally as shown [^1]
 
 $$
 (t_{1}, t_{2}, \dots, t_{n}) = 
@@ -19,9 +19,9 @@ t_{1}, \{ t_{1}, t_{2} \}, \{ t_{1}, t_{2}, t_{3} \}, \dots
 $$
 
 > [!NOTE]
-> A common [[Tuple]] is a [[Tuple]] with two elements $(a, b)$ called an [[concepts/Tuple|Ordered Pair]]
+> A common [Tuple](Tuple.md) is a [Tuple](Tuple.md) with two elements $(a, b)$ called an [Ordered Pair](Tuple.md)
 
-A [[Tuple]] is similar to a [[Record]] except the elements are not named. [^2]
+A [Tuple](Tuple.md) is similar to a [Record](Record.md) except the elements are not named. [^2]
 
 ## References
 

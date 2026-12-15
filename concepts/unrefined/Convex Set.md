@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 3:47:58 pm
 
 ## Definition
 
-A [[Set]] $\mathcal{C}$ is [[Convex Set|convex]] if $\forall x, y \in \mathcal{C}$, and for any scalar $0 \leq \theta \leq 1$, the following is true
+A [Set](../Set.md) $\mathcal{C}$ is [convex](Convex%20Set.md) if $\forall x, y \in \mathcal{C}$, and for any scalar $0 \leq \theta \leq 1$, the following is true
 
 $$
 \theta x + (1 - \theta)y \in \mathcal{C}

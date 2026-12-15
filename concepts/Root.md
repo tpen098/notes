@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 5:29:51 pm
 
 ## Definition
 
-Given a [[Real Number]] $a$, called the [[Exponent|Base]], and [[Rational Number]] $n$, called the [[Root]], the $n-th$ [[Root]] of the [[Exponent|Base]] is an [[concepts/Expression]] defined as the [[Function|Value]] $b$ such that raising $b$ to the [[Exponent|Power]] of $n$ results to $a$ [^1]
+Given a [Real Number](Real%20Number.md) $a$, called the [Base](Exponent.md), and [Rational Number](Rational%20Number.md) $n$, called the [Root](Root.md), the $n-th$ [Root](Root.md) of the [Base](Exponent.md) is an [Expression](Expression.md) defined as the [Value](Function.md) $b$ such that raising $b$ to the [Power](Exponent.md) of $n$ results to $a$ [^1]
 
 $$
 b = \sqrt[n]{ a } \iff b^n = a 
@@ -17,7 +17,7 @@ $$
 
 ## Connection to Exponents
 
-The $n-th$ [[Root]] can be reinterpreted as an [[Exponent|Exponential]] with the [[Exponent|Power]] as the [[Reciprocal]] of the [[Root]] as shown [^1]
+The $n-th$ [Root](Root.md) can be reinterpreted as an [Exponential](Exponent.md) with the [Power](Exponent.md) as the [Reciprocal](Reciprocal.md) of the [Root](Root.md) as shown [^1]
 
 $$
 \sqrt[n]{ a } = a^{1/n}

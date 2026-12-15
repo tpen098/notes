@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 7:13:27 pm
 
 ## Definition
 
-The [[Hessian Matrix]] $\nabla^2_{x_{1}, x_{2}, \dots, x_{n}} f(x_{1}, x_{2}, \dots, x_{n})$ is defined as the collection of all second-order, [[Higher Order Derivatives]] of the [[Function]] $f$ with respect to [[Variable|Variables]] $x_1, \dots, x_n$, represented using a [[Symmetric Matrix|Symmetric]] [[Square Matrix]] as shown
+The [Hessian Matrix](Hessian%20Matrix.md) $\nabla^2_{x_{1}, x_{2}, \dots, x_{n}} f(x_{1}, x_{2}, \dots, x_{n})$ is defined as the collection of all second-order, [Higher Order Derivatives](Higher%20Order%20Derivatives.md) of the [Function](Function.md) $f$ with respect to [Variables](Variable.md) $x_1, \dots, x_n$, represented using a [Symmetric](unrefined/Symmetric%20Matrix.md) [Square Matrix](unrefined/Square%20Matrix.md) as shown
 
 $$
 \begin{bmatrix}

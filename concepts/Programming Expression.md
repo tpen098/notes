@@ -9,7 +9,7 @@ date modified: Wednesday, August 26th 2026, 9:25:16 pm
 
 ## Definition
 
-A [[Programming Expression]] is the fundamental means of specifying computations or [[concepts/Expression|Expressions]] in [[Language|Programming Languages]], consisting of constants, [[Program Variable|Variables]], parentheses, [[Function|Functions]], and [[Operator|Operators]] [^1]
+A [Programming Expression](Programming%20Expression.md) is the fundamental means of specifying computations or [Expressions](Expression.md) in [Programming Languages](Language.md), consisting of constants, [Variables](Program%20Variable.md), parentheses, [Functions](Function.md), and [Operators](Operator.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 7

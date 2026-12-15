@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:44:04 pm
 
 ## Definition
 
-Given [[Real Number|Real Numbers]], $a, b$, the product $ab$ can only be equal to zero if either is zero [^1]
+Given [Real Numbers](Real%20Number.md), $a, b$, the product $ab$ can only be equal to zero if either is zero [^1]
 
 $$
 ab = 0 \iff a = 0 \text{ or } b = 0

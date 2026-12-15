@@ -9,9 +9,9 @@ date modified: Sunday, August 16th 2026, 10:58:52 pm
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Conditional Cumulative Distribution Function]] $p(x|y)$ is defined as the [[Probability]] of $X \le x$ given that $Y \leq y$ is guaranteed.
+Given [Random Variables](Random%20Variable.md) $X, Y$, the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) $p(x|y)$ is defined as the [Probability](Probability.md) of $X \le x$ given that $Y \leq y$ is guaranteed.
 
-From the [[concepts/Product Rule|Product Rule]], the [[Conditional Cumulative Distribution Function]] can be defined using the [[Joint Cumulative Distribution Function]] and [[Marginal Cumulative Distribution Function]] as shown
+From the [Product Rule](Product%20Rule.md), the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) can be defined using the [Joint Cumulative Distribution Function](Joint%20Cumulative%20Distribution%20Function.md) and [Marginal Cumulative Distribution Function](Marginal%20Cumulative%20Distribution%20Function.md) as shown
 
 $$
 p(x|y) = \frac{p(x, y)}{p(y)}

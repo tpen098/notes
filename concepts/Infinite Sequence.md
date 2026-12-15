@@ -9,7 +9,7 @@ date modified: Friday, March 15th 2024, 11:26:29 am
 
 ## Definition
 
-An [[Infinite Sequence]] is a [[Function]] $f$ whose [[Function|Domain]] is usually the [[Natural Number|Natural Numbers]] (or [[Whole Number|Whole Numbers]] for $0$-indexing) [^1]
+An [Infinite Sequence](Infinite%20Sequence.md) is a [Function](Function.md) $f$ whose [Domain](Function.md) is usually the [Natural Numbers](Natural%20Number.md) (or [Whole Numbers](Whole%20Number.md) for $0$-indexing) [^1]
 
 $$
 \{ 1, 2, 3, \dots \} \to \langle f(1), f(2), f(3), \dots \rangle \atop

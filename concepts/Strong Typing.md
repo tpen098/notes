@@ -9,7 +9,7 @@ date modified: Wednesday, August 26th 2026, 9:34:14 pm
 
 ## Definition
 
-A [[Language|Programming Language]] is [[Strong Typing|Strongly Typed]] if [[Type Error|Type Errors]] are always detected, requiring all operands to be determined at compile time or run time. [^1]
+A [Programming Language](Language.md) is [Strongly Typed](Strong%20Typing.md) if [Type Errors](Type%20Error.md) are always detected, requiring all operands to be determined at compile time or run time. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6, p. 312

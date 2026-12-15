@@ -9,12 +9,12 @@ date modified: Wednesday, August 26th 2026, 7:29:07 pm
 
 ## Definition
 
-A [[Character Type]] is a [[Primitive Data Type]] that represent the building blocks of linguistic values. [^1]
+A [Character Type](Character%20Type.md) is a [Primitive Data Type](Primitive%20Data%20Type.md) that represent the building blocks of linguistic values. [^1]
 
 ## History
 
 
-Historically, [[ASCII]] was used for [[Character Type|Characters]]. Because of globalization, the [[Unicode]] system was established by the Unicode consortium. Afterwards, the consortium, in cooperation with the International Standards Organization (ISO), developed an extended 4-byte character code system named UCS-4 or UTF-32. [^1]
+Historically, [ASCII](ASCII.md) was used for [Characters](Character%20Type.md). Because of globalization, the [Unicode](Unicode.md) system was established by the Unicode consortium. Afterwards, the consortium, in cooperation with the International Standards Organization (ISO), developed an extended 4-byte character code system named UCS-4 or UTF-32. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6, pp. 265 - 266

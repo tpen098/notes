@@ -9,4 +9,4 @@ date modified: Sunday, August 23rd 2026, 12:16:52 pm
 
 ## Definition
 
-A [[Bare-metal System]] is a physical system that does not use an [[Operating System]]
+A [Bare-metal System](Bare-metal%20System.md) is a physical system that does not use an [Operating System](Operating%20System.md)

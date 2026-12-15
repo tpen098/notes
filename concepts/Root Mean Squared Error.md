@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:43:51 pm
 
 ---
 
-The [[Loss Function]] can be defined as the square root of the [[Mean]] of the [[Least Squares Error|Least-Squares Loss]] over the number of samples used, or the square root of the [[Mean Squared Error]]. [^1]
+The [Loss Function](unrefined/Loss%20Function.md) can be defined as the square root of the [Mean](Mean.md) of the [Least-Squares Loss](Least%20Squares%20Error.md) over the number of samples used, or the square root of the [Mean Squared Error](unrefined/Mean%20Squared%20Error.md). [^1]
 
 $$
 f(y_{n}, \hat{y}_{n})

@@ -13,11 +13,11 @@ date modified: Friday, August 21st 2026, 3:47:24 pm
 
 ## Definition
 
-The [[Activation Function]] can be defined using the [[Hyperbolic Tangent Function]]
+The [Activation Function](Activation%20Function.md) can be defined using the [Hyperbolic Tangent Function](Hyperbolic%20Tangent%20Function.md)
 
 $$
 \sigma(x) = \tanh(x)
 $$
 
 > [!note] Differentiability
-> The [[Hyperbolic Tangent Activation Function]] is differentiable everywhere
+> The [Hyperbolic Tangent Activation Function](Hyperbolic%20Tangent%20Activation%20Function.md) is differentiable everywhere
