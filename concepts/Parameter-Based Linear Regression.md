@@ -55,7 +55,7 @@ $$
 
 ## Featured Model Representation
 
-For nonlinearf [[Function|Functions]], an arbitrary nonlinear transformation $\phi: \mathbb{R}^D \to \mathbb{R}^K$ can be applied for [[Domain]] $x \in \mathbb{R}^D$ to retain the [[Linear Combination]]. This changes the [[Machine Learning Model|Model]] [[Function]] and [[Probability]] [[Bayes' Theorem|Likelihood Function]] to the following
+For nonlinear [[Function|Functions]], an arbitrary nonlinear transformation $\phi: \mathbb{R}^D \to \mathbb{R}^K$ can be applied for [[Domain]] $x \in \mathbb{R}^D$ to retain the [[Linear Combination]]. This changes the [[Machine Learning Model|Model]] [[Function]] and [[Probability]] [[Bayes' Theorem|Likelihood Function]] to the following
 
 $$
 \begin{align}
