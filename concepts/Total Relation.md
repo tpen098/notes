@@ -9,10 +9,10 @@ date modified: Wednesday, March 13th 2024, 10:55:55 am
 
 ## Definition
 
-A [[Binary Relation]] is a [[concepts/Total Relation]] if every pairing of elements of $A$ is in the [[Binary Relation]] [^1]
+A [[Binary Relation]] is a [[concepts/Total Relation]] if every pair of elements of $A$ is related in at least one direction [^1]
 
 $$
-\forall a, b \in A: (a, b), (b, a) \in R
+\forall a, b \in A: (a, b) \in R \text{ or } (b, a) \in R
 $$
 
 ## References
