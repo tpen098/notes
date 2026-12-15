@@ -9,10 +9,10 @@ date modified: Friday, August 21st 2026, 10:23:02 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{n} \} \in \mathbb{R}^D$, of a Continuous [[Target Space]], the _Marginal [[Cumulative Distribution Function]]_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [[Probability]] of $X_{i} \leq x_{i}$ irrespective of the other [[Random Variable|Random Variables]]
+Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a Continuous [[Target Space]], the _Marginal [[Cumulative Distribution Function]]_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [[Probability]] of $X_{i} \leq x_{i}$ irrespective of the other [[Random Variable|Random Variables]]
 
 $$
-p(x_{i}) = P(X_{i} \leq x_{i})
+F_{X_{i}}(x_{i}) = P(X_{i} \leq x_{i})
 $$
 
 ## References
