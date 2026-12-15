@@ -47,9 +47,9 @@ $$
 \begin{align}
 p(x|\mu)
 &= \exp(\log(\mu^x (1-\mu)^{1-x})) \\
-&= \exp(x \log(\mu)+(1-x)\log(1-\mu))) \\
-&= \exp(x \log(\mu)-x\log(1-\mu)+\log(1-\mu))) \\
-&= \exp\left( x\log\left( \frac{\mu}{1+\mu} \right) + \log(1-\mu) \right)
+&= \exp(x \log(\mu)+(1-x)\log(1-\mu)) \\
+&= \exp(x \log(\mu)-x\log(1-\mu)+\log(1-\mu)) \\
+&= \exp\left( x\log\left( \frac{\mu}{1-\mu} \right) + \log(1-\mu) \right)
 \end{align}
 $$
 
@@ -66,7 +66,7 @@ $$
 
 ### Sigmoid Function
 
-The original $\mu$ parameter relates to $\theta$ using the [[Sigmoid Activation Function]] as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}^D$ to the limits of $\mu \in [0, 1]$
+The original $\mu$ parameter relates to $\theta$ using the [[Sigmoid Activation Function]] as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}$ to the limits of $\mu \in [0, 1]$
 
 $$
 \mu = \frac{1}{1+\exp(-\theta)}
