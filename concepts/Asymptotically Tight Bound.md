@@ -29,7 +29,7 @@ $$
 
 ### Transitivity Property
 
-The [[Function|Argument]] of an [[Asymptotically Tight Bound]] that is an [[Function|Argument]] of another [[Asymptotic Upper Bound]] can be simplified to just an [[Asymptotically Tight Bound]] with the innermost [[Function|Argument]] as shown [^2]
+The [[Function|Argument]] of an [[Asymptotically Tight Bound]] that is an [[Function|Argument]] of another [[Asymptotically Tight Bound]] can be simplified to just an [[Asymptotically Tight Bound]] with the innermost [[Function|Argument]] as shown [^2]
 
 $$
 f(n) = \Theta(g(n)), g(n) = \Theta(h(n)) \implies f(n) = \Theta(h(n))
@@ -45,7 +45,7 @@ $$
 
 ### Symmetry Property
 
-Applying the [[#Reflexivity Property]] and [[#Transitivity Property]] results to the assertion that a [[Function]] $f(n)$ is equal to an [[Asymptotically Tight Bound]] $\Theta((n))$ if and only if $g(n) = \Theta(f(n))$ [^2]
+Applying the [[#Reflexivity Property]] and [[#Transitivity Property]] results to the assertion that a [[Function]] $f(n)$ is equal to an [[Asymptotically Tight Bound]] $\Theta(g(n))$ if and only if $g(n) = \Theta(f(n))$ [^2]
 
 $$
 f(n) = \Theta(g(n)) \iff g(n) = \Theta(f(n))
