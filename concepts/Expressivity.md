@@ -12,6 +12,5 @@ date modified: Wednesday, September 30th 2026, 8:39:09 pm
 
 [[Expressivity]] in a [[Language|Programming Language]] refers to the inclusion of features that make writing convenient rather than cumbersome. [^1]
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 1, p. 37
+## References
+[^1]: Concepts of Programming Languages, Ch. 1, p. 37
