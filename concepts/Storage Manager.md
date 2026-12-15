@@ -41,8 +41,7 @@ This stores metadata about the [[Schema|Database Schema]].
 
 ### Indices
 
-The [[concepts/Pointer|Indices]] provides fast access to data items.
+The [[concepts/Pointer|Indices]] provide fast access to data items.
 
-## Reference
-
-[1]: Database System Concepts, p. 19
+## References
+[^1]: Database System Concepts, p. 19
