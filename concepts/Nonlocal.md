@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 12:15:49 pm
 
 ## Definition
 
-A [[Variable]] is [[Nonlocal]] if it is visible in a [[Block]] but is not declared there. [^1]
+A [[Program Variable|Variable]] is [[Nonlocal]] if it is visible in a [[Block]] but is not declared there. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 5, p. 235

@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 12:18:23 pm
 
 ## Definition
 
-A [[Global]] [[Variable]] is a special category of [[Nonlocal]] [[Variable]]. In languages such as C, C++, PHP, JavaScript, and Python, it is defined outside the function definitions of a file and is potentially visible to those functions, unless hidden by a [[Local]] [[Variable]] with the same [[Name]]. [^1]
+A [[Global]] [[Program Variable|Variable]] is a special category of [[Nonlocal]] variable. In languages such as C, C++, PHP, JavaScript, and Python, it is defined outside the function definitions of a file and is potentially visible to those functions, unless hidden by a [[Local]] variable with the same [[Name]]. [^1]
 
 ## References
 
