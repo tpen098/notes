@@ -13,7 +13,7 @@ An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Po
 
 ## Definition
 
-The following form is Knuth's Algorithm E as given by Quiwa [^2]
+The following form follows Algorithm E in Quiwa [^2]
 
 1. Divide $m$ by $n$ and let $r$ be the remainder
 2. If $r$ is zero, return $GCD=n$
