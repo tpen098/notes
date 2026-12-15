@@ -12,11 +12,14 @@ date modified: Wednesday, March 13th 2024, 9:15:21 am
 
 ## Definition
 
-The [[Natural Number|Set of Natural Numbers]] is the [[Set]] of positive counting numbers [^1][^2]
+The [[Natural Number|Set of Natural Numbers]] is the [[Set]] of positive counting numbers [^2]
 
 $$
 \mathbb{N} = \{ 1, 2, 3, \dots \}
 $$
+
+> [!warning] Convention
+> Some authors, including Introduction to Algorithms, start the natural numbers at zero, $\mathbb{N} = \{ 0, 1, 2, \dots \}$ [^1]
 
 ## References
 
