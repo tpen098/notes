@@ -84,10 +84,10 @@ $$
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, p. 334
+[^1]: Precalculus - Mathematics for Calculus, p. 334
 
-[2]: Precalculus - Mathematics for Calculus, p. 348
+[^2]: Precalculus - Mathematics for Calculus, p. 348
 
-[3]: Precalculus - Mathematics for Calculus, p. , 349
+[^3]: Precalculus - Mathematics for Calculus, p. 349
 
-[4]: Precalculus - Mathematics for Calculus, pp. 354, 357
+[^4]: Precalculus - Mathematics for Calculus, pp. 354, 357
