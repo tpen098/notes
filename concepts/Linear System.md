@@ -39,7 +39,7 @@ $$
 	a_{m1} & a_{m2} & \ldots & a_{mn}
 \end{bmatrix}
 \begin{bmatrix}
-	x_1 \\ x_2 \\ \vdots \\ x_m
+	x_1 \\ x_2 \\ \vdots \\ x_n
 \end{bmatrix}
 =
 \begin{bmatrix}
