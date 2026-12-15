@@ -40,7 +40,7 @@ state "Element 2" as block02 {
 }
 ```
 
-If the first [[Set Membership|Element]] of an [[Array]] starts at memory address $a$, and each [[Set Membership|Element]] takes $b$ bytes, then the $i-th$ [[Set Membership|Element]] occupies bytes $a + bi$ to $a + bi + b - 1$ [^2]
+If the first [[Set Membership|Element]] of an [[Array]] starts at memory address $a$, and each [[Set Membership|Element]] takes $b$ bytes, then, with indexing starting at $0$, the $i$-th [[Set Membership|Element]] occupies bytes $a + bi$ to $a + bi + b - 1$ [^2]
 
 ## Record Access
 
@@ -48,10 +48,11 @@ Given the corresponding [[concepts/Pointer|Index]] of a [[Record]], direct acces
 
 ## Associative Definition
 
-Rather than [[Memory Address|Memory Addresses]], other [[Data Type|Data Types]] can be used to access a [[Record]]. Examples of this include hash set or mappings [^1]
+Rather than sequential integer [[concepts/Pointer|Indices]], values of other [[Data Type|Data Types]], called [[Record|Keys]], can be used to access an [[Set Membership|Element]]. Such an [[Associative Array]] is an unordered collection of [[Set Membership|Elements]] indexed by an equal number of [[Record|Keys]], which must be stored with the values. Examples of this include hash maps or dictionaries [^4]
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 70
-[^2]: Introduction to Algorithms, p. 252
-[^3]: Concepts of Programming Languages, Ch. 6, pp. 274 - 289
+[^1]: The Algorithm Design Manual, Ch. 3.1.1, p. 70
+[^2]: Introduction to Algorithms, Ch. 10.1.1, p. 252
+[^3]: Concepts of Programming Languages, Ch. 6.5, p. 274
+[^4]: Concepts of Programming Languages, Ch. 6.6, p. 285
