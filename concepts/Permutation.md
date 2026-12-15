@@ -29,7 +29,7 @@ Furthermore, a [[Permutation]] can have a length $k$ smaller than the [[Set Card
 
 ## Possible Variations
 
-For a given [[Set]] $S$ of length $n$, the number of possible [[Permutation|Permutations]] $p$ with length $k$ is defined as the following [^1]
+For a given [[Set]] $S$ of length $n$, the number of possible [[Permutation|Permutations]] $p$ with length $k$ is defined using the [[Factorial]] as the following [^1]
 
 $$
 p = \frac{n!}{(n - k)!}
