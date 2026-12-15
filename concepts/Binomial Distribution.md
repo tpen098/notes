@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 9:16:44 pm
 
 ## Definition
 
-The [[Binomial Distribution]] is a [[Probability Mass Function]] that generalizes the [[Bernoulli Distribution]] to a distribution over integers (as opposed to being binary). It describes the probability of observing $m$ occurrences of $X=1$ in a set of $N$ samples from a [[Bernoulli Distribution]]. It is defined as the following:
+The [[Binomial Distribution]] is a [[Probability Mass Function]] that generalizes the [[Bernoulli Distribution]] to a distribution over integers (as opposed to being binary). It describes the probability of observing $m \in \{ 0, \dots, N \}$ occurrences of $X=1$ in $N$ [[Statistical Independence|independent]] samples from the same [[Bernoulli Distribution]]. It is defined as the following:
 
 $$
 p(m|N, \mu) = {N \choose m} \mu^{m} (1-\mu)^{N-m}
