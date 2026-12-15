@@ -22,7 +22,7 @@ $$
 For a [[Matrix]] with dimensions $m \times n$, a rank $k$ approximation only needs to store $k(m+n+1)$ numbers, which is a saving whenever the following holds.
 
 $$
-m \times n \geq k(m+n+1)
+m \times n > k(m+n+1)
 $$
 
 ## References
