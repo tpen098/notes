@@ -14,7 +14,7 @@ date modified: Tuesday, August 18th 2026, 9:16:03 pm
 Every minimal, [[Linear Independence|Linearly Independent]] [[Generating Set]] of $V$ is called a [[Basis]] of $V$. Every [[Vector Space|Vector]] of $V$ is a [[Linear Combination]] of [[Vector Space|Vectors]] from the [[Generating Set]] and every [[Linear Combination]] is unique.
 
 > [!NOTE] Non-unique Property
-> Every [[Vector Space]] posses a [[Basis]] and there is no unique [[Basis]]. However, all [[Basis]] have the same number of [[Set Membership|Elements]].
+> Every [[Vector Space]] possesses a [[Basis]] and there is no unique [[Basis]]. However, all [[Basis]] have the same number of [[Set Membership|Elements]].
 
 ## Procedure to Find the Basis of a Subspace
 
@@ -38,7 +38,7 @@ x_2 =
 x_3 =
 \begin{bmatrix}
 3 \\ -4 \\ 3 \\ 5 \\ -3 \\
-\end{bmatrix}
+\end{bmatrix},
 x_4 =
 \begin{bmatrix}
 -1 \\ 8 \\ -5 \\ -6 \\ 1 \\
