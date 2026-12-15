@@ -7,7 +7,7 @@ date modified: Thursday, August 20th 2026, 6:26:41 pm
 
 # Empirical Covariance
 
-## ## Definition
+## Definition
 
 The [[Empirical Covariance]] is a [[Symmetric, Positive Semidefinite]] [[Matrix]] representing the [[Covariance]] of the observations in the finite [[Dataset]] $n \in N$ for each [[Variable]] $x_n(n) = [x_{1}(n), \dots, x_{D}(n)]$, defined with the [[Empirical Mean]] as shown in the following
 
@@ -17,6 +17,5 @@ $$
 \sum_{n=1}^N (x_{n}-\bar{x})(x_{n}-\bar{x})^{\top}
 $$
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, pp. 192-193
