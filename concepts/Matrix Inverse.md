@@ -111,6 +111,8 @@ $$
 
 ## Inverse of 2D Square Matrix
 
+For $A = \begin{bmatrix} a & b \\ c & d\end{bmatrix}$:
+
 $$
 A^{-1}
 	= \dfrac{1}{ad - bc}
