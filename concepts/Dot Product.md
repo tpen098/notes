@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:18:52 pm
 
 ## Definition
 
-The [[Dot Product|Scalar Product]] or [[Dot Product]] in $\mathbb{R}^n$ is given by the following
+The [[Dot Product|Scalar Product]] or [[Dot Product]] in $\mathbb{R}^n$ is a particular [[Inner Product]], given by the following
 
 $$
 x^{\top}y = \sum_{i=1}^n x_i y_i = x \cdot y
