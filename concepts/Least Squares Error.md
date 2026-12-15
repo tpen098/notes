@@ -14,7 +14,7 @@ The [[Loss Function]] can be defined using the [[Dot Product]] [^1]
 $$
 \begin{align}
 f(y_{n}, \hat{y}_{n})
-&= \lVert y_{n} - \hat{y}_{n} \rVert_{2} \\
+&= \lVert y_{n} - \hat{y}_{n} \rVert_{2}^{2} \\
 &= \sum_{i=1}^{n} (y_{n, i} - \hat{y}_{n, i} )^2 \\
 &= (y_{n} - \hat{y}_{n})^{\top}(y_{n} -\hat{y}_{n}) \\
 \end{align}
@@ -28,7 +28,7 @@ $$
 \begin{align}
 f(y_{n}, \hat{y}_{n})
 &= \frac{1}{n}
-\lVert y_{n} - \hat{y}_{n} \rVert_{2} \\
+\lVert y_{n} - \hat{y}_{n} \rVert_{2}^{2} \\
 &= \frac{1}{n}
 \sum_{i=1}^{n} (y_{n, i} - \hat{y}_{n, i} )^2 \\
 &= \frac{1}{n}
@@ -43,7 +43,7 @@ The [[Root Function|Square Root Function]] may be applied to the entirety of the
 $$
 \begin{align}
 f(y_{n}, \hat{y}_{n})
-&= \sqrt{ \lVert y_{n} - \hat{y}_{n} \rVert_{2} } \\
+&= \lVert y_{n} - \hat{y}_{n} \rVert_{2} \\
 &= \sqrt{ \sum_{i=1}^{n} (y_{n, i} - \hat{y}_{n, i} )^2} \\
 &= \sqrt{(y_{n}-\hat{y}_{n})^{\top}(y_{n} -\hat{y}_{n})} \\
 \end{align}
