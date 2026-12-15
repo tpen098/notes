@@ -25,7 +25,7 @@ $$
 
 ## Eigenvalue Similarity Between Similar Matrices
 
-Similar matrices posses the same [Eigenvalues](Eigenvalue%20Equation.md).
+Similar matrices possess the same [Eigenvalues](Eigenvalue%20Equation.md).
 
 ## References
 
