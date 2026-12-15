@@ -24,6 +24,8 @@ For a suitable _step size_ or _learning rate_ $\epsilon_{i}$, commonly $\epsilon
 
 If the step size is too small, the [[Gradient Descent]] can be slow but if the step size is too big then the [[Gradient Descent]] can overshoot, fail to converge, or may even diverge.
 
+Variants include [[Gradient Descent Momentum]] and [[Stochastic Gradient Descent]].
+
 ## References
 
 1. Mathematics for Machine Learning, pp. 227-230
