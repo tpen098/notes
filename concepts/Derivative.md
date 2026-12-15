@@ -21,4 +21,4 @@ For a multivariate [[Function]], the [[Partial Derivative]] is used instead
 
 ## References
 
-1. Mathematics for Machine Learning, Ch. 5, p. 139-142
+1. Mathematics for Machine Learning, Ch. 5, pp. 139-142

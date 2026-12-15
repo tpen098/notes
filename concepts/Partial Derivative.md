@@ -93,4 +93,4 @@ The layout established is called the _numerator layout_. The transpose of the cu
 
 ## References
 
-1. Mathematics for Machine Learning, Ch. 5, p. 146-151
+1. Mathematics for Machine Learning, Ch. 5, pp. 146-151

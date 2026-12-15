@@ -31,4 +31,4 @@ Here $a_{i}$ is the number of times the [[Partial Derivative]] with respect to $
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 164 - 165
+1. Mathematics for Machine Learning, pp. 164-165
