@@ -40,4 +40,4 @@ $$
 
 ## References
 
-[1]: Data Structures, p. 9
+[^1]: Data Structures, p. 9
