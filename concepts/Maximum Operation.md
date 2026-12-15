@@ -14,4 +14,4 @@ The [[Maximum Operation]] $MAXIMUM(S)$ is a [[Query Operation]] on a [[Total Ord
 
 ## References
 
-[1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, p. 250
