@@ -35,7 +35,7 @@ $$
 
 ## Inheritance of Properties
 
-The vector subspace naturally inherits many properties directly from the vector subspace as they hold for all $x \in \mathcal{U} \subseteq \mathcal{V}$
+The vector subspace naturally inherits many properties directly from the vector space as they hold for all $x \in \mathcal{U} \subseteq \mathcal{V}$
 - Abelian Group Properties
 - Distributivity
 - Associativity
