@@ -19,4 +19,4 @@ $$
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, p. 2
+[^1]: Precalculus - Mathematics for Calculus, p. 2
