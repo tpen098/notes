@@ -15,7 +15,7 @@ The [[Orthogonal Complement]] of $U$, denoted as $U^{\perp}$ is a $(D-M)$-dimens
 
 ## Vector Decomposition
 
-Since $U \cap U^{\perp} = \{ 0 \}$, [[Vector Space|Vector]] $x \in V$ can be uniquely decomposed into the following
+Let $(b_1, \ldots, b_M)$ be a [[Basis]] of $U$ and $(b_1^{\perp}, \ldots, b_{D-M}^{\perp})$ a [[Basis]] of $U^{\perp}$. Since $U \cap U^{\perp} = \{ 0 \}$, every [[Vector Space|Vector]] $x \in V$ can be uniquely decomposed into the following
 
 $$
 x
