@@ -12,7 +12,7 @@ date modified: Thursday, August 20th 2026, 8:42:24 pm
 
 ## Statement
 
-Assume $x \neq 0, y \neq 0$. Using the [[Cauchy-Schwarz Inequality]], the following holds:
+Assume $x \neq 0, y \neq 0$, with an [[Inner Product]] $\langle \cdot, \cdot \rangle$ and its induced [[Norm]] $\lVert \cdot \rVert$. Using the [[Cauchy-Schwarz Inequality]], the following holds:
 
 $$
 -1
