@@ -26,7 +26,7 @@ $$
 - $U$ performs another [Basis Change](Basis%20Change.md) from the basis of left-singular vectors $(u_1, \ldots, u_m)$ to the canonical basis of $\mathbb{R}^m$
 
 
-![Singular Value Decomposition|700](Singular%20Value%20Decomposition.png)
+![Singular Value Decomposition|700](../attachments/Singular%20Value%20Decomposition.png)
 
 ## Reduced Form
 

@@ -27,7 +27,7 @@ Where $P = [p_1 \ldots p_n]$ are [Linearly Independent](Linear%20Independence.md
 - $D$ scales the vectors in the Eigen basis
 - $P$ undoes the [Basis Change](Basis%20Change.md) done by $P^{-1}$
 
-![Eigendecomposition|700](Eigendecomposition.png)
+![Eigendecomposition|700](../attachments/Eigendecomposition.png)
 
 ## Derivation
 

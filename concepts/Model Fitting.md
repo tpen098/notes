@@ -18,7 +18,7 @@ The [Capacity](Model%20Fitting.md) or ability of a [Model](Machine%20Learning%20
 | High Capacity     | Overfitting     | Low Error     | High Error   |
 | Moderate Capacity | Optimal Fitting | Low Error     | Low Error             |
 
-![Model Fitting](Model%20Fitting.png)
+![Model Fitting](../attachments/Model%20Fitting.png)
 
 ## Underfitting
 
