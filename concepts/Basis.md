@@ -49,7 +49,7 @@ The first step would be to convert the spanning columns into a [[Matrix]]
 
 $$
 \begin{bmatrix}
-x_1 & x_2 & x_3 & x_4 & x_5
+x_1 & x_2 & x_3 & x_4
 \end{bmatrix}
 =
 \begin{bmatrix}
