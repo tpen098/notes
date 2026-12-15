@@ -33,10 +33,10 @@ $$
 
 Given a [[Matrix]] $A$ and a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $Y \sim \mathcal{N}(A\mu, \Sigma)$, the [[Probability Density Function]] $p(x)$ can be defined by using $x=A^{-1}y$ and applying the rules for [[#Linear Transformation]].
 
-However, since $A$ is not always invertible, both sides must be multiplied by $A^{\top}$ to make it into a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $AA^{\top}$ and then invert that.
+However, since $A$ is not always invertible, both sides must be multiplied by $A^{\top}$ to make it into a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $A^{\top}A$ (assuming $A$ has full column rank) and then invert that.
 
 $$
-y = Ax \Leftrightarrow (AA^{\top})^{-1}A^{\top}y=x
+y = Ax \Leftrightarrow (A^{\top}A)^{-1}A^{\top}y=x
 $$
 
 This leads to the following [[Probability Density Function]]
