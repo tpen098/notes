@@ -56,7 +56,7 @@ $$
 
 ## Using the Inverse
 
-If $A$ or the coefficient matrix is [[Matrix Inverse|Invertible]], then the system of [[Linear Equation|Linear Equations]] $Ax = b$ has a unique solution $x = A^{-1}b$
+If $A$ or the [[Linear System#Compact Matrix Representation|coefficient matrix]] is [[Matrix Inverse|Invertible]], then the system of [[Linear Equation|Linear Equations]] $Ax = b$ has a unique solution $x = A^{-1}b$
 
 ### Example
 
