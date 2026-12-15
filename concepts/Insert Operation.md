@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:53:15 am
 
 ## Definition
 
-An [[Insert Operation]] $INSERT(S, x)$ is a [[Modifying Operation]] on the [[Dynamic Set]] $S$ that adds an [[Set Membership|Element]] $x$ [^1]
+An [Insert Operation](Insert%20Operation.md) $INSERT(S, x)$ is a [Modifying Operation](Modifying%20Operation.md) on the [Dynamic Set](Dynamic%20Set.md) $S$ that adds an [Element](Set%20Membership.md) $x$ [^1]
 
 ## References
 

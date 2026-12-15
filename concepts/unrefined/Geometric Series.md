@@ -10,7 +10,7 @@ date modified: Friday, August 21st 2026, 9:41:54 am
 
 ## Definition
 
-The [[Geometric Series]] is simply the sum of terms from a [[Geometric Sequence]].
+The [Geometric Series](Geometric%20Series.md) is simply the sum of terms from a [Geometric Sequence](../Geometric%20Sequence.md).
 
 $$
 	\sum_{k=1}^{n} a_1 r^{k-1} = a \dfrac{1-r^n}{1-r}
@@ -37,7 +37,7 @@ $$
 
 ## Convergence
 
-An [[Infinite Geometric Series]] will converge to the following formula if the [[Absolute Value]] of the [[Geometric Sequence|Common Ratio]] is less than 1.
+An [Infinite Geometric Series](../Infinite%20Geometric%20Series.md) will converge to the following formula if the [Absolute Value](../Absolute%20Value.md) of the [Common Ratio](../Geometric%20Sequence.md) is less than 1.
 
 $$
 	\sum_{k=0}^{\infty} a_1 r^{k} = \dfrac{a}{1-r}, |r| < 1

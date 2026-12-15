@@ -9,7 +9,7 @@ date modified: Tuesday, March 12th 2024, 4:46:33 am
 
 ## Definition
 
-Given two [[Set|Sets]] $A, \mathcal{S}$, if all the [[Set Membership|Elements]] of $A$ are in $\mathcal{S}$, then $A$ is a [[Subset]] of $\mathcal{S}$ [^1]
+Given two [Sets](Set.md) $A, \mathcal{S}$, if all the [Elements](Set%20Membership.md) of $A$ are in $\mathcal{S}$, then $A$ is a [Subset](Subset.md) of $\mathcal{S}$ [^1]
 
 $$
 A \subseteq \mathcal{S}: \{ a| a \in \mathcal{S} \}

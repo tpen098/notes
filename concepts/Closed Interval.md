@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 4:03:34 pm
 
 ## Definition
 
-A [[Closed Interval]] $[a, b]$ is the [[Set]] of [[Real Number|Real Numbers]] between [[Real Number|Real Numbers]] $a, b$, inclusive of these bounds [^1]
+A [Closed Interval](Closed%20Interval.md) $[a, b]$ is the [Set](Set.md) of [Real Numbers](Real%20Number.md) between [Real Numbers](Real%20Number.md) $a, b$, inclusive of these bounds [^1]
 
 $$
 [a, b] = \{ x \in \mathbb{R}: a \leq x \leq b \}

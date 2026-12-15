@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:10:11 am
 
 ## Definition
 
-A system of $m$ [[Linear Equation|Linear Equations]] in $n$ variables is defined as the following:
+A system of $m$ [Linear Equations](Linear%20Equation.md) in $n$ variables is defined as the following:
 
 $$
 \begin{cases}
@@ -52,7 +52,7 @@ $$
 
 ## Augmented Matrix Form
 
-For convenience, the [[Matrix|matrix]] can be written in the following form where the constant terms are listed alongside the coefficient matrix
+For convenience, the [matrix](Matrix.md) can be written in the following form where the constant terms are listed alongside the coefficient matrix
 
 $$
 \left[\begin{array}{rrrr|r}

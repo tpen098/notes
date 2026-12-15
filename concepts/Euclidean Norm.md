@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:31:09 pm
 
 ## Definition
 
-The [[Euclidean Norm]] is a [[Norm]] of $x \in \mathbb{R}^n$ is defined as the following
+The [Euclidean Norm](Euclidean%20Norm.md) is a [Norm](unrefined/Norm.md) of $x \in \mathbb{R}^n$ is defined as the following
 
 $$
 \lVert x \rVert_2 =
@@ -17,7 +17,7 @@ $$
 $$
 
 > [!NOTE]
-> The [[Euclidean Norm]] can also be interpreted as the square root of the vector's [[Dot Product]] with itself.
+> The [Euclidean Norm](Euclidean%20Norm.md) can also be interpreted as the square root of the vector's [Dot Product](Dot%20Product.md) with itself.
 
 ## References
 

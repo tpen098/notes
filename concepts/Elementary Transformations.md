@@ -9,10 +9,10 @@ date modified: Thursday, August 20th 2026, 6:26:03 pm
 
 ## Gaussian Elimination
 
-1. Find the leftmost nonzero column of the [[Matrix|matrix]]
+1. Find the leftmost nonzero column of the [matrix](Matrix.md)
 2. If the pivot is not on the first row then interchange rows to bring it to the top
 3. Add suitable multiples of the first row to the rows below it to turn all entries below the pivot to zero
-4. Ignore this row and redo the process for rows below until the matrix is in [[Matrix Row Echelon Form]]
+4. Ignore this row and redo the process for rows below until the matrix is in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
 
 ### Example
 
@@ -65,7 +65,7 @@ $$
 
 ## Gauss-Jordan Reduction
 
-1. Perform [[Elementary Transformations#Gaussian Elimination|Gaussian Elimination]], except make sure that the leading entries are 1 via [[Elementary Row Operations#Multiply a Row by a Nonzero Constant|scaling]] to turn the matrix into [[Matrix Row Reduced Row Echelon Form]]
+1. Perform [Gaussian Elimination](Elementary%20Transformations.md#Gaussian%20Elimination), except make sure that the leading entries are 1 via [scaling](Elementary%20Row%20Operations.md#Multiply%20a%20Row%20by%20a%20Nonzero%20Constant) to turn the matrix into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md)
 2. For each row from the bottom, add a multiple of the bottom row to the upper rows to turn non-leading entries to zero
 
 ### Example

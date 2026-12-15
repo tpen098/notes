@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:10:55 am
 
 ## Definition
 
-The [[Linear System General Solution]] of a [[Linear System]] in [[Matrix]] form is the Variable Column Vector that solves $Ax = 0$.
+The [Linear System General Solution](Linear%20System%20General%20Solution.md) of a [Linear System](Linear%20System.md) in [Matrix](Matrix.md) form is the Variable Column Vector that solves $Ax = 0$.
 
 $$
 \lambda_1
@@ -30,7 +30,7 @@ $$
 $$
 
 > [!tip] Common Shortcut
-> The [[Minus 1 Trick]] is often used to determine the vectors.
+> The [Minus 1 Trick](Minus%201%20Trick.md) is often used to determine the vectors.
 
 ## References
 

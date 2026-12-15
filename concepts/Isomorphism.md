@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:54:15 am
 
 ## Definition
 
-An [[Isomorphism]] is a [[Homomorphism]] that has the [[Bijective Property]] [^1]
+An [Isomorphism](Isomorphism.md) is a [Homomorphism](Homomorphism.md) that has the [Bijective Property](Bijective%20Property.md) [^1]
 
 $$
 \Phi: V \rightarrow W
@@ -17,7 +17,7 @@ $$
 
 ### Theorem
 
-Finite-dimensional [[Vector Space|vector spaces]] $V, W$ are isomorphic if and only if their [[Dimension]] is the same [^1]
+Finite-dimensional [vector spaces](Vector%20Space.md) $V, W$ are isomorphic if and only if their [Dimension](Dimension.md) is the same [^1]
 
 $$ dim(V) = dim(W) $$
 

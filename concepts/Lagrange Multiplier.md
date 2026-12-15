@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 9:58:51 am
 
 ---
 
-Given a [[Constrained Optimization|Langrarian]] problem, the constraint $g_{i}(x) \leq 0, \forall i$ can be embedded into the base [[Function]] $f$ linearly by scaling each constraint with a multiplier $\lambda \geq 0$, known as the [[Lagrange Multiplier|Lagrange Multipliers]]. [^1]
+Given a [Langrarian](Constrained%20Optimization.md) problem, the constraint $g_{i}(x) \leq 0, \forall i$ can be embedded into the base [Function](Function.md) $f$ linearly by scaling each constraint with a multiplier $\lambda \geq 0$, known as the [Lagrange Multipliers](Lagrange%20Multiplier.md). [^1]
 
 $$
 \begin{align}

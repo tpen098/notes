@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:06:06 am
 
 ## Definition
 
-The [[Limit]] of a [[Function]] $f(x)$ as the [[Function|Argument]] $x$ approaches or is arbitrarily close to $a$ results to the [[Function]] [[Function|Value]] that is sufficiently close but not equal to $L$ [^1]
+The [Limit](Limit.md) of a [Function](Function.md) $f(x)$ as the [Argument](Function.md) $x$ approaches or is arbitrarily close to $a$ results to the [Function](Function.md) [Value](Function.md) that is sufficiently close but not equal to $L$ [^1]
 
 $$
 \lim_{ x \to a } f(x) = L
@@ -17,7 +17,7 @@ $$
 
 ## Double Definition
 
-The [[Limit]] of a [[Function]] $f(x)$ is $L$ as $x$ approaches $a$ if and only if the same is true for the [[Left-Hand Limit]] and the [[Right-Hand Limit]] [^1]
+The [Limit](Limit.md) of a [Function](Function.md) $f(x)$ is $L$ as $x$ approaches $a$ if and only if the same is true for the [Left-Hand Limit](Left-Hand%20Limit.md) and the [Right-Hand Limit](Right-Hand%20Limit.md) [^1]
 
 $$
 \lim_{ x \to a } f(x) = L \iff 
@@ -30,7 +30,7 @@ $$
 
 ### Limit of a Sum
 
-The [[Limit]] of a sum of [[Function|Functions]] is the sum of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a sum of [Functions](Function.md) is the sum of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } f(x) + g(x) 
@@ -40,7 +40,7 @@ $$
 
 ### Limit of a Difference
 
-The [[Limit]] of a difference of [[Function|Functions]] is the difference of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a difference of [Functions](Function.md) is the difference of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } f(x) - g(x) 
@@ -50,7 +50,7 @@ $$
 
 ### Limit of a Constant Multiple
 
-The [[Limit]] of a [[Function]] multiplied by a constant $c$ is the constant multiplied by the [[Limit]] of the [[Function]] [^2]
+The [Limit](Limit.md) of a [Function](Function.md) multiplied by a constant $c$ is the constant multiplied by the [Limit](Limit.md) of the [Function](Function.md) [^2]
 
 $$
 \lim_{ x \to a } c f(x) = c \lim_{ x \to a } f(x)
@@ -58,7 +58,7 @@ $$
 
 ### Limit of a Product
 
-The [[Limit]] of a product of [[Function|Functions]] is the product of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a product of [Functions](Function.md) is the product of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } f(x) g(x) 
@@ -67,7 +67,7 @@ $$
 
 ### Limit of a Quotient
 
-The [[Limit]] of a quotient of [[Function|Functions]] is the quotient of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a quotient of [Functions](Function.md) is the quotient of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } \dfrac{f(x)}{g(x)} 
@@ -76,7 +76,7 @@ $$
 
 ### Limit of a Power
 
-The [[Limit]] of an [[Exponent]] of a [[Function]] is the [[Exponent]] of the [[Limit]] of the [[Function]] [^2]
+The [Limit](Limit.md) of an [Exponent](Exponent.md) of a [Function](Function.md) is the [Exponent](Exponent.md) of the [Limit](Limit.md) of the [Function](Function.md) [^2]
 
 $$
 \lim_{ x \to a } (f(x))^{n} 
@@ -86,7 +86,7 @@ $$
 
 ### Limit of a Root
 
-The [[Limit]] of a [[Equation|Root]] of a [[Function]] is the [[Equation|Root]] of the [[Limit]] of the [[Function]] [^2]
+The [Limit](Limit.md) of a [Root](Equation.md) of a [Function](Function.md) is the [Root](Equation.md) of the [Limit](Limit.md) of the [Function](Function.md) [^2]
 
 $$
 \lim_{ x \to a } \sqrt[n]{f(x)} 

@@ -13,7 +13,7 @@ date modified: Friday, August 21st 2026, 2:41:31 pm
 
 ## Definition
 
-The number of [[Linear Independence|linearly independent]] columns of a [[Matrix|matrix]] $A \in \mathbb{R}^{(m \times n)}$, or the number of linearly independent rows is called the [[Rank]] of $A$
+The number of [linearly independent](../Linear%20Independence.md) columns of a [matrix](../Matrix.md) $A \in \mathbb{R}^{(m \times n)}$, or the number of linearly independent rows is called the [Rank](Rank.md) of $A$
 
 $$
 rk(A)
@@ -25,7 +25,7 @@ $$rk(A) = rk(A^{\top})$$
 
 ## Matrix Inversion
 
-[[Matrix Inverse|Matrix inversion]] can only be done ($A$ is invertible) if and only if $rk(A) = n$
+[Matrix inversion](../Matrix%20Inverse.md) can only be done ($A$ is invertible) if and only if $rk(A) = n$
 
 ## References
 

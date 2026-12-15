@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:29:05 pm
 
 ## Definition
 
-The [[Power Series]] is a representation of a [[Function]], defined as the following
+The [Power Series](Power%20Series.md) is a representation of a [Function](Function.md), defined as the following
 
 $$
 f(x) = \sum_{k=0}^\infty a_{k}(x-c)^k

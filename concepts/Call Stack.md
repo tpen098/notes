@@ -9,4 +9,4 @@ date modified: Sunday, August 23rd 2026, 12:05:58 pm
 
 ## Definition
 
-A [[Call Stack]] is a block of [[Memory]], consisting of multiple [[Stack Frame|Stack Frames]], used to track active function calls and control execution flow.
+A [Call Stack](Call%20Stack.md) is a block of [Memory](unrefined/Memory.md), consisting of multiple [Stack Frames](Stack%20Frame.md), used to track active function calls and control execution flow.

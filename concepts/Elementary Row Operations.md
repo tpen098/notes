@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:25:05 pm
 
 ## Matrix Invariance
 
-Any pair of rows in the [[Matrix|matrix]] can be applied an [[Elementary Row Operations|Elementary Row Operation]] without changing the original system of equations
+Any pair of rows in the [matrix](Matrix.md) can be applied an [Elementary Row Operation](Elementary%20Row%20Operations.md) without changing the original system of equations
 
 ## Interchange Any Rows
 

@@ -9,9 +9,9 @@ date modified: Friday, August 21st 2026, 2:21:36 pm
 
 ## Statement
 
-Consider an $n$-dimensional [[Vector Space]] $V$ and [[Basis]] $B = \{ b_1, \ldots, b_n \}$ of $V$.
+Consider an $n$-dimensional [Vector Space](Vector%20Space.md) $V$ and [Basis](Basis.md) $B = \{ b_1, \ldots, b_n \}$ of $V$.
 
-If the following holds then the basis is an [[Orthonormal Basis]]
+If the following holds then the basis is an [Orthonormal Basis](Orthonormal%20Basis.md)
 
 $$
 \begin{cases}

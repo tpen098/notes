@@ -11,7 +11,7 @@ date modified: Tuesday, March 12th 2024, 4:34:35 am
 
 ## Definition
 
-The [[Null Set|Empty Set]] $\emptyset$ is a [[Set]] with no [[Set Membership|Elements]] [^1] 
+The [Empty Set](Null%20Set.md) $\emptyset$ is a [Set](Set.md) with no [Elements](Set%20Membership.md) [^1] 
 
 ## References
 

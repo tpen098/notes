@@ -9,13 +9,13 @@ date modified: Thursday, August 20th 2026, 6:28:15 pm
 
 ## Statement
 
-Given a [[Dataset]] with $N$ pairs, the goal is to find parameter values $\theta^*$ to the [[Machine Learning Model|Predictor]] $f(\cdot, \theta): \mathbb{R}^D \to \mathbb{R}$ such that the prediction $\hat{y}_{n}$ or output of the [[Machine Learning Model|Predictor]] is close to the [[Model Label|Ground Truths]]
+Given a [Dataset](Dataset.md) with $N$ pairs, the goal is to find parameter values $\theta^*$ to the [Predictor](Machine%20Learning%20Model.md) $f(\cdot, \theta): \mathbb{R}^D \to \mathbb{R}$ such that the prediction $\hat{y}_{n}$ or output of the [Predictor](Machine%20Learning%20Model.md) is close to the [Ground Truths](Model%20Label.md)
 
 $$
 f(x_{n}, \theta^*) = \hat{y}_{n} \approx y_{n}, \forall n
 $$
 
-Minimizing the [[Empirical Risk]] $R_{emp}$ of the [[Machine Learning Model|Predictor]] by a given [[Dataset]] requires finding the right parameters $\theta^*$.
+Minimizing the [Empirical Risk](Empirical%20Risk.md) $R_{emp}$ of the [Predictor](Machine%20Learning%20Model.md) by a given [Dataset](Dataset.md) requires finding the right parameters $\theta^*$.
 
 ## References
 

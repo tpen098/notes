@@ -9,13 +9,13 @@ date modified: Friday, August 21st 2026, 2:22:37 pm
 
 ## Non-Featured Model Representation
 
-The goal of [[Parameter-Based Linear Regression]] is to find parameters $\theta$ of a [[Function]] [[Machine Learning Model|Model]] $f$ that maps the [[Domain]] $x \in \mathbb{R}^D$ to [[Codomain]] $f(x) \in \mathbb{R}$ assuming a [[Dataset]] wherein $y_{n} = f(x_{n}) + \epsilon$. The $\epsilon$ term is a [[Independent and Identically Distributed|IID]] [[Random Variable]] that describes the measurement noise and potentially unmodelled processes.
+The goal of [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) is to find parameters $\theta$ of a [Function](Function.md) [Model](Machine%20Learning%20Model.md) $f$ that maps the [Domain](Domain.md) $x \in \mathbb{R}^D$ to [Codomain](Codomain.md) $f(x) \in \mathbb{R}$ assuming a [Dataset](Dataset.md) wherein $y_{n} = f(x_{n}) + \epsilon$. The $\epsilon$ term is a [IID](Independent%20and%20Identically%20Distributed.md) [Random Variable](Random%20Variable.md) that describes the measurement noise and potentially unmodelled processes.
 
 $$
 y = f(x) + \epsilon
 $$
 
-Alternatively, for a [[Gaussian Distribution|Normal Distribution]] Noise with Zero [[Mean]], the [[Machine Learning Model|Model]] can be interpreted as a [[Conditional Gaussian Distribution]] given input $x$
+Alternatively, for a [Normal Distribution](Gaussian%20Distribution.md) Noise with Zero [Mean](Mean.md), the [Model](Machine%20Learning%20Model.md) can be interpreted as a [Conditional Gaussian Distribution](Conditional%20Gaussian%20Distribution.md) given input $x$
 
 $$
 p(y|x) = \mathcal{N}(y|f(x), \sigma^{2})
@@ -25,7 +25,7 @@ x^{\top}\theta + \epsilon,
 \epsilon = \mathcal{N}(0, \sigma^2)
 $$
 
-The collection of all [[Model Input|Model Inputs]] $x$ can be defined using the Design [[Transformation Matrix]] $X$
+The collection of all [Model Inputs](Model%20Input.md) $x$ can be defined using the Design [Transformation Matrix](Transformation%20Matrix.md) $X$
 
 $$
 X
@@ -34,7 +34,7 @@ $$
 
 ## Parameter Estimation
 
-Given a [[Parameter-Based Linear Regression]] setting with a given [[Dataset]], the [[Bayes' Theorem|Likelihood function]] for [[Codomain]] $\mathcal{Y}$ is defined as shown
+Given a [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) setting with a given [Dataset](Dataset.md), the [Likelihood function](unrefined/Bayes%27%20Theorem.md) for [Codomain](Codomain.md) $\mathcal{Y}$ is defined as shown
 
 $$
 \begin{align}
@@ -45,7 +45,7 @@ p(\mathcal{Y}|\mathcal{X}, \theta)
 \end{align}
 $$
 
-The parameters $\theta$ must maximize the [[Bayes' Theorem|Likelihood Function]] to minimize the [[Loss Function|Loss]]
+The parameters $\theta$ must maximize the [Likelihood Function](unrefined/Bayes%27%20Theorem.md) to minimize the [Loss](unrefined/Loss%20Function.md)
 
 $$
 \theta_{ML}
@@ -55,7 +55,7 @@ $$
 
 ## Featured Model Representation
 
-For nonlinear [[Function|Functions]], an arbitrary nonlinear transformation $\phi: \mathbb{R}^D \to \mathbb{R}^K$ can be applied for [[Domain]] $x \in \mathbb{R}^D$ to retain the [[Linear Combination]]. This changes the [[Machine Learning Model|Model]] [[Function]] and [[Probability]] [[Bayes' Theorem|Likelihood Function]] to the following
+For nonlinear [Functions](Function.md), an arbitrary nonlinear transformation $\phi: \mathbb{R}^D \to \mathbb{R}^K$ can be applied for [Domain](Domain.md) $x \in \mathbb{R}^D$ to retain the [Linear Combination](Linear%20Combination.md). This changes the [Model](Machine%20Learning%20Model.md) [Function](Function.md) and [Probability](Probability.md) [Likelihood Function](unrefined/Bayes%27%20Theorem.md) to the following
 
 $$
 \begin{align}
@@ -67,7 +67,7 @@ p(y|x, \theta)
 \end{align}
 $$
 
-The collection of the nonlinear transformation $\phi$ on all [[Model Input|Model Inputs]] $x$ can be defined using the Design [[Matrix]] $\Phi$
+The collection of the nonlinear transformation $\phi$ on all [Model Inputs](Model%20Input.md) $x$ can be defined using the Design [Matrix](Matrix.md) $\Phi$
 
 $$
 \Phi
@@ -84,7 +84,7 @@ $$
 \in \mathbb{R}^{N \times K}
 $$
 
-The parameter vector $\theta$ that best approximates the [[Machine Learning Model|Model]] or provides the [[Machine Learning Model|Model]] [[Codomain]] with minimal [[Loss Function|Loss]] is determined via [[Unconstrained Optimization]] or [[Constrained Optimization]] techniques on Statistical Learning Theories
+The parameter vector $\theta$ that best approximates the [Model](Machine%20Learning%20Model.md) or provides the [Model](Machine%20Learning%20Model.md) [Codomain](Codomain.md) with minimal [Loss](unrefined/Loss%20Function.md) is determined via [Unconstrained Optimization](Unconstrained%20Optimization.md) or [Constrained Optimization](Constrained%20Optimization.md) techniques on Statistical Learning Theories
 
 ## References
 

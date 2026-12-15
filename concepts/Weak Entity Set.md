@@ -9,10 +9,10 @@ date modified: Thursday, September 3rd 2026, 9:06:26 pm
 
 ## Definition
 
-A [[Weak Entity Set]] is an [[Entity Set]] whose existence is dependent on another [[Entity Set]] called [[Identifying Entity Set]] [^1]
+A [Weak Entity Set](Weak%20Entity%20Set.md) is an [Entity Set](Entity%20Set.md) whose existence is dependent on another [Entity Set](Entity%20Set.md) called [Identifying Entity Set](Identifying%20Entity%20Set.md) [^1]
 
 > [!EXAMPLE] Example
-> A section [[Entity Set]] is a [[Weak Entity Set]] because there cannot be a section without the course [[Entity Set]]
+> A section [Entity Set](Entity%20Set.md) is a [Weak Entity Set](Weak%20Entity%20Set.md) because there cannot be a section without the course [Entity Set](Entity%20Set.md)
 
 ## References
 [^1]: Database System Concepts, pp. 259-260

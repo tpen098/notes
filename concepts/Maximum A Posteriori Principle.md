@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:04:07 pm
 
 ## Statement
 
-Using [[Bayes' Theorem]], prior knowledge on the distribution of parameters $\theta$ and a given likelihood function leads to a term proportional to the posterior $p(\theta|\mathcal{D})$. Since the [[Probability]] $p(\mathcal{D})$ is not a [[Function]] that's dependent on $\theta$, it does not affect the optimization.
+Using [Bayes' Theorem](unrefined/Bayes%27%20Theorem.md), prior knowledge on the distribution of parameters $\theta$ and a given likelihood function leads to a term proportional to the posterior $p(\theta|\mathcal{D})$. Since the [Probability](Probability.md) $p(\mathcal{D})$ is not a [Function](Function.md) that's dependent on $\theta$, it does not affect the optimization.
 
 $$
 p(\theta|\mathcal{D})
@@ -17,7 +17,7 @@ p(\theta|\mathcal{D})
 \propto p(\mathcal{D}|\theta)p(\theta)
 $$
 
-Instead of estimating the minimum of the negative log-likelihood as in [[Maximum Likelihood Estimation]], the minimum of the negative log-posterior can be estimated instead, known as the [[Maximum A Posteriori Principle|Maximum A Posteriori Estimation]] as shown
+Instead of estimating the minimum of the negative log-likelihood as in [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md), the minimum of the negative log-posterior can be estimated instead, known as the [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.md) as shown
 
 $$
 \begin{align}
@@ -35,7 +35,7 @@ $$
 
 ## Parameter as Gaussian Distribution
 
-If the [[Probability|Probability Distribution]] of the parameter $p(\theta)$ is assumed to be a [[Gaussian Distribution]] with zero [[Mean]], then the [[Regularization]] component $-\log(p(\theta))$ becomes [[Weight Penalty Regularization]].
+If the [Probability Distribution](Probability.md) of the parameter $p(\theta)$ is assumed to be a [Gaussian Distribution](Gaussian%20Distribution.md) with zero [Mean](Mean.md), then the [Regularization](Regularization.md) component $-\log(p(\theta))$ becomes [Weight Penalty Regularization](unrefined/Weight%20Penalty%20Regularization.md).
 
 $$
 \begin{align}

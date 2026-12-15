@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:51:03 am
 
 ## Description
 
-An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Positive Integers]] $m$ and $n$
+An [Algorithm](Algorithm.md) for finding the [Greatest Common Divisor](Greatest%20Common%20Divisor.md) of two [Positive Integers](Integer.md) $m$ and $n$
 
 ## Definition
 
@@ -19,7 +19,7 @@ An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Po
 
 ## Example
 
-Let $m=48, n=18$. The [[Greatest Common Divisor]] is $GCD=6$ given the use of [[Euclid's Algorithm]]
+Let $m=48, n=18$. The [Greatest Common Divisor](Greatest%20Common%20Divisor.md) is $GCD=6$ given the use of [Euclid's Algorithm](Euclid%27s%20Algorithm.md)
 
 ### Iteration 1
 

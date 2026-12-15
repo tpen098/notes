@@ -9,10 +9,10 @@ date modified: Wednesday, March 13th 2024, 10:36:13 am
 
 ## Definition
 
-A [[Binary Relation]] is an [[Equivalence Relation]] if it is [[Reflexive Relation|Reflexive]], [[Symmetric Relation|Symmetric]], and [[Transitive Relation|Transitive]] [^1]
+A [Binary Relation](Binary%20Relation.md) is an [Equivalence Relation](Equivalence%20Relation.md) if it is [Reflexive](Reflexive%20Relation.md), [Symmetric](Symmetric%20Relation.md), and [Transitive](Transitive%20Relation.md) [^1]
 
 > [!example]
-> An example of an [[Equivalence Relation]] is the operator $=$ (by elimination from the [[Symmetric Relation]])
+> An example of an [Equivalence Relation](Equivalence%20Relation.md) is the operator $=$ (by elimination from the [Symmetric Relation](Symmetric%20Relation.md))
 
 ## References
 

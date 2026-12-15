@@ -9,13 +9,13 @@ date modified: Friday, August 21st 2026, 2:19:35 pm
 
 ## Statement
 
-Consider a $D$-dimensional [[Vector Space]] $V$ and an $M$-dimensional [[Vector Subspace]] $U \subseteq V$.
+Consider a $D$-dimensional [Vector Space](Vector%20Space.md) $V$ and an $M$-dimensional [Vector Subspace](Vector%20Subspace.md) $U \subseteq V$.
 
-The [[Orthogonal Complement]] of $U$, denoted as $U^{\top}$ is a $(D-M)$-dimensional subspace of $V$ that contains all vectors in $V$ that are [[Orthogonal]] to every vector in $U$.
+The [Orthogonal Complement](Orthogonal%20Complement.md) of $U$, denoted as $U^{\top}$ is a $(D-M)$-dimensional subspace of $V$ that contains all vectors in $V$ that are [Orthogonal](Orthogonal.md) to every vector in $U$.
 
 ## Vector Decomposition
 
-Since $U \cap U^{\top} = \{ 0 \}$, [[Vector Space|Vector]] $x \in V$ can be uniquely decomposed into the following
+Since $U \cap U^{\top} = \{ 0 \}$, [Vector](Vector%20Space.md) $x \in V$ can be uniquely decomposed into the following
 
 $$
 x

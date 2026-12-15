@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:23:37 pm
 
 ## Definition
 
-Let $A \in \mathbb{R}^{n \times n}$ be a [[Square Matrix]], then $\lambda \in \mathbb{R}$ is an [Eigenvalue](Eigenvalue%20Equation.md) of $A$ and $x \in \mathbb{R}^n \setminus \{ 0 \}$ is the corresponding [Eigenvector](Eigenvalue%20Equation.md) of $A$ if the following holds:
+Let $A \in \mathbb{R}^{n \times n}$ be a [Square Matrix](unrefined/Square%20Matrix.md), then $\lambda \in \mathbb{R}$ is an [Eigenvalue](Eigenvalue%20Equation.md) of $A$ and $x \in \mathbb{R}^n \setminus \{ 0 \}$ is the corresponding [Eigenvector](Eigenvalue%20Equation.md) of $A$ if the following holds:
 
 $$
 Ax = \lambda x
@@ -24,8 +24,8 @@ $$
 
 ## Properties
 
-- The [Rank](Rank.md) of the [[Characteristic Polynomial]] $rk(A - \lambda I_n)$ is less than $n$
-- The [Matrix Determinant](Matrix%20Determinant.md) of the [[Characteristic Polynomial]] $det(A - \lambda In)=0$
+- The [Rank](Rank.md) of the [Characteristic Polynomial](Characteristic%20Polynomial.md) $rk(A - \lambda I_n)$ is less than $n$
+- The [Matrix Determinant](Matrix%20Determinant.md) of the [Characteristic Polynomial](Characteristic%20Polynomial.md) $det(A - \lambda In)=0$
 - The eigenvalue of a matrix is invariant under change of [Basis](Basis.md)
 
 ## Eigenvalues as Characteristic Polynomial Roots

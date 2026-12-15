@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:42:47 pm
 
 ## Univariate Definition
 
-The [[Covariance]] of a univariate [[Random Variable]] $X$ with itself $Cov[x, x]$ is referred to as the [[Variance]] $\mathbb{V}_{X}[x]$.
+The [Covariance](Covariance.md) of a univariate [Random Variable](Random%20Variable.md) $X$ with itself $Cov[x, x]$ is referred to as the [Variance](Variance.md) $\mathbb{V}_{X}[x]$.
 
 $$
 \mathbb{V}_{X}[x]
@@ -17,7 +17,7 @@ $$
 = \mathbb{E}_{X, X}[x^2] - \mathbb{E}_{X}[x]^2
 $$
 
-Alternatively, if the [[Mean]] of the [[Random Variable]] $\mu$ is known, then the [[Covariance]] can be defined as the following
+Alternatively, if the [Mean](Mean.md) of the [Random Variable](Random%20Variable.md) $\mu$ is known, then the [Covariance](Covariance.md) can be defined as the following
 
 $$
 \mathbb{V}_{X}[x] := \mathbb{E}_{X}[(x-\mu)^2]
@@ -25,7 +25,7 @@ $$
 
 ## Covariance Matrix
 
- Alternatively, the [[Variance]] between a multivariate [[Random Variable|Random Variables]] $X \in \mathbb{R}^D$ with itself can be defined using a [[Covariance|Covariance Matrix]] as shown in the following
+ Alternatively, the [Variance](Variance.md) between a multivariate [Random Variables](Random%20Variable.md) $X \in \mathbb{R}^D$ with itself can be defined using a [Covariance Matrix](Covariance.md) as shown in the following
 
 $$
 \mathbb{V}_{X}[x] = Cov_{X, X}[x, x] =
@@ -38,7 +38,7 @@ $$
 
 ## Variance of Random Variable Sums
 
-The [[Variance]] of the sum of two [[Random Variable]] $X, Y$ can be redefined as the following
+The [Variance](Variance.md) of the sum of two [Random Variable](Random%20Variable.md) $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x+y]
@@ -50,7 +50,7 @@ $$
 
 ## Variance of Random Variable Differences
 
-The [[Variance]] of the difference of two [[Random Variable]] $X, Y$ can be redefined as the following
+The [Variance](Variance.md) of the difference of two [Random Variable](Random%20Variable.md) $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x-y]
@@ -62,7 +62,7 @@ $$
 
 ## Variance of an Affine Transformation
 
-Given a [[Random Variable]] $X$ with an [[Affine Transformation]] $y = Ax + b$, the [[Variance]] is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ with an [Affine Transformation](unrefined/Affine%20Transformation.md) $y = Ax + b$, the [Variance](Variance.md) is defined as the following
 
 $$
 \mathbb{V}_{Y}[y]
@@ -72,7 +72,7 @@ $$
 $$
 
 > [!NOTE] Bias
-> The Bias of the Affine Transformation doesn't affect the final [[Variance]]
+> The Bias of the Affine Transformation doesn't affect the final [Variance](Variance.md)
 
 ## References
 

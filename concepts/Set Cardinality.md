@@ -15,7 +15,7 @@ date modified: Tuesday, March 12th 2024, 6:39:05 pm
 
 ## Definition
 
-The [[Set Cardinality]] of a [[Set]] $\lvert S \rvert$ is the number of [[Set Membership|Elements]] [^1]
+The [Set Cardinality](Set%20Cardinality.md) of a [Set](Set.md) $\lvert S \rvert$ is the number of [Elements](Set%20Membership.md) [^1]
 
 ## References
 

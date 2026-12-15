@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:47:38 pm
 
 ## Definition
 
-The [[Gradient Descent]] can add the contribution of the past [[Partial Derivative|Gradients]] by a scaling factor $\alpha$, commonly $\alpha \in [0, 1]$ to the current update for faster convergence. [^1]
+The [Gradient Descent](Gradient%20Descent.md) can add the contribution of the past [Gradients](Partial%20Derivative.md) by a scaling factor $\alpha$, commonly $\alpha \in [0, 1]$ to the current update for faster convergence. [^1]
 
 $$
 \begin{align}

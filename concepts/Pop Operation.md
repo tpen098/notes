@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:54:37 am
 
 ## Definition
 
-The [[Pop Operation]] $POP(S)$ is a specific [[Delete Operation]] wherein it removes and returns the [[Set Membership|Element]] $x$ at the relative edge or end of a [[Data Structure]] [^1]
+The [Pop Operation](Pop%20Operation.md) $POP(S)$ is a specific [Delete Operation](Delete%20Operation.md) wherein it removes and returns the [Element](Set%20Membership.md) $x$ at the relative edge or end of a [Data Structure](Data%20Structure.md) [^1]
 
 ## References
 

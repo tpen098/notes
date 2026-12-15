@@ -12,7 +12,7 @@ date modified: Wednesday, March 13th 2024, 9:15:21 am
 
 ## Definition
 
-The [[Natural Number|Set of Natural Numbers]] is the [[Set]] of positive counting numbers [^1][^2]
+The [Set of Natural Numbers](Natural%20Number.md) is the [Set](Set.md) of positive counting numbers [^1][^2]
 
 $$
 \mathbb{N} = \{ 1, 2, 3, \dots \}

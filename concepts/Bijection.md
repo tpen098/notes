@@ -12,7 +12,7 @@ date modified: Wednesday, March 13th 2024, 11:40:32 am
 
 ## Definition
 
-A [[Function]] $f: A \to B$ is a [[Bijection]] if it is both [[Injection|Injective]] and [[Surjection|Surjective]] [^1]
+A [Function](Function.md) $f: A \to B$ is a [Bijection](Bijection.md) if it is both [Injective](Injection.md) and [Surjective](Surjection.md) [^1]
 
 ## References
 

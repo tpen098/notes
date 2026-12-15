@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:14 am
 
 ## Statement
 
-A [[Symmetric Matrix]] $A$ that satisfies the following condition for positive definiteness is a symmetric, positive definite matrix (where $V$ is a [[Vector Space]]).
+A [Symmetric Matrix](unrefined/Symmetric%20Matrix.md) $A$ that satisfies the following condition for positive definiteness is a symmetric, positive definite matrix (where $V$ is a [Vector Space](Vector%20Space.md)).
 
 $$
 \forall x \in V \setminus \{0\}: x^{\top}Ax > 0
@@ -17,7 +17,7 @@ $$
 
 ## Generation Using Self Matrix Transpose
 
-Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [[Rank]] of $n$, then a [[Symmetric Positive Definite]] [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [[Matrix Transpose]].
+Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [Rank](unrefined/Rank.md) of $n$, then a [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
 
 $$
 S := A^{\top}A
@@ -55,15 +55,15 @@ $$
 
 ## Kernel of a Symmetric Positive Definite Matrix
 
-The [[Kernel#Kernel|kernel]] of a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] consists only of the $0$ vector because $x^{\top}Ax \geq 0$ implies $Ax \neq 0$ if $x \neq 0$
+The [kernel](Kernel.md#Kernel) of a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) consists only of the $0$ vector because $x^{\top}Ax \geq 0$ implies $Ax \neq 0$ if $x \neq 0$
 
 ## Positive Diagonal Elements
 
-The diagonal elements of a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] are all positive
+The diagonal elements of a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) are all positive
 
 ## Positive Eigenvalues
 
-A [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] always has positive, real [Eigenvalues](Eigenvalue%20Equation.md)
+A [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) always has positive, real [Eigenvalues](Eigenvalue%20Equation.md)
 
 ## References
 

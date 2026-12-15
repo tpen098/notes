@@ -13,7 +13,7 @@ date modified: Saturday, October 3rd 2026, 12:45:54 pm
 
 ## Definition
 
-[[Operator|Operators]] are shorthand invocation of value-returning procedures from a set of parameters or operands. [^1]
+[Operators](Operator.md) are shorthand invocation of value-returning procedures from a set of parameters or operands. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 7

@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 10:59:43 pm
 
 ## Definition
 
-The [[Conditional Gaussian Distribution]] $p(x|y)$ is a [[Gaussian Distribution]] given as the following
+The [Conditional Gaussian Distribution](Conditional%20Gaussian%20Distribution.md) $p(x|y)$ is a [Gaussian Distribution](Gaussian%20Distribution.md) given as the following
 
 $$
 \begin{align}
@@ -22,7 +22,7 @@ p(x|y)
 \end{align}
 $$
 
-Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [[Covariance|Covariance Matrices]] for the [[Variance]] of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[[Covariance|Covariance Matrices]] between $x$ and $y$.
+Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [Covariance Matrices](Covariance.md) for the [Variance](Variance.md) of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[Covariance Matrices](Covariance.md) between $x$ and $y$.
 
 ## References
 

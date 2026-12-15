@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:26:57 pm
 
 ## Row Reduced Echelon Form Method
 
-The [[Matrix Inverse]] of a [[Square Matrix]] can be obtained by treating its [[Identity Matrix]] as the solution in an [[Solving Linear Systems#Augmented Matrix|augmented matrix]], and then converting the left side into [[Matrix Row Reduced Row Echelon Form]].
+The [Matrix Inverse](Matrix%20Inverse.md) of a [Square Matrix](unrefined/Square%20Matrix.md) can be obtained by treating its [Identity Matrix](Identity%20Matrix.md) as the solution in an [augmented matrix](Solving%20Linear%20Systems.md#Augmented%20Matrix), and then converting the left side into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md).
 
 $$
 \begin{align}
@@ -147,7 +147,7 @@ $$
 
 ## Using Adjoint and Determinant
 
-Assuming $A$ is an invertible square matrix, the inverse can be solved by taking the [[Matrix Adjoint]] and scaling it with the inverse of the matrix's [[Matrix Determinant|determinant]]
+Assuming $A$ is an invertible square matrix, the inverse can be solved by taking the [Matrix Adjoint](Matrix%20Adjoint.md) and scaling it with the inverse of the matrix's [determinant](Matrix%20Determinant.md)
 
 $$A^{-1} = \dfrac{1}{det(A)} Adj(A)$$
 

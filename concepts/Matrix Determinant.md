@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:24:12 pm
 
 ## Recursive Definition Using Cofactor or Laplace Expansion
 
-Let $A$ be a [[Square Matrix]]. The [[Matrix Determinant]] of $A$ is recursively defined as the following
+Let $A$ be a [Square Matrix](unrefined/Square%20Matrix.md). The [Matrix Determinant](Matrix%20Determinant.md) of $A$ is recursively defined as the following
 
 $$
 		det(A) = |A| = \sum_{j=1}^n (-1)^{(1+j)} a_{1j} M_{1j}
@@ -81,7 +81,7 @@ $$
 1. $det(A^{\top}) = det(A)$
 2. $det(A) = 0$ if it has a zero column or zero row
 3. $det(A) = 0$ if it has two identical columns or rows
-4. $det(AB) = det(A)det(B)$ if both are square matrices or A is an [[Elementary Matrix]]
+4. $det(AB) = det(A)det(B)$ if both are square matrices or A is an [Elementary Matrix](Elementary%20Matrix.md)
 5. $det(A^{-1}) = \dfrac{1}{det(A)}$ if A is invertible
 6. The determinant is invariant to the choice of a [Basis](Basis.md) of a [Linear Mapping](Linear%20Mapping.md)
 
@@ -89,25 +89,25 @@ $$
 
 #### Interchange Any Rows
 
-With the row operation: [[Elementary Row Operations#Interchange Any Rows|Interchanging of rows]]
+With the row operation: [Interchanging of rows](Elementary%20Row%20Operations.md#Interchange%20Any%20Rows)
 
 $$det(B) = -det(A)$$
 
 #### Multiply a Row by a Nonzero Constant
 
-With the row operation: [[Elementary Row Operations#Multiply a Row by a Nonzero Constant|Multiplying a Row by a Nonzero Constant]]
+With the row operation: [Multiplying a Row by a Nonzero Constant](Elementary%20Row%20Operations.md#Multiply%20a%20Row%20by%20a%20Nonzero%20Constant)
 
 $$det(B) = kdet(A)$$
 
 #### Add a Multiple of a Row to Another Row
 
-With the row operation: [[Elementary Row Operations#Add a Multiple of a Row to another Row|Adding a multiple of a row to another row]]
+With the row operation: [Adding a multiple of a row to another row](Elementary%20Row%20Operations.md#Add%20a%20Multiple%20of%20a%20Row%20to%20another%20Row)
 
 $$ det(B) = det(A) $$
 
 ## Laplace Expansion Theorem
 
-The [[Matrix Determinant|Determinant]] can be computed using any row or column (as opposed to just using the first row in the previous examples)
+The [Determinant](Matrix%20Determinant.md) can be computed using any row or column (as opposed to just using the first row in the previous examples)
 
 $$
 \begin{align}
@@ -122,7 +122,7 @@ $$
 
 ### Matrix Determinant by Row
 
-Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [[Matrix|matrix]] $A$ is recursively defined with row $x$ as the following
+Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [matrix](Matrix.md) $A$ is recursively defined with row $x$ as the following
 
 $$
 		det(A) = |A| = \sum_{j=1}^n (-1)^{x+j} a_{xj} M_{xj}
@@ -130,7 +130,7 @@ $$
 
 ### Matrix Determinant by Column
 
-Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [[Matrix|matrix]] $A$ is recursively defined with column $y$ as the following
+Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [matrix](Matrix.md) $A$ is recursively defined with column $y$ as the following
 
 $$
 		det(A) = |A| = \sum_{i=1}^n (-1)^{i+y} a_{iy} M_{iy}
@@ -138,7 +138,7 @@ $$
 
 ## Row Echelon Form Shortcut
 
-If the matrix is in [[Matrix Row Echelon Form]], then the determinant is the product of all the leading entries, with some additional rules
+If the matrix is in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md), then the determinant is the product of all the leading entries, with some additional rules
 1. Multiply the determinant by $(-1)^n$ where $n$ is the number of row swaps done
 2. Divide the determinant by all row scaling done
 
@@ -200,7 +200,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [[Matrix Determinant|Determinant]] of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ is defined as the product of its [Eigenvalues](Eigenvalue%20Equation.md) as shown in the following.
+The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ is defined as the product of its [Eigenvalues](Eigenvalue%20Equation.md) as shown in the following.
 
 $$
 det(A) = \prod_{i=1}^{n}\lambda_i

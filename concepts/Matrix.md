@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:24:56 am
 
 ## Definition
 
-An $m \times n$ [[Matrix]] $A$ over $\mathbb{X}$ is a rectangular array of $\mathbb{x} \in \mathbb{X}$ numbers arranged in $m$ rows (horizontal) and $n$ columns (vertical). Each entry or element in the matrix is denoted by its row and column indices $(i, j)$.
+An $m \times n$ [Matrix](Matrix.md) $A$ over $\mathbb{X}$ is a rectangular array of $\mathbb{x} \in \mathbb{X}$ numbers arranged in $m$ rows (horizontal) and $n$ columns (vertical). Each entry or element in the matrix is denoted by its row and column indices $(i, j)$.
 
 $$
 A = \begin{bmatrix}
@@ -21,7 +21,7 @@ A = \begin{bmatrix}
 $$
 
 > [!note] Equality
-> Two [[Matrix|Matrices]] are equal if $a_{ij} = b_{ij}$ for all cases
+> Two [Matrices](Matrix.md) are equal if $a_{ij} = b_{ij}$ for all cases
 
 ## Terminologies
 

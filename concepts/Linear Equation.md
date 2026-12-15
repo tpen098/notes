@@ -9,7 +9,7 @@ date modified: Friday, March 15th 2024, 9:43:50 am
 
 ## Definition
 
-A [[Linear Equation]] is an [[Equation]] with a [[Variable]] $x$, scaled by a constant $a$ and shifted by a constant $b$ as shown [^1]
+A [Linear Equation](Linear%20Equation.md) is an [Equation](Equation.md) with a [Variable](Variable.md) $x$, scaled by a constant $a$ and shifted by a constant $b$ as shown [^1]
 
 $$
 a x + b = 0

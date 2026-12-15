@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 9:16:44 pm
 
 ## Definition
 
-The [[Binomial Distribution]] is a [[Probability Mass Function]] that generalizes the [[Bernoulli Distribution]] to a distribution over integers (as opposed to being binary). It describes the probability of observing $m$ occurrences of $X=1$ in a set of $N$ samples from a [[Bernoulli Distribution]]. It is defined as the following:
+The [Binomial Distribution](Binomial%20Distribution.md) is a [Probability Mass Function](Probability%20Mass%20Function.md) that generalizes the [Bernoulli Distribution](Bernoulli%20Distribution.md) to a distribution over integers (as opposed to being binary). It describes the probability of observing $m$ occurrences of $X=1$ in a set of $N$ samples from a [Bernoulli Distribution](Bernoulli%20Distribution.md). It is defined as the following:
 
 $$
 p(m|N, \mu) = {N \choose m} \mu^{m} (1-\mu)^{N-m}
@@ -17,7 +17,7 @@ $$
 
 ## Mean
 
-The [[Mean]] of a [[Binomial Distribution]] is equal to its describing parameter $\mu$ times by $N$ shown in the following
+The [Mean](Mean.md) of a [Binomial Distribution](Binomial%20Distribution.md) is equal to its describing parameter $\mu$ times by $N$ shown in the following
 
 $$
 \mathbb{E}[m] = N\mu
@@ -25,7 +25,7 @@ $$
 
 ## Variance
 
-The [[Variance]] of a [[Binomial Distribution]] is equal to the product of parameter $\mu$ by $(1-\mu)$ times $N$ as shown in the following
+The [Variance](Variance.md) of a [Binomial Distribution](Binomial%20Distribution.md) is equal to the product of parameter $\mu$ by $(1-\mu)$ times $N$ as shown in the following
 
 $$
 \mathbb{V}[m] = N \mu (1-\mu)

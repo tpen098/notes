@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:56:50 pm
 
 ## Definition
 
-The product of two [[Gaussian Distribution|Gaussians]] $\mathcal{N}(x|a, A) \mathcal{N}(x|b, B)$ is a [[Gaussian Distribution]] $k \mathcal{N}(x|c, C)$ with the following term definitions
+The product of two [Gaussians](Gaussian%20Distribution.md) $\mathcal{N}(x|a, A) \mathcal{N}(x|b, B)$ is a [Gaussian Distribution](Gaussian%20Distribution.md) $k \mathcal{N}(x|c, C)$ with the following term definitions
 
 $$
 \begin{align}

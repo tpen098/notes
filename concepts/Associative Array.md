@@ -15,7 +15,7 @@ date modified: Wednesday, September 30th 2026, 11:13:34 pm
 
 ## Definition
 
-An [[Associative Array]] is an unordered collection of data elements that are [[Pointer|Indexed]] by an equal number of values called keys. [^1]
+An [Associative Array](Associative%20Array.md) is an unordered collection of data elements that are [Indexed](Pointer.md) by an equal number of values called keys. [^1]
 
 ```mermaid
 

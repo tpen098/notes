@@ -14,11 +14,11 @@ date modified: Friday, August 21st 2026, 2:52:58 pm
 
 ## Definition
 
-The [[Activation Function]] can be defined using the [[Sigmoid Function]]
+The [Activation Function](Activation%20Function.md) can be defined using the [Sigmoid Function](Sigmoid%20Function.md)
 
 $$
 \sigma(x) = \frac{1}{1+e^{-x}}
 $$
 
 > [!note] Differentiability
-> The [[Sigmoid Activation Function]] is differentiable everywhere
+> The [Sigmoid Activation Function](Sigmoid%20Activation%20Function.md) is differentiable everywhere

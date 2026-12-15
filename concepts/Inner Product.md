@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:53:02 am
 
 ## Definition
 
-A [[Symmetric Positive Definite]] [[Bilinear Mapping]] $\Omega: V \times V \rightarrow \mathbb{R}$ is defined as an Inner Product on [[Vector Space]] $V$ [^1]
+A [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Bilinear Mapping](Bilinear%20Mapping.md) $\Omega: V \times V \rightarrow \mathbb{R}$ is defined as an Inner Product on [Vector Space](Vector%20Space.md) $V$ [^1]
 
 $$\Omega(x, y) = \langle x, y \rangle$$
 
@@ -20,13 +20,13 @@ $$
 $$
 
 > [!TLDR] TLDR
-> [[Inner Product]] is a measure of similarity
+> [Inner Product](Inner%20Product.md) is a measure of similarity
 
 ## With Respect to a Basis
 
-Consider a $n$ dimensional [[Vector Space]] $V$ with an [[Inner Product|Inner Product]] $\langle \cdot, \cdot\rangle: V \times V \rightarrow \mathbb{R}$ and an ordered [[Basis]] $B = (b_1,\ldots,b_n)$ of $V$.
+Consider a $n$ dimensional [Vector Space](Vector%20Space.md) $V$ with an [Inner Product](Inner%20Product.md) $\langle \cdot, \cdot\rangle: V \times V \rightarrow \mathbb{R}$ and an ordered [Basis](Basis.md) $B = (b_1,\ldots,b_n)$ of $V$.
 
-Since any vector in $V$ can be written as a [[Linear Combination]] of the basis vectors, the following holds:
+Since any vector in $V$ can be written as a [Linear Combination](Linear%20Combination.md) of the basis vectors, the following holds:
 
 $$
 \langle x,y\rangle
@@ -42,7 +42,7 @@ $$
 
 ## Inner Product Matrix
 
-The [[Symmetric Positive Definite]] $A$ is an [[Inner Product]] with respect to [[Basis]] $B$
+The [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) $A$ is an [Inner Product](Inner%20Product.md) with respect to [Basis](Basis.md) $B$
 
 $$
 A
@@ -74,7 +74,7 @@ $$
 
 ## Example
 
-Consider the [[Vector Space]] $V = \mathbb{R}^2$. The following is an example of an inner product since it is a [[Symmetric Positive Definite]] [[Bilinear Mapping]].
+Consider the [Vector Space](Vector%20Space.md) $V = \mathbb{R}^2$. The following is an example of an inner product since it is a [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Bilinear Mapping](Bilinear%20Mapping.md).
 
 $$
 \langle x, y \rangle :=
@@ -82,12 +82,12 @@ $$
 $$
 
 > [!tip]
-> The [[Dot Product]] is a common example of an inner product.
+> The [Dot Product](Dot%20Product.md) is a common example of an inner product.
 
 ## Norm Induction
 
-- The [[Inner Product]] induces a [[Norm]] (but not vice versa)
-- Not all [[Norm|Norms]] can be written as an [[Inner Product]] (e.g. [[Manhattan Norm]])
+- The [Inner Product](Inner%20Product.md) induces a [Norm](unrefined/Norm.md) (but not vice versa)
+- Not all [Norms](unrefined/Norm.md) can be written as an [Inner Product](Inner%20Product.md) (e.g. [Manhattan Norm](Manhattan%20Norm.md))
 
 ## References
 

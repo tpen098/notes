@@ -11,7 +11,7 @@ date modified: Tuesday, March 12th 2024, 6:46:11 pm
 
 ## Definition
 
-A [[Set Collection]] $\mathfrak{S}$ is a [[Set]] of [[Set|Sets]] [^1]
+A [Set Collection](Set%20Collection.md) $\mathfrak{S}$ is a [Set](Set.md) of [Sets](Set.md) [^1]
 
 $$
 \mathfrak{S} = \{ S_{1}, S_{2}, \dots \}

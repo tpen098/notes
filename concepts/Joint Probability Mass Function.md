@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:53:44 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [[Target Space]], the Joint [[Probability Mass Function]] is defined as the following:
+Given [Random Variables](Random%20Variable.md) $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [Target Space](Target%20Space.md), the Joint [Probability Mass Function](Probability%20Mass%20Function.md) is defined as the following:
 
 $$
 \begin{align}
@@ -23,7 +23,7 @@ Where $n_{(i_{1}\dots i_{n})}$ is the number of events with states with $x_{i_{1
 
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Joint Probability Mass Function|Joint Probability]] $P(X=x_{i}, Y=y_{j})$ is given as the cell that intersects $x_i$ and $y_j$.
+Given [Random Variables](Random%20Variable.md) $X, Y$, the [Joint Probability](Joint%20Probability%20Mass%20Function.md) $P(X=x_{i}, Y=y_{j})$ is given as the cell that intersects $x_i$ and $y_j$.
 
 $$
 P(X=x_{i}, Y=y_{j}) 

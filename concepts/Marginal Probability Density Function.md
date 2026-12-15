@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:21:45 pm
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{n} \} \in \mathbb{R}^D$, of a Continuous [[Target Space]], the _Marginal [[Probability Density Function]]_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [[Probability]] of $a_{i} \leq X_{i} \leq b_{i}$ irrespective of the other [[Random Variable|Random Variables]]
+Given [Random Variables](Random%20Variable.md) $X = \{ X_{1}, \dots, X_{n} \} \in \mathbb{R}^D$, of a Continuous [Target Space](Target%20Space.md), the _Marginal [Probability Density Function](Probability%20Density%20Function.md)_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [Probability](Probability.md) of $a_{i} \leq X_{i} \leq b_{i}$ irrespective of the other [Random Variables](Random%20Variable.md)
 
 $$
 P(a_{i} \leq X_{i} \leq b_{i})

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:20:19 pm
 
 ## Condition
 
-A [[Square Matrix]] is an [[Orthogonal Matrix]] if and only if its columns are [[Orthonormal]]
+A [Square Matrix](unrefined/Square%20Matrix.md) is an [Orthogonal Matrix](Orthogonal%20Matrix.md) if and only if its columns are [Orthonormal](Orthonormal.md)
 
 $$
 A A^{\top} = I = A^{\top} A
@@ -17,7 +17,7 @@ $$
 
 ## Implications for Inverse
 
-The [[Matrix Inverse]] of an [[Orthogonal Matrix]] is equal to its [[Matrix Transpose]]
+The [Matrix Inverse](Matrix%20Inverse.md) of an [Orthogonal Matrix](Orthogonal%20Matrix.md) is equal to its [Matrix Transpose](Matrix%20Transpose.md)
 
 $$
 	A^{-1} = A^{\top}
@@ -25,7 +25,7 @@ $$
 
 ## Length Invariance
 
-Using the [[Dot Product]], the [[Norm|Length]] of a [[Vector Space|Vector]] $x$ is not changed when [[Transformation Matrix|transformed]] using an [[Orthogonal Matrix]] $A$.
+Using the [Dot Product](Dot%20Product.md), the [Length](unrefined/Norm.md) of a [Vector](Vector%20Space.md) $x$ is not changed when [transformed](Transformation%20Matrix.md) using an [Orthogonal Matrix](Orthogonal%20Matrix.md) $A$.
 
 $$
 \lVert A x\rVert^2
@@ -41,7 +41,7 @@ $$
 
 ## Angle Invariance
 
-Using the [[Dot Product]], the [[Angle]] between [[Vector Space|Vectors]], $x, y$, is not changed when both are transformed with [[Orthogonal Matrix]] $A$.
+Using the [Dot Product](Dot%20Product.md), the [Angle](Angle.md) between [Vectors](Vector%20Space.md), $x, y$, is not changed when both are transformed with [Orthogonal Matrix](Orthogonal%20Matrix.md) $A$.
 
 $$
 \begin{align}

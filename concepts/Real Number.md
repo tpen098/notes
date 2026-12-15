@@ -11,7 +11,7 @@ date modified: Wednesday, March 13th 2024, 9:27:25 am
 
 ## Definition
 
-The [[Real Number|Set of Real Numbers]] $\mathbb{R}$ is the [[Set]] that includes the [[Rational Number|Set of Rational Numbers]], [[Irrational Number|Set of Irrational Numbers]], [[Integer|Set of Integers]], [[Whole Number|Set of Whole Numbers]], and [[Natural Number|Set of Natural Numbers]] [^1]
+The [Set of Real Numbers](Real%20Number.md) $\mathbb{R}$ is the [Set](Set.md) that includes the [Set of Rational Numbers](Rational%20Number.md), [Set of Irrational Numbers](Irrational%20Number.md), [Set of Integers](Integer.md), [Set of Whole Numbers](Whole%20Number.md), and [Set of Natural Numbers](Natural%20Number.md) [^1]
 
 ## References
 
