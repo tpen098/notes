@@ -17,7 +17,7 @@ $$
 
 ## Generation Using Self Matrix Transpose
 
-Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [[Rank]] of $n$, then a [[Symmetric Positive Definite]] [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [[Matrix Transpose]].
+Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [[Rank]] of $n$, then a [[Symmetric Positive Definite]] [[Square Matrix]] $S \in \mathbb{R}^{n \times n}$ can be obtained through self [[Matrix Transpose]].
 
 $$
 S := A^{\top}A
