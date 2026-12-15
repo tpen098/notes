@@ -9,7 +9,7 @@ date modified: Thursday, September 3rd 2026, 8:56:49 pm
 
 ## Definition
 
-[[Discriminator Attribute|Discriminator Attributes]] are [[Primary Key|Primary Keys]] of an [[Identifying Entity Set|Identifying Set]] and additional [[Attribute|Attributes]], used to uniquely identify a [[Weak Entity Set]]. [^1]
+[[Discriminator Attribute|Discriminator Attributes]] are the extra [[Attribute|Attributes]] of a [[Weak Entity Set]] that, together with the [[Primary Key]] of its [[Identifying Entity Set|Identifying Set]], uniquely identify a weak [[Entity]]. E.g. for *section* (identified by *course*), the discriminator is {sec_id, year, semester} and the [[Primary Key]] is {course_id, sec_id, year, semester}. In E-R diagrams the discriminator is underlined with a dashed line. [^1]
 
 ## References
-[^1]: Database System Concepts, p. 259
+[^1]: Database System Concepts, pp. 259-260
