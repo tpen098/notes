@@ -4,7 +4,7 @@ aliases:
   - Linear Orders
   - Total Orders
 tags:
-  - mathematics
+  - mathematics/relations
 date created: Wednesday, March 13th 2024, 10:56:48 am
 date modified: Wednesday, March 13th 2024, 10:57:35 am
 ---
