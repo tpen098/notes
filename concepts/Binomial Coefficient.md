@@ -19,4 +19,4 @@ $$
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 1181
+[^1]: Introduction to Algorithms, App. C.1, pp. 1180-1181

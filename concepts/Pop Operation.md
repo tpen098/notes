@@ -13,4 +13,4 @@ The [Pop Operation](Pop%20Operation.md) $POP(S)$ is a specific [Delete Operation
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 75
+[^1]: The Algorithm Design Manual, Ch. 3.2, p. 75

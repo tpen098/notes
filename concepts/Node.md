@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 1:22:43 pm
 
 # Node
 
-A [Node](Node.md) is an accessible [Memory Address](Memory%20Address.md) pointing to named segments called _fields_. [^1]
+A [Node](Node.md) is an addressable unit of [Memory](unrefined/Memory.md), referred to through its [Memory Address](Memory%20Address.md), which consists of named segments called _fields_. [^1]
 
 ```mermaid
 graph LR
@@ -18,7 +18,7 @@ graph LR
 	x("Address") --> x1
 ```
 
-Given a [Pointer](Pointer.md) $\alpha$ pointing to information $x$, with a link to a [Null Pointer](Pointer.md) $\Lambda$, the following [Node](Node.md) can be written with the following notation:
+Given a [Node](Node.md) at address ([Pointer](Pointer.md)) $\alpha$ whose INFO field holds the information $x$ and whose LINK field holds a [Null Pointer](Pointer.md) $\Lambda$, the [Node](Node.md) and the assignments to its fields can be written with the following notation: [^1]
 
 $$
 	\alpha: 
@@ -40,4 +40,4 @@ $$
 
 ## References
 
-[^1]: Data Structures, p. 9
+[^1]: Data Structures, Session 1.4.2, pp. 9-10

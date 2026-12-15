@@ -40,7 +40,7 @@ $$
 Given two [Sets](Set.md) $A, B$, their order in a [Set Union](Set%20Union.md) does not matter [^1]
 
 $$
-A \cap B = B \cap A
+A \cup B = B \cup A
 $$
 
 ### Associative Law
@@ -69,10 +69,10 @@ $$
 
 ### De Morgan's Law
 
-Given three [Sets](Set.md) $A, B, C$, the [Set Difference](unrefined/Set%20Difference.md) of $A$ with the [Set Union](Set%20Union.md) $B \cap C$ can be distributed to $B, C$ individually by inverting the [Set Union](Set%20Union.md) to [Set Intersection](Set%20Intersection.md) [^1]
+Given three [Sets](Set.md) $A, B, C$, the [Set Difference](unrefined/Set%20Difference.md) of $A$ with the [Set Union](Set%20Union.md) $B \cup C$ can be distributed to $B, C$ individually by inverting the [Set Union](Set%20Union.md) to [Set Intersection](Set%20Intersection.md) [^1]
 
 $$
-A - (B \cup C) = (A - B) \cap (B - C)
+A - (B \cup C) = (A - B) \cap (A - C)
 $$
 
 Using the [Set Complement](Set%20Complement.md) definition, the [De Morgan's Law](#De%20Morgan%27s%20Law) can be redefined as the distribution of the [Set Complement](Set%20Complement.md) to the individual [Sets](Set.md) of a [Set Union](Set%20Union.md) by converting it into a [Set Intersection](Set%20Intersection.md) [^1]
@@ -83,4 +83,4 @@ $$
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 1154-1156
+[^1]: Introduction to Algorithms, pp. 1154-1156

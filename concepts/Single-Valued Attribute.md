@@ -12,4 +12,4 @@ date modified: Wednesday, September 2nd 2026, 1:54:48 pm
 A [Single-Valued Attribute](Single-Valued%20Attribute.md) is an [Attribute](Attribute.md) that only has a single [Value](Function.md) for a given [Entity](Entity.md). [^1]
 
 ## References
-[^1]: Database System Concepts, p. 251
+[^1]: Database System Concepts, Ch. 6.3, p. 251

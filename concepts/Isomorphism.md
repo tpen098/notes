@@ -1,6 +1,6 @@
 ---
 aliases: [Isomorphisms]
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 date created: Friday, September 16th 2022, 9:19:37 am
 date modified: Friday, August 21st 2026, 9:54:15 am
 ---
@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:54:15 am
 
 ## Definition
 
-An [Isomorphism](Isomorphism.md) is a [Homomorphism](Homomorphism.md) that has the [Bijective Property](Bijective%20Property.md) [^1]
+An [Isomorphism](Isomorphism.md) is a [Linear Mapping](Linear%20Mapping.md) (a vector space [Homomorphism](Homomorphism.md)) that has the [Bijective Property](Bijective%20Property.md) [^1]
 
 $$
 \Phi: V \rightarrow W

@@ -18,10 +18,10 @@ date modified: Friday, March 15th 2024, 1:20:03 pm
 
 ## Definition
 
-The [Logarithm Function](Logarithm%20Function.md) $\log_{a} x$ is the [Inverse](Inverse.md) [Function](Function.md) of the [Exponential Function](Exponential%20Function.md) that, given a [Variable](Variable.md) [Argument](Function.md) $x$, returns the [Exponent](Exponent.md) $y$ needed for a [Base](Exponent.md) $a$ to equal $x$ [^1]
+The [Logarithm Function](Logarithm%20Function.md) $\log_{a} x$ (with $a > 0, a \neq 1$) is the [Inverse](Inverse.md) [Function](Function.md) of the [Exponential Function](Exponential%20Function.md) that, given a positive [Variable](Variable.md) [Argument](Function.md) $x$, returns the [Exponent](Exponent.md) $y$ needed for a [Base](Exponent.md) $a$ to equal $x$ [^1]
 
 $$
-f(x) = \log_{a} x = y \iff f'(x) = x = a^{y}
+f(x) = \log_{a} x = y \iff a^{y} = x
 $$
 
 ## Common Definition
@@ -44,7 +44,7 @@ $$
 
 ### Product Arguments and Logarithm Addition
 
-The [Logarithm](Logarithm%20Function.md) of a product of two [Real Numbers](Real%20Number.md) $ab$ is the sum of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
+The [Logarithm](Logarithm%20Function.md) of a product of two positive [Real Numbers](Real%20Number.md) $x, y$ is the sum of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
 
 $$
 \log_{a}(xy) = \log_{a} x + \log_{a} y
@@ -52,10 +52,10 @@ $$
 
 ### Quotient Arguments and Logarithm Difference
 
-The [Logarithm](Logarithm%20Function.md) of a quotient of two [Real Numbers](Real%20Number.md) $\dfrac{a}{b}$ is the difference of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
+The [Logarithm](Logarithm%20Function.md) of a quotient of two positive [Real Numbers](Real%20Number.md) $x, y$ is the difference of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
 
 $$
-\log_{a} \dfrac{x}{y} = \log_{a} x - \log_{b} y
+\log_{a} \dfrac{x}{y} = \log_{a} x - \log_{a} y
 $$
 
 ### Argument Powers and Scaling
@@ -76,7 +76,7 @@ $$
 = \log_{b} x
 $$
 
-An extension of this rule is that if $a =1$ and $x = a$, then the formula can be reinterpreted such that inverting the [Base](Exponent.md) and the [Argument](Function.md) can be done by getting the [Reciprocal](Reciprocal.md) first [^4]
+An extension of this rule is that if $x = a$, then the formula can be reinterpreted such that inverting the [Base](Exponent.md) and the [Argument](Function.md) can be done by getting the [Reciprocal](Reciprocal.md) first [^4]
 
 $$
 \log_{b} a = \dfrac{1}{\log_{a} b}

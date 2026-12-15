@@ -14,4 +14,4 @@ date modified: Sunday, August 23rd 2026, 11:44:06 am
 An [Address Space](Address%20Space.md) is the [Memory](unrefined/Memory.md) that the [Process](Process.md) can address, identify, or use. [^1]
 
 ## References
-[^1]: Operating Systems - Three Easy Pieces, p. 36
+[^1]: Operating Systems - Three Easy Pieces, Ch. 4.1, p. 2

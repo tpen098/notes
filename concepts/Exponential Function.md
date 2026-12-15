@@ -24,4 +24,4 @@ $$
 
 ## References
 
-[^1]: Precalculus - Mathematics for Calculus, p. 331, 339
+[^1]: Precalculus - Mathematics for Calculus, pp. 331, 339

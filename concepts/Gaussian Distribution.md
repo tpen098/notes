@@ -17,7 +17,7 @@ p(x|\mu, \sigma^2)
 \exp\left( -\frac{(x-\mu)^2}{2\sigma^2} \right)
 $$
 
-Where $\mu \in \mathbb{R}$ is the [Mean](Mean.md), and $\sigma^2 \in \mathbb{R}$ is the [Standard Deviation](Standard%20Deviation.md) squared, or the [Variance](Variance.md).
+Where $\mu \in \mathbb{R}$ is the [Mean](Mean.md), and $\sigma^2 > 0$ is the [Standard Deviation](Standard%20Deviation.md) squared, or the [Variance](Variance.md).
 
 ## Multivariate Probability Density Function
 
@@ -27,19 +27,19 @@ $$
 p(x|\mu, \Sigma) =
 (2\pi)^{-D/2}
 \lvert \Sigma \rvert^{-1/2}
-\exp\left( -\frac{1}{2}(x-\mu)^{\top}\Sigma^{-1})(x-\mu) \right)
+\exp\left( -\frac{1}{2}(x-\mu)^{\top}\Sigma^{-1}(x-\mu) \right)
 $$
 
-Where $\mu \in \mathbb{R}^D$ is the [Mean](Mean.md) vector, and $\Sigma$ is the [Covariance Matrix](Covariance.md) of the [Random Variable](Random%20Variable.md) with itself.
+Where $\mu \in \mathbb{R}^D$ is the [Mean](Mean.md) vector, and $\Sigma$ is the (symmetric positive definite) [Covariance Matrix](Covariance.md) of the [Random Variable](Random%20Variable.md) with itself.
 
 ## Notation
 
-The [Probability Density Function](Probability%20Density%20Function.md) can be written as follows
+The [Probability Density Function](Probability%20Density%20Function.md) is written as $p(x) = \mathcal{N}(x|\mu, \Sigma)$, and the [Random Variable](Random%20Variable.md) is said to be distributed as $X \sim \mathcal{N}(\mu, \Sigma)$
 
 $$
-p(x) \sim \mathcal{N}(x|\mu, \Sigma)
+p(x) = \mathcal{N}(x|\mu, \Sigma)
 \atop
-p(X) \sim \mathcal{N}(\mu, \Sigma)
+X \sim \mathcal{N}(\mu, \Sigma)
 $$
 
 ## Exponential Family Representation
@@ -58,7 +58,7 @@ Then the [Gaussian Distribution](Gaussian%20Distribution.md) can be defined as m
 $$
 \begin{align}
 p(x|\theta)
-&\propto \exp(\theta_{1}x+\theta_{2}x)
+&\propto \exp(\theta_{1}x+\theta_{2}x^{2})
 \\
 \theta
 &= \begin{bmatrix}

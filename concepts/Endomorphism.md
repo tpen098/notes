@@ -1,6 +1,6 @@
 ---
 aliases: [Endomorphisms]
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 date created: Friday, September 16th 2022, 9:19:37 am
 date modified: Thursday, August 20th 2026, 6:28:37 pm
 ---
@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:28:37 pm
 
 ## Definition
 
-An [Endomorphism](Endomorphism.md) is a [Linear Mapping](Linear%20Mapping.md) that is solely linear
+An [Endomorphism](Endomorphism.md) is a [Linear Mapping](Linear%20Mapping.md) from a [Vector Space](Vector%20Space.md) to itself
 
 $$
 \Phi: V \rightarrow V

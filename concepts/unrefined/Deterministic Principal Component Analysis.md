@@ -15,14 +15,14 @@ The [Principal Component Analysis](Principal%20Component%20Analysis.md) is an [A
 
 $$
 S
-= \frac{1}{N} \sum_{n=1}^N x_{n} x^{\top},
+= \frac{1}{N} \sum_{n=1}^N x_{n} x_{n}^{\top}
 = \frac{1}{N} X X^{\top}
 , X \in \mathbb{R}^{D \times N}
 $$
 
 ## Centering
 
-Subtract the [Mean](../Mean.md) of the entire [Model Input](../Model%20Input.md) [Dataset](../Dataset.md) $\mathcal{X}$ to every [Model Input](../Model%20Input.md) $x_{i}$ to center the data on the origin
+Subtract the [Mean](../Mean.md) of the entire [Model Input](../Model%20Input.md) [Dataset](../Dataset.md) $\mathcal{X}$ from every [Model Input](../Model%20Input.md) $x_{i}$ to center the data on the origin
 
 $$
 x' = x - \mu
@@ -38,11 +38,13 @@ $$
 
 ## Low-Dimensional Encoder and Decoder
 
-The [Orthonormal](../Orthonormal.md) [Projection Matrix](../Projection.md) $B$ required to form the [Low-Dimensional Decoder](Low-Dimensional%20Decoding.md) $B$ and [Low-Dimensional Encoder](Low-Dimensional%20Encoding.md) $B^{\top}$ can be derived from the [Eigendecomposition](../Eigendecomposition.md) of the [Model Input](../Model%20Input.md) [Covariance Matrix](../Covariance.md) $S$ as follows
+The [Matrix](../Matrix.md) $B$ with [Orthonormal](../Orthonormal.md) columns (eigenvectors) required to form the [Low-Dimensional Decoder](Low-Dimensional%20Decoding.md) $B$ and [Low-Dimensional Encoder](Low-Dimensional%20Encoding.md) $B^{\top}$ can be derived from the [Eigendecomposition](../Eigendecomposition.md) of the [Model Input](../Model%20Input.md) [Covariance Matrix](../Covariance.md) $S$ as follows
 
 $$
 S = BDB^{\top}
 $$
+
+The matrix $B_{m}$ keeps only the $m$ columns of $B$ that are the eigenvectors of the $m$ largest eigenvalues of $S$; $B_{m}B_{m}^{\top}$ is then the [Projection Matrix](../Projection.md) onto the principal subspace.
 
 ## Low-Dimensional Projection
 
@@ -54,7 +56,7 @@ $$
 
 ## Back Projection
 
-The centering and standardization must be removed to properly present the approximated [Model Input](../Model%20Input.md). These processes can be reversed by multiplying the current approximated [Model Input](../Model%20Input.md) $x_{p}$ with the [Standard Deviation](../Standard%20Deviation.md) $\sigma$ per dimension and adding back the [Mean](../Mean.md) $\mu$
+The centering and standardization must be removed to properly present the approximated [Model Input](../Model%20Input.md). These processes can be reversed by multiplying the current approximated [Model Input](../Model%20Input.md) $\tilde{x}_{norm}$ with the [Standard Deviation](../Standard%20Deviation.md) $\sigma$ per dimension and adding back the [Mean](../Mean.md) $\mu$
 
 $$
 \tilde{x}_{n} = \tilde{x}_{norm}\sigma + \mu

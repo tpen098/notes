@@ -25,7 +25,7 @@ $$
 
 ### Exclusion
 
-Given [Real Numbers](Real%20Number.md) $x, n$, the [Ceiling](Ceiling.md) $\lceil n + x \rceil$ can be simplified to $n$ plus the [Ceiling](Ceiling.md) of $x$ [^1]
+Given a [Real Number](Real%20Number.md) $x$ and an [Integer](Integer.md) $n$, the [Ceiling](Ceiling.md) $\lceil n + x \rceil$ can be simplified to $n$ plus the [Ceiling](Ceiling.md) of $x$ [^1]
 
 $$
 \lceil n+x \rceil = n + \lceil x \rceil  

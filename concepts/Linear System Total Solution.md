@@ -16,18 +16,24 @@ x \in \mathbb{R}^n,
 \lambda_i \in \mathbb{R}:
 x=
 \begin{bmatrix}
-	x_{p1} \\ x_{p2} \\ \vdots\\ x_{pm}
+	x_{p1} \\ x_{p2} \\ \vdots\\ x_{pn}
 \end{bmatrix}
++
 \lambda_1
 \begin{bmatrix}
-	x_{11} \\ x_{12} \\ \vdots \\ x_{1m}
+	x_{11} \\ x_{12} \\ \vdots \\ x_{1n}
 \end{bmatrix}
++
 \lambda_2
 \begin{bmatrix}
-	x_{21} \\ x_{22} \\ \vdots\\ x_{2m}
+	x_{21} \\ x_{22} \\ \vdots\\ x_{2n}
 \end{bmatrix}
++
 \ldots
 $$
+
+> [!note] Terminology
+> Mathematics for Machine Learning calls this set of all solutions the "general solution" of $Ax = b$.
 
 ## References
 

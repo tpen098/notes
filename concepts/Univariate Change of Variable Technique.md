@@ -53,20 +53,20 @@ The [Probability Density Function](Probability%20Density%20Function.md) can be o
 
 $$
 f(y)
-= \frac{d}{dy} F_{y}(y)
+= \frac{d}{dy} F_{Y}(y)
 = \frac{d}{dy} \int _{a}^{U^{-1}(y)} f(x) \, dx
 $$
 
-However, this representation is in terms of $x$. Using the [Substitution Rule](unrefined/Substitution%20Rule.md), the [Function](Function.md) reevaluates to the following
+However, this representation is in terms of $x$. Using the [Substitution Rule](unrefined/Substitution%20Rule.md) with $x = U^{-1}(s)$, $dx = (U^{-1})'(s) \, ds$, the integration variable and its limits change from $x \in [a, U^{-1}(y)]$ to $s \in [U(a), y]$
 
 $$
 f(y) =
 \frac{d}{dy}
-\int_{a}^{U^{-1}(y)}
-f_{x}(U^{-1}(y))U^{-1'}(y) \, dy
+\int_{U(a)}^{y}
+f_{x}(U^{-1}(s)) \, (U^{-1})'(s) \, ds
 $$
 
-This can be further simplified to the following form
+By the Fundamental Theorem of Calculus, the [Derivative](Derivative.md) of an [Integral](unrefined/Integral.md) with respect to its upper limit is the integrand evaluated at that limit, giving the following form
 
 $$
 f(y) = f_{x}(U^{-1}(y)) \cdot
@@ -78,7 +78,7 @@ If $U$ is strictly decreasing instead, then the derivative term is taken by its 
 $$
 f(y) =
 f_{x}(U^{-1}(y))
-\left\lvert \frac{d}{dt} U^{-1}(y) \right\rvert
+\left\lvert \frac{d}{dy} U^{-1}(y) \right\rvert
 $$
 
 > [!note] Change in Unit Volume

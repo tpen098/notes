@@ -17,13 +17,14 @@ p(\theta|\mathcal{D})
 \propto p(\mathcal{D}|\theta)p(\theta)
 $$
 
-Instead of estimating the minimum of the negative log-likelihood as in [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md), the minimum of the negative log-posterior can be estimated instead, known as the [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.md) as shown
+Instead of estimating the minimum of the negative log-likelihood as in [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md), the minimum of the negative log-posterior can be estimated instead, known as the [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.md) as shown. The term $\log(p(\mathcal{D}))$ is constant in $\theta$ and drops out of the $\arg\max$
 
 $$
 \begin{align}
 \log p(\theta|\mathcal{D})
 &= \log(p(\mathcal{D}|\theta))
 + \log(p(\theta))
+- \log(p(\mathcal{D}))
 \\
 arg\max_{\theta} \log(p(\theta|\mathcal{D}))
 &= arg\max_{\theta} (\log(p(\mathcal{D}|\theta)) + \log(p(\theta)))
@@ -39,10 +40,10 @@ If the [Probability Distribution](Probability.md) of the parameter $p(\theta)$ i
 
 $$
 \begin{align}
-p(\theta)
-= \mathcal{N}(0, \Sigma)
-= -\log(p(\theta))
-= \lambda\theta ^{\top}\theta
+p(\theta) = \mathcal{N}(0, \sigma^{2}I)
+&\implies -\log(p(\theta))
+= \frac{1}{2\sigma^{2}}\theta ^{\top}\theta + \text{const}
+= \lambda\theta ^{\top}\theta + \text{const}
 \end{align}
 $$
 

@@ -15,13 +15,13 @@ $$
 D = P^{-1}AP
 $$
 
-## Diagonalizability of Similar Matrices
+## Diagonalizability of Symmetric Matrices
 
 All [Symmetric Matrices](unrefined/Symmetric%20Matrix.md) are [Diagonalizable](Diagonalizable.md)
 
 ## Diagonalizability of Defective Matrices
 
-A [Square Matrix](unrefined/Square%20Matrix.md) can only be [Diagonalizable](Diagonalizable.md) if it is not [Defective](Defective.md).
+A [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ is [Diagonalizable](Diagonalizable.md) if and only if it is not [Defective](Defective.md), i.e. if and only if its [Eigenvectors](Eigenvalue%20Equation.md) form a [Basis](Basis.md) of $\mathbb{R}^n$.
 
 ## References
 

@@ -13,4 +13,4 @@ A [Modifying Operation](Modifying%20Operation.md) is an operation that changes a
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250

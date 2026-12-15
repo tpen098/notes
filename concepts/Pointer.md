@@ -13,9 +13,9 @@ A [Pointer](Pointer.md) is a [Data Type](Data%20Type.md) that represents a [Memo
 
 ## Null Definition
 
-A [Null Pointer](Pointer.md) $NIL$ is a [Pointer](Pointer.md) that does not point to any location in memory
+A [Null Pointer](Pointer.md) $NIL$ is a special [Pointer](Pointer.md) value that does not point to any location in memory; it denotes structure-terminating or unassigned [Pointers](Pointer.md) [^1] [^2]
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 71
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 299 - 304
+[^1]: The Algorithm Design Manual, Ch. 3.1.2, p. 71
+[^2]: Concepts of Programming Languages, Ch. 6.11, pp. 299-304

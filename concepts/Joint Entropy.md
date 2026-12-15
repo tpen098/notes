@@ -1,6 +1,6 @@
 ---
 aliases: [Joint Entropies]
-tags: [statistics-probability]
+tags: [statistics-probability, information-theory]
 date created: Monday, September 19th 2022, 7:14:10 pm
 date modified: Sunday, August 23rd 2026, 11:53:32 am
 ---
@@ -18,7 +18,7 @@ H(X_1, \ldots, X_n) =
   (\bar{X_1} \times \ldots \times \bar{X_n})
 }
 P(x_1, \ldots, x_n)
-log P(x_1, \ldots, x_n)
+\log P(x_1, \ldots, x_n)
 $$
 
 > [!tip]
@@ -26,10 +26,10 @@ $$
 
 ## General Bounds
 
-The maximum value of the [Joint Entropy](Joint%20Entropy.md) is the sum of the [Entropy](Entropy.md) values of the individual [Random Variables](Random%20Variable.md) $X_i$ if and only if their [Probabilities](Probability.md) are [Statistically Independent](Statistical%20Independence.md)
+The [Joint Entropy](Joint%20Entropy.md) is at most the sum of the [Entropy](Entropy.md) values of the individual [Random Variables](Random%20Variable.md) $X_i$, with equality if and only if their [Probabilities](Probability.md) are [Statistically Independent](Statistical%20Independence.md)
 
 $$
-H(X_{1}, \dots, X_{N}) \leq \sum H(X)
+H(X_{1}, \dots, X_{N}) \leq \sum_{i=1}^{N} H(X_{i})
 $$
 
 ## Definition Using Conditional Entropy
@@ -47,4 +47,4 @@ $$
 ## References
 
 1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. Information Theory, Inference, and Learning Algorithms, p. 45
+2. Information Theory, Inference, and Learning Algorithms, Ch. 2.5, p. 33

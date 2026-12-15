@@ -1,6 +1,6 @@
 ---
 aliases: [Relative Entropy]
-tags: [statistics-probability]
+tags: [statistics-probability, information-theory]
 date created: Sunday, November 13th 2022, 9:23:37 pm
 date modified: Friday, August 21st 2026, 9:58:20 am
 ---
@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:58:20 am
 
 ## Definition
 
-The [Kullback–Leibler Divergence](Kullback%E2%80%93Leibler%20Divergence.md) or [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) between two [Probability Distribution](Probability.md) [Functions](Function.md) $P(x), G(x)$ that are defined in the same [Sample Space](Sample%20Space.md) is defined as the [Mean](Mean.md) of the [Entropy](Entropy.md) of $P(x)$ minus $Q(x)$
+The [Kullback–Leibler Divergence](Kullback%E2%80%93Leibler%20Divergence.md) or [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) between two [Probability Distribution](Probability.md) [Functions](Function.md) $P(x), Q(x)$ that are defined in the same [Sample Space](Sample%20Space.md) is defined as the [Mean](Mean.md), with respect to $P$, of the log-ratio of $P(x)$ to $Q(x)$
 
 $$
 D_{KL}(P\mid\mid Q)
@@ -21,4 +21,4 @@ $$
 
 ## References
 
-1. Information Theory, Inference, and Learning Algorithms, p. 46
+1. Information Theory, Inference, and Learning Algorithms, Ch. 2.6, p. 34

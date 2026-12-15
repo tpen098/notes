@@ -13,27 +13,27 @@ Given a [Random Variable](Random%20Variable.md) $X$ of a continuous [Target Spac
 
 $$
 \begin{align}
-F_{X}(x_i)
+F_{X}(x)
 &= P(X \leq x) \\
 &= \int_{-\infty}^{x}
-f(x) \; dx
+f(t) \; dt
 \end{align}
 $$
 
 ## Definition Using the Probability Density Function
 
-Alternatively, the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) can be thought of as a [Probability Density Function](Probability%20Density%20Function.md) with ranges $(-\infty, x]$.
+Alternatively, the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) can be thought of as the [Probability](Probability.md) given by the [Probability Density Function](Probability%20Density%20Function.md) over the range $(-\infty, x]$. Conversely, where $F_{X}$ is differentiable, the density is its [Derivative](Derivative.md) $f(x) = \frac{d}{dx} F_{X}(x)$.
 
 $$
 \begin{align}
-F_{X}(x_i)
+F_{X}(x)
 &= P(X \leq x) \\
-&= P(-\infty \leq X \leq x) \\
+&= P(-\infty < X \leq x) \\
 \end{align}
 $$
 
-> [!warning] Interchangeability
-> Both are often used interchangeably in references.
+> [!warning] CDF vs. PDF
+> The two are not interchangeable: $F_{X}(x)$ is a [Probability](Probability.md) in $[0, 1]$, whereas $f(x)$ is a density that can exceed $1$. The integral form above only applies when $X$ has a [Probability Density Function](Probability%20Density%20Function.md); $F_{X}(x) = P(X \leq x)$ is defined for every [Random Variable](Random%20Variable.md).
 
 ## References
 

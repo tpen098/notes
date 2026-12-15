@@ -9,9 +9,11 @@ date modified: Friday, August 21st 2026, 2:36:27 pm
 
 # Projective Transformation
 
+A [Projective Transformation](Projective%20Transformation.md) (homography) maps a point $p = [x, y, 1]^{\top}$ in homogeneous coordinates to $p'$ via a $3 \times 3$ [Matrix](../Matrix.md) $H$. $H$ can be estimated from four point correspondences by solving a homogeneous [Linear System](../Linear%20System.md), using the [Eigendecomposition](../Eigendecomposition.md) of the [symmetric positive semidefinite](../Symmetric%2C%20Positive%20Semidefinite.md) matrix $A^{\top}A$.
+
 $$
 \begin{align}
-pH &= p' \\
+Hp &= w p' \\
 \begin{bmatrix}
 h_{11} & h_{12} & h_{13} \\
 h_{21} & h_{22} & h_{23} \\
@@ -21,6 +23,7 @@ h_{31} & h_{32} & h_{33} \\
 x \\ y \\ 1 \\
 \end{bmatrix}
 &=
+w
 \begin{bmatrix}
 x' \\ y' \\ 1 \\
 \end{bmatrix}
@@ -31,9 +34,9 @@ $$
 \begin{align}
 &
 \begin{cases}
-x' &= h_{11} x + h_{12} y + h_{13} \\
-y' &= h_{21} x + h_{22} y + h_{23} \\
-1 &= h_{31} x + h_{32} y + h_{33} \\
+w x' &= h_{11} x + h_{12} y + h_{13} \\
+w y' &= h_{21} x + h_{22} y + h_{23} \\
+w &= h_{31} x + h_{32} y + h_{33} \\
 \end{cases}
 \\ &
 \begin{cases}
@@ -74,9 +77,8 @@ x_{4} & y_{4} & 1 & 0&0&0 & -x_{4}x_{4}' & -y_{4}x_{4}' & -x_{4}' \\
 \end{bmatrix}
 =
 \begin{bmatrix}
- 0 \\ 0 \\ 0 \\
- 0 \\ 0 \\ 0 \\
- 0 \\ 0 \\ 0 \\
+ 0 \\ 0 \\ 0 \\ 0 \\
+ 0 \\ 0 \\ 0 \\ 0 \\
 \end{bmatrix}
 $$
 
@@ -87,3 +89,5 @@ A^{\top}Ah &= 0 \\
 (U D U^{\top})h &= 0
 \end{align}
 $$
+
+Since $H$ is only defined up to scale, $h$ is constrained to $\lVert h \rVert = 1$. With noisy points $Ah = 0$ has no exact solution, so $h$ is taken as the eigenvector of $A^{\top}A$ with the smallest eigenvalue, which minimises $\lVert Ah \rVert$.

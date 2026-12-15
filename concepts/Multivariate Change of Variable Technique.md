@@ -69,19 +69,18 @@ $$
 The [Random Variable](Random%20Variable.md) of interest $Y$, with states formed as $y = Ax$ can be obtained using the [Multivariate Change of Variable Technique](Multivariate%20Change%20of%20Variable%20Technique.md).
 
 $$
-f(x)
-= f(A^{-1}y)
-= \frac{1}{2\pi} \exp\left( -\frac{1}{2} \right)y^{\top} A^{-\top} A^{-1}y
+f_{x}(A^{-1}y)
+= \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 $$
 
-The [Partial Derivative](Partial%20Derivative.md) of a [Matrix](Matrix.md) by a vector with respect to a vector is included in the [Matrix Gradient Identities](unrefined/Matrix%20Gradient%20Identities.md)
+The [Partial Derivative](Partial%20Derivative.md) of the [Matrix](Matrix.md)-vector product $A^{-1}y$ with respect to the vector $y$ is $A^{-1}$ (see [Matrix Gradient Identities](unrefined/Matrix%20Gradient%20Identities.md)), so the absolute value of its [Determinant](Matrix%20Determinant.md) is
 
 $$
-\det\left\lvert
+\left\lvert \det\left(
 \frac{ \partial }{ \partial y } A^{-1}y
-\right\rvert
-=\det \lvert A^{-1} \rvert
-=\left\lvert \frac{1}{ad-bc} \right\rvert
+\right) \right\rvert
+=\lvert \det (A^{-1}) \rvert
+=\frac{1}{\lvert ad-bc \rvert}
 $$
 
 The final solution can then be evaluated as shown
@@ -89,9 +88,9 @@ The final solution can then be evaluated as shown
 $$
 \begin{align}
 f(y)
-&= f(x) \left\lvert
-\frac{ \partial }{ \partial y } A^{-1}y \right\rvert \\
-&= \frac{1}{2\pi} \exp\left( -\frac{1}{2} \right)y^{\top} A^{-\top} A^{-1}y
+&= f_{x}(A^{-1}y) \left\lvert \det\left(
+\frac{ \partial }{ \partial y } A^{-1}y \right) \right\rvert \\
+&= \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 \lvert ad - bc \rvert^{-1}
 \end{align}
 $$

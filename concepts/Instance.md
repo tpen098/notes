@@ -14,4 +14,4 @@ date modified: Friday, August 21st 2026, 8:19:19 pm
 The collection of information stored in the [Database](Database.md) at a particular moment is called an [Instance](Instance.md). [^1]
 
 ## References
-[^1]: Database System Concepts, pp. 12-13
+[^1]: Database System Concepts, Ch. 1.3.4, p. 12

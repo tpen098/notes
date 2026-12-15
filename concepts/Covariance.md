@@ -12,7 +12,7 @@ The [Covariance](Covariance.md) between two univariate [Random Variables](Random
 
 $$
 Cov_{X, Y}[x, y] := \mathbb{E}_{X, Y}
-[(x-\mathbb{E}_{X}[x])(x-\mathbb{E}_{Y}[y])]
+[(x-\mathbb{E}_{X}[x])(y-\mathbb{E}_{Y}[y])]
 $$
 
 Using the linearity of [Expectations](Expected%20Value.md), the definition can be rewritten as the [Expected Value](Expected%20Value.md) of the products minus the product of the [Means](Mean.md) as shown
@@ -31,7 +31,7 @@ $$
 \begin{align}
 Cov[x, y]
 &= \mathbb{E}_{X, Y}
-[(x-\mathbb{E}_{X}[x])(x-\mathbb{E}_{Y}[y])^{\top}] \\
+[(x-\mathbb{E}_{X}[x])(y-\mathbb{E}_{Y}[y])^{\top}] \\
 &= \mathbb{E}_{X, Y} [xy^{\top}]
 - \mathbb{E}_{X} [x] \mathbb{E}_{Y} [y]^{\top} \\
 &= Cov[y, x]^{\top}
@@ -40,7 +40,7 @@ $$
 
 ## Covariance Matrix
 
- Alternatively, the [Covariance](Covariance.md) between two multivariate [Random Variables](Random%20Variable.md) $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be defined using a [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Matrix](Matrix.md) known as the [Covariance Matrix](Covariance.md) as shown below
+ Alternatively, the [Covariance](Covariance.md) between two multivariate [Random Variables](Random%20Variable.md) $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be arranged into a [Matrix](Matrix.md) known as the cross-[Covariance Matrix](Covariance.md) as shown below. When $Y = X$, this is the [Covariance Matrix](Covariance.md) $\mathbb{V}_{X}[x] = Cov[x, x]$, which is symmetric positive semidefinite
 
 $$
 Cov_{X, Y}[x, y] =
@@ -53,7 +53,7 @@ $$
 
 ## Covariance of an Affine Transformation
 
-Given a [Random Variable](Random%20Variable.md) $X$ with an Affine Transformation $y = Ax + b$, the [Covariance](Covariance.md) is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ with [Mean](Mean.md) $\mu = \mathbb{E}[x]$ and an [Affine Transformation](unrefined/Affine%20Transformation.md) $y = Ax + b$, the [Covariance](Covariance.md) is defined as the following
 
 $$
 \begin{align}

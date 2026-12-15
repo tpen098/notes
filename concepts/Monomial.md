@@ -9,7 +9,7 @@ date modified: Wednesday, March 13th 2024, 1:03:35 pm
 
 ## Definition
 
-A [Monomial](Monomial.md) is an [Expression](Expression.md) consisting of a product of a [Real Number](Real%20Number.md) $a$ with a [Variable](Variable.md) $x$ having a [Power](Exponent.md) $k$ as shown [^1]
+A [Monomial](Monomial.md) is an [Expression](Expression.md) consisting of a product of a [Real Number](Real%20Number.md) $a$ with a [Variable](Variable.md) $x$ having a nonnegative [Integer](Integer.md) [Power](Exponent.md) $k$ as shown [^1]
 
 $$
 a x^{k}

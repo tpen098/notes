@@ -44,7 +44,7 @@ $$
 $$
 \begin{align}
 det(A)
-&= a_{11}A_{11} - a_{12}A_{12} \\
+&= a_{11}M_{11} - a_{12}M_{12} \\
 &= a_{11}a_{22} - a_{12}a_{21}
 \end{align}
 $$
@@ -62,7 +62,7 @@ $$
 $$
 \begin{align}
 	det(A)
-	&= a_{11}A_{11} - a_{11}A_{11} + a_{11}A_{11} \\
+	&= a_{11}M_{11} - a_{12}M_{12} + a_{13}M_{13} \\
 	&= a_{11}
 		\begin{vmatrix} a_{22} & a_{23} \\ a_{32} & a_{33} \end{vmatrix}
 		-a_{12}
@@ -81,11 +81,13 @@ $$
 1. $det(A^{\top}) = det(A)$
 2. $det(A) = 0$ if it has a zero column or zero row
 3. $det(A) = 0$ if it has two identical columns or rows
-4. $det(AB) = det(A)det(B)$ if both are square matrices or A is an [Elementary Matrix](Elementary%20Matrix.md)
+4. $det(AB) = det(A)det(B)$ for square matrices $A, B$ of the same size (e.g. when $A$ is an [Elementary Matrix](Elementary%20Matrix.md))
 5. $det(A^{-1}) = \dfrac{1}{det(A)}$ if A is invertible
 6. The determinant is invariant to the choice of a [Basis](Basis.md) of a [Linear Mapping](Linear%20Mapping.md)
 
 ### Row Operation
+
+Let $B$ be the matrix obtained from $A$ by one row operation.
 
 #### Interchange Any Rows
 
@@ -112,8 +114,8 @@ The [Determinant](Matrix%20Determinant.md) can be computed using any row or colu
 $$
 \begin{align}
 det(A)
-	&= a_{i1} A_{i1} - a_{i2} A_{i2} + \ldots \\
-	&= a_{1j} A_{1j} - a_{2j} A_{2j} + \ldots
+	&= a_{i1} C_{i1} + a_{i2} C_{i2} + \ldots + a_{in} C_{in} \\
+	&= a_{1j} C_{1j} + a_{2j} C_{2j} + \ldots + a_{nj} C_{nj}
 \end{align}
 $$
 
@@ -138,9 +140,10 @@ $$
 
 ## Row Echelon Form Shortcut
 
-If the matrix is in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md), then the determinant is the product of all the leading entries, with some additional rules
-1. Multiply the determinant by $(-1)^n$ where $n$ is the number of row swaps done
-2. Divide the determinant by all row scaling done
+The determinant of a triangular matrix (e.g. a square matrix in row echelon form) is the product of its diagonal entries. So reduce $A$ to an [Upper Triangular Matrix](unrefined/Upper%20Triangular%20Matrix.md) with row operations, take the product of the diagonal entries, and correct for the operations used
+1. Multiply the determinant by $(-1)^s$ where $s$ is the number of row swaps done
+2. Divide the determinant by every factor $k$ a row was scaled with (equivalently, factor $k$ out of the row as in the example below)
+3. Adding a multiple of a row to another row needs no correction
 
 ### Example
 
@@ -200,7 +203,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ is defined as the product of its [Eigenvalues](Eigenvalue%20Equation.md) as shown in the following.
+The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 det(A) = \prod_{i=1}^{n}\lambda_i
@@ -209,4 +212,5 @@ $$
 ## References
 
 1. Elementary Linear Algebra, Ch. 3, pp. 122-148
-2. Mathematics for Machine Learning, Ch.4, pp. 99, 112
+2. Mathematics for Machine Learning, Ch. 4.1, pp. 99, 102, 112
+3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1221

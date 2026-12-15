@@ -13,7 +13,7 @@ For any [Real Number](Real%20Number.md) $x$, the [Floor](Floor.md) $\lfloor x \r
 
 ## Properties
 
-### Inversion to Floor
+### Inversion to Ceiling
 
 Given a [Real Number](Real%20Number.md) $x$, the negative of a [Floor](Floor.md) is the [Ceil](Ceiling.md) of the negative of $x$ [^1]
 
@@ -23,7 +23,7 @@ $$
 
 ### Exclusion
 
-Given [Real Numbers](Real%20Number.md) $x, n$, the [Floor](Floor.md) $\lfloor n+x \rfloor$ can be simplified to $n$ plus the [Floor](Floor.md) of $x$ [^1]
+Given a [Real Number](Real%20Number.md) $x$ and an [Integer](Integer.md) $n$, the [Floor](Floor.md) $\lfloor n+x \rfloor$ can be simplified to $n$ plus the [Floor](Floor.md) of $x$ [^1]
 
 $$
 \lfloor n + x \rfloor  = n + \lfloor x \rfloor 

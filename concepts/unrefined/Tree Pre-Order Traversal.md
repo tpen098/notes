@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:05:13 pm
 
 ## Example
 
-Consider the simple binary tree below
+Consider the simple binary [Tree](Tree.md) below
 
 ```mermaid
 graph TB;
@@ -20,7 +20,7 @@ graph TB;
     C-->F((f))
 ```
 
-The result of the Breadth-First Traversal will be as follows
+The result of the Pre-Order Traversal will be as follows [^1]
 
 ```c++
 output = a, b, d, e, c, f
@@ -30,13 +30,13 @@ output = a, b, d, e, c, f
 
 ### Initial
 
-Initialize a stack and place the root
+Initialize a [Stack](../Stack.md) and [Push](../Push%20Operation.md) the root
 
 ### Iteration
 
 While the stack is not empty:
- 1. Pop the stack and display, check, or store the popped node's value
- 2. Add the children of the popped node from rightmost to leftmost (if any)
+ 1. [Pop](../Pop%20Operation.md) the stack and display, check, or store the popped node's value
+ 2. [Push](../Push%20Operation.md) the children of the popped node from rightmost to leftmost (if any)
 
 ### Worst Case Complexities
 
@@ -44,6 +44,8 @@ While the stack is not empty:
 **Space :** $O(nodes)$ from stack used
 
 ## Recursive Algorithm
+
+A [Recursive](Recursion.md) version follows the definition directly.
 
 ### Base Case
 
@@ -59,3 +61,7 @@ While the stack is not empty:
 
 **Time :** $O(nodes)$
 **Space :** $O(nodes)$ from the function stack
+
+## References
+
+[^1]: Data Structures (Quiwa), Session 6.2, p. 149

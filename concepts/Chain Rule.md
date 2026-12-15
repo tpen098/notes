@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:34:59 pm
 
 ## Definition
 
-The [Partial Derivative](Partial%20Derivative.md) of the product of two differentiable [Functions](Function.md) is defined as the following.
+The [Partial Derivative](Partial%20Derivative.md) of the composition of two differentiable [Functions](Function.md) is defined as the following.
 
 $$
 \frac{ \partial g(f(x)) }{ \partial x }
@@ -24,8 +24,8 @@ $$
 > \frac{ d g(f(x)) }{ dx }
 > = \frac{ d g(f(x)) }{ d f(x) }
 >   \frac{ d f(x) }{ dx }
-> = \frac{ d g(f(x)) }{ d x }
->   \frac{ d f(x) }{ dx }$$
+> = g'(f(x)) f'(x)
+> $$
 
 ## References
 

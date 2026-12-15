@@ -18,4 +18,4 @@ A [Composite Attribute](Composite%20Attribute.md) are [Attributes](Attribute.md)
 > An example of a [Composite Attribute](Composite%20Attribute.md) is a `Name` that can be further divided into `Given Name`, `Middle Name`, and `Last Name`.
 
 ## References
-[^1]: Database System Concepts, p. 250
+[^1]: Database System Concepts, Ch. 6.3, p. 250

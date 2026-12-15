@@ -10,7 +10,7 @@ date modified: Thursday, August 20th 2026, 6:26:03 pm
 ## Gaussian Elimination
 
 1. Find the leftmost nonzero column of the [matrix](Matrix.md)
-2. If the pivot is not on the first row then interchange rows to bring it to the top
+2. If the [pivot](Matrix.md#Pivot) is not on the first row then interchange rows to bring it to the top
 3. Add suitable multiples of the first row to the rows below it to turn all entries below the pivot to zero
 4. Ignore this row and redo the process for rows below until the matrix is in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
 
@@ -104,4 +104,4 @@ $$
 
 1. Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
 2. Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
-3. Mathematics for Machine Learning, Ch.2, pp. 22-23
+3. Mathematics for Machine Learning, Ch. 2.3.2, pp. 28-31

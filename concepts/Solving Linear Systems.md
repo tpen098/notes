@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:12:35 pm
 
 ## Gaussian Elimination
 
-Using [Gaussian Elimination](#Gaussian%20Elimination), the [Matrix](Matrix.md) can be converted into [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md). In this form, the [Matrix](Matrix.md) can be reverted into a system of [Linear Equations](Linear%20Equation.md) and more conveniently solved using back substitution
+Using [Gaussian Elimination](Elementary%20Transformations.md#Gaussian%20Elimination), the [Matrix](Matrix.md) can be converted into [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md). In this form, the [Matrix](Matrix.md) can be reverted into a system of [Linear Equations](Linear%20Equation.md) and more conveniently solved using back substitution
 
 ### Example
 
@@ -34,7 +34,7 @@ $$
 
 ## Gauss-Jordan Reduction
 
-Using [Gauss-Jordan Reduction](#Gauss-Jordan%20Reduction), the [Matrix](Matrix.md) can be converted into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md). When reverted back into a system of [Linear Equations](Linear%20Equation.md), the value of each variable is already apparent from the position of the leading entries.
+Using [Gauss-Jordan Reduction](Elementary%20Transformations.md#Gauss-Jordan%20Reduction), the [Matrix](Matrix.md) can be converted into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md). When reverted back into a system of [Linear Equations](Linear%20Equation.md), the value of each variable is already apparent from the position of the leading entries.
 
 ### Example
 
@@ -56,7 +56,7 @@ $$
 
 ## Using the Inverse
 
-If $A$ or the coefficient matrix is [Invertible](Matrix%20Inverse.md), then the system of [Linear Equations](Linear%20Equation.md) $Ax = b$ has a unique solution $x = A^{-1}b$
+If $A$ or the [coefficient matrix](Linear%20System.md#Compact%20Matrix%20Representation) is [Invertible](Matrix%20Inverse.md), then the system of [Linear Equations](Linear%20Equation.md) $Ax = b$ has a unique solution $x = A^{-1}b$
 
 ### Example
 
@@ -123,4 +123,4 @@ $$
 
 1. Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
 2. Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
-3. Mathematics for Machine Learning, Ch.2, pp. 22-27
+3. Mathematics for Machine Learning, Ch. 2.3, pp. 31, 34

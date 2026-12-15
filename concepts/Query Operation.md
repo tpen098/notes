@@ -13,4 +13,4 @@ A [Query Operation](Query%20Operation.md) is an operation that returns informati
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250

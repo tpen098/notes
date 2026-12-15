@@ -14,4 +14,4 @@ date modified: Wednesday, September 30th 2026, 8:39:46 pm
 This feature is considered when discussing [Simplicity](Simplicity.md), [Orthogonality](Orthogonality.md), [Data Types](Data%20Type.md), [Syntax](Syntax.md) Design, [Abstraction](unrefined/Abstraction.md), and [Expressivity](Expressivity.md). [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 1, pp. 36 - 37
+[^1]: Concepts of Programming Languages, Ch. 1.3.2, pp. 31, 36 - 37

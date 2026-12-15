@@ -1,6 +1,6 @@
 ---
 aliases: [Smooth Function, Smooth Functions, Smoothness]
-tags: [mathematics]
+tags: [mathematics, calculus]
 date created: Thursday, October 20th 2022, 5:17:52 pm
 date modified: Friday, August 21st 2026, 2:57:41 pm
 ---
@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:57:41 pm
 
 ## Definition
 
-A [Function](Function.md) is considered [Smooth](Smooth.md) $f \in \mathbb{C}^{\infty}$ if $f$ is continuously differentiable infinitely many times.
+A [Function](Function.md) is considered [Smooth](Smooth.md) $f \in \mathcal{C}^{\infty}$ if $f$ is continuously [differentiable](Derivative.md) infinitely many times (see [Higher Order Derivatives](Higher%20Order%20Derivatives.md)).
 
 ## References
 

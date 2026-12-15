@@ -17,7 +17,7 @@ $$
 = \mathbb{E}_{X, X}[x^2] - \mathbb{E}_{X}[x]^2
 $$
 
-Alternatively, if the [Mean](Mean.md) of the [Random Variable](Random%20Variable.md) $\mu$ is known, then the [Covariance](Covariance.md) can be defined as the following
+Equivalently, with $\mu = \mathbb{E}_{X}[x]$ the [Mean](Mean.md) of the [Random Variable](Random%20Variable.md), the [Variance](Variance.md) is the expected squared deviation from the [Mean](Mean.md) [^1][^2]
 
 $$
 \mathbb{V}_{X}[x] := \mathbb{E}_{X}[(x-\mu)^2]
@@ -30,7 +30,7 @@ $$
 $$
 \mathbb{V}_{X}[x] = Cov_{X, X}[x, x] =
 \begin{bmatrix}
-Cov[x_{1}, x_{1}] & \dots & Cov[x_{1}, y_{D}] \\
+Cov[x_{1}, x_{1}] & \dots & Cov[x_{1}, x_{D}] \\
 \vdots & \ddots & \vdots \\
 Cov[x_{D}, x_{1}] & \dots & Cov[x_{D}, x_{D}]
 \end{bmatrix}
@@ -38,7 +38,7 @@ $$
 
 ## Variance of Random Variable Sums
 
-The [Variance](Variance.md) of the sum of two [Random Variable](Random%20Variable.md) $X, Y$ can be redefined as the following
+The [Variance](Variance.md) of the sum of two [Random Variables](Random%20Variable.md) $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x+y]
@@ -50,7 +50,7 @@ $$
 
 ## Variance of Random Variable Differences
 
-The [Variance](Variance.md) of the difference of two [Random Variable](Random%20Variable.md) $X, Y$ can be redefined as the following
+The [Variance](Variance.md) of the difference of two [Random Variables](Random%20Variable.md) $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x-y]
@@ -68,7 +68,7 @@ $$
 \mathbb{V}_{Y}[y]
 = V_{X}[Ax+b]
 = V_{X}[Ax]
-= A V_{X}[x] A^{-\top}
+= A V_{X}[x] A^{\top}
 $$
 
 > [!NOTE] Bias
@@ -76,4 +76,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 190, 193-194
+[^1]: Mathematics for Machine Learning, pp. 190, 193-194
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, pp. 1194-1195

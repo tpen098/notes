@@ -16,7 +16,7 @@ date modified: Thursday, August 20th 2026, 6:20:31 pm
 
 ## Definition
 
-The [Domain](Function.md) $\mathbb{R}^D$ is the set of all possible [Function](Function.md) Inputs $x \in \mathbb{R}^C$
+The [Domain](Function.md) $\mathbb{R}^D$ is the set of all possible [Function](Function.md) Inputs $x \in \mathbb{R}^D$
 
 ## References
 

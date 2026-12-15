@@ -1,6 +1,6 @@
 ---
 aliases: [Rotations in 3D]
-tags: ["", linear-algebra]
+tags: [linear-algebra]
 date created: Thursday, September 22nd 2022, 7:37:55 pm
 date modified: Friday, August 21st 2026, 2:45:14 pm
 ---
@@ -33,7 +33,7 @@ $$
 $$
 
 > [!NOTE] Intuition
-> There are three [Rotation](Rotation.md) [matrices](Matrix.md), one for every [Basis](Basis.md) such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
+> There are three [Rotation](Rotation.md) [matrices](Matrix.md), one for each standard [Basis](Basis.md) vector (axis), such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
 
 ## Rotation About the $e_1$ Axis
 
@@ -73,14 +73,14 @@ $$
 
 ## Generalization
 
-The three rotation matrices can be generalized into one [Transformation Matrix](Transformation%20Matrix.md) as follows
+The three rotation matrices, each with its own angle, can be composed into one [Transformation Matrix](Transformation%20Matrix.md) as follows, where $R_1$ is applied first and $R_3$ last
 
 $$
-	R = R_3 R_2 R_1
+	R = R_3(\gamma) R_2(\beta) R_1(\alpha)
 $$
 
 > [!warning]
-> Rotation matrices are not commutative in this case so mind the order of operation.
+> Unlike rotations in $\mathbb{R}^2$, rotations about different axes in $\mathbb{R}^3$ do not commute, so mind the order of operation.
 
 ## References
 

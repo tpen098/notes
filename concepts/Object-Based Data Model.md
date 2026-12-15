@@ -16,4 +16,4 @@ The [Object-Based Data Model](Object-Based%20Data%20Model.md) is an extension of
 
 ## References
 
-[^1]: Database System Concepts, Ch.8, p. 376
+[^1]: Database System Concepts, Ch. 8.2, p. 376

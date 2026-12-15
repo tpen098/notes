@@ -25,21 +25,21 @@ $$
 \begin{align}
 f(y_{n}, \hat{y}_{n})
 &= \lVert y_{n} - \hat{y}_{n} \rVert_{1} \\
-&= \sum_{i=1}^n \lvert \hat{y}_{n, i} - y_{i} \rvert
+&= \sum_{i=1}^{M} \lvert \hat{y}_{n, i} - y_{n, i} \rvert
 \end{align}
 $$
 
 ## Normalization
 
-The [L1 Loss](Least%20Absolute%20Error.md) can sometimes be factored by $\frac{1}{n}$ to normalize the [Loss Function](Loss%20Function.md) by the number of samples.
+The [L1 Loss](Least%20Absolute%20Error.md) can sometimes be factored by $\frac{1}{M}$ to normalize the [Loss Function](Loss%20Function.md) by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [Mean Absolute Error](Mean%20Absolute%20Error.md).
 
 $$
 \begin{align}
 f(y_{n}, \hat{y}_{n})
-&= \frac{1}{n}
+&= \frac{1}{M}
 \lVert y_{n} - \hat{y}_{n} \rVert_{1} \\
-&= \frac{1}{n}
-\sum_{i=1}^n \lvert \hat{y}_{n, i} - y_{i} \rvert
+&= \frac{1}{M}
+\sum_{i=1}^{M} \lvert \hat{y}_{n, i} - y_{n, i} \rvert
 \end{align}
 $$
 

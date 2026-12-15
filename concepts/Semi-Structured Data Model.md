@@ -19,4 +19,4 @@ A [Semi-Structured Data Model](Semi-Structured%20Data%20Model.md) is a [Data Mod
 
 ## References
 
-[^1]: Database System Concepts, p. 8
+[^1]: Database System Concepts, Ch. 1.3.1, p. 8

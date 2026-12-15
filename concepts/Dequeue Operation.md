@@ -13,4 +13,4 @@ The [Dequeue Operation](Dequeue%20Operation.md) $DEQUEUE(S)$ is a specific [Dele
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 76
+[^1]: The Algorithm Design Manual, Ch. 3.2, p. 76

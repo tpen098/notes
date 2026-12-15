@@ -3,6 +3,7 @@ aliases:
   - Jensen’s Inequality
 tags:
   - linear-algebra
+  - optimization
 date created: Tuesday, November 15th 2022, 3:11:21 pm
 date modified: Friday, August 21st 2026, 3:45:32 pm
 ---
@@ -11,20 +12,20 @@ date modified: Friday, August 21st 2026, 3:45:32 pm
 
 ## Definition
 
-Given a real-valued [Function](../Function.md) $f: \mathbb{R}^D \to \mathbb{R}$ whose [Domain](../Domain.md) is in a [Convex Set](Convex%20Set.md), the [Function](../Function.md) is [Convex](Convex.md) if $\forall x, y$ in the [Domain](../Domain.md) of $f$, and for any scalar $0 \leq \theta \leq 1$, the following condition holds
+Given a real-valued [Function](../Function.md) $f: \mathbb{R}^D \to \mathbb{R}$ whose [Domain](../Domain.md) is a [Convex Set](Convex%20Set.md), the [Function](../Function.md) is [Convex](Convex.md) if $\forall x, y$ in the [Domain](../Domain.md) of $f$, and for any scalar $0 \leq \theta \leq 1$, the following condition holds
 
 $$
-f(\theta x + (1 + \theta)y) \leq
-\theta f(x) + (1+\theta)f(x)
+f(\theta x + (1 - \theta)y) \leq
+\theta f(x) + (1-\theta)f(y)
 $$
 
-Alternatively, the [Function](../Function.md) $f$ is [Convex](Convex.md) if and only if for two points $x,y$ the following condition holds
+Alternatively, if $f$ is differentiable, the [Function](../Function.md) $f$ is [Convex](Convex.md) if and only if for all points $x,y$ in its [Domain](../Domain.md) the following condition holds
 
 $$
-f(y) \leq f(x) + \nabla_{x}f(x)^{\top} (y-x)
+f(y) \geq f(x) + \nabla_{x}f(x)^{\top} (y-x)
 $$
 
 > [!NOTE] Positive-Semidefiniteness
-> If the [Hessian Matrix](../Hessian%20Matrix.md), $A = \nabla_{x}^2 f$ exists, then it is positive, semidefinite
+> If $f$ is twice differentiable (on an open convex [Domain](../Domain.md)), then $f$ is [Convex](Convex.md) if and only if its [Hessian Matrix](../Hessian%20Matrix.md) $A = \nabla_{x}^2 f(x)$ is [positive semidefinite](../Symmetric%2C%20Positive%20Semidefinite.md) at every point $x$ of the [Domain](../Domain.md)
 >
-> $$\forall x \in V: x^{\top}Ax \geq 0$$
+> $$\forall z \in \mathbb{R}^D: z^{\top}Az \geq 0$$

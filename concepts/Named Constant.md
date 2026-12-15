@@ -11,7 +11,7 @@ date modified: Saturday, October 3rd 2026, 12:41:30 pm
 
 ## Definition
 
-A [Named Constant](Named%20Constant.md) is a [Variable](Variable.md) that is [Bound](Binding.md) to a value only once. [^1]
+A [Named Constant](Named%20Constant.md) is a [Variable](Program%20Variable.md) that is [Bound](Binding.md) to a value only once. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 5, p. 249
+[^1]: Concepts of Programming Languages, Ch. 5, p. 248

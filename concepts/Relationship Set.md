@@ -13,7 +13,7 @@ A [Relationship Set](Relationship%20Set.md) is a [Set](Set.md) of [Relationships
 
 ## Representation
 
-Formally, the [Relationship Set](Relationship%20Set.md) $R$ is a relation on $n \ge 2$ [Entity Sets](Entity%20Set.md) $E_{1}, E_{2}, \dots$ such that it is a subset of the following [Tuple](Tuple.md) [^1]
+Formally, the [Relationship Set](Relationship%20Set.md) $R$ is a relation on $n \ge 2$ (possibly nondistinct) [Entity Sets](Entity%20Set.md) $E_{1}, E_{2}, \dots, E_{n}$ such that it is a subset of the following [Cartesian Product](Cartesian%20Product.md) [^1]
 
 $$
 	\{ 
@@ -29,11 +29,11 @@ In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [Relationship Instance](Relati
 
 ## Primary Key
 
-- The [Primary Key](Primary%20Key.md) of the [Relationship Set](Relationship%20Set.md) is the [Set Union](Set%20Union.md) of the [Primary Keys](Primary%20Key.md) of the [Entities](Entity.md) involved. This applies for [Many-to-many](Many-to-many%20Mapping%20Cardinality.md) [Relationships](Relationship.md). [^2]
-- [One-to-many](One-to-many%20Mapping%20Cardinality.md) and [Many-to-one](Many-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) use the [Primary Key](Primary%20Key.md) of the "Many" side. [^2]
+- The [Primary Key](Primary%20Key.md) of the [Relationship Set](Relationship%20Set.md) is the [Set Union](Set%20Union.md) of the [Primary Keys](Primary%20Key.md) of the participating [Entity Sets](Entity%20Set.md). This union is always a [Superkey](Superkey.md) of the [Relationship Set](Relationship%20Set.md), and is chosen as the [Primary Key](Primary%20Key.md) for [Many-to-many](Many-to-many%20Mapping%20Cardinality.md) [Relationships](Relationship.md). [^2]
+- [One-to-many](One-to-many%20Mapping%20Cardinality.md) and [Many-to-one](Many-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) use the [Primary Key](Primary%20Key.md) of the [Entity Set](Entity%20Set.md) on the "Many" side. [^2]
 - [One-to-one](One-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) can use any of the [Primary Keys](Primary%20Key.md) of the involved [Entities](Entity.md) as [Primary Key](Primary%20Key.md). [^2]
 
 ## References
 
-[^1]: Database System Concepts, pp. 246-247
-[^2]: Database System Concepts, pp. 257-259
+[^1]: Database System Concepts, Ch. 6.2.2, pp. 246-247
+[^2]: Database System Concepts, Ch. 6.5.2, pp. 257-258

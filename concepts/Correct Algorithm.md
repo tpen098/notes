@@ -9,8 +9,8 @@ date modified: Sunday, August 23rd 2026, 11:49:55 am
 
 ## Definition
 
-An [Algorithm](Algorithm.md) is considered [Correct](Correct%20Algorithm.md) if, for every [Instance](Function.md) provided, the [Algorithm](Algorithm.md) halts or finishes its computation after a finite time [^1]
+An [Algorithm](Algorithm.md) is considered [Correct](Correct%20Algorithm.md) if, for every problem instance provided as [Input](Domain.md), the [Algorithm](Algorithm.md) halts or finishes its computation after a finite time and outputs the correct solution [^1]
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 6
+[^1]: Introduction to Algorithms, Ch. 1.1, p. 6

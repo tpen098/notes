@@ -18,7 +18,7 @@ ker(\Phi) := \Phi^{-1}(0_W)
 $$
 
 > [!note]
-> The [Kernel](Kernel.md) is the general solution to the [homogeneous system of linear equations](Linear%20System%20General%20Solution.md) $Ax = 0$
+> If $\Phi(x) = Ax$, the [Kernel](Kernel.md) is the set of all solutions of the [homogeneous system of linear equations](Linear%20System%20General%20Solution.md) $Ax = 0$
 
 ## Properties
 

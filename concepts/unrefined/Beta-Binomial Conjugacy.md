@@ -39,7 +39,7 @@ p(x|N, \mu)p(\mu| \alpha, \beta) \\
 &=
 \mu^{x_{i}+\alpha-1}
 (1-\mu)^{(N-x_{i})+\beta-1} \\
-&= \mu Beta(x_{i}+\alpha, N-x_{i}+\beta)
+&\propto Beta(x_{i}+\alpha, N-x_{i}+\beta)
 \end{align}
 $$
 

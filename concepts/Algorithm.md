@@ -12,7 +12,7 @@ date modified: Sunday, August 23rd 2026, 12:48:00 pm
 
 ## Definition
 
-An [Algorithm](Algorithm.md) is a sequence of unambiguous instructions or [Functions](Function.md) for solving a problem (as specified in the [Problem Domain](Problem%20Domain.md)) [^1]
+An [Algorithm](Algorithm.md) is a sequence of unambiguous instructions for solving a problem (as specified in the [Problem Domain](Problem%20Domain.md)), i.e., for obtaining a required [Output](Codomain.md) for any legitimate [Input](Domain.md) in a finite amount of time [^1]
 
 ```mermaid
 flowchart TD
@@ -32,6 +32,6 @@ An [Algorithm](Algorithm.md) has five important properties to consider [^2]
 
 ## References
 
-[^1]: Introduction to the Design and Analysis of Algorithms, p. 3
+[^1]: Introduction to the Design and Analysis of Algorithms, Ch. 1.1, p. 3
 
-[^2]: Data Structures, p. 5
+[^2]: Data Structures, Session 1.3, p. 5

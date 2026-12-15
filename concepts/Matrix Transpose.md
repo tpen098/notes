@@ -53,4 +53,5 @@ A [Matrix](Matrix.md) and its [Transpose](Matrix%20Transpose.md) have the same [
 
 1. Elementary Linear Algebra, Ch. 2, pp. 67-70
 2. Mathematics for Machine Learning, Ch.2, p. 25
-3. Mathematics for Machine Learning, Ch.3, p. 106
+3. Mathematics for Machine Learning, Ch.4, p. 106
+4. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1214

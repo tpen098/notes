@@ -16,4 +16,4 @@ A [Function](Function.md) $f: A \to B$ is a [Bijection](Bijection.md) if it is b
 
 ## References
 
-[^1]: Introduction to Algorithms, pp. 1162 - 1163
+[^1]: Introduction to Algorithms, pp. 1162-1163
