@@ -22,6 +22,5 @@ t > 0 \\
 \end{align}
 $$
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, pp. 206-207, 213-214
