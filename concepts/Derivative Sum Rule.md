@@ -5,7 +5,7 @@ date created: Thursday, October 20th 2022, 5:51:04 pm
 date modified: Friday, August 21st 2026, 3:17:30 pm
 ---
 
-# Sum Rule 1
+# Derivative Sum Rule
 
 ## Definition
 
