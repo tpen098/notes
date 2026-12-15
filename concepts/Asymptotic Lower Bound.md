@@ -1,7 +1,6 @@
 ---
 aliases:
   - Asymptotic Lower Bounds
-  - Best-Case
   - Best-Case Complexity
 tags:
   - computational-thinking
