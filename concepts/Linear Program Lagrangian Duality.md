@@ -19,11 +19,13 @@ $$
 \end{align}
 $$
 
-If the [[Derivative]] of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
+The [[Constrained Optimization|Lagrangian]] is affine in $\theta$, so its minimum over $\theta$ is $-\infty$ unless the coefficient of $\theta$ vanishes. Setting the [[Derivative]] with respect to $\theta$ to zero gives this condition
 
 $$
 c+A^{\top}\lambda = 0
 $$
+
+and under it $\mathfrak{D}(\lambda) = \min_{\theta} \mathfrak{L}(\theta, \lambda) = -\lambda^{\top}b$.
 
 ## Definition
 
