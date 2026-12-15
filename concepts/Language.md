@@ -15,7 +15,7 @@ date modified: Sunday, August 16th 2026, 4:25:09 pm
 
 ## Definition
 
-A [[Language]] $L$ is a [[Set]] of [[String|Strings]] from a determined Finite [[Set]] known as an [[Language|Alphabet]] $\Sigma$ [^1]
+A [Language](Language.md) $L$ is a [Set](Set.md) of [Strings](String.md) from a determined Finite [Set](Set.md) known as an [Alphabet](Language.md) $\Sigma$ [^1]
 
 $$
 L \subseteq \Sigma^{*}

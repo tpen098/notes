@@ -9,17 +9,17 @@ date modified: Sunday, August 23rd 2026, 11:56:40 am
 
 ## Definition
 
-The [[Transaction Management|Transaction Manager]] is a module of the [[Database Engine]] for handling [[Transaction|Transactions]]. [^1]
+The [Transaction Manager](Transaction%20Management.md) is a module of the [Database Engine](Database%20Engine.md) for handling [Transactions](Transaction.md). [^1]
 
 ## Components
 
 ### Concurrency-Control Manager
 
-This is responsible for controlling the [[Transaction|Transactions]] among concurrent [[Transaction|Transactions]] to ensure [[Consistency|Database Consistency]]. [^1]
+This is responsible for controlling the [Transactions](Transaction.md) among concurrent [Transactions](Transaction.md) to ensure [Database Consistency](Consistency.md). [^1]
 
 ### Recovery Manager
 
-This is responsible for performing failure recovery and ensuring [[Durability|Database Durability]]. [^1]
+This is responsible for performing failure recovery and ensuring [Database Durability](Durability.md). [^1]
 
 ## References
 

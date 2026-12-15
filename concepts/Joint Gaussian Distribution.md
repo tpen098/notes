@@ -11,7 +11,7 @@ date modified: Sunday, August 23rd 2026, 11:53:38 am
 
 ---
 
-Given two continuous, multivariate [[Random Variable|Random Variables]] $X, Y$ with [[Gaussian Distribution|Gaussian Distributions]] $p(X) \sim \mathcal{N}(\mu_{X}, \Sigma_{X}), p(Y) \sim \mathcal{N}(\mu_{Y}, \Sigma_{Y})$ the [[Joint Gaussian Distribution]] is also a [[Gaussian Distribution]], written in the following notation
+Given two continuous, multivariate [Random Variables](Random%20Variable.md) $X, Y$ with [Gaussian Distributions](Gaussian%20Distribution.md) $p(X) \sim \mathcal{N}(\mu_{X}, \Sigma_{X}), p(Y) \sim \mathcal{N}(\mu_{Y}, \Sigma_{Y})$ the [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) is also a [Gaussian Distribution](Gaussian%20Distribution.md), written in the following notation
 
 $$
 p(x, y) = \mathcal{N}
@@ -26,7 +26,7 @@ p(x, y) = \mathcal{N}
 \right)
 $$
 
-Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [[Covariance|Covariance Matrices]] for the [[Variance]] of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[[Covariance|Covariance Matrices]] between $x$ and $y$.
+Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [Covariance Matrices](Covariance.md) for the [Variance](Variance.md) of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[Covariance Matrices](Covariance.md) between $x$ and $y$.
 
 ## References
 

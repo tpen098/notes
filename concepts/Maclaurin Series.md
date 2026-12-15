@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:21:54 am
 
 ## Definition
 
-The [[Maclaurin Series]] is a special instance of the [[Taylor Series]] wherein $x_0 = 0$.
+The [Maclaurin Series](Maclaurin%20Series.md) is a special instance of the [Taylor Series](Taylor%20Series.md) wherein $x_0 = 0$.
 
 $$
 M_{{\infty}}(x) := \sum_{k=0}^{\infty}\frac{f^{(k)}(0)}{k!}(x)^k

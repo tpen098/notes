@@ -12,7 +12,7 @@ date modified: Sunday, August 23rd 2026, 12:48:00 pm
 
 ## Definition
 
-An [[Algorithm]] is a sequence of unambiguous instructions or [[Function|Functions]] for solving a problem (as specified in the [[Problem Domain]]) [^1]
+An [Algorithm](Algorithm.md) is a sequence of unambiguous instructions or [Functions](Function.md) for solving a problem (as specified in the [Problem Domain](Problem%20Domain.md)) [^1]
 
 ```mermaid
 flowchart TD
@@ -22,12 +22,12 @@ flowchart TD
 
 ## Properties
 
-An [[Algorithm]] has five important properties to consider [^2]
+An [Algorithm](Algorithm.md) has five important properties to consider [^2]
 
-- **Input:** An [[Algorithm]] takes [[Domain|Inputs]]
-- **Output:** An [[Algorithm]] produces [[Codomain|Outputs]]
-- **Finiteness:** An [[Algorithm]] must terminate after a finite number of steps.
-- **Definiteness:** An [[Algorithm]]'s steps are precisely defined
+- **Input:** An [Algorithm](Algorithm.md) takes [Inputs](Domain.md)
+- **Output:** An [Algorithm](Algorithm.md) produces [Outputs](Codomain.md)
+- **Finiteness:** An [Algorithm](Algorithm.md) must terminate after a finite number of steps.
+- **Definiteness:** An [Algorithm](Algorithm.md)'s steps are precisely defined
 - **Effectiveness:** All operations performed must be sufficiently basic that they can be done exactly and in finite time by a person, at least in principle.
 
 ## References

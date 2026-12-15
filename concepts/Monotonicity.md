@@ -9,13 +9,13 @@ date modified: Thursday, August 13th 2026, 9:22:24 pm
 
 ## Increasing Definition
 
-A [[Function]] $f(n)$ is [[Monotonicity|Monotonically Increasing]] if using a larger [[Function|Input]] results in a larger or equal [[Function|Value]] [^1]
+A [Function](Function.md) $f(n)$ is [Monotonically Increasing](Monotonicity.md) if using a larger [Input](Function.md) results in a larger or equal [Value](Function.md) [^1]
 
 $$
 f: m \leq n \implies f(m) \leq f(n)
 $$
 
-If using a larger [[Function|Input]] results in a strictly larger [[Function|Value]], then the [[Function]] is [[Monotonicity|Strictly Increasing]] [^1]
+If using a larger [Input](Function.md) results in a strictly larger [Value](Function.md), then the [Function](Function.md) is [Strictly Increasing](Monotonicity.md) [^1]
 
 $$
 f: m \lt n \implies f(m) \lt f(n)
@@ -23,13 +23,13 @@ $$
 
 ## Decreasing Definition
 
-A [[Function]] $f(n)$ is [[Monotonicity|Monotonically Decreasing]] if using a smaller [[Function|Input]] results in a smaller or equal [[Function|Value]] [^1]
+A [Function](Function.md) $f(n)$ is [Monotonically Decreasing](Monotonicity.md) if using a smaller [Input](Function.md) results in a smaller or equal [Value](Function.md) [^1]
 
 $$
 f: m \geq n \implies f(m) \geq f(n)
 $$
 
-If using a larger [[Function|Input]] results in a strictly smaller [[Function|Value]], then the [[Function]] is [[Monotonicity|Strictly Decreasing]] [^1]
+If using a larger [Input](Function.md) results in a strictly smaller [Value](Function.md), then the [Function](Function.md) is [Strictly Decreasing](Monotonicity.md) [^1]
 
 $$
 f: m \gt n \implies f(m) \gt f(n)

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 8:30:36 pm
 
 ## Definition
 
-[[Physical Data Independence]] describes the independence of the [[Database-Management System#Physical Level|Physical Level]]'s implementation with the [[Database-Management System#Logical Level|Logical Level]] or [[Database-Management System#View Level|View Level]] . [^1]
+[Physical Data Independence](Physical%20Data%20Independence.md) describes the independence of the [Physical Level](Database-Management%20System.md#Physical%20Level)'s implementation with the [Logical Level](Database-Management%20System.md#Logical%20Level) or [View Level](Database-Management%20System.md#View%20Level) . [^1]
 
 ## References
 

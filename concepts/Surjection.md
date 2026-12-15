@@ -11,14 +11,14 @@ date modified: Wednesday, March 13th 2024, 11:35:41 am
 
 ## Definition
 
-A [[Function]] is a [[Surjection]] if its [[Range]] is its [[Function|Codomain]] [^1]
+A [Function](Function.md) is a [Surjection](Surjection.md) if its [Range](Range.md) is its [Codomain](Function.md) [^1]
 
 $$
 B = f(A)
 $$
 
 > [!example]
-> The [[Function]] $f(n) = \left\lfloor  \frac{n}{2}  \right\rfloor$  is a [[Surjection|Surjective]] [[Function]] from $\mathbb{N} \to \mathbb{N}$ since every element of $\mathbb{N}$ appears as a [[Function|Value]] of $f$
+> The [Function](Function.md) $f(n) = \left\lfloor  \frac{n}{2}  \right\rfloor$  is a [Surjective](Surjection.md) [Function](Function.md) from $\mathbb{N} \to \mathbb{N}$ since every element of $\mathbb{N}$ appears as a [Value](Function.md) of $f$
 
 ## References
 

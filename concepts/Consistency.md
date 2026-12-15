@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:49:39 am
 
 ## Definition
 
-[[Consistency]] refers to the preservation of correctness in the values of a [[Transaction]]. [^1]
+[Consistency](Consistency.md) refers to the preservation of correctness in the values of a [Transaction](Transaction.md). [^1]
 
 ## References
 

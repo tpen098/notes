@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:24:12 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [[Target Space]], the _Marginal [[Probability Mass Function]]_ of $X_i$ is defined as the [[Probability]] of $X_{i}=x_{i}$ irrespective of the other [[Random Variable|Random Variables]]
+Given [Random Variables](Random%20Variable.md) $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [Target Space](Target%20Space.md), the _Marginal [Probability Mass Function](Probability%20Mass%20Function.md)_ of $X_i$ is defined as the [Probability](Probability.md) of $X_{i}=x_{i}$ irrespective of the other [Random Variables](Random%20Variable.md)
 
 $$
 p(x_{i}) = P(X_{i}=x_{i})
@@ -17,7 +17,7 @@ $$
 
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Marginal Probability Mass Function]] $P(X=x_{i})$ is given as the sum of the entire column of $x_i$ if the following array were used to represent the probabilities
+Given [Random Variables](Random%20Variable.md) $X, Y$, the [Marginal Probability Mass Function](Marginal%20Probability%20Mass%20Function.md) $P(X=x_{i})$ is given as the sum of the entire column of $x_i$ if the following array were used to represent the probabilities
 
 $$
 P(X=x_{i}) = \frac{\sum_{{i=1}}^n n_{(i,j)}}{\sum n}

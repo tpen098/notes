@@ -7,7 +7,7 @@ date modified: Wednesday, August 26th 2026, 7:42:02 pm
 
 # List Data Type
 
-A [[List Data Type]] is an aggregate [[Abstract Data Type]] that can store individual elements and other [[List Data Type|Lists]], often implemented as a [[Linked List]] [^1]
+A [List Data Type](List%20Data%20Type.md) is an aggregate [Abstract Data Type](Abstract%20Data%20Type.md) that can store individual elements and other [Lists](List%20Data%20Type.md), often implemented as a [Linked List](Linked%20List.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6, pp. 294 - 296

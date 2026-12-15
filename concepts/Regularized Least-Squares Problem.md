@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:43:23 pm
 
 ## Statement
 
-[[Regularization]] can be applied to the [[Least-Squares Problem]] by adding a [[Regularization|Penalty Term]] as shown in the following
+[Regularization](Regularization.md) can be applied to the [Least-Squares Problem](Least-Squares%20Problem.md) by adding a [Penalty Term](Regularization.md) as shown in the following
 
 $$
 \min_{\theta \in \mathbb{R}^D}

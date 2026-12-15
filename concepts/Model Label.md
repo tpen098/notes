@@ -9,11 +9,11 @@ date modified: Wednesday, August 26th 2026, 7:25:28 pm
 
 ## Definition
 
-The [[Model Label]] $y_n$ is a vector representing a property of interest that's assumed to be associated with and dependent on the vector [[Model Input]] $x_n$.
+The [Model Label](Model%20Label.md) $y_n$ is a vector representing a property of interest that's assumed to be associated with and dependent on the vector [Model Input](Model%20Input.md) $x_n$.
 
 ## Example
 
-An example would be that the [[Model Input]] $x_n$ represents employee credentials (years of experience, education level, etc.) and $y_n$ represents their salary.
+An example would be that the [Model Input](Model%20Input.md) $x_n$ represents employee credentials (years of experience, education level, etc.) and $y_n$ represents their salary.
 
 ## References
 

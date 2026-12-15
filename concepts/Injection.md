@@ -13,14 +13,14 @@ date modified: Friday, August 21st 2026, 9:45:07 am
 
 ## Definition
 
-A [[Function]] $f: A \to B$ is an [[Injection]] if distinct [[Function|Arguments]] $a \in A$ produce distinct [[Function|Values]] $b \in B$ [^1]
+A [Function](Function.md) $f: A \to B$ is an [Injection](Injection.md) if distinct [Arguments](Function.md) $a \in A$ produce distinct [Values](Function.md) $b \in B$ [^1]
 
 $$
 a \neq a' \implies f(a) \neq f(a')
 $$
 
 > [!example]
-> The [[Function]] $f(n) = 2n$ is an [[Injection|Injective]] [[Function]] from $\mathbb{N}$ to $\mathbb{N}$ since each [[Function|Value]] $b$ is an [[Image]] under $f$ of at most one [[Function|Argument]] $\dfrac{b}{2}$
+> The [Function](Function.md) $f(n) = 2n$ is an [Injective](Injection.md) [Function](Function.md) from $\mathbb{N}$ to $\mathbb{N}$ since each [Value](Function.md) $b$ is an [Image](unrefined/Image.md) under $f$ of at most one [Argument](Function.md) $\dfrac{b}{2}$
 
 ## References
 

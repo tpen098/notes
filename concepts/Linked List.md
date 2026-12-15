@@ -9,11 +9,11 @@ date modified: Sunday, August 23rd 2026, 1:19:30 pm
 
 ## Definition
 
-A [[Linked List]] is a [[Linked Data Structure]] that has a starting [[Node]], called a [[Linked List|Head]], and a final [[Node]] called [[Linked List|Tail]] [^1]
+A [Linked List](Linked%20List.md) is a [Linked Data Structure](Linked%20Data%20Structure.md) that has a starting [Node](Node.md), called a [Head](Linked%20List.md), and a final [Node](Node.md) called [Tail](Linked%20List.md) [^1]
 
 ### Singly Linked Definition
 
-A [[Linked List|Singly Linked List]] has nodes that can only have a single [[concepts/Pointer]], often called the [[Linked List|Next Pointer]], to another, distinct node that has not been pointed to in the [[Linked List]] so far. The [[Linked List|Tail]] has a [[concepts/Pointer|Null Pointer]] as its [[Linked List|Next Pointer]] [^1]
+A [Singly Linked List](Linked%20List.md) has nodes that can only have a single [Pointer](Pointer.md), often called the [Next Pointer](Linked%20List.md), to another, distinct node that has not been pointed to in the [Linked List](Linked%20List.md) so far. The [Tail](Linked%20List.md) has a [Null Pointer](Pointer.md) as its [Next Pointer](Linked%20List.md) [^1]
 
 ```mermaid
 stateDiagram-v2
@@ -54,7 +54,7 @@ next4 --> [*]
 
 ### Doubly Linked Definition
 
-A [[Linked List|Doubly Linked List]] has nodes that can have two [[concepts/Pointer|Pointers]], a [[Linked List|Next Pointer]], which is still restricted to point to another distinct node, and a [[Linked List|Previous Pointer]], which points to the node that has the current node in its [[Linked List|Next Pointer]] [^1] In this case, the [[Linked List|Head]]'s [[Linked List|Previous Pointer]] is a [[concepts/Pointer|Null Pointer]] by definition.
+A [Doubly Linked List](Linked%20List.md) has nodes that can have two [Pointers](Pointer.md), a [Next Pointer](Linked%20List.md), which is still restricted to point to another distinct node, and a [Previous Pointer](Linked%20List.md), which points to the node that has the current node in its [Next Pointer](Linked%20List.md) [^1] In this case, the [Head](Linked%20List.md)'s [Previous Pointer](Linked%20List.md) is a [Null Pointer](Pointer.md) by definition.
 
 ```mermaid
 stateDiagram-v2

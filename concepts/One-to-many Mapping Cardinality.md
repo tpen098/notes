@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:18:57 pm
 
 ## Definition
 
-A [[One-to-many Mapping Cardinality|One-to-many]] [[Mapping Cardinality]] associates an [[Entity]] in [[Entity Set]] $A$ with one or more [[Entity|Entities]] in [[Entity Set]] $B$. However, an [[Entity]] in [[Entity Set]] $B$ is associated with only at most one [[Entity]] in [[Entity Set]] $A$. [^1]
+A [One-to-many](One-to-many%20Mapping%20Cardinality.md) [Mapping Cardinality](Mapping%20Cardinality.md) associates an [Entity](Entity.md) in [Entity Set](Entity%20Set.md) $A$ with one or more [Entities](Entity.md) in [Entity Set](Entity%20Set.md) $B$. However, an [Entity](Entity.md) in [Entity Set](Entity%20Set.md) $B$ is associated with only at most one [Entity](Entity.md) in [Entity Set](Entity%20Set.md) $A$. [^1]
 
 ## References
 

@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:50:52 am
 
 ## Definition
 
-A [[Dynamic Set]] is a [[Set]] [[Data Structure]] of [[Set Membership|Elements]] that can add or remove [[Set Membership|Elements]] [^1]
+A [Dynamic Set](Dynamic%20Set.md) is a [Set](Set.md) [Data Structure](Data%20Structure.md) of [Elements](Set%20Membership.md) that can add or remove [Elements](Set%20Membership.md) [^1]
 
 ## References
 

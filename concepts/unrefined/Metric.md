@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:08:09 pm
 
 ## Statement
 
-The following [[Bilinear Mapping]] is called a [[Metric]]
+The following [Bilinear Mapping](../Bilinear%20Mapping.md) is called a [Metric](Metric.md)
 
 $$
 \begin{align}
@@ -21,7 +21,7 @@ d: V \times V \rightarrow \mathbb{R} \\
 $$
 
 > [!tldr] TLDR
-> [[Metric]] is a measure of distance that uses an [[Inner Product|Inner Product]]
+> [Metric](Metric.md) is a measure of distance that uses an [Inner Product](../Inner%20Product.md)
 
 ## Positive Definite Property
 

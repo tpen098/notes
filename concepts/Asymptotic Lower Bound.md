@@ -13,7 +13,7 @@ date modified: Sunday, August 16th 2026, 3:55:08 pm
 
 ## Definition
 
-The [[Asymptotic Lower Bound]] $\Omega$-notation is the [[Function]] $\Omega(\cdot)$ that takes a [[Function]] $g(n)$ to produce the [[Set]] of [[Function|Functions]] $\Omega(g(n))$ containing [[Function|Functions]] $f(n)$ such that $c g(n) \leq f(n)$ for sufficiently large $n$ [^1]
+The [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) $\Omega$-notation is the [Function](Function.md) $\Omega(\cdot)$ that takes a [Function](Function.md) $g(n)$ to produce the [Set](Set.md) of [Functions](Function.md) $\Omega(g(n))$ containing [Functions](Function.md) $f(n)$ such that $c g(n) \leq f(n)$ for sufficiently large $n$ [^1]
 
 $$
 \forall n \geq n_{0}, \Omega(g(n)) = \{ 0 \leq c g(n) \leq f(n) \}
@@ -21,20 +21,20 @@ $$
 
 ## Intuition
 
-Consider a [[Function]] that describes a running time for an [[Algorithm]] $r(n)$. The lower bound of the running time $r(n)$ as $n$ is at least $c n^2$ because there exists a constant $c$ such that $r(n) \geq c n^2$. To formally describe this, the following expression is used
+Consider a [Function](Function.md) that describes a running time for an [Algorithm](Algorithm.md) $r(n)$. The lower bound of the running time $r(n)$ as $n$ is at least $c n^2$ because there exists a constant $c$ such that $r(n) \geq c n^2$. To formally describe this, the following expression is used
 
 $$
 r(n) \in \Omega(n^2)
 $$
 
-However, the notation often uses [[Set Equality]] [^1]
+However, the notation often uses [Set Equality](Set%20Equality.md) [^1]
 
 $$
 r(n) = \Omega(n^2)
 $$
 
 > [!info]
-> By definition, the [[Asymptotic Lower Bound]] also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in O(n^{2}), O(n^{1}), \dots$
+> By definition, the [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in O(n^{2}), O(n^{1}), \dots$
 
 For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 500$ with $g(n) = cn^{2}$
 
@@ -54,7 +54,7 @@ Given that the required constant $c$ is viable for the definition, $r(n) \in \Om
 
 ### Transitivity Property
 
-The [[Function|Argument]] of an [[Asymptotic Lower Bound]] that is an [[Function|Argument]] of another [[Asymptotic Lower Bound]] can be simplified to just an [[Asymptotic Lower Bound]] with the innermost [[Function|Argument]] as shown [^2]
+The [Argument](Function.md) of an [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) that is an [Argument](Function.md) of another [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) can be simplified to just an [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) with the innermost [Argument](Function.md) as shown [^2]
 
 $$
 f(n) = \Omega(g(n)), g(n) = \Omega(h(n)) \implies f(n) = \Omega(h(n))
@@ -62,7 +62,7 @@ $$
 
 ### Reflexivity Property
 
-A given [[Function]] $f(n)$ is equal to its [[Asymptotic Lower Bound]] $\Omega(f(n))$ [^2]
+A given [Function](Function.md) $f(n)$ is equal to its [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) $\Omega(f(n))$ [^2]
 
 $$
 f(n) = \Omega(f(n))
@@ -70,7 +70,7 @@ $$
 
 ### Symmetry Property
 
-Applying the [[#Reflexivity Property]] and [[#Transitivity Property]] results to the assertion that a [[Function]] $f(n)$ is equal to a [[Asymptotic Lower Bound]] $\Theta(g(n))$ if and only if $g(n) = \Omega(f(n))$ [^2]
+Applying the [Reflexivity Property](#Reflexivity%20Property) and [Transitivity Property](#Transitivity%20Property) results to the assertion that a [Function](Function.md) $f(n)$ is equal to a [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) $\Theta(g(n))$ if and only if $g(n) = \Omega(f(n))$ [^2]
 
 $$
 f(n) = \Omega(g(n)) \iff g(n) = \Omega(f(n))

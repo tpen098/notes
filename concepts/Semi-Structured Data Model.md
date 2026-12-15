@@ -15,7 +15,7 @@ date modified: Friday, August 21st 2026, 5:46:29 pm
 
 ## Definition
 
-A [[Semi-Structured Data Model]] is a [[Data Model]] that permits the specification of data where individual data items of the same type may have different set of attributes. Examples include JSON and XML. [^1]
+A [Semi-Structured Data Model](Semi-Structured%20Data%20Model.md) is a [Data Model](Data%20Model.md) that permits the specification of data where individual data items of the same type may have different set of attributes. Examples include JSON and XML. [^1]
 
 ## References
 

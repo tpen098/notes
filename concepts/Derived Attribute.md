@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 1:56:43 pm
 
 ## Definition
 
-A [[Derived Attribute]] is an [[Attribute]] that can be derived or obtained from the [[Function|Value]] of other [[Attribute|Attributes]]. [^1]
+A [Derived Attribute](Derived%20Attribute.md) is an [Attribute](Attribute.md) that can be derived or obtained from the [Value](Function.md) of other [Attributes](Attribute.md). [^1]
 
 ## References
 [^1]: Database System Concepts, p. 251

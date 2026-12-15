@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 7:01:45 pm
 
 ## Statement
 
-Given a non-[[Orthogonal Matrix|orthogonal]] and non-[[Orthonormal|orthonormal]] [[Matrix]] $B$, [[Solving Linear Systems#Gaussian Elimination|Gaussian Elimination]] can be applied to the following [[Linear System#Augmented Matrix Form|Augmented Matrix]] to create an [[Orthonormal]] [[Matrix]].
+Given a non-[orthogonal](Orthogonal%20Matrix.md) and non-[orthonormal](Orthonormal.md) [Matrix](Matrix.md) $B$, [Gaussian Elimination](Solving%20Linear%20Systems.md#Gaussian%20Elimination) can be applied to the following [Augmented Matrix](Linear%20System.md#Augmented%20Matrix%20Form) to create an [Orthonormal](Orthonormal.md) [Matrix](Matrix.md).
 
 $$
 [B B^{\top}|B]

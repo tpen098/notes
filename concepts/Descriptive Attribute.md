@@ -9,15 +9,15 @@ date modified: Wednesday, September 2nd 2026, 1:42:09 pm
 
 ## Definition
 
-A [[Descriptive Attribute]] is an [[Attribute]] of a [[Relationship]]. [^1]
+A [Descriptive Attribute](Descriptive%20Attribute.md) is an [Attribute](Attribute.md) of a [Relationship](Relationship.md). [^1]
 
 ## Representation
 
-Visually, a [[Descriptive Attribute]] can be represented as its own square, but connected to the [[Relationship Instance]] via a dotted line. [^2]
+Visually, a [Descriptive Attribute](Descriptive%20Attribute.md) can be represented as its own square, but connected to the [Relationship Instance](Relationship%20Instance.md) via a dotted line. [^2]
 
-![[Descriptive Attribute.png]]
+![Descriptive Attribute](Descriptive%20Attribute.png)
 
-Using a standard [[Entity-Relationship Data Model|Entity-Relationship Model]] diagram, it's represented as another [[Entity]] as shown below
+Using a standard [Entity-Relationship Model](Entity-Relationship%20Data%20Model.md) diagram, it's represented as another [Entity](Entity.md) as shown below
 
 ```mermaid
 erDiagram

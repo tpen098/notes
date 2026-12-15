@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:35:52 pm
 
 ## Definition
 
-A [[Candidate Key]] is a [[Superkey]] wherein it has been minimized to remove unnecessary keys to keep its identity as a [[Superkey]]. More formally, it is a [[Superkey]] in which no proper [[Subset]] is a [[Superkey]]. [^1]
+A [Candidate Key](Candidate%20Key.md) is a [Superkey](Superkey.md) wherein it has been minimized to remove unnecessary keys to keep its identity as a [Superkey](Superkey.md). More formally, it is a [Superkey](Superkey.md) in which no proper [Subset](Subset.md) is a [Superkey](Superkey.md). [^1]
 
 ## References
 [^1]: Database System Concepts, p. 44

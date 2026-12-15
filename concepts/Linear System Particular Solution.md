@@ -9,11 +9,11 @@ date modified: Friday, August 21st 2026, 10:12:07 am
 
 ## Definition
 
-The [[Linear System Particular Solution|Particular Solution]] or [[Linear System Particular Solution|Special Solutions]] of a [[Linear System]] is the variable column [[Vector Space|Vector]] that solves $Ax = b$
+The [Particular Solution](Linear%20System%20Particular%20Solution.md) or [Special Solutions](Linear%20System%20Particular%20Solution.md) of a [Linear System](Linear%20System.md) is the variable column [Vector](Vector%20Space.md) that solves $Ax = b$
 
 ## Example
 
-Given the following [[Matrix]] already in [[Matrix Row Reduced Row Echelon Form]]
+Given the following [Matrix](Matrix.md) already in [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md)
 
 $$
 \begin{bmatrix}
@@ -29,7 +29,7 @@ $$
 \end{bmatrix}
 $$
 
-The solution would be the following column [[Vector Space|Vector]]
+The solution would be the following column [Vector](Vector%20Space.md)
 
 $$
 \begin{bmatrix}

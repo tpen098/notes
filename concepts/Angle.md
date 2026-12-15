@@ -11,7 +11,7 @@ date modified: Thursday, August 20th 2026, 8:42:24 pm
 
 ## Statement
 
-Assume $x \neq 0, y \neq 0$. Using the [[Cauchy-Schwarz Inequality]], the following holds:
+Assume $x \neq 0, y \neq 0$. Using the [Cauchy-Schwarz Inequality](Cauchy-Schwarz%20Inequality.md), the following holds:
 
 $$
 -1
@@ -22,7 +22,7 @@ $$
 1
 $$
 
-Therefore, there exists a unique [[Variable]], called [[Angle]], $\omega \in [ 0, \pi ]$ between [[Vector Space|Vectors]] $x, y$
+Therefore, there exists a unique [Variable](Variable.md), called [Angle](Angle.md), $\omega \in [ 0, \pi ]$ between [Vectors](Vector%20Space.md) $x, y$
 
 $$
 \cos{\omega}

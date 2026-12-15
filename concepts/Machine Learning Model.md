@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:20:49 am
 
 ## Definition as a Linear Function Predictor
 
-A [[Machine Learning Model]] can be thought of as a [[Function]] that, given a particular [[Model Input]], produces a prediction. Assuming a [[Linear Mapping]], the [[Function]] applies a scaling factor $\theta$ to the input and adds a bias $\theta_{0}$
+A [Machine Learning Model](Machine%20Learning%20Model.md) can be thought of as a [Function](Function.md) that, given a particular [Model Input](Model%20Input.md), produces a prediction. Assuming a [Linear Mapping](Linear%20Mapping.md), the [Function](Function.md) applies a scaling factor $\theta$ to the input and adds a bias $\theta_{0}$
 
 $$
 \begin{align}
@@ -20,7 +20,7 @@ $$
 
 ## Definition as a Probabilistic Predictor
 
-Given that [[Model Input|Model Inputs]] may be noisy, there is a need to quantify the effect of the noise and express a level of confidence or certainty on the output, or prediction. A [[Machine Learning Model]] [[Function]] can then be thought of as a [[Probability|Probability Distribution]].
+Given that [Model Inputs](Model%20Input.md) may be noisy, there is a need to quantify the effect of the noise and express a level of confidence or certainty on the output, or prediction. A [Machine Learning Model](Machine%20Learning%20Model.md) [Function](Function.md) can then be thought of as a [Probability Distribution](Probability.md).
 
 ## References
 

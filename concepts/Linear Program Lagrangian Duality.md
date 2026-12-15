@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:09:06 am
 
 ## Derivation
 
-The [[Constrained Optimization|Lagrangian]] of a [[Linear Program]] is given as the following
+The [Lagrangian](Constrained%20Optimization.md) of a [Linear Program](Linear%20Program.md) is given as the following
 
 $$
 \begin{align}
@@ -19,7 +19,7 @@ $$
 \end{align}
 $$
 
-If the [[Derivative]] of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
+If the [Derivative](Derivative.md) of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
 
 $$
 c+A^{\top}\lambda = 0
@@ -27,7 +27,7 @@ $$
 
 ## Definition
 
-This results to the [[Lagrangian Duality]] taking the following form.
+This results to the [Lagrangian Duality](Lagrangian%20Duality.md) taking the following form.
 
 $$
 \begin{align}

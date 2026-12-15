@@ -9,11 +9,11 @@ date modified: Friday, August 21st 2026, 2:43:01 pm
 
 ## Definition
 
-The [[Regularization|Regularizer]] prevents the overfitting of a [[Machine Learning Model|Model]] or its incapacity to generalize its finding in an initial training [[Dataset]] to a new, test or application [[Dataset]]. [^1]
+The [Regularizer](Regularization.md) prevents the overfitting of a [Model](Machine%20Learning%20Model.md) or its incapacity to generalize its finding in an initial training [Dataset](Dataset.md) to a new, test or application [Dataset](Dataset.md). [^1]
 
 ## Examples
 
-Examples of [[Regularization]] include weight penalty, adding noise, inductive bias on the [[Dataset]], sudden dropout of weights mid-training, etc. [^1]
+Examples of [Regularization](Regularization.md) include weight penalty, adding noise, inductive bias on the [Dataset](Dataset.md), sudden dropout of weights mid-training, etc. [^1]
 
 ## References
 [^1]: Mathematics for Machine Learning, pp. 262-263

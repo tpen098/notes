@@ -9,11 +9,11 @@ date modified: Sunday, August 23rd 2026, 12:07:21 pm
 
 ## Dynamic Definition
 
-A [[Stack]] is a [[Linked List|Singly Linked List]] that follows the [[Stack|Last-In First-Out]] retrieval order for its [[Record|Records]] by supporting the [[Push Operation]] to insert [[Record|Records]] at the end or top of the [[Stack]], and the [[Pop Operation]] to remove [[Record|Records]] at the end or top of the [[Stack]] [^1]
+A [Stack](Stack.md) is a [Singly Linked List](Linked%20List.md) that follows the [Last-In First-Out](Stack.md) retrieval order for its [Records](Record.md) by supporting the [Push Operation](Push%20Operation.md) to insert [Records](Record.md) at the end or top of the [Stack](Stack.md), and the [Pop Operation](Pop%20Operation.md) to remove [Records](Record.md) at the end or top of the [Stack](Stack.md) [^1]
 
 ## Demonstration
 
-Consider an initial [[Stack]] with a single node as shown. By definition, this node is the top of the [[Stack]] since its next component has a [[concepts/Pointer|Null Pointer]]. For further visualizations, the data component is omitted for brevity.
+Consider an initial [Stack](Stack.md) with a single node as shown. By definition, this node is the top of the [Stack](Stack.md) since its next component has a [Null Pointer](Pointer.md). For further visualizations, the data component is omitted for brevity.
 
 ```mermaid
 stateDiagram-v2
@@ -34,7 +34,7 @@ next0 --> [*]
 
 ### Push Operation
 
-Performing a [[Push Operation]] transfers the memory address in the top node's [[concepts/Pointer]] to the new node's memory address, thereby making it the new top of the [[Stack]].
+Performing a [Push Operation](Push%20Operation.md) transfers the memory address in the top node's [Pointer](Pointer.md) to the new node's memory address, thereby making it the new top of the [Stack](Stack.md).
 
 ```mermaid
 stateDiagram-v2
@@ -58,10 +58,10 @@ next0 --> Top
 next1 --> [*]
 ```
 
-Accessing the top node in this case would have a [[Asymptotic Upper Bound|Worst-Case]] linear running time $O(n)$ since looking for the node with an [[concepts/Pointer|Empty Pointer]] for its next case requires checking every node. However, a [[concepts/Pointer]] can be kept on the current top node. With this, changing the current top node's [[concepts/Pointer]] to the new node will have a [[Asymptotic Upper Bound|Worst-Case]] constant running time $O(1)$.
+Accessing the top node in this case would have a [Worst-Case](Asymptotic%20Upper%20Bound.md) linear running time $O(n)$ since looking for the node with an [Empty Pointer](Pointer.md) for its next case requires checking every node. However, a [Pointer](Pointer.md) can be kept on the current top node. With this, changing the current top node's [Pointer](Pointer.md) to the new node will have a [Worst-Case](Asymptotic%20Upper%20Bound.md) constant running time $O(1)$.
 
 > [!info]
-> Make sure to update the [[concepts/Pointer]] to the top node for [[Push Operation|Push]] and [[Pop Operation|Pop Operations]]
+> Make sure to update the [Pointer](Pointer.md) to the top node for [Push](Push%20Operation.md) and [Pop Operations](Pop%20Operation.md)
 
 ```mermaid
 stateDiagram-v2
@@ -87,7 +87,7 @@ next1 --> [*]
 
 ### Pop Operation
 
-Performing a [[Pop Operation]] changes the memory address of the [[concepts/Pointer]] of the node preceding the top node to a [[concepts/Pointer|Null Pointer]]. By definition, this makes the preceding node into the current top node. A variation of the [[Pop Operation]] also returns the memory address of the removed node.
+Performing a [Pop Operation](Pop%20Operation.md) changes the memory address of the [Pointer](Pointer.md) of the node preceding the top node to a [Null Pointer](Pointer.md). By definition, this makes the preceding node into the current top node. A variation of the [Pop Operation](Pop%20Operation.md) also returns the memory address of the removed node.
 
 > [!warning]
 > Make sure to keep a reference to the popped node to properly deallocate it
@@ -108,7 +108,7 @@ state Popped {
 next0 --> [*]
 ```
 
-Similar to the [[#Push Operation]], having constant time access $O(1)$ for a specific node removes the need for iteration that takes linear running time $O(n)$. In this case, a [[concepts/Pointer]] to the [[Predecessor Operation|Predecessor]] of the current top node can facilitate this.
+Similar to the [Push Operation](#Push%20Operation), having constant time access $O(1)$ for a specific node removes the need for iteration that takes linear running time $O(n)$. In this case, a [Pointer](Pointer.md) to the [Predecessor](Predecessor%20Operation.md) of the current top node can facilitate this.
 
 ```mermaid
 stateDiagram-v2
@@ -132,7 +132,7 @@ next0 --> Top
 next1 --> [*]
 ```
 
-Alternatively, a [[Linked List|Doubly Linked List]] can be used to implement the [[Stack]] for constant [[Asymptotic Upper Bound|Worst-Case]] $O(1)$ running time access to any node's predecessor without using an iterative [[Predecessor Operation]].
+Alternatively, a [Doubly Linked List](Linked%20List.md) can be used to implement the [Stack](Stack.md) for constant [Worst-Case](Asymptotic%20Upper%20Bound.md) $O(1)$ running time access to any node's predecessor without using an iterative [Predecessor Operation](Predecessor%20Operation.md).
 
 ```mermaid
 stateDiagram-v2
@@ -162,7 +162,7 @@ prev1 --> Node0
 
 ## Static Definition
 
-If a [[Stack]] has an upper limit on its [[Record|Records]], then an [[Array]] can also be used to implement a [[Stack]] by keeping the [[concepts/Pointer|Index]] of the top [[Record]].
+If a [Stack](Stack.md) has an upper limit on its [Records](Record.md), then an [Array](Array.md) can also be used to implement a [Stack](Stack.md) by keeping the [Index](Pointer.md) of the top [Record](Record.md).
 
 ```mermaid
 

@@ -15,7 +15,7 @@ date modified: Friday, August 21st 2026, 1:27:58 pm
 
 ## Statement
 
-Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The [[Matrix]] Product AB is $C = [c_{ij}]$ defined as the following
+Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The [Matrix](../Matrix.md) Product AB is $C = [c_{ij}]$ defined as the following
 
 $$ c_{ij} = \sum_{k=1}^p a_{ik} b_{kj}$$
 

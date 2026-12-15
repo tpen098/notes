@@ -13,4 +13,4 @@ date modified: Friday, August 21st 2026, 9:38:41 am
 
 ## Definition
 
-A [[Stack Frame]] is a temporary block of [[Memory]] allocated on the [[Call Stack]] whenever a [[Function]] is called.
+A [Stack Frame](Stack%20Frame.md) is a temporary block of [Memory](unrefined/Memory.md) allocated on the [Call Stack](Call%20Stack.md) whenever a [Function](Function.md) is called.

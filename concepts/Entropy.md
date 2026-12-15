@@ -9,13 +9,13 @@ date modified: Thursday, August 20th 2026, 10:15:58 pm
 
 ## Definition
 
-The [[Entropy|Shannon Information Content]] or [[Entropy|Measure of Uncertainty]] from an outcome $x$ of a [[Random Variable]] $X$ is defined as the following
+The [Shannon Information Content](Entropy.md) or [Measure of Uncertainty](Entropy.md) from an outcome $x$ of a [Random Variable](Random%20Variable.md) $X$ is defined as the following
 
 $$
 h(x) = -\log(P(x))
 $$
 
-For a group of outcomes $x_i \in X$, the [[Entropy]] is defined using the [[Mean]] of its singular form as shown in the following
+For a group of outcomes $x_i \in X$, the [Entropy](Entropy.md) is defined using the [Mean](Mean.md) of its singular form as shown in the following
 
 $$
 H(X) = -\sum_{x \in X} P(x) \log{P(x)}
@@ -23,19 +23,19 @@ $$
 
 ## Self Mutual Information
 
-The [[Mutual Information]] of a [[Random Variable]] $X$ with itself is its [[Entropy]]
+The [Mutual Information](Mutual%20Information.md) of a [Random Variable](Random%20Variable.md) $X$ with itself is its [Entropy](Entropy.md)
 
 $$I(X, X) = H(X)$$
 
 ## Bounds in Variable Change
 
-Given a mapping of a [[Random Variable]] $X$ to another [[Random Variable]] $Y = g(X)$, the [[Entropy]] of $X$ is bound to be greater or equal to the [[Entropy]] of $Y$
+Given a mapping of a [Random Variable](Random%20Variable.md) $X$ to another [Random Variable](Random%20Variable.md) $Y = g(X)$, the [Entropy](Entropy.md) of $X$ is bound to be greater or equal to the [Entropy](Entropy.md) of $Y$
 
 $$Y = g(X): H(Y) \leq H(X)$$
 
 ## General Bounds
 
-The [[Entropy|Uncertainty]] of an outcome $x$ is bound between $0$ (certain), or the log of the cardinality of the [[Sample Space]] $\bar{X}$
+The [Uncertainty](Entropy.md) of an outcome $x$ is bound between $0$ (certain), or the log of the cardinality of the [Sample Space](Sample%20Space.md) $\bar{X}$
 
 $$0 \leq H(x) \leq -\log{(c(\bar{X}))}$$
 

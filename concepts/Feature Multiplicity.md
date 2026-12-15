@@ -10,9 +10,9 @@ date modified: Wednesday, September 30th 2026, 5:04:40 pm
 
 ## Definition
 
-[[Feature Multiplicity]] is a characteristic of a [[Language|Programming Language]] wherein there is more than one way to accomplish a particular operation. [^1]
+[Feature Multiplicity](Feature%20Multiplicity.md) is a characteristic of a [Programming Language](Language.md) wherein there is more than one way to accomplish a particular operation. [^1]
 
-For example, incrementing an [[Integer]] [[Variable]] can be done in four ways in [[Java]].
+For example, incrementing an [Integer](Integer.md) [Variable](Variable.md) can be done in four ways in [Java](Java.md).
 
 ```java
 count = count + 1 

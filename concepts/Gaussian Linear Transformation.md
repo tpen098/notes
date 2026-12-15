@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:55:52 pm
 
 ## Linear Transformation
 
-Given a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $X \sim \mathcal{N}(\mu, \Sigma)$ and a [[Matrix]] $A$, the [[Random Variable]] $Y$ defined by the transformation $y = Ax$, the [[Mean]] and [[Variance]] can be computed as shown in the following
+Given a [Gaussian](Gaussian%20Distribution.md) [Random Variable](Random%20Variable.md) $X \sim \mathcal{N}(\mu, \Sigma)$ and a [Matrix](Matrix.md) $A$, the [Random Variable](Random%20Variable.md) $Y$ defined by the transformation $y = Ax$, the [Mean](Mean.md) and [Variance](Variance.md) can be computed as shown in the following
 
 $$
 \mathbb{E}[y]
@@ -23,7 +23,7 @@ $$
 = A\Sigma A^{\top}
 $$
 
-This shows that the [[Random Variable]] $Y$ is also [[Gaussian Distribution|Gaussian]]
+This shows that the [Random Variable](Random%20Variable.md) $Y$ is also [Gaussian](Gaussian%20Distribution.md)
 
 $$
 p(y) = \mathcal{N}(y|A\mu, A \Sigma A^{\top})
@@ -31,15 +31,15 @@ $$
 
 ## Reverse Linear Transformation
 
-Given a [[Matrix]] $A$ and a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $Y \sim \mathcal{N}(A\mu, \Sigma)$, the [[Probability Density Function]] $p(x)$ can be defined by using $x=A^{-1}y$ and applying the rules for [[#Linear Transformation]].
+Given a [Matrix](Matrix.md) $A$ and a [Gaussian](Gaussian%20Distribution.md) [Random Variable](Random%20Variable.md) $Y \sim \mathcal{N}(A\mu, \Sigma)$, the [Probability Density Function](Probability%20Density%20Function.md) $p(x)$ can be defined by using $x=A^{-1}y$ and applying the rules for [Linear Transformation](#Linear%20Transformation).
 
-However, since $A$ is not always invertible, both sides must be multiplied by $A^{\top}$ to make it into a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $AA^{\top}$ and then invert that.
+However, since $A$ is not always invertible, both sides must be multiplied by $A^{\top}$ to make it into a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) $AA^{\top}$ and then invert that.
 
 $$
 y = Ax \Leftrightarrow (AA^{\top})^{-1}A^{\top}y=x
 $$
 
-This leads to the following [[Probability Density Function]]
+This leads to the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 p(x) = \mathcal{N}

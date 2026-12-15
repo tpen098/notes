@@ -9,24 +9,24 @@ date modified: Thursday, August 20th 2026, 6:22:34 pm
 
 ## Statement
 
-A [[Square Matrix]] $A$ can be factored into the following
+A [Square Matrix](unrefined/Square%20Matrix.md) $A$ can be factored into the following
 
 $$
 A = PDP^{-1}
 $$
 
-Where $P = [p_1 \ldots p_n]$ are [[Linear Independence|Linearly Independent]] [[Eigenvalue Equation|Eigenvectors]] of $A$ that should form a [[Basis]] for $\mathbb{R}^n$, and $D$ is a [[Diagonal Matrix]] whose diagonal entries are the [[Eigenvalue Equation|Eigenvalues]] of $A$.
+Where $P = [p_1 \ldots p_n]$ are [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md) of $A$ that should form a [Basis](Basis.md) for $\mathbb{R}^n$, and $D$ is a [Diagonal Matrix](Diagonal%20Matrix.md) whose diagonal entries are the [Eigenvalues](Eigenvalue%20Equation.md) of $A$.
 
 > [!Note] Orthogonality of $P$
-> The [[Square Matrix]] $P$ is an [[Orthogonal Matrix]]
+> The [Square Matrix](unrefined/Square%20Matrix.md) $P$ is an [Orthogonal Matrix](Orthogonal%20Matrix.md)
 
 ## Geometrical Intuition
 
-- $P^{-1}$ performs a [[Basis Change]] from the current [[Basis]] to the _Eigen basis_
+- $P^{-1}$ performs a [Basis Change](Basis%20Change.md) from the current [Basis](Basis.md) to the _Eigen basis_
 - $D$ scales the vectors in the Eigen basis
-- $P$ undoes the [[Basis Change]] done by $P^{-1}$
+- $P$ undoes the [Basis Change](Basis%20Change.md) done by $P^{-1}$
 
-![[Eigendecomposition.png|700]]
+![Eigendecomposition|700](Eigendecomposition.png)
 
 ## Derivation
 

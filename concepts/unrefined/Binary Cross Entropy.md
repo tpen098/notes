@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:46:42 pm
 
 ## Definition
 
-The [[Binary Cross Entropy]] is the [[Categorical Cross Entropy]] of the ground truth and prediction $y, \hat{y}$, both in terms of the [[Random Variable]] $X$ that has a [[Bernoulli Distribution]]. It is defined as shown in the following:
+The [Binary Cross Entropy](Binary%20Cross%20Entropy.md) is the [Categorical Cross Entropy](Categorical%20Cross%20Entropy.md) of the ground truth and prediction $y, \hat{y}$, both in terms of the [Random Variable](../Random%20Variable.md) $X$ that has a [Bernoulli Distribution](../Bernoulli%20Distribution.md). It is defined as shown in the following:
 
 $$
 H(y, \hat{y}) =

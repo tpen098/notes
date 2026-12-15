@@ -9,17 +9,17 @@ date modified: Sunday, August 16th 2026, 11:00:04 pm
 
 ## Definition
 
-Two [[Random Variable|Random Variables]] $X, Y$ are [[Conditional Independence|Conditionally Independent]] given $Z$, written as $X \perp\!\!\!\perp Y | Z$, if and only if the following holds
+Two [Random Variables](Random%20Variable.md) $X, Y$ are [Conditionally Independent](Conditional%20Independence.md) given $Z$, written as $X \perp\!\!\!\perp Y | Z$, if and only if the following holds
 
 $$
 p(x, y|z) = p(x|z)p(y|z) \forall z \in \mathcal{Z}
 $$
 
-Where $\mathcal{Z}$ is the set of states of [[Random Variable]] $Z$.
+Where $\mathcal{Z}$ is the set of states of [Random Variable](Random%20Variable.md) $Z$.
 
 ## Conditional Probability
 
-The [[Conditional Probability Density Function|Conditional PDF]], [[Conditional Cumulative Distribution Function|Conditional CDF]], or [[Conditional Probability Mass Function|Conditional PMF]] of [[Random Variable|Random Variables]] $X, Y$, given [[Conditional Independence]] with [[Random Variable]] $Z$, can be redefined as the following
+The [Conditional PDF](Conditional%20Probability%20Density%20Function.md), [Conditional CDF](Conditional%20Cumulative%20Distribution%20Function.md), or [Conditional PMF](Conditional%20Probability%20Mass%20Function.md) of [Random Variables](Random%20Variable.md) $X, Y$, given [Conditional Independence](Conditional%20Independence.md) with [Random Variable](Random%20Variable.md) $Z$, can be redefined as the following
 
 $$
 p(x|y, z) = p(x|z)
@@ -29,7 +29,7 @@ $$
 
 ## Statistical Independence
 
-The standard [[Statistical Independence]] is a special case of [[Conditional Independence]] wherein $\mathcal{Z} = \emptyset$
+The standard [Statistical Independence](Statistical%20Independence.md) is a special case of [Conditional Independence](Conditional%20Independence.md) wherein $\mathcal{Z} = \emptyset$
 
 ## References
 

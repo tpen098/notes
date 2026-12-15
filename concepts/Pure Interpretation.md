@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 9:19:00 pm
 
 ## Definition
 
-[[Pure Interpretation]] interprets a [[Language|Programming Language]] using another [[Program]] called [[Pure Interpretation|Interpreter]], with no [[Compilation]]. [^1]
+[Pure Interpretation](Pure%20Interpretation.md) interprets a [Programming Language](Language.md) using another [Program](Program.md) called [Interpreter](Pure%20Interpretation.md), with no [Compilation](Compilation.md). [^1]
 
 ```mermaid
 

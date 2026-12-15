@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:24:56 pm
 
 ## Definition via Projection
 
-Given two [[Matrix|Matrices]] $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, assumed to be [[Linear Mapping]]
+Given two [Matrices](Matrix.md) $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, assumed to be [Linear Mapping](Linear%20Mapping.md)
 
 $$
 A =
@@ -28,7 +28,7 @@ B =
 \end{bmatrix}
 $$
 
-Using the [[Isomorphism]] between a space $\mathbb{R}^{a \times b}$ and $\mathbb{R}^{a b}$, the [[Matrix|Matrices]] can be reshaped into the following vectors instead
+Using the [Isomorphism](Isomorphism.md) between a space $\mathbb{R}^{a \times b}$ and $\mathbb{R}^{a b}$, the [Matrices](Matrix.md) can be reshaped into the following vectors instead
 
 $$
 A =
@@ -41,7 +41,7 @@ B =
 \end{bmatrix} \\
 $$
 
-The resulting [[Partial Derivative|Jacobian]] will be the following [[Matrix]]
+The resulting [Jacobian](Partial%20Derivative.md) will be the following [Matrix](Matrix.md)
 
 $$
 \frac{ dA }{ dB } =

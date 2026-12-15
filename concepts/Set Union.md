@@ -11,7 +11,7 @@ date modified: Tuesday, March 12th 2024, 6:23:29 pm
 
 ## Definition
 
-The [[Set Union]] between two [[Set|Sets]] $A, B$ is defined as the [[Set]] wherein the [[Set Membership|Elements]] are [[Set Membership|included]] in either [[Set|Sets]] [^1]
+The [Set Union](Set%20Union.md) between two [Sets](Set.md) $A, B$ is defined as the [Set](Set.md) wherein the [Elements](Set%20Membership.md) are [included](Set%20Membership.md) in either [Sets](Set.md) [^1]
 
 $$
 A \cup B = \{ x: x \in A \text{ or } x \in B\}
@@ -21,7 +21,7 @@ $$
 
 ### Empty Set Law
 
-Given a [[Set]] $\mathcal{S}$ and an [[Null Set|Empty Set]] $\emptyset$, the [[Set Union]] of the two [[Set|Sets]] is the given [[Set]] $\mathcal{S}$[^1]
+Given a [Set](Set.md) $\mathcal{S}$ and an [Empty Set](Null%20Set.md) $\emptyset$, the [Set Union](Set%20Union.md) of the two [Sets](Set.md) is the given [Set](Set.md) $\mathcal{S}$[^1]
 
 $$
 \mathcal{S} \cup \emptyset = \mathcal{S}
@@ -29,7 +29,7 @@ $$
 
 ### Idempotency Law
 
-Given a [[Set]] $\mathcal{S}$, the [[Set Union]] of the [[Set]] with itself is also itself $\mathcal{S}$ [^1]
+Given a [Set](Set.md) $\mathcal{S}$, the [Set Union](Set%20Union.md) of the [Set](Set.md) with itself is also itself $\mathcal{S}$ [^1]
 
 $$
 \mathcal{S} \cup \mathcal{S} = \mathcal{S}
@@ -37,7 +37,7 @@ $$
 
 ### Commutative Law
 
-Given two [[Set|Sets]] $A, B$, their order in a [[Set Union]] does not matter [^1]
+Given two [Sets](Set.md) $A, B$, their order in a [Set Union](Set%20Union.md) does not matter [^1]
 
 $$
 A \cap B = B \cap A
@@ -45,7 +45,7 @@ $$
 
 ### Associative Law
 
-Given three [[Set|Sets]] $A, B, C$, the order of their [[Set Union]] does not matter [^1]
+Given three [Sets](Set.md) $A, B, C$, the order of their [Set Union](Set%20Union.md) does not matter [^1]
 
 $$
 A \cup (B \cup C) = (A \cup B) \cup C
@@ -53,7 +53,7 @@ $$
 
 ### Distributive Law
 
-Given three [[Set|Sets]] $A, B, C$, the [[Set Union]] operation can be distributed to a [[Set Intersection]] [^1]
+Given three [Sets](Set.md) $A, B, C$, the [Set Union](Set%20Union.md) operation can be distributed to a [Set Intersection](Set%20Intersection.md) [^1]
 
 $$
 A \cup (B \cap C) = (A \cup B) \cap (A \cup C)
@@ -61,7 +61,7 @@ $$
 
 ### Absorption Law
 
-Given two [[Set|Sets]] $A, B$, the [[Set Union]] of $A$ with the [[Set Intersection]] $A \cap B$ results to $A$ [^1]
+Given two [Sets](Set.md) $A, B$, the [Set Union](Set%20Union.md) of $A$ with the [Set Intersection](Set%20Intersection.md) $A \cap B$ results to $A$ [^1]
 
 $$
 A \cup (A \cap B) = A
@@ -69,13 +69,13 @@ $$
 
 ### De Morgan's Law
 
-Given three [[Set|Sets]] $A, B, C$, the [[Set Difference]] of $A$ with the [[Set Union]] $B \cap C$ can be distributed to $B, C$ individually by inverting the [[Set Union]] to [[Set Intersection]] [^1]
+Given three [Sets](Set.md) $A, B, C$, the [Set Difference](unrefined/Set%20Difference.md) of $A$ with the [Set Union](Set%20Union.md) $B \cap C$ can be distributed to $B, C$ individually by inverting the [Set Union](Set%20Union.md) to [Set Intersection](Set%20Intersection.md) [^1]
 
 $$
 A - (B \cup C) = (A - B) \cap (B - C)
 $$
 
-Using the [[Set Complement]] definition, the [[#De Morgan's Law]] can be redefined as the distribution of the [[Set Complement]] to the individual [[Set|Sets]] of a [[Set Union]] by converting it into a [[Set Intersection]] [^1]
+Using the [Set Complement](Set%20Complement.md) definition, the [De Morgan's Law](#De%20Morgan%27s%20Law) can be redefined as the distribution of the [Set Complement](Set%20Complement.md) to the individual [Sets](Set.md) of a [Set Union](Set%20Union.md) by converting it into a [Set Intersection](Set%20Intersection.md) [^1]
 
 $$
 \overline{B \cup C} = \bar{B} \cap \bar{C}

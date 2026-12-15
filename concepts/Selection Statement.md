@@ -15,7 +15,7 @@ date modified: Saturday, October 3rd 2026, 1:22:53 pm
 
 ## Definition
 
-A [[Selection Statement]] is a [[Statement]] that provides the means to choose between two or more execution paths in a [[Program]] [^1]
+A [Selection Statement](Selection%20Statement.md) is a [Statement](Statement.md) that provides the means to choose between two or more execution paths in a [Program](Program.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 8, p. 356
