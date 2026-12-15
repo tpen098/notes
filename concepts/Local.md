@@ -11,6 +11,5 @@ date modified: Saturday, October 3rd 2026, 12:14:10 pm
 
 A [[Variable]] is [[Local]] in a [[Block]] if it is declared there. [^1]
 
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 5, p. 235
+## References
+[^1]: Concepts of Programming Languages, Ch. 5, p. 235
