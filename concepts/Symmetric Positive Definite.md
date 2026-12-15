@@ -48,14 +48,14 @@ x^{\top}Ax
 \begin{bmatrix} x_1 \\ x_2\end{bmatrix}
 \\
 &=
-a_u x_1^2 + a_w a_w x_1 x_2 + a_v x_2^2
+a_u x_1^2 + 2 a_w x_1 x_2 + a_v x_2^2
 > 0, \forall x \in V \setminus \{ 0 \}
 \end{align}
 $$
 
 ## Kernel of a Symmetric Positive Definite Matrix
 
-The [[Kernel#Kernel|kernel]] of a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] consists only of the $0$ vector because $x^{\top}Ax \geq 0$ implies $Ax \neq 0$ if $x \neq 0$
+The [[Kernel#Kernel|kernel]] of a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] consists only of the $0$ vector because $x^{\top}Ax > 0$ implies $Ax \neq 0$ if $x \neq 0$
 
 ## Positive Diagonal Elements
 
