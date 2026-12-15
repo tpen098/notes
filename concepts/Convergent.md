@@ -4,7 +4,7 @@ aliases:
   - Convergent Series
   - Converges
 tags:
-  - mathematics
+  - mathematics/sequences-series
 date created: Friday, March 15th 2024, 11:46:47 am
 date modified: Friday, March 15th 2024, 1:24:17 pm
 ---

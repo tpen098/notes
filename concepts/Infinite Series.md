@@ -1,7 +1,7 @@
 ---
 aliases: []
 tags:
-  - mathematics
+  - mathematics/sequences-series
 date created: Friday, March 15th 2024, 11:43:42 am
 date modified: Friday, March 15th 2024, 11:45:05 am
 ---
