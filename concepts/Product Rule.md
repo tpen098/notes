@@ -23,7 +23,10 @@ For the discrete case, [[Probability Mass Function]], the [[Joint Probability Ma
 
 For the continuous case in a [[Probability Density Function]], the [[Joint Probability Density Function]] can be obtained using the [[Conditional Probability Density Function]] if $X=x_{i}$ were known and confirming it by multiplying with the [[Marginal Probability Density Function]] of $X$.
 
-Conversely, for a continuous case in a [[Cumulative Distribution Function]], the [[Joint Cumulative Distribution Function]] can be obtained using the [[Conditional Cumulative Distribution Function]] if $X=x_{i}$ were known and confirming it by multiplying with the [[Marginal Cumulative Distribution Function]] of $X$.
+> [!warning] No Product Rule for CDFs
+> The [[Product Rule]] does not carry over to a [[Cumulative Distribution Function]]: the [[Joint Cumulative Distribution Function]] is generally **not** the product of the [[Conditional Cumulative Distribution Function]] $F_{Y|X}(y|x)$ and the [[Marginal Cumulative Distribution Function]] $F_{X}(x)$. Instead, the conditional CDF must be integrated against the marginal density
+>
+> $$F_{X, Y}(x, y) = \int_{-\infty}^{x} F_{Y|X}(y|t) \, p(t) \, dt$$
 
 ## References
 
