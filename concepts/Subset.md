@@ -12,7 +12,7 @@ date modified: Tuesday, March 12th 2024, 4:46:33 am
 Given two [[Set|Sets]] $A, \mathcal{S}$, if all the [[Set Membership|Elements]] of $A$ are in $\mathcal{S}$, then $A$ is a [[Subset]] of $\mathcal{S}$ [^1]
 
 $$
-A \subseteq \mathcal{S}: \{ a| a \in \mathcal{S} \}
+A \subseteq \mathcal{S} \iff \forall a \in A: a \in \mathcal{S}
 $$
 
 ## References
