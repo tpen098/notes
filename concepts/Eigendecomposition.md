@@ -18,7 +18,7 @@ $$
 Where $P = [p_1 \ldots p_n]$ are [[Linear Independence|Linearly Independent]] [[Eigenvalue Equation|Eigenvectors]] of $A$ that should form a [[Basis]] for $\mathbb{R}^n$, and $D$ is a [[Diagonal Matrix]] whose diagonal entries are the [[Eigenvalue Equation|Eigenvalues]] of $A$.
 
 > [!Note] Orthogonality of $P$
-> The [[Square Matrix]] $P$ is an [[Orthogonal Matrix]]
+> In general $P$ is only invertible. If $A$ is a [[Symmetric Matrix]], $P$ can be chosen to be an [[Orthogonal Matrix]] so that $P^{-1} = P^{\top}$ (see [[Spectral Theorem]])
 
 ## Geometrical Intuition
 
