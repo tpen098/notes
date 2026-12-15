@@ -9,6 +9,7 @@ aliases:
   - Enumeration Types
 tags:
   - language
+  - data-type
 date created: Wednesday, August 26th 2026, 7:13:30 pm
 date modified: Wednesday, August 26th 2026, 7:19:15 pm
 ---

@@ -7,6 +7,7 @@ aliases:
   - Values
 tags:
   - data-type
+  - language
 date created: Wednesday, September 30th 2026, 11:11:22 pm
 date modified: Wednesday, September 30th 2026, 11:13:34 pm
 ---
