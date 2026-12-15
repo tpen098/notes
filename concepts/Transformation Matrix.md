@@ -35,7 +35,7 @@ $$
 Consider a [[Homomorphism#Homomorphism|homomorphism]] $a\Phi: V \rightarrow W$ with [[Ordered Basis]] $B = (b_1, \ldots, b_3)$ of $V$ and $C = (c_1, \ldots, c_4)$ of $W$ with the following:
 
 $$
-\begin{align}\
+\begin{align}
 \Phi(b_1) &=
 	c_1 - c_2 + 3c_3 - c4 \\
 \Phi(b_2) &=
