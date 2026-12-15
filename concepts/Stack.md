@@ -193,4 +193,4 @@ top --> 1
 
 ## References
 
-[1]: The Algorithm Design Manual, p. 75
+[^1]: The Algorithm Design Manual, p. 75
