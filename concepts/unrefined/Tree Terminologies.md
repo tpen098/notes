@@ -12,7 +12,7 @@ date modified: Tuesday, August 18th 2026, 9:49:51 pm
 
 ### Root
 
-First node where all nodes originate from
+First [[Node]] where all nodes originate from
 
 ### Edge
 

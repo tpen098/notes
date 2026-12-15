@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:04:02 pm
 
 ## Example
 
-Consider the simple binary tree below
+Consider the simple binary [[Tree]] below
 
 ```mermaid
 graph TB;
