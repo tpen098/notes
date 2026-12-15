@@ -1,5 +1,5 @@
 ---
-aliases: [Empirical Covariances, Population Covariance, Population Covariances, Sample Covariance, Sample Covariances]
+aliases: [Empirical Covariances, Sample Covariance, Sample Covariances]
 tags: [linear-algebra, statistics-probability]
 status: refined
 date created: Sunday, November 6th 2022, 5:39:47 pm
