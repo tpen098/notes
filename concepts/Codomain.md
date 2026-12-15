@@ -15,7 +15,7 @@ date modified: Tuesday, August 18th 2026, 9:30:41 pm
 
 ## Definition
 
-The [[Codomain]] or [[Codomain|Image]] $\mathbb{R}^C$ is the set of all possible [[Function]] [[Function|Values]] or [[Model Label|Targets]] $f(x) \in \mathbb{R}^C$
+The [[Codomain]] $\mathbb{R}^C$ is the set that contains all possible [[Function]] [[Function|Values]] or [[Model Label|Targets]] $f(x) \in \mathbb{R}^C$
 
 ## References
 
