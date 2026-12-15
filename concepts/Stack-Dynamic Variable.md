@@ -13,8 +13,8 @@ A [[Stack-Dynamic Variable]] is a [[Program Variable]] whose storage is [[Bindin
 
 
 > [!Example] Example
-> An example of a [[Stack-Dynamic Variable]] is setting the size of an array before using it `array[100]`
+> An example of a [[Stack-Dynamic Variable]] is a variable declared in a Java, C++, or C# method: by default its storage is [[Allocation|Allocated]] when the method is called and [[Deallocation|Deallocated]] when it returns.
 
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 5, p. 232
+[^1]: Concepts of Programming Languages, Ch. 5.4.3.2, pp. 232-233
