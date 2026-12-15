@@ -17,7 +17,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [[Matrix Trace]] of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ is defined as the sum of its [Eigenvalues](Eigenvalue%20Equation.md) as shown in the following.
+The [[Matrix Trace]] of a [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $A \in \mathbb{R}^{n \times n}$ equals the sum of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 tr(A) = \sum_{i=1}^{n}\lambda_i
