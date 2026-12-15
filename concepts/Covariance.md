@@ -12,7 +12,7 @@ The [[Covariance]] between two univariate [[Random Variable|Random Variables]] $
 
 $$
 Cov_{X, Y}[x, y] := \mathbb{E}_{X, Y}
-[(x-\mathbb{E}_{X}[x])(x-\mathbb{E}_{Y}[y])]
+[(x-\mathbb{E}_{X}[x])(y-\mathbb{E}_{Y}[y])]
 $$
 
 Using the linearity of [[Expected Value|Expectations]], the definition can be rewritten as the [[Expected Value]] of the products minus the product of the [[Mean|Means]] as shown
@@ -31,7 +31,7 @@ $$
 \begin{align}
 Cov[x, y]
 &= \mathbb{E}_{X, Y}
-[(x-\mathbb{E}_{X}[x])(x-\mathbb{E}_{Y}[y])^{\top}] \\
+[(x-\mathbb{E}_{X}[x])(y-\mathbb{E}_{Y}[y])^{\top}] \\
 &= \mathbb{E}_{X, Y} [xy^{\top}]
 - \mathbb{E}_{X} [x] \mathbb{E}_{Y} [y]^{\top} \\
 &= Cov[y, x]^{\top}
@@ -40,7 +40,7 @@ $$
 
 ## Covariance Matrix
 
- Alternatively, the [[Covariance]] between two multivariate [[Random Variable|Random Variables]] $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be defined using a [[Symmetric Positive Definite]] [[Matrix]] known as the [[Covariance|Covariance Matrix]] as shown below
+ Alternatively, the [[Covariance]] between two multivariate [[Random Variable|Random Variables]] $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be arranged into a [[Matrix]] known as the cross-[[Covariance|Covariance Matrix]] as shown below. When $Y = X$, this is the [[Covariance|Covariance Matrix]] $\mathbb{V}_{X}[x] = Cov[x, x]$, which is symmetric positive semidefinite
 
 $$
 Cov_{X, Y}[x, y] =
