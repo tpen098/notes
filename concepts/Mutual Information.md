@@ -42,4 +42,4 @@ $$
 
 1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
 2. [_Introduction to Information Theory Part 2_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=twzLpppO6ug)
-3. Information Theory, Inference, and Learning Algorithms, p. 151
+3. Information Theory, Inference, and Learning Algorithms, Ch. 8.1, p. 139

@@ -29,4 +29,4 @@ Similar matrices possess the same [Eigenvalues](Eigenvalue%20Equation.md).
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.4, pp. 103, 106
+1. Mathematics for Machine Learning, Ch. 2.7.2, p. 56; Ch. 4, pp. 103, 106
