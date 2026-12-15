@@ -25,4 +25,4 @@ $$
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, pp. 18-19
+[^1]: Precalculus - Mathematics for Calculus, pp. 18-19
