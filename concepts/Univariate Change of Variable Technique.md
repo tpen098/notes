@@ -53,20 +53,20 @@ The [[Probability Density Function]] can be obtained by [[Derivative|Differentia
 
 $$
 f(y)
-= \frac{d}{dy} F_{y}(y)
+= \frac{d}{dy} F_{Y}(y)
 = \frac{d}{dy} \int _{a}^{U^{-1}(y)} f(x) \, dx
 $$
 
-However, this representation is in terms of $x$. Using the [[Substitution Rule]], the [[Function]] reevaluates to the following
+However, this representation is in terms of $x$. Using the [[Substitution Rule]] with $x = U^{-1}(s)$, $dx = (U^{-1})'(s) \, ds$, the integration variable and its limits change from $x \in [a, U^{-1}(y)]$ to $s \in [U(a), y]$
 
 $$
 f(y) =
 \frac{d}{dy}
-\int_{a}^{U^{-1}(y)}
-f_{x}(U^{-1}(y))U^{-1'}(y) \, dy
+\int_{U(a)}^{y}
+f_{x}(U^{-1}(s)) \, (U^{-1})'(s) \, ds
 $$
 
-This can be further simplified to the following form
+By the Fundamental Theorem of Calculus, the [[Derivative]] of an [[Integral]] with respect to its upper limit is the integrand evaluated at that limit, giving the following form
 
 $$
 f(y) = f_{x}(U^{-1}(y)) \cdot
