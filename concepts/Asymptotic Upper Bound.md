@@ -36,7 +36,7 @@ $$
 > [!info]
 > By definition, the [[Asymptotic Upper Bound]] also covers for excessively larger $g(n)$. For example, if a running time $r(n) \in O(n^{2})$ then it is also $r(n) \in O(n^{3}), O(n^{4}), \dots$
 
-For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 500$ with $g(n) = cn^{2}$
+For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = cn^{2}$
 
 $$
 \begin{align}
@@ -66,18 +66,18 @@ $$
 
 ### Reflexivity Property
 
-A given [[Function]] $f(n)$ is equal to its [[Asymptotic Upper Bound]] $\Theta(f(n))$ [^2]
+A given [[Function]] $f(n)$ is equal to its [[Asymptotic Upper Bound]] $O(f(n))$ [^2]
 
 $$
 f(n) = O(f(n))
 $$
 
-### Symmetry Property
+### Transpose Symmetry Property
 
-Applying the [[#Reflexivity Property]] and [[#Transitivity Property]] results to the assertion that a [[Function]] $f(n)$ is equal to an [[Asymptotic Upper Bound]]$O((n))$ if and only if $g(n) = O(f(n))$ [^2]
+A [[Function]] $f(n)$ is in the [[Asymptotic Upper Bound]] $O(g(n))$ if and only if $g(n)$ is in the [[Asymptotic Lower Bound]] $\Omega(f(n))$. Note that $O$ itself is **not** symmetric. [^2]
 
 $$
-f(n) = O(g(n)) \iff g(n) = O(f(n))
+f(n) = O(g(n)) \iff g(n) = \Omega(f(n))
 $$
 
 ## References
