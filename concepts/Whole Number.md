@@ -16,9 +16,9 @@ $$
 \mathbb{W} = \{ 0, 1, 2, 3, \dots \}
 $$
 
-> [!note] Difference with Whole Number
+> [!note] Difference with Natural Number
 > In some text, the [[Natural Number|Set of Natural Numbers]] includes the number zero as well but use the version that exclude it and define the [[Whole Number|Set of Whole Numbers]] in case it's necessary.
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, p. 1153 (defines this set as the natural numbers $\mathbb{N}$; the name "whole numbers" is not used there)
