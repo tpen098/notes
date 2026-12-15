@@ -53,4 +53,4 @@ A [[Matrix]] and its [[Matrix Transpose|Transpose]] have the same [Eigenvalues](
 
 1. Elementary Linear Algebra, Ch. 2, pp. 67-70
 2. Mathematics for Machine Learning, Ch.2, p. 25
-3. Mathematics for Machine Learning, Ch.3, p. 106
+3. Mathematics for Machine Learning, Ch.4, p. 106
