@@ -20,6 +20,5 @@ f(y_{n}, \hat{y}_{n})
 
 $$
 
-## Reference
-
-1. Mathematics for Machine Learning, p. 298
+## References
+[^1]: Mathematics for Machine Learning, p. 298
