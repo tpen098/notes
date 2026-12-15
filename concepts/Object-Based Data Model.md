@@ -16,4 +16,4 @@ The [[Object-Based Data Model]] is an extension of the [[Relational Data Model]]
 
 ## References
 
-[^1]: Database System Concepts, Ch.8, p. 376
+[^1]: Database System Concepts, Ch. 8.2, p. 376

@@ -13,4 +13,4 @@ A [[Query]] is a [[Statement|Statement]] requesting the retrieval of information
 
 ## References
 
-[^1]: Database System Concepts, p. 15
+[^1]: Database System Concepts, Ch. 1.4.3, p. 15

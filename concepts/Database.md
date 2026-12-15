@@ -23,6 +23,6 @@ A [[Database]] mode for processing data to draw conclusions and infer rules or d
 
 ## References
 
-[^1]: Database System Concepts, p. 1
+[^1]: Database System Concepts, Ch. 1, p. 1
 
-[^2]: Database System Concepts, pp. 4-5
+[^2]: Database System Concepts, Ch. 1.1, pp. 4-5

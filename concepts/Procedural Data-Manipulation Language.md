@@ -16,4 +16,4 @@ The [[Procedural Data-Manipulation Language]] is a [[Data-Manipulation Language]
 
 ## References
 
-[^1]: Database System Concepts, p. 15
+[^1]: Database System Concepts, Ch. 1.4.3, p. 15

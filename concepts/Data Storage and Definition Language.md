@@ -18,4 +18,4 @@ The [[Data Storage and Definition Language]] is a special type of [[Data-Definit
 
 ## References
 
-[^1]: Database System Concepts, p. 13
+[^1]: Database System Concepts, Ch. 1.4.1, p. 13

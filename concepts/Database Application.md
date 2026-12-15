@@ -53,4 +53,4 @@ flowchart TD
 ```
 
 ## References
-[^1]: Database System Concepts, p. 23
+[^1]: Database System Concepts, Ch. 1.7, p. 23

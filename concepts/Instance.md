@@ -14,4 +14,4 @@ date modified: Friday, August 21st 2026, 8:19:19 pm
 The collection of information stored in the [[Database]] at a particular moment is called an [[Instance]]. [^1]
 
 ## References
-[^1]: Database System Concepts, p. 12
+[^1]: Database System Concepts, Ch. 1.3.4, p. 12
