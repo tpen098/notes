@@ -1,6 +1,7 @@
 ---
 aliases: [Many-to-many Mapping Cardinality, Many-to-many Mapping Cardinalities, Many-to-many Mapping, Many-to-many Mappings, Many-to-many]
 tags: [database]
+status: refined
 date created: Wednesday, September 2nd 2026, 2:19:31 pm
 date modified: Wednesday, September 2nd 2026, 2:22:26 pm
 ---

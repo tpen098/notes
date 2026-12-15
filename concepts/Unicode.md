@@ -4,6 +4,7 @@ aliases:
   - UCS-2 Standard
 tags:
   - language
+status: refined
 date created: Wednesday, September 30th 2026, 10:58:05 pm
 date modified: Wednesday, September 30th 2026, 10:58:06 pm
 ---

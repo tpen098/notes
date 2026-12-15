@@ -2,7 +2,8 @@
 aliases:
   - Abelian Groups
 tags:
-  - mathematics
+  - mathematics/abstract-algebra
+status: refined
 date created: Thursday, August 20th 2026, 7:02:44 pm
 date modified: Thursday, August 20th 2026, 7:07:28 pm
 ---

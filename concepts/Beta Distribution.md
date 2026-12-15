@@ -1,5 +1,6 @@
 ---
 tags: [statistics-probability]
+status: refined
 aliases: [Beta, Beta Distributions]
 date created: Tuesday, November 8th 2022, 12:45:49 pm
 date modified: Tuesday, August 18th 2026, 9:19:58 pm

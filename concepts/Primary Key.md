@@ -1,6 +1,7 @@
 ---
 aliases: [Primary Keys]
 tags: [database]
+status: refined
 date created: Wednesday, September 2nd 2026, 2:36:19 pm
 date modified: Wednesday, September 2nd 2026, 2:38:27 pm
 ---

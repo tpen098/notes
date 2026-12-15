@@ -1,6 +1,7 @@
 ---
 aliases: [Matrix Adjoints, Adjoint, Adjoints]
 tags: [linear-algebra]
+status: refined
 date created: Tuesday, September 13th 2022, 10:49:59 pm
 date modified: Friday, August 21st 2026, 10:26:08 am
 ---

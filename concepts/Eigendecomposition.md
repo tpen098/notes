@@ -1,6 +1,7 @@
 ---
 aliases: [Eigendecompositions]
 tags: [linear-algebra]
+status: refined
 date created: Wednesday, October 19th 2022, 4:09:35 pm
 date modified: Thursday, August 20th 2026, 6:22:34 pm
 ---

@@ -22,6 +22,7 @@ aliases:
   - Binding
 tags:
   - language
+status: refined
 date created: Wednesday, August 26th 2026, 8:12:47 pm
 date modified: Wednesday, September 30th 2026, 11:24:24 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Overfitting, Underfitting, Fitting, Capacity]
 tags: [machine-learning]
+status: refined
 date created: Sunday, November 13th 2022, 6:04:28 pm
 date modified: Friday, August 21st 2026, 2:11:12 pm
 ---

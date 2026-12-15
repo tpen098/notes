@@ -2,7 +2,8 @@
 aliases:
   - Finite Sequences
 tags:
-  - mathematics
+  - mathematics/sequences-series
+status: refined
 date created: Wednesday, March 13th 2024, 11:13:54 am
 date modified: Friday, March 15th 2024, 11:25:21 am
 ---

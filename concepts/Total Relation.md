@@ -2,7 +2,8 @@
 aliases:
   - Total Relations
 tags:
-  - mathematics
+  - mathematics/relations
+status: refined
 date created: Wednesday, March 13th 2024, 10:52:48 am
 date modified: Wednesday, March 13th 2024, 10:55:55 am
 ---

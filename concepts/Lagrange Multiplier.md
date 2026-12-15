@@ -1,6 +1,7 @@
 ---
 aliases: [Lagrange Multipliers, Dual Variable, Dual Variables]
 tags: [optimization]
+status: refined
 date created: Tuesday, November 15th 2022, 2:14:24 pm
 date modified: Friday, August 21st 2026, 9:58:51 am
 ---

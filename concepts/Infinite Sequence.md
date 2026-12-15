@@ -2,7 +2,8 @@
 aliases:
   - Infinite Sequences
 tags:
-  - mathematics
+  - mathematics/sequences-series
+status: refined
 date created: Wednesday, March 13th 2024, 11:17:07 am
 date modified: Friday, March 15th 2024, 11:26:29 am
 ---

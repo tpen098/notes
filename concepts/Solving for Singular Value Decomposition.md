@@ -1,6 +1,7 @@
 ---
 aliases: [Solving for Singular Value Decompositions]
 tags: [linear-algebra]
+status: refined
 date created: Thursday, October 20th 2022, 10:21:15 am
 date modified: Friday, August 21st 2026, 2:58:41 pm
 ---

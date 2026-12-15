@@ -1,6 +1,7 @@
 ---
 aliases: [American Standard Code for Information Interchange]
 tags: [language]
+status: refined
 date created: Wednesday, September 30th 2026, 10:55:12 pm
 date modified: Wednesday, September 30th 2026, 10:57:27 pm
 ---

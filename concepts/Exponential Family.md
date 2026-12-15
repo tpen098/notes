@@ -1,6 +1,7 @@
 ---
 aliases: [Exponential Distribution, Exponental Distributions]
 tags: [statistics-probability]
+status: refined
 date created: Wednesday, November 9th 2022, 11:08:21 am
 date modified: Sunday, August 23rd 2026, 11:51:09 am
 ---

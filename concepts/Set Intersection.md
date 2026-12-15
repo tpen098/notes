@@ -4,7 +4,8 @@ aliases:
   - Intersections
   - Set Intersections
 tags:
-  - mathematics
+  - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 4:51:10 am
 date modified: Tuesday, March 12th 2024, 6:14:17 pm
 ---

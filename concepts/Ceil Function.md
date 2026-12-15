@@ -4,7 +4,8 @@ aliases:
   - Ceiling Function
   - Ceiling Functions
 tags:
-  - mathematics
+  - mathematics/functions
+status: refined
 date created: Friday, March 15th 2024, 12:46:06 pm
 date modified: Friday, March 15th 2024, 12:47:47 pm
 ---

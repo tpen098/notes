@@ -3,6 +3,7 @@ aliases:
   - Bernoulli
 tags:
   - statistics-probability
+status: refined
 date created: Monday, November 7th 2022, 5:36:54 pm
 date modified: Sunday, August 16th 2026, 4:00:23 pm
 ---

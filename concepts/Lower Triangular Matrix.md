@@ -1,6 +1,7 @@
 ---
 tags:
   - linear-algebra
+status: refined
 aliases:
   - Lower Triangular Matrices
 date created: Wednesday, October 19th 2022, 12:28:20 pm

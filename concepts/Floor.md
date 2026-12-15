@@ -1,6 +1,7 @@
 ---
 aliases: []
-tags: [mathematics]
+tags: [mathematics/numbers]
+status: refined
 date created: Thursday, March 14th 2024, 3:26:11 pm
 date modified: Sunday, August 16th 2026, 4:14:24 pm
 ---

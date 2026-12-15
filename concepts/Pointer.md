@@ -1,6 +1,7 @@
 ---
 aliases: [Empty Pointer, Empty Pointers, NIL, Null Pointer, Null Pointers, Pointers, Index, Indices, Pointer Type, Pointer Types, Pointer Data Types, Pointer Data Type]
 tags: [computational-thinking]
+status: refined
 date created: Thursday, March 14th 2024, 12:45:25 pm
 date modified: Wednesday, September 30th 2026, 11:17:56 pm
 ---

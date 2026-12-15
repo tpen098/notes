@@ -5,6 +5,7 @@ aliases:
   - Operands
 tags:
   - language
+status: refined
 date created: Saturday, October 3rd 2026, 12:43:00 pm
 date modified: Saturday, October 3rd 2026, 12:45:54 pm
 ---

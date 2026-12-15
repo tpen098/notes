@@ -1,6 +1,7 @@
 ---
 aliases: [Elementary Transformation]
 tags: [linear-algebra]
+status: refined
 date created: Thursday, September 15th 2022, 2:40:55 pm
 date modified: Thursday, August 20th 2026, 6:26:03 pm
 ---

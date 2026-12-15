@@ -1,6 +1,7 @@
 ---
 aliases: [Random Variable Inner Products]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 7:12:00 pm
 date modified: Friday, August 21st 2026, 2:40:14 pm
 ---

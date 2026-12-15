@@ -2,7 +2,8 @@
 aliases:
   - Equivalence Relations
 tags:
-  - mathematics
+  - mathematics/relations
+status: refined
 date created: Wednesday, March 13th 2024, 10:33:48 am
 date modified: Wednesday, March 13th 2024, 10:36:13 am
 ---

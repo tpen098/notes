@@ -1,6 +1,7 @@
 ---
 aliases: [Marginal CDF]
 tags: [statistics-probability]
+status: refined
 date created: Tuesday, November 1st 2022, 2:38:29 pm
 date modified: Friday, August 21st 2026, 10:23:02 am
 ---

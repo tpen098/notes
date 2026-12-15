@@ -1,6 +1,7 @@
 ---
 aliases: [Rotated, Rotation Matrix, Rotations, Rotation Matrices]
 tags: [linear-algebra]
+status: refined
 date created: Thursday, September 22nd 2022, 7:33:54 pm
 date modified: Friday, August 21st 2026, 2:44:27 pm
 ---

@@ -3,7 +3,8 @@ aliases:
   - Symmetric
   - Symmetric Relations
 tags:
-  - mathematics
+  - mathematics/relations
+status: refined
 date created: Wednesday, March 13th 2024, 10:13:31 am
 date modified: Wednesday, March 13th 2024, 10:17:07 am
 ---

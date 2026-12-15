@@ -1,6 +1,7 @@
 ---
 aliases: [Solving for the Eigen Equations]
 tags: [linear-algebra]
+status: refined
 date created: Wednesday, October 19th 2022, 5:58:32 pm
 date modified: Friday, August 21st 2026, 2:59:21 pm
 ---

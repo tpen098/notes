@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Singular Value Matrices]
 date created: Wednesday, October 19th 2022, 7:10:31 pm
 date modified: Friday, August 21st 2026, 2:57:00 pm

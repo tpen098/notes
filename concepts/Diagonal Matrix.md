@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Diagonal Matrices]
 date created: Wednesday, October 19th 2022, 3:49:05 pm
 date modified: Tuesday, August 18th 2026, 9:47:10 pm

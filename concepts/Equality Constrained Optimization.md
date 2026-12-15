@@ -1,6 +1,7 @@
 ---
 aliases: [Equality Constrained Optimizations]
 tags: [optimization]
+status: refined
 date created: Tuesday, November 15th 2022, 2:28:26 pm
 date modified: Friday, August 21st 2026, 3:46:46 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Conditionally Independent]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 6:32:45 pm
 date modified: Sunday, August 16th 2026, 11:00:04 pm
 ---

@@ -4,6 +4,7 @@ aliases:
   - Sufficient Statistics
 tags:
   - statistics-probability
+status: refined
 date created: Wednesday, November 9th 2022, 10:11:14 am
 date modified: Thursday, August 20th 2026, 6:52:33 pm
 ---

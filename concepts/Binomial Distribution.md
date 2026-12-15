@@ -1,6 +1,7 @@
 ---
 aliases: [Binomial, Binomial Distributions]
 tags: [statistics-probability]
+status: refined
 date created: Monday, November 7th 2022, 5:44:35 pm
 date modified: Sunday, August 16th 2026, 9:16:44 pm
 ---

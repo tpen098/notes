@@ -1,6 +1,7 @@
 ---
 aliases: [Records, Key, Keys, Satellite Data, Satellite Datum, Field, Fields, Record Data Type, Record Data Types, Record Type, Record Types]
 tags: [computational-thinking, language]
+status: refined
 date created: Thursday, March 14th 2024, 11:10:51 am
 date modified: Wednesday, September 30th 2026, 11:16:32 pm
 ---

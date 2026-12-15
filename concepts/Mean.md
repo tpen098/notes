@@ -1,6 +1,7 @@
 ---
 aliases: [Means, Average, Averages]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 2:08:24 pm
 date modified: Friday, August 21st 2026, 2:06:30 pm
 ---

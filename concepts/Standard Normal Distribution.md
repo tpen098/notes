@@ -1,6 +1,7 @@
 ---
 aliases: [Standard Normal Distributions]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 7:44:42 pm
 date modified: Friday, August 21st 2026, 3:15:20 pm
 ---

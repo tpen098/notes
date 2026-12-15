@@ -1,6 +1,7 @@
 ---
 aliases: [Data Models]
 tags: [database]
+status: refined
 date created: Friday, August 21st 2026, 5:16:14 pm
 date modified: Friday, August 21st 2026, 5:18:30 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Identity Activation, Identity Activation Functions]
 tags: [optimization, machine-learning]
+status: refined
 date created: Monday, October 24th 2022, 1:53:12 pm
 date modified: Sunday, August 23rd 2026, 12:02:24 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: []
 tags: [linear-algebra]
+status: refined
 date created: Wednesday, October 19th 2022, 3:56:56 pm
 date modified: Thursday, August 20th 2026, 6:42:05 pm
 ---

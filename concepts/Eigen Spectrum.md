@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Spectrum, Eigen Spectrums, Spectrums]
 date created: Monday, October 17th 2022, 9:07:08 pm
 date modified: Thursday, August 20th 2026, 9:02:40 pm
