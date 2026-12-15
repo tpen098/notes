@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:58:17 pm
 
 ## Definition
 
-The [[Storage Manager]] is the component of the [[Database Engine]] that provides the interface between the low-level data stored in the [[Database]] and the application programs, and the [[Query|Queries]] submitted to the [[Database-Management System]]. It is responsible for the interaction between the file manager by translating [[Data-Definition Language]] statements into low-level file system commands. [^1]
+The [[Storage Manager]] is the component of the [[Database Engine]] that provides the interface between the low-level data stored in the [[Database]] and the application programs, and the [[Query|Queries]] submitted to the [[Database-Management System]]. It is responsible for the interaction with the file manager by translating [[Data-Manipulation Language]] statements into low-level file system commands. [^1]
 
 ## Components
 
