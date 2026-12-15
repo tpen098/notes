@@ -1,5 +1,5 @@
 ---
-aliases: [Time Switching, Concurrency]
+aliases: [Time Switching]
 tags: [computer-organization]
 status: refined
 date created: Saturday, August 15th 2026, 10:18:56 pm
