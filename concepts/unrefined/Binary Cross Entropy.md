@@ -3,6 +3,7 @@ aliases: []
 tags:
   - optimization
   - statistics-probability
+  - machine-learning
 date created: Tuesday, November 15th 2022, 1:17:26 pm
 date modified: Friday, August 21st 2026, 3:46:42 pm
 ---
