@@ -24,7 +24,7 @@ graph TB;
 
 ## Perfect Binary Tree
 
-Every internal node has two children and every leaf node are at the same level. Consequently, perfect binary trees are full binary trees as well.
+Every internal node has two children and every leaf node is at the same level. Consequently, perfect binary trees are full binary trees as well. [^2]
 
 ```mermaid
 graph TB;
@@ -38,7 +38,7 @@ graph TB;
 
 ## Complete Binary Tree
 
-A complete binary tree must have all of its levels filled except possibly the last one, whose nodes must be as far left as possible.
+A complete binary tree must have all of its levels filled except possibly the last one, whose nodes must be as far left as possible. [^3]
 
 ```mermaid
 graph TB;
@@ -51,11 +51,11 @@ graph TB;
 
 ## Degenerate or Pathological Binary Tree
 
-Each level only has a single child, either left or right. A special case of this is a skewed binary tree where all children are only from the left or only from the right.
+Every internal node has only a single child, either left or right, so each level holds a single node. A special case of this is a skewed binary tree where all children are only from the left or only from the right. [^4]
 
 ## Balanced Binary Tree
 
-A binary tree is balanced if the difference of level between the subtree of the left node from the subtree of the right node is not more than 1.
+A binary tree is (height-)balanced if, for **every** node, the heights of its left and right subtrees differ by at most 1. Checking only the subtrees of the root is not enough. [^5] [^6]
 
 ### Examples
 
@@ -87,4 +87,9 @@ graph TB;
 
 ## References
 
-[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix B.5.3, p. 1174 (full binary tree). Note: Quiwa's Data Structures, p. 148, uses "full" for what this note calls "perfect"
+[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix B.5.3, p. 1174 (full binary tree). Note: Quiwa's Data Structures, p. 148, uses "full" for what this note calls "perfect", and calls this note's "full" tree a "strictly binary tree" (p. 147)
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix B.5.3, p. 1174. Note: CLRS calls this a "complete binary tree" (all leaves at the same depth, all internal nodes of degree 2)
+[^3]: Data Structures (Quiwa), Session 6.1, p. 148. CLRS calls this shape a "nearly complete binary tree" (Ch. 6.1, p. 161)
+[^4]: Data Structures (Quiwa), Session 6.1, p. 147 (right- and left-skewed binary trees)
+[^5]: Data Structures (Quiwa), Session 14.2, p. 462 (Definition 14.2, HB(1)- or AVL tree)
+[^6]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 6.3, p. 219 (AVL tree)
