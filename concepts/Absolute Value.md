@@ -12,7 +12,7 @@ date modified: Friday, March 15th 2024, 12:42:13 pm
 
 ## Definition
 
-The [[Absolute Value]] of a [[Real Number]] $a$ is defined as the following [[concepts/Expression]] [^1]
+The [Absolute Value](Absolute%20Value.md) of a [Real Number](Real%20Number.md) $a$ is defined as the following [Expression](Expression.md) [^1]
 
 $$
 \lvert a \rvert =
@@ -26,7 +26,7 @@ $$
 
 ### Always Nonnegative
 
-The [[Absolute Value]] of a [[Real Number]] is always positive or zero [^1]
+The [Absolute Value](Absolute%20Value.md) of a [Real Number](Real%20Number.md) is always positive or zero [^1]
 
 $$
 \lvert a \rvert \geq 0
@@ -34,7 +34,7 @@ $$
 
 ### Sign Indifference
 
-Additionally, a [[Real Number]] and its negation $-a$ have the same [[Absolute Value]] [^1]
+Additionally, a [Real Number](Real%20Number.md) and its negation $-a$ have the same [Absolute Value](Absolute%20Value.md) [^1]
 
 $$
 \lvert a \rvert = \lvert -a \rvert 
@@ -51,7 +51,7 @@ $$
 
 ### Triangle Inequality
 
-The [[Absolute Value]] of the sum of [[Real Number|Real Numbers]] $a, b$ is less than or equal to the sum of the [[Absolute Value|Absolute Values]] [^1]
+The [Absolute Value](Absolute%20Value.md) of the sum of [Real Numbers](Real%20Number.md) $a, b$ is less than or equal to the sum of the [Absolute Values](Absolute%20Value.md) [^1]
 
 $$
 \lvert a + b \rvert \leq \lvert a \rvert + \lvert b \rvert 
@@ -59,7 +59,7 @@ $$
 
 ## Modulus
 
-The [[Absolute Value|Modulus]] or [[Absolute Value]] of a [[Complex Number]] $z = a + bi$ is the [[Root|Square Root]] of the sum of the terms, each with [[Exponent]] $2$ as shown [^1]
+The [Modulus](Absolute%20Value.md) or [Absolute Value](Absolute%20Value.md) of a [Complex Number](Complex%20Number.md) $z = a + bi$ is the [Square Root](Root.md) of the sum of the terms, each with [Exponent](Exponent.md) $2$ as shown [^1]
 
 $$
 \lvert z \rvert = \sqrt{ a^{2} + b^{2} }

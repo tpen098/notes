@@ -23,7 +23,7 @@ $$
 1
 $$
 
-Therefore, there exists a unique [[Variable]], called [[Angle]], $\omega \in [ 0, \pi ]$ between [[Vector Space|Vectors]] $x, y$
+Therefore, there exists a unique [Variable](Variable.md), called [Angle](Angle.md), $\omega \in [ 0, \pi ]$ between [Vectors](Vector%20Space.md) $x, y$
 
 $$
 \cos{\omega}

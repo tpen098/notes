@@ -13,7 +13,7 @@ The [[Database Administrator]] is the person who has central control over both t
 
 ## Functions
 
-1. [[Schema]] definition
+1. [Schema](Schema.md) definition
 2. Storage structure and access-method definition
 3. [[Schema]] and physical-organization modification
 4. Granting of authorization for data access

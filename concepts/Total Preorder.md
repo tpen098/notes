@@ -9,7 +9,7 @@ date modified: Wednesday, March 13th 2024, 10:58:38 am
 
 ## Definition
 
-A [[concepts/Total Relation]] that is [[Transitive Relation|Transitive]] but not necessarily either [[Symmetric Relation|Symmetric]] or [[Antisymmetric Relation|Antisymmetric]] [^1]
+A [Total Relation](Total%20Relation.md) that is [Transitive](Transitive%20Relation.md) but not necessarily either [Symmetric](Symmetric%20Relation.md) or [Antisymmetric](Antisymmetric%20Relation.md) [^1]
 
 ## References
 

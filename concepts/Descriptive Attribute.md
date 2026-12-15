@@ -15,7 +15,7 @@ A [[Descriptive Attribute]] is an [[Attribute]] of a [[Relationship Set]], e.g. 
 
 Visually, a [[Descriptive Attribute]] is represented by an undivided rectangle, linked with a dashed line to the diamond of its [[Relationship Set]]. [^2]
 
-![[Descriptive Attribute.png]]
+![Descriptive Attribute](Descriptive%20Attribute.png)
 
 Crow's-foot notation (Mermaid's `erDiagram`) has no diamonds, so a relationship with descriptive attributes is drawn as an associative [[Entity]] holding them, as shown below
 

@@ -18,13 +18,13 @@ $$
 
 ## Definition
 
-The following [[Matrix|matrix]] defined below is the [[Transformation Matrix]] of $\Phi$ (with respect to the [[Ordered Basis]] $B$ of $V$ and $C$ of $W$).
+The following [matrix](Matrix.md) defined below is the [Transformation Matrix](Transformation%20Matrix.md) of $\Phi$ (with respect to the [Ordered Basis](Ordered%20Basis.md) $B$ of $V$ and $C$ of $W$).
 
 $$
 A_{\Phi}(i, j) = a_{ij}
 $$
 
-If $\hat{x}$ is the coordinate [[Vector Space|Vector]] of $x \in V$ with respect to $B$ and $\hat{y}$ is the coordinate vector of $y = \Phi(x) \in W$ with respect to $C$, then the following can be used to map coordinates with respect to the [[Ordered Basis]] in $V$ to coordinates with respect to an ordered basis in $W$
+If $\hat{x}$ is the coordinate [Vector](Vector%20Space.md) of $x \in V$ with respect to $B$ and $\hat{y}$ is the coordinate vector of $y = \Phi(x) \in W$ with respect to $C$, then the following can be used to map coordinates with respect to the [Ordered Basis](Ordered%20Basis.md) in $V$ to coordinates with respect to an ordered basis in $W$
 
 $$
 \hat{y} = A_{\Phi} \hat{x}
@@ -45,7 +45,7 @@ $$
 \end{align}
 $$
 
-The [[Transformation Matrix]] $A_{\Phi}$ with respect to $B$ and $C$ satisfies $\Phi(b_k) = \sum_{i = 1}^4 \alpha_{ik} c_i$ for $k = 1, \ldots, 3$ and is given as the following:
+The [Transformation Matrix](Transformation%20Matrix.md) $A_{\Phi}$ with respect to $B$ and $C$ satisfies $\Phi(b_k) = \sum_{i = 1}^4 \alpha_{ik} c_i$ for $k = 1, \ldots, 3$ and is given as the following:
 
 $$
 A_{\Phi}

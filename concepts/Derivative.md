@@ -17,7 +17,7 @@ $$
 
 ## Multivariate Case
 
-For a multivariate [[Function]], the [[Partial Derivative]] is used instead
+For a multivariate [Function](Function.md), the [Partial Derivative](Partial%20Derivative.md) is used instead
 
 ## References
 

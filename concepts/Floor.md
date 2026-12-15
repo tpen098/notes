@@ -9,13 +9,13 @@ date modified: Sunday, August 16th 2026, 4:14:24 pm
 
 ## Definition
 
-For any [[Real Number]] $x$, the [[Floor]] $\lfloor x \rfloor$ is an [[concepts/Expression]] or [[Function]], defined as the largest [[Integer]] less than or equal to $x$ [^1]
+For any [Real Number](Real%20Number.md) $x$, the [Floor](Floor.md) $\lfloor x \rfloor$ is an [Expression](Expression.md) or [Function](Function.md), defined as the largest [Integer](Integer.md) less than or equal to $x$ [^1]
 
 ## Properties
 
 ### Inversion to Ceiling
 
-Given a [[Real Number]] $x$, the negative of a [[Floor]] is the [[Ceiling|Ceil]] of the negative of $x$ [^1]
+Given a [Real Number](Real%20Number.md) $x$, the negative of a [Floor](Floor.md) is the [Ceil](Ceiling.md) of the negative of $x$ [^1]
 
 $$
 -\lfloor x \rfloor = \lceil - x \rceil

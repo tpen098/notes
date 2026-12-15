@@ -9,17 +9,17 @@ date modified: Friday, August 21st 2026, 9:59:30 pm
 
 ## Definition
 
-The [[Query Processor]] is the component of the [[Database Engine]] that interprets, compiles, and evaluates the [[Data-Definition Language]] and [[Data-Manipulation Language]]. [^1]
+The [Query Processor](Query%20Processor.md) is the component of the [Database Engine](Database%20Engine.md) that interprets, compiles, and evaluates the [Data-Definition Language](Data-Definition%20Language.md) and [Data-Manipulation Language](Data-Manipulation%20Language.md). [^1]
 
 ## Components
 
 ### Data-Definition Language Interpreter
 
-This interprets the [[Data-Definition Language]] statements and records the definition in the [[Storage Manager#Data Dictionary|Data Dictionary]]. [^1]
+This interprets the [Data-Definition Language](Data-Definition%20Language.md) statements and records the definition in the [Data Dictionary](Storage%20Manager.md#Data%20Dictionary). [^1]
 
 ### Data-Manipulation Language Compiler
 
-This translates [[Data-Manipulation Language]] statements in a [[Query Language]] into an evaluation plan consisting of low-level instructions that the Query Evaluation Engine can understand. [^1]
+This translates [Data-Manipulation Language](Data-Manipulation%20Language.md) statements in a [Query Language](Query%20Language.md) into an evaluation plan consisting of low-level instructions that the Query Evaluation Engine can understand. [^1]
 
 ### Query Evaluation Engine
 

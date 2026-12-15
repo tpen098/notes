@@ -16,7 +16,7 @@ A [[Linear Independence|Linearly Independent]] [[Generating Set]] of $V$ is call
 Every [[Vector Space|Vector]] of $V$ is a [[Linear Combination]] of the [[Basis]] [[Vector Space|Vectors]], and this representation is unique: the coefficients of the [[Linear Combination]] are uniquely determined by the vector.
 
 > [!NOTE] Non-unique Property
-> Every [[Vector Space]] possesses a [[Basis]] and there is no unique [[Basis]]. However, all [[Basis]] have the same number of [[Set Membership|Elements]].
+> Every [Vector Space](Vector%20Space.md) possesses a [Basis](Basis.md) and there is no unique [Basis](Basis.md). However, all [Basis](Basis.md) have the same number of [Elements](Set%20Membership.md).
 
 ## Procedure to Find the Basis of a Subspace
 
@@ -26,7 +26,7 @@ Every [[Vector Space|Vector]] of $V$ is a [[Linear Combination]] of the [[Basis]
 
 ### Example
 
-For a [[Vector Subspace]] $U \subseteq \mathbb{R}^5$ spanned by the [[Vector Space|Vectors]]:
+For a [Vector Subspace](Vector%20Subspace.md) $U \subseteq \mathbb{R}^5$ spanned by the [Vectors](Vector%20Space.md):
 
 $$
 x_1 =
@@ -47,7 +47,7 @@ x_4 =
 \end{bmatrix}
 $$
 
-The first step would be to convert the spanning columns into a [[Matrix]]
+The first step would be to convert the spanning columns into a [Matrix](Matrix.md)
 
 $$
 \begin{bmatrix}
@@ -63,7 +63,7 @@ x_1 & x_2 & x_3 & x_4
 \end{bmatrix}
 $$
 
-The second step is to convert the [[Matrix]] into [[Matrix Row Echelon Form]]
+The second step is to convert the [Matrix](Matrix.md) into [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
 
 $$
 \begin{bmatrix}
@@ -83,7 +83,7 @@ $$
 \end{bmatrix}
 $$
 
-From the resulting [[Matrix]], column [[Vector Space|Vectors]] $x_1, x_2, x_4$ are a [[Basis]] of $U$
+From the resulting [Matrix](Matrix.md), column [Vectors](Vector%20Space.md) $x_1, x_2, x_4$ are a [Basis](Basis.md) of $U$
 
 ## References
 

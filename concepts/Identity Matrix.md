@@ -11,7 +11,7 @@ date modified: Sunday, August 23rd 2026, 11:52:51 am
 
 ---
 
-An [[Identity Matrix]] is a [[Square Matrix]] wherein all diagonal elements of the [[Matrix]] have a value of 1 and all other entries are 0
+An [Identity Matrix](Identity%20Matrix.md) is a [Square Matrix](unrefined/Square%20Matrix.md) wherein all diagonal elements of the [Matrix](Matrix.md) have a value of 1 and all other entries are 0
 
 $$
 I_n = [\delta_{ij}]:
@@ -33,7 +33,7 @@ $$
 
 ## Trace of the Identity Matrix
 
-The [[Matrix Trace]] of the Identity Matrix is equal to its dimension
+The [Matrix Trace](Matrix%20Trace.md) of the Identity Matrix is equal to its dimension
 
 $$tr(I_n)=n$$
 

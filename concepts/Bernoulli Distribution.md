@@ -19,7 +19,7 @@ $$
 
 ## Mean
 
-The [[Mean]] of a [[Bernoulli Distribution]] is equal to its describing parameter $\mu$ as shown in the following
+The [Mean](Mean.md) of a [Bernoulli Distribution](Bernoulli%20Distribution.md) is equal to its describing parameter $\mu$ as shown in the following
 
 $$
 \mathbb{E}[x] = \mu
@@ -27,7 +27,7 @@ $$
 
 ## Variance
 
-The [[Variance]] of a [[Bernoulli Distribution]] is equal to the product of parameter $\mu$ by $(1-\mu)$ as shown in the following
+The [Variance](Variance.md) of a [Bernoulli Distribution](Bernoulli%20Distribution.md) is equal to the product of parameter $\mu$ by $(1-\mu)$ as shown in the following
 
 $$
 \mathbb{V}[x] = \mu (1-\mu)
@@ -35,13 +35,13 @@ $$
 
 ## Exponential Family Representation
 
-Consider a [[Bernoulli Distribution]] described as the following
+Consider a [Bernoulli Distribution](Bernoulli%20Distribution.md) described as the following
 
 $$
 p(x|\mu) = \mu^x (1-\mu)^{1-x}, x \in \{ 0, 1 \}
 $$
 
-The expression can be rewritten as a member of the [[Exponential Family]] as shown in the following
+The expression can be rewritten as a member of the [Exponential Family](Exponential%20Family.md) as shown in the following
 
 $$
 \begin{align}
@@ -53,7 +53,7 @@ p(x|\mu)
 \end{align}
 $$
 
-The properties of the [[Exponential Family]] are listed as follows
+The properties of the [Exponential Family](Exponential%20Family.md) are listed as follows
 
 $$
 \begin{align}

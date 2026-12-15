@@ -9,13 +9,13 @@ date modified: Friday, August 21st 2026, 3:34:13 pm
 
 ## Definition
 
-If the following holds for a [[Symmetric Matrix]] $A$, then it is a [[Symmetric, Positive Semidefinite]] [[Matrix]]
+If the following holds for a [Symmetric Matrix](unrefined/Symmetric%20Matrix.md) $A$, then it is a [Symmetric, Positive Semidefinite](Symmetric%2C%20Positive%20Semidefinite.md) [Matrix](Matrix.md)
 
 $$
 \forall x \in V: x^{\top}Ax \geq 0
 $$
 
-where $V$ is a [[Vector Space]].
+where $V$ is a [Vector Space](Vector%20Space.md).
 
 ## Generation Using Self Matrix Transpose
 

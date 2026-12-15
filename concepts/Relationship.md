@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 1:42:27 pm
 
 ## Definition
 
-A [[Relationship]] is an association among [[Entity|Entities]]. [^1]
+A [Relationship](Relationship.md) is an association among [Entities](Entity.md). [^1]
 
 ## References
 

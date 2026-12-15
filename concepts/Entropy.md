@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 10:15:58 pm
 
 ## Definition
 
-The [[Entropy|Shannon Information Content]] or [[Entropy|Measure of Uncertainty]] from an outcome $x$ of a [[Random Variable]] $X$ is defined as the following
+The [Shannon Information Content](Entropy.md) or [Measure of Uncertainty](Entropy.md) from an outcome $x$ of a [Random Variable](Random%20Variable.md) $X$ is defined as the following
 
 $$
 h(x) = -\log(P(x))
@@ -23,7 +23,7 @@ $$
 
 ## Self Mutual Information
 
-The [[Mutual Information]] of a [[Random Variable]] $X$ with itself is its [[Entropy]]
+The [Mutual Information](Mutual%20Information.md) of a [Random Variable](Random%20Variable.md) $X$ with itself is its [Entropy](Entropy.md)
 
 $$I(X, X) = H(X)$$
 

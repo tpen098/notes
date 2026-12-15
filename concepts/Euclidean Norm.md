@@ -17,7 +17,7 @@ $$
 $$
 
 > [!NOTE]
-> The [[Euclidean Norm]] can also be interpreted as the square root of the vector's [[Dot Product]] with itself.
+> The [Euclidean Norm](Euclidean%20Norm.md) can also be interpreted as the square root of the vector's [Dot Product](Dot%20Product.md) with itself.
 
 ## References
 

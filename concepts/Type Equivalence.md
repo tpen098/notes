@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:21:46 pm
 
 ## Definition
 
-There is [[Type Equivalence|Data Type Equivalence]] between two [[Data Type|Data Types]] if an operand of one [[Data Type]] in a [[Programming Expression]] is substituted for one of the other type without needing [[Type Coercion]]. [^1]
+There is [Data Type Equivalence](Type%20Equivalence.md) between two [Data Types](Data%20Type.md) if an operand of one [Data Type](Data%20Type.md) in a [Programming Expression](Programming%20Expression.md) is substituted for one of the other type without needing [Type Coercion](Type%20Coercion.md). [^1]
 
 ### Name Type Equivalence
 

@@ -17,7 +17,7 @@ Let $V$ be a [[Vector Space]] and $\Omega: V \times V \rightarrow \mathbb{R}$ be
 
 ## Properties
 
-Consider a [[Vector Space]] $V$, for all $x, y, z \in V, \lambda, \psi \in \mathbb{R}$, the following holds for a [[Bilinear Mapping]]:
+Consider a [Vector Space](Vector%20Space.md) $V$, for all $x, y, z \in V, \lambda, \psi \in \mathbb{R}$, the following holds for a [Bilinear Mapping](Bilinear%20Mapping.md):
 
 $$
 \begin{align}
@@ -31,7 +31,7 @@ $$
 
 ## Symmetric
 
-A [[Bilinear Mapping]] is symmetric if the order of the arguments do not matter
+A [Bilinear Mapping](Bilinear%20Mapping.md) is symmetric if the order of the arguments do not matter
 
 $$
 \Omega(x, y) = \Omega(y, x), \forall x, y \in V
@@ -39,7 +39,7 @@ $$
 
 ## Positive Definite
 
-A [[Bilinear Mapping]] is positive definite if the following holds:
+A [Bilinear Mapping](Bilinear%20Mapping.md) is positive definite if the following holds:
 
 $$
 \forall x \in V \setminus \{ 0\}:

@@ -15,7 +15,7 @@ date modified: Sunday, August 23rd 2026, 11:54:27 am
 
 ## General Definition
 
-Given the following definition of a general vector-valued [[Function]]
+Given the following definition of a general vector-valued [Function](Function.md)
 
 $$
 f: \mathbb{R}^n \to \mathbb{R}^m \atop
@@ -32,7 +32,7 @@ f_{m}(x)
 \in \mathbb{R}^m
 $$
 
-The [[Partial Derivative]] of [[Function]] $f$ with respect to $x_i$ is defined as the following
+The [Partial Derivative](Partial%20Derivative.md) of [Function](Function.md) $f$ with respect to $x_i$ is defined as the following
 
 $$
 \frac{ \partial f }{ \partial x_{i} }
@@ -51,7 +51,7 @@ $$
 
 ### Jacobian
 
-The [[Partial Derivative|Partial Derivatives]] of every $f_{i}$ for every $x_i \in x$ can be collected into a [[Matrix]] as the [[Partial Derivative|Gradient]] of $f$ or [[Partial Derivative|Jacobian]] as shown in the following
+The [Partial Derivatives](Partial%20Derivative.md) of every $f_{i}$ for every $x_i \in x$ can be collected into a [Matrix](Matrix.md) as the [Gradient](Partial%20Derivative.md) of $f$ or [Jacobian](Partial%20Derivative.md) as shown in the following
 
 $$
 J = \nabla_{x}f=
@@ -69,7 +69,7 @@ J = \nabla_{x}f=
 $$
 
 > [!caution] Function with multiple inputs but singular output
-> For the special case wherein there is only one $f_i$, the [[Partial Derivative|Jacobian]] simplifies to the following row vector.
+> For the special case wherein there is only one $f_i$, the [Jacobian](Partial%20Derivative.md) simplifies to the following row vector.
 >
 >$$
 > 

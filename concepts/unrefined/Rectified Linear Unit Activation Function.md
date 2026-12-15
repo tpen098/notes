@@ -13,7 +13,7 @@ date modified: Friday, August 21st 2026, 2:42:08 pm
 
 ## Definition
 
-The [[Activation Function]] can be defined using the [[Rectified Linear Unit Activation Function]]
+The [Activation Function](Activation%20Function.md) can be defined using the [Rectified Linear Unit Activation Function](Rectified%20Linear%20Unit%20Activation%20Function.md)
 
 $$
 \sigma(x) = ReLU(x) = 
@@ -24,4 +24,4 @@ x, & x \geq 0 \\
 $$
 
 > [!note] Differentiability
-> The [[Rectified Linear Unit Activation Function]] is differentiable everywhere except $x=0$.
+> The [Rectified Linear Unit Activation Function](Rectified%20Linear%20Unit%20Activation%20Function.md) is differentiable everywhere except $x=0$.

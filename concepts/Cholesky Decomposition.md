@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 9:39:52 pm
 
 ## Definition
 
-A [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $A$ can be factorized into a [[Matrix Multiplication]] of [[Lower Triangular Matrix]] $L$ (that has positive diagonal elements) with the [[Matrix Transpose]] of itself $L^{\top}$.
+A [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) $A$ can be factorized into a [Matrix Multiplication](unrefined/Matrix%20Multiplication.md) of [Lower Triangular Matrix](unrefined/Lower%20Triangular%20Matrix.md) $L$ (that has positive diagonal elements) with the [Matrix Transpose](Matrix%20Transpose.md) of itself $L^{\top}$.
 
 $$
 A = \begin{bmatrix}
@@ -53,7 +53,7 @@ $$
 
 ### Cholesky Factor
 
-The [[Matrix]] $L$ is called the Cholesky Factor of $A$ and is unique.
+The [Matrix](Matrix.md) $L$ is called the Cholesky Factor of $A$ and is unique.
 
 ## Three by Three Cholesky Decomposition
 

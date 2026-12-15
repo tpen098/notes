@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 8:48:30 pm
 
 ## Definition
 
-A [[Query Language]] is the portion of the [[Data-Manipulation Language]] for information retrieval. [^1]
+A [Query Language](Query%20Language.md) is the portion of the [Data-Manipulation Language](Data-Manipulation%20Language.md) for information retrieval. [^1]
 
 ## References
 [^1]: Database System Concepts, Ch. 1.4.3, p. 15

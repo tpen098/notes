@@ -8,7 +8,7 @@ date modified: Friday, March 15th 2024, 11:45:05 am
 
 ## Definition
 
-An [[Infinite Series]] is the summation of an [[Infinite Sequence]] [^1]
+An [Infinite Series](Infinite%20Series.md) is the summation of an [Infinite Sequence](Infinite%20Sequence.md) [^1]
 
 ## References
 

@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 3:55:47 pm
 
 ## Automorphism
 
-An [[Automorphism]] is a [[Endomorphism]] that has the [[Bijective Property]]
+An [Automorphism](Automorphism.md) is a [Endomorphism](Endomorphism.md) that has the [Bijective Property](Bijective%20Property.md)
 
 $$
 \Phi: V \rightarrow V

@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 2:16:50 pm
 
 ## Statement
 
-The [[Norm]] of a [[Vector Space]] $V$ is a [[Function]] which assigns each [[Vector Space|Vector]] $x$ its length $||x|| \in \mathbb{R}$
+The [Norm](Norm.md) of a [Vector Space](../Vector%20Space.md) $V$ is a [Function](../Function.md) which assigns each [Vector](../Vector%20Space.md) $x$ its length $||x|| \in \mathbb{R}$
 
 $$
 \begin{align}
@@ -22,7 +22,7 @@ x \mapsto \lVert x \rVert
 $$
 
 > [!TLDR] TLDR
-> [[Norm]] is a measure of Length
+> [Norm](Norm.md) is a measure of Length
 
 ## Absolutely Homogeneous Property
 

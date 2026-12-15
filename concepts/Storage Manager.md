@@ -27,7 +27,7 @@ This is responsible for fetching data from disk storage into main memory, and de
 
 ### Transaction Manager
 
-![[Transaction Management#Definition]]
+![Transaction Management > Definition](Transaction%20Management.md#Definition)
 
 ## Data Structures
 

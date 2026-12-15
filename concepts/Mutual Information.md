@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:15:47 pm
 
 ## Definition
 
-Given two [[Random Variable|Random Variables]] $X, Y$, the [[Mutual Information]] measures the [[Mean|Average]] reduction in [[Entropy|Uncertainty]] about one of the [[Random Variable|Random Variables]] if the other is given. It is defined using the individual [[Entropy]] of the first [[Random Variable]] minus the [[Conditional Entropy]] given the second [[Random Variable]], defined as the following
+Given two [Random Variables](Random%20Variable.md) $X, Y$, the [Mutual Information](Mutual%20Information.md) measures the [Average](Mean.md) reduction in [Uncertainty](Entropy.md) about one of the [Random Variables](Random%20Variable.md) if the other is given. It is defined using the individual [Entropy](Entropy.md) of the first [Random Variable](Random%20Variable.md) minus the [Conditional Entropy](Conditional%20Entropy.md) given the second [Random Variable](Random%20Variable.md), defined as the following
 
 $$
 I(X;Y) = H(X) - H(X|Y) = H(Y) - H(Y|X) = I(Y;X)
@@ -23,7 +23,7 @@ $$0 \leq I(X;Y) \leq \min \{H(X), H(Y)\}$$
 
 ## Independent Events
 
-If the [[Random Variable|Random Variables]] $X, Y$ are [[Statistical Independence|Statistically Independent]], then their [[Mutual Information]] is zero as knowing the other doesn't provide a change of [[Entropy]] to the other [[Random Variable]]
+If the [Random Variables](Random%20Variable.md) $X, Y$ are [Statistically Independent](Statistical%20Independence.md), then their [Mutual Information](Mutual%20Information.md) is zero as knowing the other doesn't provide a change of [Entropy](Entropy.md) to the other [Random Variable](Random%20Variable.md)
 
 $$
 \begin{align}

@@ -9,17 +9,17 @@ date modified: Friday, August 21st 2026, 2:18:46 pm
 
 ## Statement
 
-Two [[Vector Space|Vectors]], $x, y$ are [[Orthogonal]] if and only if their [[Inner Product]] is zero.
+Two [Vectors](Vector%20Space.md), $x, y$ are [Orthogonal](Orthogonal.md) if and only if their [Inner Product](Inner%20Product.md) is zero.
 
 $$
 x \bot y:\langle x, y \rangle = 0
 $$
 
 > [!NOTE] General Concept of Perpendicularity
-> [[Orthogonal|Orthogonality]] is the generalization of the concept of perpendicularity to bilinear forms that do not have to be the [[Dot Product]]
+> [Orthogonality](Orthogonal.md) is the generalization of the concept of perpendicularity to bilinear forms that do not have to be the [Dot Product](Dot%20Product.md)
 
 > [!tip]
-> The $\bf{0}$-vector is [[Orthogonal]] to every vector in the [[Vector Space]]
+> The $\bf{0}$-vector is [Orthogonal](Orthogonal.md) to every vector in the [Vector Space](Vector%20Space.md)
 
 ## Example
 

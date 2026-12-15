@@ -9,13 +9,13 @@ date modified: Thursday, August 20th 2026, 6:45:49 pm
 
 ## Algorithm
 
-1. Establish the definition of the [[Cumulative Distribution Function]] for the [[Random Variable]] of interest $Y$ related to the initial [[Random Variable]] $X$
+1. Establish the definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) for the [Random Variable](Random%20Variable.md) of interest $Y$ related to the initial [Random Variable](Random%20Variable.md) $X$
 
 $$
 F_{Y}(y) = P(Y \leq y)
 $$
 
-1. Apply transformation to the [[Random Variable]] of interest
+1. Apply transformation to the [Random Variable](Random%20Variable.md) of interest
 
 $$
 F_{Y}(y) = P(U(X) \leq y)
@@ -33,7 +33,7 @@ $$
 F_{Y}(y) = \int_{a} ^{U^{-1}(y)} f(t) \, dt
 $$
 
-1. If the [[Probability Density Function]] is needed, find the [[Derivative]] of the previous step with respect to $y$
+1. If the [Probability Density Function](Probability%20Density%20Function.md) is needed, find the [Derivative](Derivative.md) of the previous step with respect to $y$
 
 $$
 f(y) = \frac{d}{dy} F_{Y}(y)
@@ -45,13 +45,13 @@ The [[Distribution Function Technique]] follows directly from the definition of 
 
 ## Example
 
-Consider a continuous [[Random Variable]] $X$ with [[Probability Density Function]] on $0 \leq x \leq 1$
+Consider a continuous [Random Variable](Random%20Variable.md) $X$ with [Probability Density Function](Probability%20Density%20Function.md) on $0 \leq x \leq 1$
 
 $$
 f(x) = 3 x^2
 $$
 
-To find the [[Probability Density Function]] $Y=X^2$, the steps are shown in the following
+To find the [Probability Density Function](Probability%20Density%20Function.md) $Y=X^2$, the steps are shown in the following
 
 $$
 \begin{align}

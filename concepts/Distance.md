@@ -20,7 +20,7 @@ d(x, y)
 $$
 
 > [!Note]
-> If the [[Dot Product]] is used as the [[Inner Product]], then the distance is called [[Distance|Euclidean Distance]].
+> If the [Dot Product](Dot%20Product.md) is used as the [Inner Product](Inner%20Product.md), then the distance is called [Euclidean Distance](Distance.md).
 
 ## References
 

@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 8:45:13 pm
 
 ## Definition
 
-The [[Procedural Data-Manipulation Language]] is a [[Data-Manipulation Language]] that requires users to specify what data are needed and how to get those data. [^1]
+The [Procedural Data-Manipulation Language](Procedural%20Data-Manipulation%20Language.md) is a [Data-Manipulation Language](Data-Manipulation%20Language.md) that requires users to specify what data are needed and how to get those data. [^1]
 
 ## References
 

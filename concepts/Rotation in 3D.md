@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:45:14 pm
 
 ## Statement
 
-With respect to the following standard [[Basis]]
+With respect to the following standard [Basis](Basis.md)
 
 $$
 \left \{

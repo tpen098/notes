@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:01:02 pm
 
 ---
 
-For $x \in \mathbb{R}^n \setminus \{ 0 \}$, the [[Matrix Spectral Norm|Spectral Norm]] of a [[Matrix]] $A \in \mathbb{R}^{m \times n}$ is defined as follows
+For $x \in \mathbb{R}^n \setminus \{ 0 \}$, the [Spectral Norm](Matrix%20Spectral%20Norm.md) of a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$ is defined as follows
 
 $$
 \lVert A \rVert_2

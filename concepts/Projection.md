@@ -9,15 +9,15 @@ date modified: Friday, August 21st 2026, 2:36:16 pm
 
 ## Statement
 
-Let $V$ be a [[Vector Space]] and $U \subseteq V$ a [[Vector Subspace]] of $V$.
+Let $V$ be a [Vector Space](Vector%20Space.md) and $U \subseteq V$ a [Vector Subspace](Vector%20Subspace.md) of $V$.
 
-A [[Linear Mapping]] $\pi: V \rightarrow U$ is called a [[Projection]] if the following holds
+A [Linear Mapping](Linear%20Mapping.md) $\pi: V \rightarrow U$ is called a [Projection](Projection.md) if the following holds
 
 $$\pi^2 = \pi \circ \pi = \pi$$
 
 ## Matrices Form
 
-Since a [[Linear Mapping]] can be expressed as a [[Transformation Matrix]], the [[Projection]] can be defined using a Projection Matrix $\bf{P_{\pi}}$ with the following property.
+Since a [Linear Mapping](Linear%20Mapping.md) can be expressed as a [Transformation Matrix](Transformation%20Matrix.md), the [Projection](Projection.md) can be defined using a Projection Matrix $\bf{P_{\pi}}$ with the following property.
 
 $$
 P_{\pi}^2
@@ -38,7 +38,7 @@ $$
 
 ### Orthonormal Basis Projection Matrix
 
-If the basis $B$ is an [[Orthonormal Basis]], then the [[Projection]] greatly simplifies to the following
+If the basis $B$ is an [Orthonormal Basis](Orthonormal%20Basis.md), then the [Projection](Projection.md) greatly simplifies to the following
 
 $$
 \pi_U(x) = BB^{\top} x

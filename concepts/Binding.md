@@ -34,7 +34,7 @@ A [[Binding]] is an association between an attribute and an entity, such as a [[
 
 ### Static Binding
 
-A [[Binding]] is static if it occurs before run time begins and remains unchanged throughout the [[Program]] [^1]
+A [Binding](Binding.md) is static if it occurs before run time begins and remains unchanged throughout the [Program](Program.md) [^1]
 
 ### Dynamic Binding
 

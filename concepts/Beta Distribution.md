@@ -20,7 +20,7 @@ $$
 
 ## Mean
 
-The [[Mean]] of a [[Beta Distribution]] is defined as the following
+The [Mean](Mean.md) of a [Beta Distribution](Beta%20Distribution.md) is defined as the following
 
 $$
 \mathbb{E}[\mu] = \dfrac{\alpha}{\alpha + \beta}
@@ -28,7 +28,7 @@ $$
 
 ## Variance
 
-The [[Variance]] of a [[Beta Distribution]] is defined as the following
+The [Variance](Variance.md) of a [Beta Distribution](Beta%20Distribution.md) is defined as the following
 
 $$
 \mathbb{V}[\mu] =
@@ -38,18 +38,18 @@ $$
 
 ## Intuition
 
-The [[Variable]] $\alpha$ moves the distribution towards $1$, whereas the [[Variable]] $\beta$ moves the distribution towards $0$.
+The [Variable](Variable.md) $\alpha$ moves the distribution towards $1$, whereas the [Variable](Variable.md) $\beta$ moves the distribution towards $0$.
 
 ### Special Cases
 
-- For $\alpha = \beta = 1$, the [[Beta Distribution]] becomes a [[Uniform Distribution]] $\mathcal{U}[0, 1]$
-- For $\alpha, \beta < 1$, the [[Beta Distribution]] spikes at $0$ and $1$
-- For $\alpha, \beta > 1$, the [[Beta Distribution]] is unimodal or has one spike
-- For $\alpha = \beta > 1$, the [[Beta Distribution]] is unimodal, symmetric, and centered (the [[Mean]] is $\frac{1}{2}$)
+- For $\alpha = \beta = 1$, the [Beta Distribution](Beta%20Distribution.md) becomes a [Uniform Distribution](unrefined/Uniform%20Distribution.md) $\mathcal{U}[0, 1]$
+- For $\alpha, \beta < 1$, the [Beta Distribution](Beta%20Distribution.md) spikes at $0$ and $1$
+- For $\alpha, \beta > 1$, the [Beta Distribution](Beta%20Distribution.md) is unimodal or has one spike
+- For $\alpha = \beta > 1$, the [Beta Distribution](Beta%20Distribution.md) is unimodal, symmetric, and centered (the [Mean](Mean.md) is $\frac{1}{2}$)
 
 ## Exponential Family Representation
 
-Given the [[Exponential Family]] representation of the [[Bernoulli Distribution]] as shown
+Given the [Exponential Family](Exponential%20Family.md) representation of the [Bernoulli Distribution](Bernoulli%20Distribution.md) as shown
 
 $$
 p(x|\mu)
@@ -60,7 +60,7 @@ x\log\left(
 \right)
 $$
 
-The canonical [[Conjugate Prior]] will then have the following form
+The canonical [Conjugate Prior](unrefined/Conjugate%20Prior.md) will then have the following form
 
 $$
 p(\mu|\alpha, \beta)
@@ -93,7 +93,7 @@ p(\mu|\alpha, \beta)
 )
 $$
 
-In non-[[Exponential Family]] representation, this reverts back to
+In non-[Exponential Family](Exponential%20Family.md) representation, this reverts back to
 
 $$
 p(\mu|\alpha, \beta) \propto

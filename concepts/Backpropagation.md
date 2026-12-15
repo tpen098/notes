@@ -83,7 +83,7 @@ $$
 A_{i} \operatorname{diag}(\sigma_{i}'(z_{i}))
 $$
 
-The alternative, general solution to the [[Partial Derivative]] of the [[Loss Function]] is defined as the following
+The alternative, general solution to the [Partial Derivative](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) is defined as the following
 
 $$
 \frac{ \partial L }{ \partial z_{i} } =

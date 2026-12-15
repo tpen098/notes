@@ -14,7 +14,7 @@ date modified: Friday, August 21st 2026, 3:47:52 pm
 
 ## Definition
 
-The [[Batch Cross Entropy]] is the [[Empirical Mean]] of the [[Cross Entropy]], [[Categorical Cross Entropy]], or [[Binary Cross Entropy]]. It is defined as the following:
+The [Batch Cross Entropy](Batch%20Cross%20Entropy.md) is the [Empirical Mean](../Empirical%20Mean.md) of the [Cross Entropy](Cross%20Entropy.md), [Categorical Cross Entropy](Categorical%20Cross%20Entropy.md), or [Binary Cross Entropy](Binary%20Cross%20Entropy.md). It is defined as the following:
 
 $$
 H_{b}(y, \hat{y}) =

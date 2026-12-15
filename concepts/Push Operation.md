@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:07:02 pm
 
 ## Definition
 
-The [[Push Operation]] $PUSH(S, x)$ or [[Push Operation|Enqueue Operation]] $ENQUEUE(S, x)$ is a specific [[Insert Operation]] wherein an [[Set Membership|Element]] $x$ is inserted at the relative edge or end of a [[Data Structure]] [^1]
+The [Push Operation](Push%20Operation.md) $PUSH(S, x)$ or [Enqueue Operation](Push%20Operation.md) $ENQUEUE(S, x)$ is a specific [Insert Operation](Insert%20Operation.md) wherein an [Element](Set%20Membership.md) $x$ is inserted at the relative edge or end of a [Data Structure](Data%20Structure.md) [^1]
 
 ## References
 

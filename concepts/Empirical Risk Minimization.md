@@ -15,7 +15,7 @@ $$
 f(x_{n}, \theta^*) = \hat{y}_{n} \approx y_{n}, \forall n
 $$
 
-Minimizing the [[Empirical Risk]] $R_{emp}$ of the [[Machine Learning Model|Predictor]] by a given [[Dataset]] requires finding the right parameters $\theta^*$.
+Minimizing the [Empirical Risk](Empirical%20Risk.md) $R_{emp}$ of the [Predictor](Machine%20Learning%20Model.md) by a given [Dataset](Dataset.md) requires finding the right parameters $\theta^*$.
 
 ## References
 

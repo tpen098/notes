@@ -26,7 +26,7 @@ $$
 
 ## Common Definition
 
-The usual definition of the [[Logarithm Function]] is the [[Logarithm Function|Common Logarithm Function]], which is a [[Logarithm Function]] with [[Exponent|Base]] $10$ [^2]
+The usual definition of the [Logarithm Function](Logarithm%20Function.md) is the [Common Logarithm Function](Logarithm%20Function.md), which is a [Logarithm Function](Logarithm%20Function.md) with [Base](Exponent.md) $10$ [^2]
 
 $$
 f(x) = \log_{10}x = \log x
@@ -34,7 +34,7 @@ $$
 
 ## Natural Definition
 
-Another common variant of the [[Logarithm Function]] is the [[Logarithm Function|Natural Logarithm Function]], which is a [[Logarithm Function]] with [[Exponent|Base]] being [[Euler's Number|Euler Number]] $e$ [^3]
+Another common variant of the [Logarithm Function](Logarithm%20Function.md) is the [Natural Logarithm Function](Logarithm%20Function.md), which is a [Logarithm Function](Logarithm%20Function.md) with [Base](Exponent.md) being [Euler Number](Euler%27s%20Number.md) $e$ [^3]
 
 $$
 f(x) = \log_{e} x = \ln x
@@ -60,7 +60,7 @@ $$
 
 ### Argument Powers and Scaling
 
-The [[Exponent]] of an [[Function|Argument]] $c$ can be removed from the [[Function|Argument]] to be a scaling factor of the [[Logarithm Function|Logarithm]] [^4]
+The [Exponent](Exponent.md) of an [Argument](Function.md) $c$ can be removed from the [Argument](Function.md) to be a scaling factor of the [Logarithm](Logarithm%20Function.md) [^4]
 
 $$
 \log_{a}(x^{c}) = c \log_{a} x
@@ -68,7 +68,7 @@ $$
 
 ### Change of Base Formula
 
-Given a [[Logarithm Function|Logarithm]] with [[Exponent|Base]] $a$, the [[Exponent|Base]] can be changed to $b$ by dividing it with a [[Logarithm Function|Logarithm]] with [[Exponent|Base]] $a$ and [[Function|Argument]] $b$ [^4]
+Given a [Logarithm](Logarithm%20Function.md) with [Base](Exponent.md) $a$, the [Base](Exponent.md) can be changed to $b$ by dividing it with a [Logarithm](Logarithm%20Function.md) with [Base](Exponent.md) $a$ and [Argument](Function.md) $b$ [^4]
 
 $$
 \log_{a} x 

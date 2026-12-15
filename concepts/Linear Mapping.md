@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 7:25:15 pm
 
 ## Statement
 
-For [[Vector Space|vector spaces]] $V, W$, a mapping $\Phi: V \rightarrow W$ is called a [[Linear Mapping]] if the following holds:
+For [vector spaces](Vector%20Space.md) $V, W$, a mapping $\Phi: V \rightarrow W$ is called a [Linear Mapping](Linear%20Mapping.md) if the following holds:
 
 $$
 \forall x, y \in V, \forall \lambda, \psi \in \mathbb{R}:

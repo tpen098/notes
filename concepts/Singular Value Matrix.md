@@ -37,7 +37,7 @@ $$
 $$
 
 > [!note] Equal row and column length
-> For $n = m$, the [[Singular Value Matrix]] reverts back into a [[Diagonal Matrix]].
+> For $n = m$, the [Singular Value Matrix](Singular%20Value%20Matrix.md) reverts back into a [Diagonal Matrix](Diagonal%20Matrix.md).
 
 ## Uniqueness of the Singular Value Matrix
 

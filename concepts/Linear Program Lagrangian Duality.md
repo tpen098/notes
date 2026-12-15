@@ -29,7 +29,7 @@ and under it $\mathfrak{D}(\lambda) = \min_{\theta} \mathfrak{L}(\theta, \lambda
 
 ## Definition
 
-This results to the [[Lagrangian Duality]] taking the following form.
+This results to the [Lagrangian Duality](Lagrangian%20Duality.md) taking the following form.
 
 $$
 \begin{align}

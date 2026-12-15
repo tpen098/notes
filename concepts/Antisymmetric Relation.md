@@ -9,10 +9,10 @@ date modified: Tuesday, August 18th 2026, 9:04:22 pm
 
 ## Definition
 
-A [[Binary Relation]] $R \subseteq A \times A$ is [[Antisymmetric Relation|Antisymmetric]] if the inclusion of the [[concepts/Tuple|Ordered Pair]] $(a, b)$ and $(b, a)$ in the [[Binary Relation]] implies $a = b$ [^1]
+A [Binary Relation](Binary%20Relation.md) $R \subseteq A \times A$ is [Antisymmetric](Antisymmetric%20Relation.md) if the inclusion of the [Ordered Pair](Tuple.md) $(a, b)$ and $(b, a)$ in the [Binary Relation](Binary%20Relation.md) implies $a = b$ [^1]
 
 > [!example]
-> Examples of an [[Antisymmetric Relation]] is the operators that include equality $\leq, \geq, =$ since if both $(a, b), (b, a)$ being included in the [[Binary Relation]] here implies equality
+> Examples of an [Antisymmetric Relation](Antisymmetric%20Relation.md) is the operators that include equality $\leq, \geq, =$ since if both $(a, b), (b, a)$ being included in the [Binary Relation](Binary%20Relation.md) here implies equality
 
 ## References
 

@@ -47,7 +47,7 @@ $$
 
 ## Independence of Basis
 
-Given a [Linear Mapping](Linear%20Mapping.md) $\Phi: V \to V$, where $V$ is a [Vector Space](Vector%20Space.md). Defining the trace of this map using the [[Matrix Trace]] representation of $\Phi$, $\Phi$ can be described using the [Transformation Matrix](Transformation%20Matrix.md).
+Given a [Linear Mapping](Linear%20Mapping.md) $\Phi: V \to V$, where $V$ is a [Vector Space](Vector%20Space.md). Defining the trace of this map using the [Matrix Trace](Matrix%20Trace.md) representation of $\Phi$, $\Phi$ can be described using the [Transformation Matrix](Transformation%20Matrix.md).
 
 For a different basis of $V$, the corresponding [[Transformation Matrix]] $B$ of $\Phi$ can be obtained by a [[Basis Change|basis change]] of the form $S^{-1}AS$. Using the [[#Invariance in Cyclic Permutations]], the following holds.
 
@@ -56,7 +56,7 @@ tr(B)=tr(S^{-1}AS)=tr(ASS^{-1})=tr(A)
 $$
 
 > [!note] Independent from Basis
-> Matrix representations of [[Linear Mapping|Linear Mappings]] are [[Basis]] dependent but the [[Matrix Trace|Trace]] of a [[Linear Mapping]] is independent of the [[Basis]].
+> Matrix representations of [Linear Mappings](Linear%20Mapping.md) are [Basis](Basis.md) dependent but the [Trace](Matrix%20Trace.md) of a [Linear Mapping](Linear%20Mapping.md) is independent of the [Basis](Basis.md).
 
 ## References
 

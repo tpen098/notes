@@ -13,7 +13,7 @@ date modified: Wednesday, September 30th 2026, 11:10:46 pm
 
 ## Definition
 
-The [[Array]] is a fixed-size, homogeneous (single [[Data Type]]) [[Contiguous Data Structure]] of [[Set Membership|Elements]] with the same type, defined as a [[Finite Sequence]] of [[Record|Records]] wherein the [[Record|Keys]] are sequential [[concepts/Pointer|Indices]], represented using the [[Whole Number|Set of Whole Numbers]] $\mathbb{W}$ [^1] [^3]
+The [Array](Array.md) is a fixed-size, homogeneous (single [Data Type](Data%20Type.md)) [Contiguous Data Structure](Contiguous%20Data%20Structure.md) of [Elements](Set%20Membership.md) with the same type, defined as a [Finite Sequence](Finite%20Sequence.md) of [Records](Record.md) wherein the [Keys](Record.md) are sequential [Indices](Pointer.md), represented using the [Set of Whole Numbers](Whole%20Number.md) $\mathbb{W}$ [^1] [^3]
 
 ```mermaid
 

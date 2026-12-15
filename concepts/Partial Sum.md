@@ -10,7 +10,7 @@ date modified: Friday, March 15th 2024, 11:21:24 am
 
 ## Definition
 
-The [[Partial Sum]] of a [[Finite Sequence]] or [[Infinite Sequence]] is the sum up to the $n$ [[Function|Values]] [^1]
+The [Partial Sum](Partial%20Sum.md) of a [Finite Sequence](Finite%20Sequence.md) or [Infinite Sequence](Infinite%20Sequence.md) is the sum up to the $n$ [Values](Function.md) [^1]
 
 $$
 S_{n} = \sum_{i=1}^{n} f(i)

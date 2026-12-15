@@ -16,7 +16,7 @@ date modified: Wednesday, August 26th 2026, 7:05:50 pm
 
 ## Definition
 
-A [[Primitive Data Type]] is a [[Data Type]] that is not defined in terms of other [[Data Type|Data Types]] [^1]
+A [Primitive Data Type](Primitive%20Data%20Type.md) is a [Data Type](Data%20Type.md) that is not defined in terms of other [Data Types](Data%20Type.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6, p. 262

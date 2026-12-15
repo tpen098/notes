@@ -9,7 +9,7 @@ date modified: Thursday, September 3rd 2026, 8:45:56 pm
 
 ## Definition
 
-A [[Relationship Set]] is a [[Set]] of [[Relationship|Relationships]] for the same type [^1]
+A [Relationship Set](Relationship%20Set.md) is a [Set](Set.md) of [Relationships](Relationship.md) for the same type [^1]
 
 ## Representation
 
@@ -22,10 +22,10 @@ $$
 	\}
 $$
 
-In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [[Relationship Instance]] [^1]
+In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [Relationship Instance](Relationship%20Instance.md) [^1]
 
 > [!INFO] Example
-> Consider an [[Entity Set]] for students $E_{s}$ and instructors $E_{I}$. With the [[Relationship Set]] Advisor $A$, a tuple of a student and instructor $(e_{s}, e_{i})$ is within the [[Relationship Set]] $(e_{s}, e_{i}) \in A$
+> Consider an [Entity Set](Entity%20Set.md) for students $E_{s}$ and instructors $E_{I}$. With the [Relationship Set](Relationship%20Set.md) Advisor $A$, a tuple of a student and instructor $(e_{s}, e_{i})$ is within the [Relationship Set](Relationship%20Set.md) $(e_{s}, e_{i}) \in A$
 
 ## Primary Key
 

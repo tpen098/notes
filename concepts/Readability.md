@@ -10,9 +10,9 @@ date modified: Wednesday, September 30th 2026, 4:56:10 pm
 
 ## Context
 
-[[Readability]] is one of the most important criteria for judging a [[Language|Programming Language]]. It establishes the ease of reading and understanding [[Program|Programs]] [^1]
+[Readability](Readability.md) is one of the most important criteria for judging a [Programming Language](Language.md). It establishes the ease of reading and understanding [Programs](Program.md) [^1]
 
-This criteria can be divided into four sections: [[Simplicity]], [[Orthogonality]], [[Data Type|Data Types]], and [[Syntax]] Design.
+This criteria can be divided into four sections: [Simplicity](Simplicity.md), [Orthogonality](Orthogonality.md), [Data Types](Data%20Type.md), and [Syntax](Syntax.md) Design.
 
 
 ## References

@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:55:13 am
 
 ## Definition
 
-The [[Angle]] between two [[Random Variable|Random Variables]] $X, Y$, can be determined using the [[Random Variable Inner Product]] of the two over the product of their [[Random Variable Length]]. This ends up being the [[Correlation]] of the two [[Random Variable|Random Variables]] as shown in the following
+The [Angle](Angle.md) between two [Random Variables](Random%20Variable.md) $X, Y$, can be determined using the [Random Variable Inner Product](Random%20Variable%20Inner%20Product.md) of the two over the product of their [Random Variable Length](Random%20Variable%20Length.md). This ends up being the [Correlation](unrefined/Correlation.md) of the two [Random Variables](Random%20Variable.md) as shown in the following
 
 $$
 \cos\theta

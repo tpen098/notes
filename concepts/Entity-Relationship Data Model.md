@@ -18,7 +18,7 @@ date modified: Monday, August 31st 2026, 9:49:27 pm
 
 ## Definition
 
-An [[Entity-Relationship Data Model]] is a [[Data Model]] and collection of objects, called [[Entity|Entities]] and their [[Relationship|Relationships]] with one another. [^1][^2]
+An [Entity-Relationship Data Model](Entity-Relationship%20Data%20Model.md) is a [Data Model](Data%20Model.md) and collection of objects, called [Entities](Entity.md) and their [Relationships](Relationship.md) with one another. [^1][^2]
 
 ## References
 

@@ -9,7 +9,7 @@ date modified: Wednesday, March 13th 2024, 2:00:32 pm
 
 ## Definition
 
-A [[Binomial]] is an [[concepts/Expression]] consisting of the addition of two [[Monomial|Monomials]] with the same [[Variable]] $x$ and two constant [[Real Number|Real Numbers]] $a_{1}, a_{0}$ as shown [^1]
+A [Binomial](Binomial.md) is an [Expression](Expression.md) consisting of the addition of two [Monomials](Monomial.md) with the same [Variable](Variable.md) $x$ and two constant [Real Numbers](Real%20Number.md) $a_{1}, a_{0}$ as shown [^1]
 
 $$
 a_{1} x^{k_{1}} + a_{0} x^{k_{0}}, \quad k_{1} \neq k_{0}

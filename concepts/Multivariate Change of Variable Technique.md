@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:13:57 pm
 
 ## Probability Density Function
 
-Let $f(x)$ be the [[Probability Density Function]] of a multivariate, continuous [[Random Variable]] $X$. If the vector-valued [[Function]] $y=U(x)$ is differentiable and invertible for all values of $x$, then for corresponding values of $y$, the [[Probability Density Function]] $Y = U(X)$ is given as the following
+Let $f(x)$ be the [Probability Density Function](Probability%20Density%20Function.md) of a multivariate, continuous [Random Variable](Random%20Variable.md) $X$. If the vector-valued [Function](Function.md) $y=U(x)$ is differentiable and invertible for all values of $x$, then for corresponding values of $y$, the [Probability Density Function](Probability%20Density%20Function.md) $Y = U(X)$ is given as the following
 
 $$
 f(y) =
@@ -23,7 +23,7 @@ $$
 
 ## Example
 
-Consider a [[Random Variable]] $X$ with the following states
+Consider a [Random Variable](Random%20Variable.md) $X$ with the following states
 
 $$
 x = \begin{bmatrix}
@@ -31,7 +31,7 @@ x_{1}\\ x_{2}
 \end{bmatrix}
 $$
 
-with the following [[Probability Density Function]]
+with the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 f \left(
@@ -52,7 +52,7 @@ x_{1}\\ x_{2}
 \right)
 $$
 
-For a [[Linear Mapping|Linear Transformation]] with [[Matrix]] $A$ defined as shown
+For a [Linear Transformation](Linear%20Mapping.md) with [Matrix](Matrix.md) $A$ defined as shown
 
 $$
 A =
@@ -66,7 +66,7 @@ d & -b \\ -c & a \\
 \end{bmatrix}
 $$
 
-The [[Random Variable]] of interest $Y$, with states formed as $y = Ax$ can be obtained using the [[Multivariate Change of Variable Technique]].
+The [Random Variable](Random%20Variable.md) of interest $Y$, with states formed as $y = Ax$ can be obtained using the [Multivariate Change of Variable Technique](Multivariate%20Change%20of%20Variable%20Technique.md).
 
 $$
 f_{x}(A^{-1}y)

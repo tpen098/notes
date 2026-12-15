@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 5:49:47 pm
 
 # Object-Based Data Model
 
-The [[Object-Based Data Model]] is an extension of the [[Relational Data Model]] by providing a richer [[Data Type]] system, including complex [[Data Type|Data Types]] and object orientation. [^1]
+The [Object-Based Data Model](Object-Based%20Data%20Model.md) is an extension of the [Relational Data Model](Relational%20Data%20Model.md) by providing a richer [Data Type](Data%20Type.md) system, including complex [Data Types](Data%20Type.md) and object orientation. [^1]
 
 ## References
 

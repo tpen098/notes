@@ -15,7 +15,7 @@ date modified: Thursday, September 3rd 2026, 8:58:08 pm
 
 ## Definition
 
-A [[Strong Entity Set]] is an [[Entity Set]] that is not a [[Weak Entity Set|Weak Entity]] [^1]
+A [Strong Entity Set](Strong%20Entity%20Set.md) is an [Entity Set](Entity%20Set.md) that is not a [Weak Entity](Weak%20Entity%20Set.md) [^1]
 
 ## References
 [^1]: Database System Concepts, Ch. 6.5.3, p. 259

@@ -15,7 +15,7 @@ date modified: Friday, August 21st 2026, 2:07:16 pm
 
 ## Definition
 
-The [[Loss Function]] can be defined as the [[Mean]] of the [[Least Squares Error|L2 Loss]] by batch size $b_n$
+The [Loss Function](Loss%20Function.md) can be defined as the [Mean](../Mean.md) of the [L2 Loss](../Least%20Squares%20Error.md) by batch size $b_n$
 
 $$
 

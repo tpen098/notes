@@ -18,7 +18,7 @@ $$
 $$
 
 > [!NOTE] Function with Singular Output
-> For a univariate [[Function]], the [[Derivative]] simplifies to the following
+> For a univariate [Function](Function.md), the [Derivative](Derivative.md) simplifies to the following
 >
 > $$
 > \frac{ d g(f(x)) }{ dx }
