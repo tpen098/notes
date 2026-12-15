@@ -14,7 +14,7 @@ date modified: Friday, August 21st 2026, 3:13:26 pm
 
 ## Definition
 
-Consider a [[Vector Space]] $V = (\mathcal{V}, +, \cdot)$ and a [[Generating Set]] $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The [[Set]] of all [[Linear Combination|Linear Combinations]] of [[Vector Space|Vectors]] in $\mathcal{A}$ is called the [[Span]] of $\mathcal{A}$.
+Consider a [[Vector Space]] $V = (\mathcal{V}, +, \cdot)$ and a [[Set]] of [[Vector Space|Vectors]] $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The [[Set]] of all [[Linear Combination|Linear Combinations]] of [[Vector Space|Vectors]] in $\mathcal{A}$ is called the [[Span]] of $\mathcal{A}$. If $\mathcal{A}$ is a [[Generating Set]] of $V$ (it spans $V$), we write
 
 $$
 V = span[A]=span[x_1, \ldots, x_k]
@@ -22,4 +22,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.2, pp. 44
+1. Mathematics for Machine Learning, Ch.2, p. 44
