@@ -15,6 +15,5 @@ date modified: Wednesday, September 30th 2026, 4:56:10 pm
 This criteria can be divided into four sections: [[Simplicity]], [[Orthogonality]], [[Data Type|Data Types]], and [[Syntax]] Design.
 
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 1, pp. 31 - 33
+## References
+[^1]: Concepts of Programming Languages, Ch. 1, pp. 31 - 33
