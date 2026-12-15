@@ -31,7 +31,7 @@ It can be thought of as a "soft" version of the Heaviside step function $H(x) = 
 
 ## References
 
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, pp. 50-51
+[^1]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, pp. 51-52
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, p. 52
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, p. 51
 [^4]: Probabilistic Machine Learning - An Introduction, Ch. 13.4.3, p. 448
