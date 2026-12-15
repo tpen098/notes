@@ -1,6 +1,6 @@
 ---
 aliases: [Integers, Set of Integers]
-tags: [mathematics]
+tags: [mathematics/numbers]
 date created: Tuesday, March 12th 2024, 4:33:47 am
 date modified: Friday, August 21st 2026, 9:53:32 am
 ---

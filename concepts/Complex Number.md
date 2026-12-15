@@ -1,6 +1,6 @@
 ---
 aliases: [Complex, Complex Numbers, Imaginary, Imaginary Number, Imaginary Numbers, Imaginary Part, Imaginary Parts, Imaginary Unit, Imaginary Units, Real Part, Real Parts, Set of Complex Numbers]
-tags: [mathematics]
+tags: [mathematics/numbers]
 date created: Friday, March 15th 2024, 10:22:41 am
 date modified: Tuesday, August 18th 2026, 9:31:23 pm
 ---
