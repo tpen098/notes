@@ -23,6 +23,5 @@ Interacts with the system without writing [[Program|Programs]]. They make direct
 
 Writes specialized [[Database Application|Database Applications]] that do not fit the traditional data-processing framework. They store information like graphic data, audio, or video. [^1]
 
-## Reference
-
-[1]: Database System Concepts, p. 24
+## References
+[^1]: Database System Concepts, p. 24
