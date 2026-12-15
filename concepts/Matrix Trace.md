@@ -25,7 +25,7 @@ $$
 
 ## Trace of Matrix Sum
 
-$$tr(A+B) = tr(A) + tr(B), A, B \in \mathbb{R}^{m \times n}$$
+$$tr(A+B) = tr(A) + tr(B), A, B \in \mathbb{R}^{n \times n}$$
 
 ## Trace of Matrix Scaling
 
@@ -60,4 +60,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.2, pp. 103-104, 113
+1. Mathematics for Machine Learning, Ch.4, pp. 103-104, 113
