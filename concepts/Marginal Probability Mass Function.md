@@ -17,10 +17,10 @@ $$
 
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Marginal Probability Mass Function]] $P(X=x_{i})$ is given as the sum of the entire column of $x_i$ if the following array were used to represent the probabilities
+Given [[Random Variable|Random Variables]] $X, Y$, the [[Marginal Probability Mass Function]] $P(X=x_{i})$ is given as the sum of the entire row of $x_i$ if the following array were used to represent the probabilities
 
 $$
-P(X=x_{i}) = \frac{\sum_{{i=1}}^n n_{(i,j)}}{\sum n}
+P(X=x_{i}) = \frac{\sum_{j=1}^n n_{(i,j)}}{\sum n}
 $$
 
 $$
