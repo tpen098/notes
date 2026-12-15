@@ -11,8 +11,9 @@ date modified: Friday, August 21st 2026, 3:15:05 pm
 
 ---
 
-The [[Standard Deviation]] $\sigma(x)$ is defined as the [[Root|Square Root]] of the [[Variance]] [^1]
+The [[Standard Deviation]] $\sigma(x)$ is defined as the [[Root|Square Root]] of the [[Variance]] [^1][^2]
 
 ## References
 
 [^1]: Mathematics for Machine Learning, p. 190
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1195
