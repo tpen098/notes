@@ -32,10 +32,10 @@ $$
 
 ### Change of Base
 
-For $a > 0$, $b > 0$, $b \neq 1$, any [Logarithm](Logarithm.md) can be written in terms of the natural logarithm [^3] [^4]
+For $a > 0$, $b > 0$, $a \neq 1$, $b \neq 1$, and any [Real Number](../Real%20Number.md) $x > 0$, a [Logarithm](Logarithm.md) can be rewritten in any other base, typically the natural logarithm [^3] [^4]
 
 $$
-\log_b a = \frac{\ln a}{\ln b}
+\log_a x = \frac{\log_b x}{\log_b a} = \frac{\ln x}{\ln a}
 $$
 
 > [!NOTE]
