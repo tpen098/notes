@@ -12,7 +12,7 @@ date modified: Thursday, August 20th 2026, 7:14:03 pm
 [[Derivative|Derivatives]] or [[Partial Derivative|Partial Derivatives]] may be applied repeatedly or in cascade as long as the [[Function]] is _differentiable_
 
 $$
-\frac{ \partial^n f}{ \partial x_n^{a_{n}} \partial x_{n-1}^{a_{n-1}} \dots \partial x_{1}^{a_{1}} }
+\frac{ \partial^{a_{1} + \dots + a_{n}} f}{ \partial x_n^{a_{n}} \partial x_{n-1}^{a_{n-1}} \dots \partial x_{1}^{a_{1}} }
 :=
 \frac{ \partial }{ \partial x_{n} }
 \overset{a_{n}}{\dots}
@@ -26,6 +26,8 @@ $$
 \frac{ \partial }{ \partial x_{1} }
 f
 $$
+
+Here $a_{i}$ is the number of times the [[Partial Derivative]] with respect to $x_{i}$ is applied, so the total order of the [[Derivative]] is $a_{1} + \dots + a_{n}$.
 
 ## References
 
