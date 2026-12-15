@@ -21,7 +21,7 @@ d: V \times V \rightarrow \mathbb{R} \\
 $$
 
 > [!tldr] TLDR
-> [[Metric]] is a measure of distance, e.g. the one induced by an [[Inner Product]] $d(x, y) = \lVert x - y \rVert = \sqrt{ \langle x - y, x - y \rangle }$
+> [[Metric]] is a measure of [[Distance|distance]], e.g. the one induced by an [[Inner Product]] $d(x, y) = \lVert x - y \rVert = \sqrt{ \langle x - y, x - y \rangle }$
 
 ## Positive Definite Property
 
