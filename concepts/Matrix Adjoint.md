@@ -11,12 +11,17 @@ date modified: Friday, August 21st 2026, 10:26:08 am
 
 The [[Matrix Adjoint|Adjoint]] of a [[Square Matrix]] $A_n$ is the [[Matrix Transpose]] of the cofactor matrix $C = [c_{ij} = A_{ij}]$ (as defined in [[Matrix Determinant]])
 
+> [!note] Terminology
+> This matrix is also called the **adjugate**. In other contexts "adjoint" means the conjugate transpose $A^{*}$, which is a different matrix.
+
+The sign pattern below is drawn for even $n$; in general the $(i, j)$ cofactor is $(-1)^{i+j} M_{ij}$.
+
 $$
 A = \begin{bmatrix}
 	a_{11} & a_{12} & \ldots & a_{1n} \\
 	a_{21} & a_{22} & \ldots & a_{2n} \\
 	\vdots & \vdots & \ddots & \vdots \\
-	a_{m1} & a_{m2} & \ldots & a_{mn}
+	a_{n1} & a_{n2} & \ldots & a_{nn}
 	\end{bmatrix}
 $$
 
