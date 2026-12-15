@@ -25,7 +25,7 @@ $$
 \begin{align}
 f(y_{n}, \hat{y}_{n})
 &= \lVert y_{n} - \hat{y}_{n} \rVert_{1} \\
-&= \sum_{i=1}^n \lvert \hat{y}_{n, i} - y_{i} \rvert
+&= \sum_{i=1}^n \lvert \hat{y}_{n, i} - y_{n, i} \rvert
 \end{align}
 $$
 
@@ -39,7 +39,7 @@ f(y_{n}, \hat{y}_{n})
 &= \frac{1}{n}
 \lVert y_{n} - \hat{y}_{n} \rVert_{1} \\
 &= \frac{1}{n}
-\sum_{i=1}^n \lvert \hat{y}_{n, i} - y_{i} \rvert
+\sum_{i=1}^n \lvert \hat{y}_{n, i} - y_{n, i} \rvert
 \end{align}
 $$
 
