@@ -17,5 +17,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, p. 184
-2. Applied Statistics and Probability for Engineers, p. 100
+1. Applied Statistics and Probability for Engineers, p. 100
