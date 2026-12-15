@@ -27,7 +27,7 @@ output = a, b, c, d, e, f
 ```
 
 > [!NOTE]+
-> No recursive approach due to its reliance on a queue system
+> Usually implemented iteratively with a queue rather than recursively, since the nodes are visited level by level instead of subtree by subtree
 
 ## Algorithm
 
@@ -38,8 +38,8 @@ Initialize a queue and place the root.
 ### Iteration
 
 While the queue is not empty:
- 1. Pop the queue and display, check, or store the popped node's value
- 2. Add the children of the popped node from leftmost to rightmost (if any)
+ 1. [[Dequeue Operation|Dequeue]] the front node and display, check, or store its value
+ 2. [[Push Operation|Enqueue]] the children of the dequeued node from leftmost to rightmost (if any)
 
 ### Worst Case Complexities
 
