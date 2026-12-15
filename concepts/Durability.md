@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:48:49 pm
 
 ## Definition
 
-[[Durability]] refers to the persistence of values in a [[Database]] despite the possibility of system failure. [^1]
+[[Durability]] is the requirement that, after a [[Transaction]] completes successfully, the changes it made to the [[Database]] persist despite the possibility of system failure. [^1]
 
 ## References
 
