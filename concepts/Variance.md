@@ -17,7 +17,7 @@ $$
 = \mathbb{E}_{X, X}[x^2] - \mathbb{E}_{X}[x]^2
 $$
 
-Equivalently, with $\mu = \mathbb{E}_{X}[x]$ the [[Mean]] of the [[Random Variable]], the [[Variance]] is the expected squared deviation from the [[Mean]]
+Equivalently, with $\mu = \mathbb{E}_{X}[x]$ the [[Mean]] of the [[Random Variable]], the [[Variance]] is the expected squared deviation from the [[Mean]] [^1][^2]
 
 $$
 \mathbb{V}_{X}[x] := \mathbb{E}_{X}[(x-\mu)^2]
@@ -76,4 +76,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 190, 193-194
+[^1]: Mathematics for Machine Learning, pp. 190, 193-194
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, pp. 1194-1195
