@@ -35,4 +35,4 @@ Two [[Function|Functions]] $f, g$ are considered equal if they have the same [[F
 
 ## References
 
-[1]: Introduction to Algorithms, pp. 1161-1162
+[^1]: Introduction to Algorithms, pp. 1161-1162
