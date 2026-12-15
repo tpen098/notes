@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:31:09 pm
 
 ## Marginal Probability Mass Function via Joint Probability Mass Function
 
-For [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Discrete [[Target Space]], the [[Marginal Probability Mass Function]] $p(x_{i})$ can be defined as sequential summations of the [[Joint Probability Mass Function]] $p(x_{1}, \dots, x_{n})$ with respect to every [[Target Space]] except $\mathcal{T}_{i}$
+For [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Discrete [[Target Space]], the [[Marginal Probability Mass Function]] $p(x_{i})$ can be defined as sequential summations of the [[Joint Probability Mass Function]] $p(x_{1}, \dots, x_{n})$ with respect to every [[Target Space]] except $\mathcal{T}_{i}$ [^1][^2][^3]
 
 $$ p(x_{i}) =
 \sum_{x_{1}}
@@ -51,5 +51,6 @@ Where the integrations are all over points in the range $X = \{ X_1,\dots, X_{n}
 
 ## References
 
-1. Mathematics for Machine Learning, p. 184
-2. Applied Statistics and Probability for Engineers, p. 108
+[^1]: Mathematics for Machine Learning, p. 184
+[^2]: Applied Statistics and Probability for Engineers, p. 108
+[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192
