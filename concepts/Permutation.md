@@ -21,7 +21,7 @@ A [[Permutation]] of a finite [[Set]] $S$ is a [[Finite Sequence]] of all of the
 Furthermore, a [[Permutation]] can have a length $k$ smaller than the [[Set Cardinality|Cardinality]] of the [[Set]] $n = \lvert S \rvert$ [^1]
 
 > [!example]
-> Given a [[Set]] $S = \{ a, b, c \}$ then $S$ has twelve possible [[Permutation|Permutations]] of length $k=2$
+> Given a [[Set]] $S = \{ a, b, c, d \}$ then $S$ has twelve possible [[Permutation|Permutations]] of length $k=2$
 > 
 > $$
 > ab, ac, ad, ba, bc, bd, ca, cb, cd, da, db, dc
