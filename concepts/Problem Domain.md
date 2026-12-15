@@ -19,6 +19,5 @@ flowchart LR
 	SG1 --> SG2
 ```
 
-## Reference
-
-[1]: Data Structures, p. 2
+## References
+[^1]: Data Structures, p. 2
