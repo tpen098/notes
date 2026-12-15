@@ -16,6 +16,5 @@ A [[Static-Dynamic Variable]] is a [[Program Variable]] that is [[Binding|Bound]
 > An example of a [[Static-Dynamic Variable]] is setting the size of an array before using it `array[100]`
 
 
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 5, pp. 231-232
+## References
+[^1]: Concepts of Programming Languages, Ch. 5, pp. 231-232
