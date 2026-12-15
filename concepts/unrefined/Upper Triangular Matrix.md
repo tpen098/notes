@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:42:06 pm
 
 ## Definition
 
-An [[Upper Triangular Matrix]] is a [[Matrix]] wherein all elements to the left and below the diagonal components are zero.
+An [[Upper Triangular Matrix]] is a [[Matrix]] wherein all elements to the left and below the diagonal components are zero. [^1]
 
 $$
 A = [a_{ij}]:
@@ -29,3 +29,7 @@ A_{m \times n} = \begin{bmatrix}
 	0 & 0 & 0 &\ldots & a_{mn}
 	\end{bmatrix}
 $$
+
+## References
+
+[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1216
