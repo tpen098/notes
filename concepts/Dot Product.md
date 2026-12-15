@@ -1,7 +1,7 @@
 ---
 tags: [linear-algebra]
 status: refined
-aliases: [Scalar Product, Scalar, Dot Products]
+aliases: [Scalar Product, Dot Products]
 date created: Tuesday, September 20th 2022, 5:41:57 pm
 date modified: Thursday, August 20th 2026, 6:18:52 pm
 ---
