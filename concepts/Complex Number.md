@@ -56,4 +56,4 @@ $$
 
 ## References
 
-[1]: Precalculus - Calculus for Mathematics, pp. 59-61
+[^1]: Precalculus - Mathematics for Calculus, pp. 59-61
