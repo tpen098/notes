@@ -26,7 +26,7 @@ $$
 
 ### Correlation Matrix
 
-For a random vector $x$ with auto-covariance [Matrix](../Matrix.md) $K_{xx} = \Sigma$, the correlation matrix has entries $\operatorname{corr}[X_{i}, X_{j}]$ and ones on the diagonal: [^1] [^2]
+For a random vector $x$ with auto-covariance [Matrix](../Matrix.md) $K_{xx} = \Sigma$, the correlation matrix has entries $\operatorname{corr}[X_{i}, X_{j}]$ and ones on the diagonal: [^3]
 
 $$
 \operatorname{corr}(x) = \operatorname{diag}(K_{xx})^{-\frac{1}{2}} \, K_{xx} \, \operatorname{diag}(K_{xx})^{-\frac{1}{2}}
@@ -36,3 +36,4 @@ $$
 
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 3.1.2, p. 78
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 3.1.3-3.1.4, p. 79
+[^3]: Probabilistic Machine Learning - An Introduction, Ch. 3.1.2, pp. 78-79
