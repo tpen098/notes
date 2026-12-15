@@ -9,9 +9,9 @@ date modified: Sunday, August 16th 2026, 3:44:17 pm
 
 ## Bijective Property
 
-A [[Linear Mapping]] has the [[Bijective Property]] if it also has both the [[Injective Property]] and [[Surjective Property]], and it must be reversible
+A [[Linear Mapping]] $\Phi: V \to W$ has the [[Bijective Property]] if it has both the [[Injective Property]] and [[Surjective Property]]. Equivalently, it is reversible: there exists a mapping $\Psi: W \to V$, called the [[Inverse]] of $\Phi$, such that $\Psi \circ \Phi$ is the identity on $V$
 
-$$\Phi = \Psi^{-1}$$
+$$\Psi = \Phi^{-1}$$
 
 ## References
 
