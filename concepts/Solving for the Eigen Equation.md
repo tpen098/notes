@@ -164,5 +164,5 @@ $$
 
 ---
 
-1. [[@Mathematics for Machine Learning]] (ch.4, pp. 105-107, 117-118)
-2. [@Eigenvectors&Eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) (3blue1brown)
+1. Mathematics for Machine Learning, Ch. 4, pp. 105-107, 117-118
+2. [Eigenvectors and eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3Blue1Brown
