@@ -10,7 +10,7 @@ date modified: Tuesday, August 18th 2026, 9:51:30 pm
 
 ## Full Binary Tree
 
-Every parent node has either two or no children
+Every parent node has either two or no children [^1]
 
 ```mermaid
 graph TB;
@@ -84,3 +84,7 @@ graph TB;
     D-->F((f))
     D-->G((g))
 ```
+
+## References
+
+[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix B.5.3, p. 1174 (full binary tree). Note: Quiwa's Data Structures, p. 148, uses "full" for what this note calls "perfect"
