@@ -38,7 +38,7 @@ graph TB;
 
 ## Complete Binary Tree
 
-A complete binary tree must all of its level be filled except for the last one where it only needs to be far left as possible.
+A complete binary tree must have all of its levels filled except possibly the last one, whose nodes must be as far left as possible.
 
 ```mermaid
 graph TB;
