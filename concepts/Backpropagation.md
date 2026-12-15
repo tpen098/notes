@@ -1,5 +1,5 @@
 ---
-aliases: [Gradient Descent]
+aliases: []
 tags: [machine-learning, optimization]
 date created: Monday, October 24th 2022, 2:23:40 pm
 date modified: Friday, August 21st 2026, 3:45:08 pm
@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:45:08 pm
 
 ## Motivation
 
-To optimize a [[Function]] with parameter $\theta \in \mathbb{R}^K$, the [[Partial Derivative]] of the [[Loss Function]] $L(\theta)$ must be zero with respect to every layer or parameter with the form $\theta_{i} = A_{i-1}f_{i-1}+b_{i-1}$ with scaling weight $A_{i}$ and additive bias $b_{i}$.
+To train a [[Deep Neural Network]] $f_{i} = \sigma_{i}(A_{i-1}f_{i-1}+b_{i-1})$, $f_{0} = x$, with [[Gradient Descent]], the [[Partial Derivative|Gradient]] of the [[Loss Function]] $L(\theta)$ with respect to every parameter is required, where $\theta = \{ A_{0}, b_{0}, \dots, A_{K-1}, b_{K-1} \}$ and $\theta_{i} = \{ A_{i}, b_{i} \}$ are the scaling weight $A_{i}$ and additive bias $b_{i}$ of layer $i+1$. At a (local) minimum this [[Partial Derivative|Gradient]] is zero (a necessary condition). [^1]
 
 $$
 \frac{ dL(\theta) }{ d\theta } = 0
@@ -17,7 +17,7 @@ $$
 
 ## Inner and Outer Partial Derivatives
 
-Through the repeated use of the [[Chain Rule]], the [[Partial Derivative|Partial Derivatives]] of the layer functions with respect to their inputs $\frac{ \partial f_{i} }{ \partial f_{i-1} }$ and with respect to their parameters $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ for the [[Partial Derivative|Partial Derivatives]] of the [[Loss Function]] $L$.
+Through the repeated use of the [[Chain Rule]], the [[Partial Derivative|Partial Derivatives]] of the layer functions with respect to their inputs $\frac{ \partial f_{i} }{ \partial f_{i-1} }$ and with respect to their parameters $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ are multiplied to obtain the [[Partial Derivative|Partial Derivatives]] of the [[Loss Function]] $L$. [^1]
 
 $$
 \begin{align}
@@ -55,77 +55,79 @@ $$
 $$
 
 > [!tip] Recursive Definition
-> For layers before the $K-1$ last layer, the computation of the [[Partial Derivative|Partial Derivatives]] can be simplified by using the proceeding layer and simply multiplying it with the $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ term.
+> The products are shared between layers: $\frac{ \partial L }{ \partial f_{i+1} } = \frac{ \partial L }{ \partial f_{i+2} } \frac{ \partial f_{i+2} }{ \partial f_{i+1} }$ is computed once, going backwards from the last layer, and $\frac{ \partial L }{ \partial \theta_{i} } = \frac{ \partial L }{ \partial f_{i+1} } \frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ only multiplies it with the local term $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$.
 
 ## Parameter-Based Partial Derivatives
 
-The [[Partial Derivative]] of the [[Loss Function]] with respect to a layer $i$ can be obtained using $\theta$ as the dependency as shown in the following
+The parameters of different layers are independent variables, so $\frac{ \partial \theta_{i+1} }{ \partial \theta_{i} } = 0$ and the chain cannot run through the parameters themselves. The equivalent chain runs through the pre-activations $z_{i} = A_{i-1}f_{i-1}+b_{i-1}$, with $f_{i} = \sigma_{i}(z_{i})$, which are the quantities that the parameters $\theta_{i-1}$ enter
 
 $$
-\frac{ \partial L }{ \partial \theta_{i} } =
-\frac{ \partial L }{ \partial \theta_{K-1} }
-\frac{ \partial \theta_{K-1} }{ \partial \theta_{K-2} }
+\frac{ \partial L }{ \partial z_{i} } =
+\frac{ \partial L }{ \partial z_{K} }
+\frac{ \partial z_{K} }{ \partial z_{K-1} }
 \dots
-\frac{ \partial \theta_{i+2} }{ \partial \theta_{i+1} }
-\frac{ \partial \theta_{i+1} }{ \partial \theta_{i} }
+\frac{ \partial z_{i+2} }{ \partial z_{i+1} }
+\frac{ \partial z_{i+1} }{ \partial z_{i} },
+\quad
+\frac{ \partial L }{ \partial z_{K} } =
+\frac{ \partial L }{ \partial f_{K} }
+\frac{ \partial f_{K} }{ \partial z_{K} }
 $$
 
-Parameter-by-parameter [[Partial Derivative|Partial Derivatives]] can be rewritten into a product of two [[Partial Derivative|Partial Derivatives]] with $f_i$ as the dependency.
+Since $z_{i+1}$ depends on $z_{i}$ only through $f_{i}$, the [[Chain Rule]] splits each factor into a product of two [[Partial Derivative|Partial Derivatives]] with $f_i$ as the dependency.
 
 $$
-\frac{ \partial \theta_{i+1} }{ \partial \theta_{i} } =
-\frac{ \partial \theta_{i+1} }{ \partial \theta_{i} }(1) =
-\frac{ \partial \theta_{i+1} }{ \partial \theta_{i} }
-\frac{ \partial f_{i} }{ \partial f_{i} } =
-\frac{ \partial \theta_{i+1} }{ \partial f{i} }
-\frac{ \partial f_{i} }{ \partial \theta_{i} }
+\frac{ \partial z_{i+1} }{ \partial z_{i} } =
+\frac{ \partial z_{i+1} }{ \partial f_{i} }
+\frac{ \partial f_{i} }{ \partial z_{i} } =
+A_{i} \operatorname{diag}(\sigma_{i}'(z_{i}))
 $$
 
 The alternative, general solution to the [[Partial Derivative]] of the [[Loss Function]] is defined as the following
 
 $$
-\frac{ \partial L }{ \partial \theta_{i} } =
-\frac{ \partial L }{ \partial \theta_{K-1} }
-\frac{ \partial \theta_{K-1} }{ \partial f_{K-2} }
-\frac{ \partial f_{K-2} }{ \partial \theta_{K-2} }
-\frac{ \partial \theta_{K-2} }{ \partial f_{K-2} }
-\frac{ \partial f_{K-2} }{ \partial \theta_{K-3} }
+\frac{ \partial L }{ \partial z_{i} } =
+\frac{ \partial L }{ \partial z_{K} }
+\frac{ \partial z_{K} }{ \partial f_{K-1} }
+\frac{ \partial f_{K-1} }{ \partial z_{K-1} }
+\frac{ \partial z_{K-1} }{ \partial f_{K-2} }
+\frac{ \partial f_{K-2} }{ \partial z_{K-2} }
 \dots
-\frac{ \partial \theta_{i+1} }{ \partial f_{i} }
-\frac{ \partial f_{i} }{ \partial \theta_{i} }
+\frac{ \partial z_{i+1} }{ \partial f_{i} }
+\frac{ \partial f_{i} }{ \partial z_{i} }
 $$
 
 > [!tip] Recursive Definition
-> For layers before the $K-1$ last layer, the computation of the [[Partial Derivative|Partial Derivatives]] can also be simplified with this technique by using the proceeding layer and simply multiplying it with the $\frac{ \partial f_{i} }{ \partial \theta_{i} }$ term.
+> Going backwards from the last layer, each $\frac{ \partial L }{ \partial z_{i} } = \frac{ \partial L }{ \partial z_{i+1} } \frac{ \partial z_{i+1} }{ \partial z_{i} }$ reuses the result of the following layer and multiplies it with the local term $A_{i} \operatorname{diag}(\sigma_{i}'(z_{i}))$.
 
 ## Layer Parameters
 
-The weight $A_{i-1}$ and _bias_ $b_{i-1}$ parameters can be solved by using the [[Chain Rule]] with the $\theta_{i}$ as the dependency variable.
+The weight $A_{i-1}$ and _bias_ $b_{i-1}$ parameters can be solved by using the [[Chain Rule]] with the pre-activation $z_{i}$ as the dependency variable. With $\frac{ \partial L }{ \partial z_{i} }$ as a row vector, entry-wise $\frac{ \partial L }{ \partial (A_{i-1})_{jk} } = \left( \frac{ \partial L }{ \partial z_{i} } \right)_{j} (f_{i-1})_{k}$, i.e.
 
 $$
 \begin{align}
-\frac{ \partial L }{ \partial A_{n-1} }
+\frac{ \partial L }{ \partial A_{i-1} }
 &=
-\frac{ \partial L }{ \partial \theta_{i} }
-\frac{ \partial \theta_{i} }{ \partial A_{i-1} }
+\frac{ \partial L }{ \partial z_{i} }
+\frac{ \partial z_{i} }{ \partial A_{i-1} }
 =
-\frac{ \partial L }{ \partial \theta_{i} }
+\frac{ \partial L }{ \partial z_{i} }
 \frac{ \partial (A_{i-1}f_{i-1}+b_{i-1}) }{ \partial A_{i-1} }
 =
-\frac{ \partial L }{ \partial \theta_{i} } (f_{i-1}) \\
+\left( \frac{ \partial L }{ \partial z_{i} } \right)^{\top} f_{i-1}^{\top} \\
 \\
 \frac{ \partial L }{ \partial b_{i-1} }
 &=
-\frac{ \partial L }{ \partial \theta_{i} }
-\frac{ \partial \theta_{i} }{ \partial b_{i-1} }
+\frac{ \partial L }{ \partial z_{i} }
+\frac{ \partial z_{i} }{ \partial b_{i-1} }
 =
-\frac{ \partial L }{ \partial \theta_{i} }
+\frac{ \partial L }{ \partial z_{i} }
 \frac{ \partial (A_{i-1}f_{i-1}+b_{i-1}) }{ \partial b_{i-1} }
 =
-\frac{ \partial L }{ \partial \theta_{i} } (1) \\
+\frac{ \partial L }{ \partial z_{i} } (I) \\
 \end{align}
 $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp.159-165
+[^1]: Mathematics for Machine Learning, Ch. 5.6, pp. 159-165
