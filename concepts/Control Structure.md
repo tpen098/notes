@@ -14,4 +14,4 @@ date modified: Saturday, October 3rd 2026, 1:18:37 pm
 A [[Control Structure]] is a [[Control Statement]] and collection of [[Statement|Statements]] whose execution it controls. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 8, p.
+[^1]: Concepts of Programming Languages, Ch. 8, p. 355
