@@ -25,6 +25,9 @@ $$
 f(n) = \Theta(g(n)) \iff f(n) = O(g(n)), f(n) = \Omega(g(n))
 $$
 
+> [!warning] Not the Same as Average Case
+> $\Theta$ is a tight bound on a [[Function]]; it does not mean "average case". Each case can have its own tight bound, e.g. insertion sort runs in $\Theta(n)$ time in the best case and $\Theta(n^{2})$ in the worst case. [^3]
+
 ## Properties
 
 ### Transitivity Property
@@ -55,3 +58,5 @@ $$
 
 [^1]: Introduction to Algorithms, pp. 51, 55-56
 [^2]: Introduction to Algorithms, pp. 61-62
+
+[^3]: Introduction to Algorithms, Ch. 3.2, pp. 56-57
