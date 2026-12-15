@@ -2,7 +2,6 @@
 aliases:
   - Automorphisms
 tags:
-  - mathematics
   - linear-algebra
 status: refined
 date created: Friday, September 16th 2022, 9:19:37 am

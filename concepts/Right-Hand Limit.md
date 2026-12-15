@@ -2,7 +2,6 @@
 aliases:
   - Right-Hand Limits
 tags:
-  - mathematics
   - calculus
 status: refined
 date created: Friday, March 15th 2024, 1:29:39 pm

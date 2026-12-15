@@ -1,6 +1,6 @@
 ---
 aliases: []
-tags: [mathematics, calculus]
+tags: [calculus]
 status: refined
 date created: Thursday, October 20th 2022, 6:36:30 pm
 date modified: Thursday, August 20th 2026, 6:34:59 pm
