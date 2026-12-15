@@ -17,4 +17,4 @@ An [Eigenvalue](Eigenvalue%20Equation.md)'s [Geometric Multiplicity](Geometric%2
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.4, p. 106
+1. Mathematics for Machine Learning, Ch. 4.2, p. 108
