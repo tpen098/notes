@@ -1,5 +1,5 @@
 ---
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 aliases: [Injective Properties]
 date created: Thursday, September 15th 2022, 10:46:31 pm
 date modified: Friday, August 21st 2026, 9:46:26 am

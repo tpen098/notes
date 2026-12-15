@@ -1,6 +1,6 @@
 ---
 aliases: [Vector Subspaces]
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 date created: Thursday, September 15th 2022, 9:10:38 pm
 date modified: Thursday, August 20th 2026, 6:33:47 pm
 ---

@@ -1,6 +1,6 @@
 ---
 aliases: []
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 date created: Monday, October 17th 2022, 8:34:42 pm
 date modified: Tuesday, August 18th 2026, 9:30:10 pm
 ---

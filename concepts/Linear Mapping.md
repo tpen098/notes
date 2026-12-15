@@ -1,5 +1,5 @@
 ---
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 aliases: [Linear Transformations, Linear Mappings, Linear Transformation]
 date created: Thursday, September 15th 2022, 10:46:31 pm
 date modified: Thursday, August 20th 2026, 7:25:15 pm
