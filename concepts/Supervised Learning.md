@@ -68,6 +68,5 @@ $$
 \end{align}
 $$
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, pp. 266-268
