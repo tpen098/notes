@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:55:52 pm
 
 ## Linear Transformation
 
-Given a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $X \sim \mathcal{N}(\mu, \Sigma)$ and a [[Matrix]] $A$, the [[Random Variable]] $Y$ defined by the transformation $y = Ax$, the [[Mean]] and [[Variance]] can be computed as shown in the following
+Given a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $X \sim \mathcal{N}(\mu, \Sigma)$ and a [[Matrix]] $A$, the [[Random Variable]] $Y$ defined by the transformation $y = Ax$, the [[Mean]] and [[Covariance|Covariance Matrix]] can be computed as shown in the following
 
 $$
 \mathbb{E}[y]
@@ -23,7 +23,7 @@ $$
 = A\Sigma A^{\top}
 $$
 
-This shows that the [[Random Variable]] $Y$ is also [[Gaussian Distribution|Gaussian]]
+Since a linear transformation of a [[Gaussian Distribution|Gaussian]] [[Random Variable]] is again [[Gaussian Distribution|Gaussian]], $Y$ is fully described by these two moments
 
 $$
 p(y) = \mathcal{N}(y|A\mu, A \Sigma A^{\top})
@@ -31,7 +31,7 @@ $$
 
 ## Reverse Linear Transformation
 
-Given a [[Matrix]] $A$ and a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $Y \sim \mathcal{N}(A\mu, \Sigma)$, the [[Probability Density Function]] $p(x)$ can be defined by using $x=A^{-1}y$ and applying the rules for [[#Linear Transformation]].
+Given a full-rank [[Matrix]] $A \in \mathbb{R}^{M \times N}$ with $M \geq N$ and a [[Gaussian Distribution|Gaussian]] [[Random Variable]] $Y$ whose mean is a linear transformation of $x$, $p(y) = \mathcal{N}(y|Ax, \Sigma)$, the [[Probability Density Function]] $p(x)$ can be defined by using $x=A^{-1}y$ and applying the rules for [[#Linear Transformation]].
 
 However, since $A$ is not always invertible, both sides must be multiplied by $A^{\top}$ to make it into a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $A^{\top}A$ (assuming $A$ has full column rank) and then invert that.
 
