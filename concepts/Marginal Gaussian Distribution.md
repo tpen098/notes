@@ -23,6 +23,6 @@ p(y) &
 \end{align}
 $$
 
-## Definition
+## References
 
 1. Mathematics for Machine Learning, pp. 199-200
