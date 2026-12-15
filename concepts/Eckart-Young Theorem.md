@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:21:06 pm
 
 ## Definition
 
-Consider a [[Matrix]] $A \in \mathbb{R}^{m \times n}$ of [[Rank]] $r$, and let $B \in \mathbb{R}^{m \times n}$ be a [[Matrix]] of [[Rank]] $k$. For any $k \leq r$ with the definition of [[Low-Rank Matrix Approximation]] in $k$. Then the following holds.
+Consider a [[Matrix]] $A \in \mathbb{R}^{m \times n}$ of [[Rank]] $r$ with singular values $\sigma_1 \geq \ldots \geq \sigma_r > 0$, and let $B \in \mathbb{R}^{m \times n}$ be a [[Matrix]] of [[Rank]] $k$. For any $k \leq r$, let $\hat{A}(k) = \sum_{i=1}^k \sigma_i u_i v_i^{\top}$ be the rank-$k$ [[Low-Rank Matrix Approximation]] of $A$. Then the following holds (with $\lVert \cdot \rVert_2$ the [[Matrix Spectral Norm]] and $\sigma_{r+1} := 0$).
 
 $$
 \hat{A}(k) = \mathop{\arg\min}_{rk(B)=k}{\lVert A - B\rVert_2}
