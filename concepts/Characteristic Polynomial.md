@@ -9,14 +9,14 @@ date modified: Sunday, August 16th 2026, 9:38:37 pm
 
 ## Definition
 
-For $\lambda \in \mathbb{R}$ and a [[Square Matrix]] $A \in \mathbb{R}^{m \times n}$, is defined as the the following.
+For $\lambda \in \mathbb{R}$ and a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, the [[Characteristic Polynomial]] is defined as the following.
 
 $$
 \begin{align}
 p_A(\lambda)
 &:= det(A - \lambda I)
 \\
-&:= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda_{n-1}+(-1)^n\lambda_n
+&:= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda^{n-1}+(-1)^n\lambda^n
 \\
 \end{align}
 $$
