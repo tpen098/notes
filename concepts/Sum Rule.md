@@ -23,19 +23,13 @@ Where the summations are over all points in the range of $X = \{ X_1,\dots, X_{n
 
 ## Marginal Cumulative Distribution via Joint Cumulative Distribution
 
+For [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Continuous [[Target Space]], the [[Marginal Cumulative Distribution Function]] $F_{X_{i}}(x_{i})$ is obtained from the [[Joint Cumulative Distribution Function]] by letting every other argument tend to infinity (not by integrating the joint CDF)
 
-For [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Continuous [[Target Space]], the [[Marginal Cumulative Distribution Function]] $p(x_{i})$ can be defined as sequential integrations of the [[Joint Cumulative Distribution Function]] $p(x_{1}, \dots, x_{n})$ with respect to every [[Target Space]] except $\mathcal{T}_{i}$
-
-$$ p(x_{i}) =
-\int
-\dots
-\int
-p(x_{1}, \dots, x_{n})
-\;
-d_{x_{1}} \dots d_{x_{i-1}} d_{x_{i+1}} \dots d_{x_{n}}
 $$
-
-Where the integrations are all over points in the range $X = \{ X_1,\dots, X_{n} \} \setminus \{ X_{i} \}$ where $X_{i} = x_{i}$
+F_{X_{i}}(x_{i}) =
+\lim_{x_{j} \to \infty, \, j \neq i}
+F_{X}(x_{1}, \dots, x_{n})
+$$
 
 ## Marginal Probability Density Function via Joint Probability Density Distribution
 
@@ -47,12 +41,12 @@ $$ p(x_{i}) =
 \int
 p(x_{1}, \dots, x_{n})
 \;
-d_{x_{1}} \dots d_{x_{i-1}} d_{x_{i+1}} \dots d_{x_{n}}
+dx_{1} \dots dx_{i-1} \, dx_{i+1} \dots dx_{n}
 $$
 
 Where the integrations are all over points in the range $X = \{ X_1,\dots, X_{n} \} \setminus \{ X_{i} \}$ where $X_{i} = x_{i}$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 184
+1. Mathematics for Machine Learning, p. 184
 2. Applied Statistics and Probability for Engineers, p. 108
