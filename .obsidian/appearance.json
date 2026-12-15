@@ -1,7 +1,9 @@
 {
   "nativeMenus": true,
   "baseFontSizeAction": true,
-  "enabledCssSnippets": [],
+  "enabledCssSnippets": [
+    "latex"
+  ],
   "baseFontSize": 16,
   "theme": "system",
   "cssTheme": "",

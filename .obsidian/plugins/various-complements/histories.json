@@ -92,6 +92,10 @@
       "currentFile": {
         "count": 2,
         "lastUpdated": 1786624130561
+      },
+      "customDictionary": {
+        "count": 2,
+        "lastUpdated": 1793743584508
       }
     }
   },
@@ -842,8 +846,8 @@
   "intermediate": {
     "intermediate": {
       "customDictionary": {
-        "count": 1,
-        "lastUpdated": 1790774537809
+        "count": 2,
+        "lastUpdated": 1794118756483
       }
     }
   },
@@ -898,8 +902,8 @@
   "statements": {
     "statements": {
       "customDictionary": {
-        "count": 1,
-        "lastUpdated": 1791005104678
+        "count": 2,
+        "lastUpdated": 1793710613459
       }
     }
   },
@@ -994,8 +998,8 @@
   "\\epsilon": {
     "\\epsilon": {
       "currentFile": {
-        "count": 1,
-        "lastUpdated": 1792766399774
+        "count": 4,
+        "lastUpdated": 1794117057097
       }
     }
   },
@@ -1004,6 +1008,170 @@
       "customDictionary": {
         "count": 1,
         "lastUpdated": 1793517129019
+      },
+      "currentVault": {
+        "count": 1,
+        "lastUpdated": 1795759855463
+      }
+    }
+  },
+  "easened": {
+    "easened": {
+      "currentFile": {
+        "count": 1,
+        "lastUpdated": 1793693104659
+      }
+    }
+  },
+  "Inheritance": {
+    "Inheritance": {
+      "currentFile": {
+        "count": 1,
+        "lastUpdated": 1793714574544
+      }
+    }
+  },
+  "Example": {
+    "Example": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1793967761181
+      }
+    }
+  },
+  "Expressions": {
+    "Expressions": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1793967815685
+      }
+    }
+  },
+  "\\emptyset": {
+    "\\emptyset": {
+      "currentFile": {
+        "count": 3,
+        "lastUpdated": 1794118434420
+      }
+    }
+  },
+  "Representation": {
+    "Representation": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1794110598068
+      }
+    }
+  },
+  "languages": {
+    "languages": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1794818416368
+      }
+    }
+  },
+  "literals": {
+    "literals": {
+      "currentFile": {
+        "count": 1,
+        "lastUpdated": 1794821039776
+      }
+    }
+  },
+  "Citizen": {
+    "Citizen": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795009647006
+      }
+    }
+  },
+  "Staff": {
+    "Staff": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795009649578
+      }
+    }
+  },
+  "correction": {
+    "correction": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795086348409
+      }
+    }
+  },
+  "assignment": {
+    "assignment": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795086356126
+      }
+    }
+  },
+  "costs": {
+    "costs": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795086386629
+      }
+    }
+  },
+  "review": {
+    "review": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795086402682
+      }
+    }
+  },
+  "notifications": {
+    "notifications": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795086417446
+      }
+    }
+  },
+  "storage": {
+    "storage": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1795086431834
+      }
+    }
+  },
+  "Pairing": {
+    "Pairing": {
+      "currentFile": {
+        "count": 1,
+        "lastUpdated": 1795168789123
+      }
+    }
+  },
+  "Nondeterministic": {
+    "Nondeterministic": {
+      "currentVault": {
+        "count": 1,
+        "lastUpdated": 1795762121628
+      }
+    }
+  },
+  "templates": {
+    "templates": {
+      "customDictionary": {
+        "count": 1,
+        "lastUpdated": 1796213330906
+      }
+    }
+  },
+  "issue": {
+    "issue": {
+      "customDictionary": {
+        "count": 2,
+        "lastUpdated": 1796213908955
       }
     }
   }
