@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:40:14 pm
 
 ## Definition
 
-Given two [[Random Variable|Random Variables]], $X, Y$ with zero [[Correlation]] and both having zero [[Mean|Means]], the [[Inner Product]] of the two [[Random Variable|Random Variables]] can be defined as their [[Covariance]]
+Given two [[Random Variable|Random Variables]], $X, Y$ both having zero [[Mean|Means]], the [[Inner Product]] of the two [[Random Variable|Random Variables]] can be defined as their [[Covariance]]
 
 $$
 \langle X, Y \rangle := Cov[x, y]
