@@ -1,8 +1,6 @@
 ---
 aliases:
   - Equations
-  - Root
-  - Roots
   - Solution
   - Solutions
 tags:
