@@ -2,8 +2,8 @@
 aliases: [Generating Sets]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, September 15th 2022, 9:43:54 pm
-date modified: Thursday, August 20th 2026, 6:58:51 pm
+date created: 2022-09-15T21:43:54
+date modified: 2026-08-20T18:58:51
 ---
 
 # Generating Set

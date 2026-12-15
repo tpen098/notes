@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Linear Transformations, Linear Mappings, Linear Transformation]
-date created: Thursday, September 15th 2022, 10:46:31 pm
-date modified: Thursday, August 20th 2026, 7:25:15 pm
+date created: 2022-09-15T22:46:31
+date modified: 2026-08-20T19:25:15
 ---
 
 # Linear Mapping

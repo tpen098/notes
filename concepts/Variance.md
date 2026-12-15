@@ -2,8 +2,8 @@
 aliases: [Variances]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 3:03:05 pm
-date modified: Friday, August 21st 2026, 3:42:47 pm
+date created: 2022-11-06T15:03:05
+date modified: 2026-08-21T15:42:47
 ---
 
 # Variance

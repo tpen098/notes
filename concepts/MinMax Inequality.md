@@ -2,8 +2,8 @@
 aliases: [MinMax Inequalities, MinMax]
 tags: [optimization]
 status: refined
-date created: Tuesday, November 15th 2022, 2:30:48 pm
-date modified: Friday, August 21st 2026, 2:09:24 pm
+date created: 2022-11-15T14:30:48
+date modified: 2026-08-21T14:09:24
 ---
 
 # MinMax Inequality

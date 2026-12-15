@@ -6,8 +6,8 @@ aliases:
 tags:
   - linear-algebra
 status: refined
-date created: Monday, September 12th 2022, 3:27:48 pm
-date modified: Friday, August 21st 2026, 2:00:11 pm
+date created: 2022-09-12T15:27:48
+date modified: 2026-08-21T14:00:11
 ---
 
 # Matrix Scaling

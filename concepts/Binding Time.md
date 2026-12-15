@@ -2,8 +2,8 @@
 aliases: [Binding Times]
 tags: [language]
 status: refined
-date created: Wednesday, August 26th 2026, 8:24:05 pm
-date modified: Wednesday, August 26th 2026, 8:25:12 pm
+date created: 2026-08-26T20:24:05
+date modified: 2026-08-26T20:25:12
 ---
 
 # Binding Time

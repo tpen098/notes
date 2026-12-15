@@ -2,8 +2,8 @@
 aliases: [Joint CDF, Joint Cumulative Distribution Functions]
 tags: [statistics-probability]
 status: refined
-date created: Wednesday, November 2nd 2022, 9:13:24 am
-date modified: Friday, August 21st 2026, 9:55:18 am
+date created: 2022-11-02T09:13:24
+date modified: 2026-08-21T09:55:18
 ---
 
 # Joint Cumulative Distribution Function

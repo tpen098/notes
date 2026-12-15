@@ -2,8 +2,8 @@
 aliases: [Superkeys]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 2:30:37 pm
-date modified: Wednesday, September 2nd 2026, 2:32:20 pm
+date created: 2026-09-02T14:30:37
+date modified: 2026-09-02T14:32:20
 ---
 
 # Superkey

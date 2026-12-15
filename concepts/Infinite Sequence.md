@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/sequences-series
 status: refined
-date created: Wednesday, March 13th 2024, 11:17:07 am
-date modified: Friday, March 15th 2024, 11:26:29 am
+date created: 2024-03-13T11:17:07
+date modified: 2024-03-15T11:26:29
 ---
 
 ## Definition

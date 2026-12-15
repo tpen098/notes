@@ -2,8 +2,8 @@
 aliases: [Static Variables]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 11:28:50 pm
-date modified: Wednesday, September 30th 2026, 11:34:23 pm
+date created: 2026-09-30T23:28:50
+date modified: 2026-09-30T23:34:23
 ---
 
 # Static Variable

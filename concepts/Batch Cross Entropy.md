@@ -7,8 +7,8 @@ tags:
   - statistics-probability
   - machine-learning
 status: refined
-date created: Tuesday, November 15th 2022, 1:14:08 pm
-date modified: Friday, August 21st 2026, 3:47:52 pm
+date created: 2022-11-15T13:14:08
+date modified: 2026-08-21T15:47:52
 ---
 
 # Batch Cross Entropy

@@ -8,8 +8,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Saturday, October 3rd 2026, 1:21:52 pm
-date modified: Saturday, October 3rd 2026, 1:22:53 pm
+date created: 2026-10-03T13:21:52
+date modified: 2026-10-03T13:22:53
 ---
 
 # Selection Statement

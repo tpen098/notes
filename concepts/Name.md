@@ -2,8 +2,8 @@
 aliases: [Names, Identifier, Identifiers]
 tags: [language]
 status: refined
-date created: Wednesday, August 26th 2026, 8:03:35 pm
-date modified: Wednesday, September 30th 2026, 11:19:29 pm
+date created: 2026-08-26T20:03:35
+date modified: 2026-09-30T23:19:29
 ---
 
 # Name

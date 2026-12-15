@@ -2,8 +2,8 @@
 aliases: [Marginal Gaussian, Marginal Gaussian Distributions]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 9:01:15 pm
-date modified: Friday, August 21st 2026, 10:23:20 am
+date created: 2022-11-06T21:01:15
+date modified: 2026-08-21T10:23:20
 ---
 
 # Marginal Gaussian Distribution

@@ -2,8 +2,8 @@
 aliases: [Antisymmetric, Antisymmetric Relations]
 tags: [mathematics/relations]
 status: refined
-date created: Wednesday, March 13th 2024, 10:36:41 am
-date modified: Tuesday, August 18th 2026, 9:04:22 pm
+date created: 2024-03-13T10:36:41
+date modified: 2026-08-18T21:04:22
 ---
 
 # Antisymmetric Relation

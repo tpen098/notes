@@ -2,8 +2,8 @@
 aliases: [Probability Spaces]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 10:14:48 am
-date modified: Friday, August 21st 2026, 2:32:59 pm
+date created: 2022-11-01T10:14:48
+date modified: 2026-08-21T14:32:59
 ---
 
 # Probability Space

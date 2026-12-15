@@ -2,8 +2,8 @@
 aliases: [Least-Squares Problems]
 tags: [optimization, machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 12:01:55 pm
-date modified: Friday, August 21st 2026, 10:05:51 am
+date created: 2022-11-13T12:01:55
+date modified: 2026-08-21T10:05:51
 ---
 
 # Least-Squares Problem

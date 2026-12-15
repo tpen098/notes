@@ -2,8 +2,8 @@
 aliases: [Isomorphisms]
 tags: [linear-algebra]
 status: refined
-date created: Friday, September 16th 2022, 9:19:37 am
-date modified: Friday, August 21st 2026, 9:54:15 am
+date created: 2022-09-16T09:19:37
+date modified: 2026-08-21T09:54:15
 ---
 
 # Isomorphism

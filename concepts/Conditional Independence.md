@@ -2,8 +2,8 @@
 aliases: [Conditionally Independent]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 6:32:45 pm
-date modified: Sunday, August 16th 2026, 11:00:04 pm
+date created: 2022-11-06T18:32:45
+date modified: 2026-08-16T23:00:04
 ---
 
 # Conditional Independence

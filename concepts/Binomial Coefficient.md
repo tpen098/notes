@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/combinatorics
 status: refined
-date created: Wednesday, March 13th 2024, 12:10:52 pm
-date modified: Tuesday, August 18th 2026, 9:23:27 pm
+date created: 2024-03-13T12:10:52
+date modified: 2026-08-18T21:23:27
 ---
 
 # Binomial Coefficient

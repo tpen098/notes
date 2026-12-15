@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Friday, August 21st 2026, 2:52:33 pm
-date modified: Friday, August 21st 2026, 2:52:42 pm
+date created: 2026-08-21T14:52:33
+date modified: 2026-08-21T14:52:42
 ---
 
 # Sigmoid Function

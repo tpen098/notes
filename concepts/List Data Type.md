@@ -2,8 +2,8 @@
 aliases: [List Data Type, List Data Types, List Type, List Types, List, Lists]
 tags: [language, data-type]
 status: refined
-date created: Wednesday, August 26th 2026, 7:38:37 pm
-date modified: Wednesday, August 26th 2026, 7:42:02 pm
+date created: 2026-08-26T19:38:37
+date modified: 2026-08-26T19:42:02
 ---
 
 # List Data Type

@@ -2,8 +2,8 @@
 aliases: [Mixture Density]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 9:30:06 pm
-date modified: Friday, August 21st 2026, 3:41:52 pm
+date created: 2022-11-06T21:30:06
+date modified: 2026-08-21T15:41:52
 ---
 
 # Univariate Gaussian Mixture

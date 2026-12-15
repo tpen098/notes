@@ -6,8 +6,8 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Friday, March 15th 2024, 12:46:06 pm
-date modified: Friday, March 15th 2024, 12:47:47 pm
+date created: 2024-03-15T12:46:06
+date modified: 2024-03-15T12:47:47
 ---
 
 ## Definition

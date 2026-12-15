@@ -6,8 +6,8 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Wednesday, March 13th 2024, 11:35:47 am
-date modified: Friday, August 21st 2026, 9:45:07 am
+date created: 2024-03-13T11:35:47
+date modified: 2026-08-21T09:45:07
 ---
 
 # Injection

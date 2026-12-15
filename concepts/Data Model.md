@@ -2,8 +2,8 @@
 aliases: [Data Models]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 5:16:14 pm
-date modified: Friday, August 21st 2026, 5:18:30 pm
+date created: 2026-08-21T17:16:14
+date modified: 2026-08-21T17:18:30
 ---
 
 # Data Model

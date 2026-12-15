@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Surjective Properties, Surjective]
-date created: Thursday, September 15th 2022, 10:46:31 pm
-date modified: Sunday, August 23rd 2026, 11:55:44 am
+date created: 2022-09-15T22:46:31
+date modified: 2026-08-23T11:55:44
 ---
 
 # Surjective Property

@@ -4,8 +4,8 @@ tags:
 status: refined
 aliases:
   - Square Matrices
-date created: Wednesday, October 19th 2022, 12:26:46 pm
-date modified: Friday, August 21st 2026, 3:14:25 pm
+date created: 2022-10-19T12:26:46
+date modified: 2026-08-21T15:14:25
 ---
 
 # Square Matrix

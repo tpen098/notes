@@ -2,8 +2,8 @@
 aliases: [Eigen Spaces]
 tags: [linear-algebra]
 status: refined
-date created: Monday, October 17th 2022, 9:06:35 pm
-date modified: Thursday, August 20th 2026, 6:21:28 pm
+date created: 2022-10-17T21:06:35
+date modified: 2026-08-20T18:21:28
 ---
 
 # Eigen Space

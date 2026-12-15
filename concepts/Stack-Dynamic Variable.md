@@ -2,8 +2,8 @@
 aliases: [Stack-Dynamic Variables]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 11:32:19 pm
-date modified: Wednesday, September 30th 2026, 11:34:01 pm
+date created: 2026-09-30T23:32:19
+date modified: 2026-09-30T23:34:01
 ---
 
 # Stack-Dynamic Variable

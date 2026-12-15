@@ -2,8 +2,8 @@
 aliases: [Descriptive Attributes]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 10:28:31 pm
-date modified: Wednesday, September 2nd 2026, 1:42:09 pm
+date created: 2026-08-31T22:28:31
+date modified: 2026-09-02T13:42:09
 ---
 
 # Descriptive Attribute

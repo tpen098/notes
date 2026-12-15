@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/relations
 status: refined
-date created: Wednesday, March 13th 2024, 10:00:27 am
-date modified: Sunday, August 16th 2026, 4:01:29 pm
+date created: 2024-03-13T10:00:27
+date modified: 2026-08-16T16:01:29
 ---
 
 # Binary Relation

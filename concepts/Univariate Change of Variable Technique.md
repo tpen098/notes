@@ -2,8 +2,8 @@
 aliases: [Univariate Change of Variable Techniques, Change of Variables, Change of Variable]
 tags: [statistics-probability]
 status: refined
-date created: Wednesday, November 9th 2022, 7:17:11 pm
-date modified: Friday, August 21st 2026, 3:41:26 pm
+date created: 2022-11-09T19:17:11
+date modified: 2026-08-21T15:41:26
 ---
 
 # Univariate Change of Variable Technique

@@ -2,8 +2,8 @@
 aliases: [Lifetimes]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 11:28:56 pm
-date modified: Wednesday, September 30th 2026, 11:30:04 pm
+date created: 2026-09-30T23:28:56
+date modified: 2026-09-30T23:30:04
 ---
 
 # Lifetime

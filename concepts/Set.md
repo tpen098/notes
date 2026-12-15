@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/sets
 status: refined
-date created: Tuesday, March 12th 2024, 4:21:49 am
-date modified: Tuesday, March 12th 2024, 4:25:17 am
+date created: 2024-03-12T04:21:49
+date modified: 2024-03-12T04:25:17
 ---
 
 ## Definition

@@ -2,8 +2,8 @@
 aliases: [Search]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, March 14th 2024, 11:36:52 am
-date modified: Sunday, August 23rd 2026, 12:07:17 pm
+date created: 2024-03-14T11:36:52
+date modified: 2026-08-23T12:07:17
 ---
 
 # Search Operation

@@ -2,8 +2,8 @@
 aliases: []
 tags: [mathematics/algebra]
 status: refined
-date created: Friday, March 15th 2024, 9:44:46 am
-date modified: Friday, August 21st 2026, 3:44:04 pm
+date created: 2024-03-15T09:44:46
+date modified: 2026-08-21T15:44:04
 ---
 
 # Zero-Product Property

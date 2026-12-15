@@ -2,8 +2,8 @@
 aliases: [Application Programming Interfaces, API]
 tags: [computational-thinking]
 status: refined
-date created: Friday, August 21st 2026, 9:36:00 am
-date modified: Sunday, August 23rd 2026, 12:01:13 pm
+date created: 2026-08-21T09:36:00
+date modified: 2026-08-23T12:01:13
 ---
 
 # Application Programming Interface

@@ -2,8 +2,8 @@
 aliases: [Pairwise Disjoint, Pairwise Disjoints, Set Pairwise Disjoints]
 tags: [mathematics/sets]
 status: refined
-date created: Tuesday, March 12th 2024, 6:39:32 pm
-date modified: Sunday, August 16th 2026, 5:36:27 pm
+date created: 2024-03-12T18:39:32
+date modified: 2026-08-16T17:36:27
 ---
 
 # Set Pairwise Disjoint

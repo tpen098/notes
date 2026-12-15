@@ -2,8 +2,8 @@
 aliases: [Entities]
 tags: [database]
 status: refined
-date created: Thursday, August 27th 2026, 11:34:01 pm
-date modified: Monday, August 31st 2026, 9:47:08 pm
+date created: 2026-08-27T23:34:01
+date modified: 2026-08-31T21:47:08
 ---
 
 # Entity

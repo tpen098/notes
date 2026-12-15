@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Scalar Product, Dot Products]
-date created: Tuesday, September 20th 2022, 5:41:57 pm
-date modified: Thursday, August 20th 2026, 6:18:52 pm
+date created: 2022-09-20T17:41:57
+date modified: 2026-08-20T18:18:52
 ---
 
 # Dot Product

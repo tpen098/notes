@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Cholesky Factorization, Cholesky Decompositions]
-date created: Wednesday, October 19th 2022, 3:12:40 pm
-date modified: Sunday, August 16th 2026, 9:39:52 pm
+date created: 2022-10-19T15:12:40
+date modified: 2026-08-16T21:39:52
 ---
 
 # Cholesky Decomposition

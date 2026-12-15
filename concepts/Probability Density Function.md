@@ -2,8 +2,8 @@
 aliases: [PDF, Probability Density Functions]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 1:40:26 pm
-date modified: Friday, August 21st 2026, 2:31:25 pm
+date created: 2022-11-01T13:40:26
+date modified: 2026-08-21T14:31:25
 ---
 
 # Probability Density Function

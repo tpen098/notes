@@ -2,8 +2,8 @@
 aliases: [Ternary Relationship Sets]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 10:33:04 pm
-date modified: Monday, August 31st 2026, 10:36:27 pm
+date created: 2026-08-31T22:33:04
+date modified: 2026-08-31T22:36:27
 ---
 
 # Ternary Relationship Set

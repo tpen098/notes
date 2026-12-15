@@ -2,8 +2,8 @@
 aliases: []
 tags: [mathematics/numbers]
 status: refined
-date created: Thursday, March 14th 2024, 3:26:11 pm
-date modified: Sunday, August 16th 2026, 4:14:24 pm
+date created: 2024-03-14T15:26:11
+date modified: 2026-08-16T16:14:24
 ---
 
 # Floor

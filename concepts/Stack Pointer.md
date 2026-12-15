@@ -2,8 +2,8 @@
 aliases: [Stack Pointers]
 tags: [computer-organization]
 status: refined
-date created: Saturday, August 15th 2026, 10:53:26 pm
-date modified: Sunday, August 16th 2026, 5:38:31 pm
+date created: 2026-08-15T22:53:26
+date modified: 2026-08-16T17:38:31
 ---
 
 # Stack Pointer

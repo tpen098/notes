@@ -2,8 +2,8 @@
 aliases: [Strings, Character String Type, Character String Types, Character Strings, Character String, String Type, String Types]
 tags: [data-type, language]
 status: refined
-date created: Wednesday, March 13th 2024, 11:43:27 am
-date modified: Wednesday, September 30th 2026, 11:06:09 pm
+date created: 2024-03-13T11:43:27
+date modified: 2026-09-30T23:06:09
 ---
 
 # String

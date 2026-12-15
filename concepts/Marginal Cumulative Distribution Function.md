@@ -2,8 +2,8 @@
 aliases: [Marginal CDF]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 2:38:29 pm
-date modified: Friday, August 21st 2026, 10:23:02 am
+date created: 2022-11-01T14:38:29
+date modified: 2026-08-21T10:23:02
 ---
 
 # Marginal Cumulative Distribution Function

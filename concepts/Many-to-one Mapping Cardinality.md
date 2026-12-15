@@ -2,8 +2,8 @@
 aliases: [Many-to-one Mapping Cardinalities, Many-to-one Mapping, Many-to-one Mappings, Many-to-one]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 2:11:06 pm
-date modified: Wednesday, September 2nd 2026, 2:19:08 pm
+date created: 2026-09-02T14:11:06
+date modified: 2026-09-02T14:19:08
 ---
 
 # Many-to-one Mapping Cardinality

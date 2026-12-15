@@ -2,8 +2,8 @@
 aliases: [Exponential Functions, Natural Exponential Function, Natural Exponential Functions]
 tags: [mathematics/functions]
 status: refined
-date created: Friday, March 15th 2024, 12:22:16 pm
-date modified: Sunday, August 16th 2026, 4:12:33 pm
+date created: 2024-03-15T12:22:16
+date modified: 2026-08-16T16:12:33
 ---
 
 # Exponential Function

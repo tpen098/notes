@@ -5,8 +5,8 @@ tags:
   - machine-learning
   - optimization
 status: refined
-date created: Sunday, November 13th 2022, 9:42:15 pm
-date modified: Friday, August 21st 2026, 3:45:15 pm
+date created: 2022-11-13T21:42:15
+date modified: 2026-08-21T15:45:15
 ---
 
 

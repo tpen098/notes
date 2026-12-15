@@ -2,8 +2,8 @@
 aliases: []
 tags: [mathematics/algebra]
 status: refined
-date created: Thursday, August 20th 2026, 7:02:45 pm
-date modified: Sunday, August 23rd 2026, 12:01:31 pm
+date created: 2026-08-20T19:02:45
+date modified: 2026-08-23T12:01:31
 ---
 
 # Commutative

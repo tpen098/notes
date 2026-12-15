@@ -2,8 +2,8 @@
 aliases: []
 tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:27:47 pm
-date modified: Friday, August 21st 2026, 10:21:54 am
+date created: 2022-10-20T17:27:47
+date modified: 2026-08-21T10:21:54
 ---
 
 # Maclaurin Series

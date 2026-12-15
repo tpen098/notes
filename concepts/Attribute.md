@@ -2,8 +2,8 @@
 aliases: [Attributes, Property, Properties]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 9:45:11 pm
-date modified: Wednesday, September 2nd 2026, 1:41:42 pm
+date created: 2026-08-31T21:45:11
+date modified: 2026-09-02T13:41:42
 ---
 
 # Attribute

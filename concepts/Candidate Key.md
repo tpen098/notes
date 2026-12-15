@@ -2,8 +2,8 @@
 aliases: [Candidate Keys]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 2:32:50 pm
-date modified: Wednesday, September 2nd 2026, 2:35:52 pm
+date created: 2026-09-02T14:32:50
+date modified: 2026-09-02T14:35:52
 ---
 
 # Candidate Key

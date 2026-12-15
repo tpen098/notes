@@ -2,8 +2,8 @@
 aliases: [Conditional Gaussian, Conditional Gaussian Distributions]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 8:46:34 pm
-date modified: Sunday, August 16th 2026, 10:59:43 pm
+date created: 2022-11-06T20:46:34
+date modified: 2026-08-16T22:59:43
 ---
 
 # Conditional Gaussian Distribution

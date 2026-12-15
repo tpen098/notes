@@ -2,8 +2,8 @@
 aliases: [Nonprocedural Data-Manipulation Language, Nonprocedural DML, Declarative Data-Manipulation Language, Declarative Data-Manipulation Languages, Declarative DML]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 8:45:27 pm
-date modified: Friday, August 21st 2026, 8:46:57 pm
+date created: 2026-08-21T20:45:27
+date modified: 2026-08-21T20:46:57
 ---
 
 # Nonprocedural Data-Manipulation Language

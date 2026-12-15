@@ -8,8 +8,8 @@ aliases:
   - Gradients
   - Jacobian
   - Jacobians
-date created: Thursday, October 20th 2022, 5:51:46 pm
-date modified: Sunday, August 23rd 2026, 11:54:27 am
+date created: 2022-10-20T17:51:46
+date modified: 2026-08-23T11:54:27
 ---
 
 # Partial Derivative

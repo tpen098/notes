@@ -2,8 +2,8 @@
 aliases: [Data-Definition Languages, DDL]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 8:32:06 pm
-date modified: Friday, August 21st 2026, 8:36:23 pm
+date created: 2026-08-21T20:32:06
+date modified: 2026-08-21T20:36:23
 ---
 
 # Data-Definition Language

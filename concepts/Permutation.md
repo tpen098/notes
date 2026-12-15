@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/combinatorics
 status: refined
-date created: Wednesday, March 13th 2024, 11:52:33 am
-date modified: Wednesday, March 13th 2024, 12:03:10 pm
+date created: 2024-03-13T11:52:33
+date modified: 2024-03-13T12:03:10
 ---
 
 ## Definition

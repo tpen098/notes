@@ -2,8 +2,8 @@
 aliases: [Tuple Data Types, Tuple Type, Tuple Types]
 tags: [language, data-type]
 status: refined
-date created: Wednesday, August 26th 2026, 7:37:01 pm
-date modified: Wednesday, August 26th 2026, 7:41:47 pm
+date created: 2026-08-26T19:37:01
+date modified: 2026-08-26T19:41:47
 ---
 
 # Tuple Data Type

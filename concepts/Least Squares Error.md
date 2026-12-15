@@ -2,8 +2,8 @@
 aliases: [L2 Loss, Least-Squares Loss, Squared Error Loss]
 tags: [optimization, machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 10:19:14 am
-date modified: Friday, August 21st 2026, 10:00:34 am
+date created: 2022-11-13T10:19:14
+date modified: 2026-08-21T10:00:34
 ---
 
 # Least Squares Error

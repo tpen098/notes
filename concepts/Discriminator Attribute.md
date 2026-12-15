@@ -2,8 +2,8 @@
 aliases: [Discriminator Attributes]
 tags: [database]
 status: refined
-date created: Thursday, September 3rd 2026, 8:55:17 pm
-date modified: Thursday, September 3rd 2026, 8:56:49 pm
+date created: 2026-09-03T20:55:17
+date modified: 2026-09-03T20:56:49
 ---
 
 # Discriminator Attribute

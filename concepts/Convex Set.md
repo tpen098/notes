@@ -4,8 +4,8 @@ aliases:
 tags:
   - optimization
 status: refined
-date created: Tuesday, November 15th 2022, 3:12:06 pm
-date modified: Friday, August 21st 2026, 3:47:58 pm
+date created: 2022-11-15T15:12:06
+date modified: 2026-08-21T15:47:58
 ---
 
 # Convex Set

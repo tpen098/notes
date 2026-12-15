@@ -2,8 +2,8 @@
 aliases: [Active Subprograms, Active]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 2:14:56 pm
-date modified: Saturday, October 3rd 2026, 2:16:12 pm
+date created: 2026-10-03T14:14:56
+date modified: 2026-10-03T14:16:12
 ---
 
 # Active Subprogram

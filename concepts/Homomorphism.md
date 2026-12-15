@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/abstract-algebra
 status: refined
-date created: Friday, September 16th 2022, 9:19:37 am
-date modified: Thursday, August 20th 2026, 7:40:07 pm
+date created: 2022-09-16T09:19:37
+date modified: 2026-08-20T19:40:07
 ---
 
 # Homomorphism

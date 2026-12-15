@@ -2,8 +2,8 @@
 aliases: [Type Equivalences, Data Type Equivalence, Data Type Equivalences, Data Type Equivalent, Type Equivalent, Type Compatibility, Data Type Compatibility, Type Compatibilities, Data Type Compatibilities]
 tags: [language]
 status: refined
-date created: Wednesday, August 26th 2026, 8:01:02 pm
-date modified: Wednesday, September 30th 2026, 11:21:46 pm
+date created: 2026-08-26T20:01:02
+date modified: 2026-09-30T23:21:46
 ---
 
 # Type Equivalence
