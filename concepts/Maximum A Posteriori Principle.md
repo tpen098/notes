@@ -39,10 +39,10 @@ If the [[Probability|Probability Distribution]] of the parameter $p(\theta)$ is 
 
 $$
 \begin{align}
-p(\theta)
-= \mathcal{N}(0, \Sigma)
-= -\log(p(\theta))
-= \lambda\theta ^{\top}\theta
+p(\theta) = \mathcal{N}(0, \sigma^{2}I)
+&\implies -\log(p(\theta))
+= \frac{1}{2\sigma^{2}}\theta ^{\top}\theta + \text{const}
+= \lambda\theta ^{\top}\theta + \text{const}
 \end{align}
 $$
 
