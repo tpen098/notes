@@ -9,10 +9,10 @@ date modified: Friday, August 21st 2026, 1:21:45 pm
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{n} \} \in \mathbb{R}^D$, of a Continuous [[Target Space]], the _Marginal [[Probability Density Function]]_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [[Probability]] of $a_{i} \leq X_{i} \leq b_{i}$ irrespective of the other [[Random Variable|Random Variables]]
+Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a Continuous [[Target Space]], the _Marginal [[Probability Density Function]]_ $p(x_{i})$ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is the density of $X_{i}$ irrespective of the other [[Random Variable|Random Variables]], obtained by integrating them out of the [[Joint Probability Density Function]] (see [[Sum Rule]]). It gives the [[Probability]] of $a_{i} \leq X_{i} \leq b_{i}$ by integration
 
 $$
-P(a_{i} \leq X_{i} \leq b_{i})
+P(a_{i} \leq X_{i} \leq b_{i}) = \int_{a_{i}}^{b_{i}} p(x_{i}) \, dx_{i}
 $$
 
 ## References
