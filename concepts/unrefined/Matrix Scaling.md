@@ -13,12 +13,12 @@ date modified: Friday, August 21st 2026, 2:00:11 pm
 
 ## Statement
 
-Let $A = [b_{ij}] \in M_{m \times n} (\mathbb{R}), r \in \mathbb{R}$. The [[Matrix Scaling|Scalar Multiple]] of $A$ and $r$ is the [[Matrix]] $rA = [r a_{ij}]$
+Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R}), r \in \mathbb{R}$. The [[Matrix Scaling|Scalar Multiple]] of $A$ and $r$ is the [[Matrix]] $rA = [r a_{ij}]$
 
 $$
 A = \begin{bmatrix}
 	a_{11} & a_{12} & \ldots & a_{1n} \\
-	a_{12} & a_{22} & \ldots & a_{2n} \\
+	a_{21} & a_{22} & \ldots & a_{2n} \\
 	\vdots & \vdots & \ddots & \vdots \\
 	a_{m1} & a_{m2} & \ldots & a_{mn}
 	\end{bmatrix}
@@ -27,7 +27,7 @@ $$
 $$
 rA = \begin{bmatrix}
 	ra_{11} & ra_{12} & \ldots & ra_{1n} \\
-	ra_{22} & ra_{22} & \ldots & ra_{2n} \\
+	ra_{21} & ra_{22} & \ldots & ra_{2n} \\
 	\vdots & \vdots & \ddots & \vdots \\
 	ra_{m1} & ra_{m2} & \ldots & ra_{mn}
 	\end{bmatrix}
