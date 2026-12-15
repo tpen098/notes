@@ -16,7 +16,7 @@ Ax = \lambda x
 $$
 
 > [!tip] Alternative Form
-> The left side of the equation employs [Matrix Multiplication](Matrix%20Multiplication.md) while the right side uses [Matrix Scaling](Matrix%20Scaling.md). An alternative form to use just one type of multiplication is the following.
+> The left side of the equation employs [Matrix Multiplication](unrefined/Matrix%20Multiplication.md) while the right side uses [Matrix Scaling](unrefined/Matrix%20Scaling.md). An alternative form to use just one type of multiplication is the following.
 >
 > $$
 > Ax = \lambda I x
@@ -24,7 +24,7 @@ $$
 
 ## Properties
 
-- The [Rank](Rank.md) of the [Matrix](Matrix.md) $A - \lambda I_n$ is less than $n$
+- The [Rank](unrefined/Rank.md) of the [Matrix](Matrix.md) $A - \lambda I_n$ is less than $n$
 - The [Matrix Determinant](Matrix%20Determinant.md) $det(A - \lambda I_n)=0$, i.e. $\lambda$ is a root of the [Characteristic Polynomial](Characteristic%20Polynomial.md)
 - The eigenvalue of a matrix is invariant under change of [Basis](Basis.md)
 
