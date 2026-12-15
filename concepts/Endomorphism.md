@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:28:37 pm
 
 ## Definition
 
-An [[Endomorphism]] is a [[Linear Mapping]] that is solely linear
+An [[Endomorphism]] is a [[Linear Mapping]] from a [[Vector Space]] to itself
 
 $$
 \Phi: V \rightarrow V
