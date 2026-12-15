@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 8:41:52 pm
 
 ## Statement
 
-For an [[Inner Product|Inner Product Space]] $(V, \langle \cdot, \cdot \rangle)$, the induced [[Norm]] $\lVert \cdot \rVert$ satisfies the following inequality
+For an [Inner Product Space](Inner%20Product.md) $(V, \langle \cdot, \cdot \rangle)$, the induced [Norm](unrefined/Norm.md) $\lVert \cdot \rVert$ satisfies the following inequality
 
 $$
 \lvert \langle x, y \rangle \rvert

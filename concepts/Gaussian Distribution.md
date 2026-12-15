@@ -17,7 +17,7 @@ p(x|\mu, \sigma^2)
 \exp\left( -\frac{(x-\mu)^2}{2\sigma^2} \right)
 $$
 
-Where $\mu \in \mathbb{R}$ is the [[Mean]], and $\sigma^2 > 0$ is the [[Standard Deviation]] squared, or the [[Variance]].
+Where $\mu \in \mathbb{R}$ is the [Mean](Mean.md), and $\sigma^2 > 0$ is the [Standard Deviation](Standard%20Deviation.md) squared, or the [Variance](Variance.md).
 
 ## Multivariate Probability Density Function
 
@@ -30,11 +30,11 @@ p(x|\mu, \Sigma) =
 \exp\left( -\frac{1}{2}(x-\mu)^{\top}\Sigma^{-1}(x-\mu) \right)
 $$
 
-Where $\mu \in \mathbb{R}^D$ is the [[Mean]] vector, and $\Sigma$ is the (symmetric positive definite) [[Covariance|Covariance Matrix]] of the [[Random Variable]] with itself.
+Where $\mu \in \mathbb{R}^D$ is the [Mean](Mean.md) vector, and $\Sigma$ is the (symmetric positive definite) [Covariance Matrix](Covariance.md) of the [Random Variable](Random%20Variable.md) with itself.
 
 ## Notation
 
-The [[Probability Density Function]] is written as $p(x) = \mathcal{N}(x|\mu, \Sigma)$, and the [[Random Variable]] is said to be distributed as $X \sim \mathcal{N}(\mu, \Sigma)$
+The [Probability Density Function](Probability%20Density%20Function.md) is written as $p(x) = \mathcal{N}(x|\mu, \Sigma)$, and the [Random Variable](Random%20Variable.md) is said to be distributed as $X \sim \mathcal{N}(\mu, \Sigma)$
 
 $$
 p(x) = \mathcal{N}(x|\mu, \Sigma)

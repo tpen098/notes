@@ -17,7 +17,7 @@ $$
 = \mathbb{E}_{X, X}[x^2] - \mathbb{E}_{X}[x]^2
 $$
 
-Equivalently, with $\mu = \mathbb{E}_{X}[x]$ the [[Mean]] of the [[Random Variable]], the [[Variance]] is the expected squared deviation from the [[Mean]] [^1][^2]
+Equivalently, with $\mu = \mathbb{E}_{X}[x]$ the [Mean](Mean.md) of the [Random Variable](Random%20Variable.md), the [Variance](Variance.md) is the expected squared deviation from the [Mean](Mean.md) [^1][^2]
 
 $$
 \mathbb{V}_{X}[x] := \mathbb{E}_{X}[(x-\mu)^2]
@@ -38,7 +38,7 @@ $$
 
 ## Variance of Random Variable Sums
 
-The [[Variance]] of the sum of two [[Random Variable|Random Variables]] $X, Y$ can be redefined as the following
+The [Variance](Variance.md) of the sum of two [Random Variables](Random%20Variable.md) $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x+y]
@@ -50,7 +50,7 @@ $$
 
 ## Variance of Random Variable Differences
 
-The [[Variance]] of the difference of two [[Random Variable|Random Variables]] $X, Y$ can be redefined as the following
+The [Variance](Variance.md) of the difference of two [Random Variables](Random%20Variable.md) $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x-y]

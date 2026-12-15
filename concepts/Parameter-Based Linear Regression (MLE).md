@@ -43,7 +43,7 @@ $$
 \end{align}
 $$
 
-The condition for optimization to globally optimize the parameter $\theta_{{ML}}$ (the [[Loss Function]] is convex; the closed form below assumes $\Phi^{\top}\Phi$ is invertible, i.e. $\Phi$ has full column rank)
+The condition for optimization to globally optimize the parameter $\theta_{{ML}}$ (the [Loss Function](unrefined/Loss%20Function.md) is convex; the closed form below assumes $\Phi^{\top}\Phi$ is invertible, i.e. $\Phi$ has full column rank)
 
 $$
 \begin{align}
@@ -60,7 +60,7 @@ $$
 $$
 
 > [!NOTE] Reinterpretation as a System of Linear Equations
-> The problem is a [[Linear System]] (the normal equations) with coefficient [[Matrix]] $A = \Phi^{\top}\Phi$ and right-hand side $b=\Phi^{\top}y$, obtained by transposing the optimality condition
+> The problem is a [Linear System](Linear%20System.md) (the normal equations) with coefficient [Matrix](Matrix.md) $A = \Phi^{\top}\Phi$ and right-hand side $b=\Phi^{\top}y$, obtained by transposing the optimality condition
 >
 >$$\begin{align}
 > \Phi ^{\top}\Phi \, \theta_{ML} &= \Phi^{\top} y \\

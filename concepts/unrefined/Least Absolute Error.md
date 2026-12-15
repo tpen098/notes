@@ -31,7 +31,7 @@ $$
 
 ## Normalization
 
-The [[Least Absolute Error|L1 Loss]] can sometimes be factored by $\frac{1}{M}$ to normalize the [[Loss Function]] by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [[Mean Absolute Error]].
+The [L1 Loss](Least%20Absolute%20Error.md) can sometimes be factored by $\frac{1}{M}$ to normalize the [Loss Function](Loss%20Function.md) by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [Mean Absolute Error](Mean%20Absolute%20Error.md).
 
 $$
 \begin{align}

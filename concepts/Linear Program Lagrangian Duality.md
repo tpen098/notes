@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:09:06 am
 
 ## Derivation
 
-The [[Lagrange Multiplier|Lagrangian]] of a [[Linear Program]] is given as the following
+The [Lagrangian](Lagrange%20Multiplier.md) of a [Linear Program](Linear%20Program.md) is given as the following
 
 $$
 \begin{align}
@@ -19,7 +19,7 @@ $$
 \end{align}
 $$
 
-The [[Lagrange Multiplier|Lagrangian]] is affine in $\theta$, so its minimum over $\theta$ is $-\infty$ unless the coefficient of $\theta$ vanishes. Setting the [[Derivative]] with respect to $\theta$ to zero gives this condition
+The [Lagrangian](Lagrange%20Multiplier.md) is affine in $\theta$, so its minimum over $\theta$ is $-\infty$ unless the coefficient of $\theta$ vanishes. Setting the [Derivative](Derivative.md) with respect to $\theta$ to zero gives this condition
 
 $$
 c+A^{\top}\lambda = 0

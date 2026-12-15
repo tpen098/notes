@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:02:30 pm
 
 ## Definition
 
-The [[Matrix Trace]] of a [[Square Matrix]] $A$ is defined as the sum of the [[Matrix]]'s diagonal elements.
+The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A$ is defined as the sum of the [Matrix](Matrix.md)'s diagonal elements.
 
 $$
 tr(A) := \sum_{i=1}^{n} a_{ii}
@@ -17,7 +17,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [[Matrix Trace]] of a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ equals the sum of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
+The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the sum of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 tr(A) = \sum_{i=1}^{n}\lambda_i
@@ -49,7 +49,7 @@ $$
 
 Given a [Linear Mapping](Linear%20Mapping.md) $\Phi: V \to V$, where $V$ is a [Vector Space](Vector%20Space.md). Defining the trace of this map using the [Matrix Trace](Matrix%20Trace.md) representation of $\Phi$, $\Phi$ can be described using the [Transformation Matrix](Transformation%20Matrix.md).
 
-For a different basis of $V$, the corresponding [[Transformation Matrix]] $B$ of $\Phi$ can be obtained by a [[Basis Change|basis change]] of the form $S^{-1}AS$. Using the [[#Invariance in Cyclic Permutations]], the following holds.
+For a different basis of $V$, the corresponding [Transformation Matrix](Transformation%20Matrix.md) $B$ of $\Phi$ can be obtained by a [basis change](Basis%20Change.md) of the form $S^{-1}AS$. Using the [Invariance in Cyclic Permutations](#Invariance%20in%20Cyclic%20Permutations), the following holds.
 
 $$
 tr(B)=tr(S^{-1}AS)=tr(ASS^{-1})=tr(A)

@@ -22,7 +22,7 @@ $$
 
 ## Normalization
 
-The [[Least Squares Error|L2 Loss]] can sometimes be factored by $\frac{1}{M}$ to normalize the [[Loss Function]] by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [[Mean Squared Error]].
+The [L2 Loss](Least%20Squares%20Error.md) can sometimes be factored by $\frac{1}{M}$ to normalize the [Loss Function](unrefined/Loss%20Function.md) by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [Mean Squared Error](unrefined/Mean%20Squared%20Error.md).
 
 $$
 \begin{align}
@@ -38,7 +38,7 @@ $$
 
 ## Square Root Application
 
-The [[Root Function|Square Root Function]] may be applied to the entirety of the [[Least Squares Error|L2 Loss]], giving the [[Euclidean Norm]] of the residual. Since the square root is monotonically increasing, the minimizer is unchanged, although the [[Partial Derivative|Gradient]] differs.
+The [Square Root Function](Root%20Function.md) may be applied to the entirety of the [L2 Loss](Least%20Squares%20Error.md), giving the [Euclidean Norm](Euclidean%20Norm.md) of the residual. Since the square root is monotonically increasing, the minimizer is unchanged, although the [Gradient](Partial%20Derivative.md) differs.
 
 $$
 \begin{align}

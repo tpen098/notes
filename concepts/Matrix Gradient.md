@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:24:56 pm
 
 ## Definition via Projection
 
-Given two [[Matrix|Matrices]] $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, where the entries of $A$ are differentiable [[Function|Functions]] of the entries of $B$
+Given two [Matrices](Matrix.md) $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, where the entries of $A$ are differentiable [Functions](Function.md) of the entries of $B$
 
 $$
 A =
@@ -41,7 +41,7 @@ B =
 \end{bmatrix} \\
 $$
 
-The resulting [[Partial Derivative|Jacobian]] of the reshaped vectors is an $mn \times pq$ [[Matrix]]; equivalently, it can be arranged as the following $(m \times n) \times (p \times q)$ tensor
+The resulting [Jacobian](Partial%20Derivative.md) of the reshaped vectors is an $mn \times pq$ [Matrix](Matrix.md); equivalently, it can be arranged as the following $(m \times n) \times (p \times q)$ tensor
 
 $$
 \frac{ dA }{ dB } =

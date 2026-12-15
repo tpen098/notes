@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:58:20 am
 
 ## Definition
 
-The [[Kullback–Leibler Divergence]] or [[Kullback–Leibler Divergence|Relative Entropy]] between two [[Probability|Probability Distribution]] [[Function|Functions]] $P(x), Q(x)$ that are defined in the same [[Sample Space]] is defined as the [[Mean]], with respect to $P$, of the log-ratio of $P(x)$ to $Q(x)$
+The [Kullback–Leibler Divergence](Kullback%E2%80%93Leibler%20Divergence.md) or [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) between two [Probability Distribution](Probability.md) [Functions](Function.md) $P(x), Q(x)$ that are defined in the same [Sample Space](Sample%20Space.md) is defined as the [Mean](Mean.md), with respect to $P$, of the log-ratio of $P(x)$ to $Q(x)$
 
 $$
 D_{KL}(P\mid\mid Q)

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:58:17 pm
 
 ## Definition
 
-The [[Storage Manager]] is the component of the [[Database Engine]] that provides the interface between the low-level data stored in the [[Database]] and the application programs, and the [[Query|Queries]] submitted to the [[Database-Management System]]. It is responsible for the interaction with the file manager by translating [[Data-Manipulation Language]] statements into low-level file system commands. [^1]
+The [Storage Manager](Storage%20Manager.md) is the component of the [Database Engine](Database%20Engine.md) that provides the interface between the low-level data stored in the [Database](Database.md) and the application programs, and the [Queries](Query.md) submitted to the [Database-Management System](Database-Management%20System.md). It is responsible for the interaction with the file manager by translating [Data-Manipulation Language](Data-Manipulation%20Language.md) statements into low-level file system commands. [^1]
 
 ## Components
 
@@ -33,15 +33,15 @@ This is responsible for fetching data from disk storage into main memory, and de
 
 ### Data Files
 
-Stores the [[Database]] itself. [^1]
+Stores the [Database](Database.md) itself. [^1]
 
 ### Data Dictionary
 
-This stores metadata about the structure of the [[Database]], in particular the [[Schema|Database Schema]]. [^1]
+This stores metadata about the structure of the [Database](Database.md), in particular the [Database Schema](Schema.md). [^1]
 
 ### Indices
 
-Indices provide fast access to data items; an index provides [[Pointer|pointers]] to the data items that hold a particular value. [^1]
+Indices provide fast access to data items; an index provides [pointers](Pointer.md) to the data items that hold a particular value. [^1]
 
 ## References
 [^1]: Database System Concepts, Ch. 1.6.1, p. 19

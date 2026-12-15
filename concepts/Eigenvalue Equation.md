@@ -24,8 +24,8 @@ $$
 
 ## Properties
 
-- The [Rank](Rank.md) of the [[Matrix]] $A - \lambda I_n$ is less than $n$
-- The [Matrix Determinant](Matrix%20Determinant.md) $det(A - \lambda I_n)=0$, i.e. $\lambda$ is a root of the [[Characteristic Polynomial]]
+- The [Rank](Rank.md) of the [Matrix](Matrix.md) $A - \lambda I_n$ is less than $n$
+- The [Matrix Determinant](Matrix%20Determinant.md) $det(A - \lambda I_n)=0$, i.e. $\lambda$ is a root of the [Characteristic Polynomial](Characteristic%20Polynomial.md)
 - The eigenvalue of a matrix is invariant under change of [Basis](Basis.md)
 
 ## Eigenvalues as Characteristic Polynomial Roots
@@ -45,7 +45,7 @@ $$
 
 ## Linear Independence
 
-The [Eigenvectors](Eigenvalue%20Equation.md) $x_1, x_2, \ldots, x_n$ of a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_1, \lambda_2, \ldots, \lambda_n$ are [Linearly Independent](Linear%20Independence.md)
+The [Eigenvectors](Eigenvalue%20Equation.md) $x_1, x_2, \ldots, x_n$ of a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_1, \lambda_2, \ldots, \lambda_n$ are [Linearly Independent](Linear%20Independence.md)
 
 > [!NOTE]
 > [Eigenvectors](Eigenvalue%20Equation.md) of a [Matrix](Matrix.md) with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) form a [Basis](Basis.md) for $\mathbb{R}^n$

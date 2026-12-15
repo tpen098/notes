@@ -17,7 +17,7 @@ $$
 
 ## Generation Using Self Matrix Transpose
 
-Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [[Rank]] of $n$, then a [[Symmetric Positive Definite]] [[Square Matrix]] $S \in \mathbb{R}^{n \times n}$ can be obtained through self [[Matrix Transpose]].
+Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [Rank](unrefined/Rank.md) of $n$, then a [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Square Matrix](unrefined/Square%20Matrix.md) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
 
 $$
 S := A^{\top}A
@@ -55,7 +55,7 @@ $$
 
 ## Kernel of a Symmetric Positive Definite Matrix
 
-The [[Kernel#Kernel|kernel]] of a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] consists only of the $0$ vector because $x^{\top}Ax > 0$ implies $Ax \neq 0$ if $x \neq 0$
+The [kernel](Kernel.md#Kernel) of a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) consists only of the $0$ vector because $x^{\top}Ax > 0$ implies $Ax \neq 0$ if $x \neq 0$
 
 ## Positive Diagonal Elements
 

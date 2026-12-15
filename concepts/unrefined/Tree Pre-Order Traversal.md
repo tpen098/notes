@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:05:13 pm
 
 ## Example
 
-Consider the simple binary [[Tree]] below
+Consider the simple binary [Tree](Tree.md) below
 
 ```mermaid
 graph TB;
@@ -30,13 +30,13 @@ output = a, b, d, e, c, f
 
 ### Initial
 
-Initialize a [[Stack]] and [[Push Operation|Push]] the root
+Initialize a [Stack](../Stack.md) and [Push](../Push%20Operation.md) the root
 
 ### Iteration
 
 While the stack is not empty:
- 1. [[Pop Operation|Pop]] the stack and display, check, or store the popped node's value
- 2. [[Push Operation|Push]] the children of the popped node from rightmost to leftmost (if any)
+ 1. [Pop](../Pop%20Operation.md) the stack and display, check, or store the popped node's value
+ 2. [Push](../Push%20Operation.md) the children of the popped node from rightmost to leftmost (if any)
 
 ### Worst Case Complexities
 
@@ -45,7 +45,7 @@ While the stack is not empty:
 
 ## Recursive Algorithm
 
-A [[Recursion|Recursive]] version follows the definition directly.
+A [Recursive](Recursion.md) version follows the definition directly.
 
 ### Base Case
 

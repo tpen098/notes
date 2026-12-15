@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:55:18 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a continuous [[Target Space]], the _Joint [[Cumulative Distribution Function]]_ of $X$ with states $x_{i} \in \mathcal{T}_{i}$ is defined as the following (the integral form assumes a [[Joint Probability Density Function]] $f$ exists) [^1][^2][^3]
+Given [Random Variables](Random%20Variable.md) $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a continuous [Target Space](Target%20Space.md), the _Joint [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md)_ of $X$ with states $x_{i} \in \mathcal{T}_{i}$ is defined as the following (the integral form assumes a [Joint Probability Density Function](Joint%20Probability%20Density%20Function.md) $f$ exists) [^1][^2][^3]
 
 $$
 \begin{align}

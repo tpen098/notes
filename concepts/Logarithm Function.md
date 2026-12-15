@@ -18,7 +18,7 @@ date modified: Friday, March 15th 2024, 1:20:03 pm
 
 ## Definition
 
-The [[Logarithm Function]] $\log_{a} x$ (with $a > 0, a \neq 1$) is the [[Inverse]] [[Function]] of the [[Exponential Function]] that, given a positive [[Variable]] [[Function|Argument]] $x$, returns the [[Exponent]] $y$ needed for a [[Exponent|Base]] $a$ to equal $x$ [^1]
+The [Logarithm Function](Logarithm%20Function.md) $\log_{a} x$ (with $a > 0, a \neq 1$) is the [Inverse](Inverse.md) [Function](Function.md) of the [Exponential Function](Exponential%20Function.md) that, given a positive [Variable](Variable.md) [Argument](Function.md) $x$, returns the [Exponent](Exponent.md) $y$ needed for a [Base](Exponent.md) $a$ to equal $x$ [^1]
 
 $$
 f(x) = \log_{a} x = y \iff a^{y} = x
@@ -44,7 +44,7 @@ $$
 
 ### Product Arguments and Logarithm Addition
 
-The [[Logarithm Function|Logarithm]] of a product of two positive [[Real Number|Real Numbers]] $x, y$ is the sum of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
+The [Logarithm](Logarithm%20Function.md) of a product of two positive [Real Numbers](Real%20Number.md) $x, y$ is the sum of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
 
 $$
 \log_{a}(xy) = \log_{a} x + \log_{a} y
@@ -52,7 +52,7 @@ $$
 
 ### Quotient Arguments and Logarithm Difference
 
-The [[Logarithm Function|Logarithm]] of a quotient of two positive [[Real Number|Real Numbers]] $x, y$ is the difference of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
+The [Logarithm](Logarithm%20Function.md) of a quotient of two positive [Real Numbers](Real%20Number.md) $x, y$ is the difference of [Logarithms](Logarithm%20Function.md) of the given [Real Numbers](Real%20Number.md) [^4]
 
 $$
 \log_{a} \dfrac{x}{y} = \log_{a} x - \log_{a} y
@@ -76,7 +76,7 @@ $$
 = \log_{b} x
 $$
 
-An extension of this rule is that if $x = a$, then the formula can be reinterpreted such that inverting the [[Exponent|Base]] and the [[Function|Argument]] can be done by getting the [[Reciprocal]] first [^4]
+An extension of this rule is that if $x = a$, then the formula can be reinterpreted such that inverting the [Base](Exponent.md) and the [Argument](Function.md) can be done by getting the [Reciprocal](Reciprocal.md) first [^4]
 
 $$
 \log_{b} a = \dfrac{1}{\log_{a} b}

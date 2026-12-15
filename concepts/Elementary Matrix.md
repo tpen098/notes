@@ -51,7 +51,7 @@ $$
 
 ### Representation in Products
 
-Let $A \in \mathbb{R}^{m \times n}$ and let $E$ be the $m \times m$ [[Elementary Matrix]] obtained by applying an [[Elementary Row Operations|Elementary Row Operation]] to $I_m$. If $B$ is obtained from $A$ by applying the same [[Elementary Row Operations|Elementary Row Operation]], then:
+Let $A \in \mathbb{R}^{m \times n}$ and let $E$ be the $m \times m$ [Elementary Matrix](Elementary%20Matrix.md) obtained by applying an [Elementary Row Operation](Elementary%20Row%20Operations.md) to $I_m$. If $B$ is obtained from $A$ by applying the same [Elementary Row Operation](Elementary%20Row%20Operations.md), then:
 
 $$B = EA$$
 

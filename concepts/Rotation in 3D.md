@@ -33,7 +33,7 @@ $$
 $$
 
 > [!NOTE] Intuition
-> There are three [[Rotation]] [[Matrix|matrices]], one for each standard [[Basis]] vector (axis), such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
+> There are three [Rotation](Rotation.md) [matrices](Matrix.md), one for each standard [Basis](Basis.md) vector (axis), such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
 
 ## Rotation About the $e_1$ Axis
 
@@ -73,7 +73,7 @@ $$
 
 ## Generalization
 
-The three rotation matrices, each with its own angle, can be composed into one [[Transformation Matrix]] as follows, where $R_1$ is applied first and $R_3$ last
+The three rotation matrices, each with its own angle, can be composed into one [Transformation Matrix](Transformation%20Matrix.md) as follows, where $R_1$ is applied first and $R_3$ last
 
 $$
 	R = R_3(\gamma) R_2(\beta) R_1(\alpha)

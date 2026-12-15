@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 9:42:56 pm
 
 ## Definition
 
-[[Atomicity]] is the all-or-none requirement on a [[Transaction]]: either all of its operations are reflected in the [[Database]], or none are. If a [[Transaction]] fails partway, its partial effects must be undone so the [[Database]] is restored to the state before it started. [^1]
+[Atomicity](Atomicity.md) is the all-or-none requirement on a [Transaction](Transaction.md): either all of its operations are reflected in the [Database](Database.md), or none are. If a [Transaction](Transaction.md) fails partway, its partial effects must be undone so the [Database](Database.md) is restored to the state before it started. [^1]
 
 ## References
 

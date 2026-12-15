@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:31:58 pm
 
 ## Definition
 
-Given a continuous [[Random Variable]] $X$ with a strictly [[Monotonicity|Monotonic]] (increasing) [[Cumulative Distribution Function]] $F_{X}(x)$, then the [[Random Variable]] $Y := F_{X}(X)$ has a [[Uniform Distribution]] on $[0, 1]$, since $P(Y \leq y) = P(X \leq F_{X}^{-1}(y)) = F_{X}(F_{X}^{-1}(y)) = y$ for $y \in [0, 1]$
+Given a continuous [Random Variable](Random%20Variable.md) $X$ with a strictly [Monotonic](Monotonicity.md) (increasing) [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) $F_{X}(x)$, then the [Random Variable](Random%20Variable.md) $Y := F_{X}(X)$ has a [Uniform Distribution](unrefined/Uniform%20Distribution.md) on $[0, 1]$, since $P(Y \leq y) = P(X \leq F_{X}^{-1}(y)) = F_{X}(F_{X}^{-1}(y)) = y$ for $y \in [0, 1]$
 
 ## References
 

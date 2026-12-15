@@ -27,7 +27,7 @@ $$
 \text{ of } \mathbb{R}^2
 $$
 
-The following [[Rotation]] [[Matrix|matrix]] $R(\theta)$ rotates every [[Vector Space|Vector]] of $\mathbb{R}^2$ counter-clockwise by the [[Angle]] $\theta$ about the origin. Its columns are the rotated standard basis vectors $\Phi(e_1) = [\cos\theta, \sin\theta]^{\top}$ and $\Phi(e_2) = [-\sin\theta, \cos\theta]^{\top}$
+The following [Rotation](Rotation.md) [matrix](Matrix.md) $R(\theta)$ rotates every [Vector](Vector%20Space.md) of $\mathbb{R}^2$ counter-clockwise by the [Angle](Angle.md) $\theta$ about the origin. Its columns are the rotated standard basis vectors $\Phi(e_1) = [\cos\theta, \sin\theta]^{\top}$ and $\Phi(e_2) = [-\sin\theta, \cos\theta]^{\top}$
 
 $$
 R(\theta)

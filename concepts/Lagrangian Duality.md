@@ -16,7 +16,7 @@ $$
 \lambda \geq 0
 $$
 
-Where $\lambda$ are the [[Lagrange Multiplier|Dual Variables]] and the dual function is the minimum of the [[Lagrange Multiplier|Lagrangian]] $\mathfrak{L}$ over the primal variables
+Where $\lambda$ are the [Dual Variables](Lagrange%20Multiplier.md) and the dual function is the minimum of the [Lagrangian](Lagrange%20Multiplier.md) $\mathfrak{L}$ over the primal variables
 
 $$
 \mathfrak{D}(\lambda)

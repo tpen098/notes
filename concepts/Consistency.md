@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:49:39 am
 
 ## Definition
 
-[[Consistency]] is the correctness requirement that the execution of a [[Transaction]] preserves the consistency constraints of the [[Database]]: if the [[Database]] was consistent when the [[Transaction]] started, it must be consistent when the [[Transaction]] successfully terminates. [^1]
+[Consistency](Consistency.md) is the correctness requirement that the execution of a [Transaction](Transaction.md) preserves the consistency constraints of the [Database](Database.md): if the [Database](Database.md) was consistent when the [Transaction](Transaction.md) started, it must be consistent when the [Transaction](Transaction.md) successfully terminates. [^1]
 
 ## References
 

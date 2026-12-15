@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 2:10:12 pm
 A convenient method to generate all column vectors of the [Linear System General Solution](Linear%20System%20General%20Solution.md).
 
 > [!note] Preliminary Step
-> Make sure the matrix is in [[Matrix Row Reduced Row Echelon Form]] (leading entries equal to one, zeros elsewhere in the pivot columns)
+> Make sure the matrix is in [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md) (leading entries equal to one, zeros elsewhere in the pivot columns)
 
 ## Procedure
 
@@ -32,7 +32,7 @@ $$
 \end{array}\right]
 $$
 
-Append after the first row and at the end to make the [[Matrix]] a $5\times 5$ Square Matrix.
+Append after the first row and at the end to make the [Matrix](Matrix.md) a $5\times 5$ Square Matrix.
 
 $$
 \left[\begin{array}{rrrrr}

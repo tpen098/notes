@@ -27,7 +27,7 @@ $$
 F_{Y}(y) = P(X \leq U^{-1}(y))
 $$
 
-1. Solve for the [[Cumulative Distribution Function]] with $f(x=t)$, where $a$ is the lower end of the support of $X$ ($a = 0$ in the example below)
+1. Solve for the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) with $f(x=t)$, where $a$ is the lower end of the support of $X$ ($a = 0$ in the example below)
 
 $$
 F_{Y}(y) = \int_{a} ^{U^{-1}(y)} f(t) \, dt
@@ -41,7 +41,7 @@ $$
 
 ## Derivation
 
-The [[Distribution Function Technique]] follows directly from the definition of the [[Cumulative Distribution Function]]. Conversely, the [[Univariate Change of Variable Technique]] is derived by carrying out these steps for a general invertible $U$
+The [Distribution Function Technique](Distribution%20Function%20Technique.md) follows directly from the definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md). Conversely, the [Univariate Change of Variable Technique](Univariate%20Change%20of%20Variable%20Technique.md) is derived by carrying out these steps for a general invertible $U$
 
 ## Example
 

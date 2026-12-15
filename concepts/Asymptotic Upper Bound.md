@@ -37,7 +37,7 @@ $$
 > By definition, the [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) also covers for excessively larger $g(n)$. For example, if a running time $r(n) \in O(n^{2})$ then it is also $r(n) \in O(n^{3}), O(n^{4}), \dots$
 
 > [!warning] Not the Same as Worst Case
-> $O$ bounds a [[Function]] from above; it does not mean "worst case". Any case can be bounded from above, e.g. the best-case running time of insertion sort is $O(n)$ while its worst-case running time is $\Omega(n^{2})$. [^3]
+> $O$ bounds a [Function](Function.md) from above; it does not mean "worst case". Any case can be bounded from above, e.g. the best-case running time of insertion sort is $O(n)$ while its worst-case running time is $\Omega(n^{2})$. [^3]
 
 For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = n^{2}$
 
@@ -67,7 +67,7 @@ $$
 
 ### Reflexivity Property
 
-A given [[Function]] $f(n)$ is equal to its [[Asymptotic Upper Bound]] $O(f(n))$ [^2]
+A given [Function](Function.md) $f(n)$ is equal to its [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) $O(f(n))$ [^2]
 
 $$
 f(n) = O(f(n))
@@ -75,7 +75,7 @@ $$
 
 ### Transpose Symmetry Property
 
-A [[Function]] $f(n)$ is in the [[Asymptotic Upper Bound]] $O(g(n))$ if and only if $g(n)$ is in the [[Asymptotic Lower Bound]] $\Omega(f(n))$. Note that $O$ itself is **not** symmetric. [^2]
+A [Function](Function.md) $f(n)$ is in the [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) $O(g(n))$ if and only if $g(n)$ is in the [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) $\Omega(f(n))$. Note that $O$ itself is **not** symmetric. [^2]
 
 $$
 f(n) = O(g(n)) \iff g(n) = \Omega(f(n))

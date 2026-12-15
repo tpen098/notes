@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:04:02 pm
 
 ## Example
 
-Consider the simple binary [[Tree]] below
+Consider the simple binary [Tree](Tree.md) below
 
 ```mermaid
 graph TB;
@@ -38,8 +38,8 @@ Initialize a queue and place the root.
 ### Iteration
 
 While the queue is not empty:
- 1. [[Dequeue Operation|Dequeue]] the front node and display, check, or store its value
- 2. [[Push Operation|Enqueue]] the children of the dequeued node from leftmost to rightmost (if any)
+ 1. [Dequeue](../Dequeue%20Operation.md) the front node and display, check, or store its value
+ 2. [Enqueue](../Push%20Operation.md) the children of the dequeued node from leftmost to rightmost (if any)
 
 ### Worst Case Complexities
 

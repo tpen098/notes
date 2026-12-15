@@ -9,7 +9,7 @@ date modified: Wednesday, August 26th 2026, 7:25:28 pm
 
 ## Definition
 
-The [[Model Label]] $y_n$, typically a real number $y_{n} \in \mathbb{R}$ (a vector for multi-output problems), represents a property of interest that's assumed to be associated with and dependent on the vector [[Model Input]] $x_n$.
+The [Model Label](Model%20Label.md) $y_n$, typically a real number $y_{n} \in \mathbb{R}$ (a vector for multi-output problems), represents a property of interest that's assumed to be associated with and dependent on the vector [Model Input](Model%20Input.md) $x_n$.
 
 ## Example
 

@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 9:42:18 am
 
 ## Definition
 
-[[Gradient Descent]] is a first-order optimization [[Algorithm]] wherein a local minimum of a real-valued [[Function]] $f: \mathbb{R}^d \to \mathbb{R}$ is obtained by taking steps proportional to the negative of the [[Partial Derivative|Gradient]] of the [[Function]] at the current point.
+[Gradient Descent](Gradient%20Descent.md) is a first-order optimization [Algorithm](Algorithm.md) wherein a local minimum of a real-valued [Function](Function.md) $f: \mathbb{R}^d \to \mathbb{R}$ is obtained by taking steps proportional to the negative of the [Gradient](Partial%20Derivative.md) of the [Function](Function.md) at the current point.
 
 $$
 \theta_{i+1}
@@ -25,7 +25,7 @@ For a suitable _step size_ or _learning rate_ $\epsilon_{i}$, commonly $\epsilon
 
 If the step size is too small, the [Gradient Descent](Gradient%20Descent.md) can be slow but if the step size is too big then the [Gradient Descent](Gradient%20Descent.md) can overshoot, fail to converge, or may even diverge.
 
-Variants include [[Gradient Descent Momentum]] and [[Stochastic Gradient Descent]].
+Variants include [Gradient Descent Momentum](Gradient%20Descent%20Momentum.md) and [Stochastic Gradient Descent](Stochastic%20Gradient%20Descent.md).
 
 ## References
 

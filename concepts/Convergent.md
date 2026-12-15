@@ -11,7 +11,7 @@ date modified: Friday, March 15th 2024, 1:24:17 pm
 
 ## Definition
 
-If the [[Limit]] of the [[Partial Sum]] $S_{n} = \sum_{k=1}^{n} a_{k}$ as $n$ approaches infinity is the finite [[Function|Value]] $c$, then the [[Infinite Series]] is [[Convergent]] [^1]
+If the [Limit](Limit.md) of the [Partial Sum](Partial%20Sum.md) $S_{n} = \sum_{k=1}^{n} a_{k}$ as $n$ approaches infinity is the finite [Value](Function.md) $c$, then the [Infinite Series](Infinite%20Series.md) is [Convergent](Convergent.md) [^1]
 
 $$
 \lim_{ n \to \infty } S_{n} = c

@@ -14,7 +14,7 @@ date modified: Friday, August 21st 2026, 3:13:26 pm
 
 ## Definition
 
-Consider a [[Vector Space]] $V = (\mathcal{V}, +, \cdot)$ and a [[Set]] of [[Vector Space|Vectors]] $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The [[Set]] of all [[Linear Combination|Linear Combinations]] of [[Vector Space|Vectors]] in $\mathcal{A}$ is called the [[Span]] of $\mathcal{A}$. If $\mathcal{A}$ is a [[Generating Set]] of $V$ (it spans $V$), we write
+Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a [Set](Set.md) of [Vectors](Vector%20Space.md) $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The [Set](Set.md) of all [Linear Combinations](Linear%20Combination.md) of [Vectors](Vector%20Space.md) in $\mathcal{A}$ is called the [Span](Span.md) of $\mathcal{A}$. If $\mathcal{A}$ is a [Generating Set](Generating%20Set.md) of $V$ (it spans $V$), we write
 
 $$
 V = span[A]=span[x_1, \ldots, x_k]

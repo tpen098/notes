@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:37:51 pm
 
 ## Derivation
 
-The [[Lagrange Multiplier|Lagrangian]] of a [[Quadratic Program]] is given as the following
+The [Lagrangian](Lagrange%20Multiplier.md) of a [Quadratic Program](Quadratic%20Program.md) is given as the following
 
 $$
 \begin{align}
@@ -30,7 +30,7 @@ $$
 Q\theta + (c+A^{\top}\lambda) = 0
 $$
 
-Assuming $Q$ is [[Symmetric Positive Definite]] (so the [[Lagrange Multiplier|Lagrangian]] is strictly [[Convex]] in $\theta$, the stationary point is its minimum, and $Q$ is [[Matrix Inverse|Invertible]]), the form changes to the following
+Assuming $Q$ is [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) (so the [Lagrangian](Lagrange%20Multiplier.md) is strictly [Convex](unrefined/Convex.md) in $\theta$, the stationary point is its minimum, and $Q$ is [Invertible](Matrix%20Inverse.md)), the form changes to the following
 
 $$
 \theta = -Q^{-1}(c+A^{\top}\lambda)
@@ -38,7 +38,7 @@ $$
 
 ## Definition
 
-Substituting the value of $\theta$ into the [[Lagrange Multiplier|Lagrangian]], the [[Lagrangian Duality]] takes the following form
+Substituting the value of $\theta$ into the [Lagrangian](Lagrange%20Multiplier.md), the [Lagrangian Duality](Lagrangian%20Duality.md) takes the following form
 
 $$
 \begin{align}

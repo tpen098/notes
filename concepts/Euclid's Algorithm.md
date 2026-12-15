@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:51:03 am
 
 ## Description
 
-An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Positive Integers]] $m$ and $n$ [^1]
+An [Algorithm](Algorithm.md) for finding the [Greatest Common Divisor](Greatest%20Common%20Divisor.md) of two [Positive Integers](Integer.md) $m$ and $n$ [^1]
 
 ## Definition
 

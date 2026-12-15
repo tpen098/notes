@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:57:41 pm
 
 ## Definition
 
-A [[Function]] is considered [[Smooth]] $f \in \mathcal{C}^{\infty}$ if $f$ is continuously [[Derivative|differentiable]] infinitely many times (see [[Higher Order Derivatives]]).
+A [Function](Function.md) is considered [Smooth](Smooth.md) $f \in \mathcal{C}^{\infty}$ if $f$ is continuously [differentiable](Derivative.md) infinitely many times (see [Higher Order Derivatives](Higher%20Order%20Derivatives.md)).
 
 ## References
 

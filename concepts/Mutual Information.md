@@ -15,7 +15,7 @@ $$
 I(X;Y) = H(X) - H(X|Y) = H(Y) - H(Y|X) = I(Y;X)
 $$
 
-The symmetry $I(X;Y) = I(Y;X)$ follows from the chain rule of [[Joint Entropy]], $H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)$
+The symmetry $I(X;Y) = I(Y;X)$ follows from the chain rule of [Joint Entropy](Joint%20Entropy.md), $H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)$
 
 ## General Bounds
 

@@ -13,7 +13,7 @@ date modified: Wednesday, September 30th 2026, 9:25:33 pm
 
 ## Process
 
-The main phases of [[Compilation]] and program execution are shown below (Optimization is optional; the Symbol Table serves as a database for the whole process): [^2]
+The main phases of [Compilation](Compilation.md) and program execution are shown below (Optimization is optional; the Symbol Table serves as a database for the whole process): [^2]
 
 ```mermaid
 

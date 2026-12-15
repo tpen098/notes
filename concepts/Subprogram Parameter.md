@@ -15,7 +15,7 @@ date modified: Saturday, October 3rd 2026, 2:30:36 pm
 
 ## Definition
 
-[[Subprogram Parameter|Subprogram Parameters]] are the means by which data is passed to a [[Subprogram]]. The parameters in the [[Subprogram Header]] are called [[Subprogram Parameter|Formal Parameters]] (placeholder or "dummy" variables, usually bound to storage only when the [[Subprogram]] is called), while the values and [[Programming Expression|Programming Expressions]] in the [[Subprogram Call]] that are bound to them are the [[Subprogram Parameter|Actual Parameters]]. [^1]
+[Subprogram Parameters](Subprogram%20Parameter.md) are the means by which data is passed to a [Subprogram](Subprogram.md). The parameters in the [Subprogram Header](Subprogram%20Header.md) are called [Formal Parameters](Subprogram%20Parameter.md) (placeholder or "dummy" variables, usually bound to storage only when the [Subprogram](Subprogram.md) is called), while the values and [Programming Expressions](Programming%20Expression.md) in the [Subprogram Call](Subprogram%20Call.md) that are bound to them are the [Actual Parameters](Subprogram%20Parameter.md). [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 9.2.3, pp. 393 - 394

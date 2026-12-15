@@ -15,7 +15,7 @@ $$
 a_{1} x^{k_{1}} + a_{0} x^{k_{0}}, \quad k_{1} \neq k_{0}
 $$
 
-The [[Exponent|Powers]] must differ (and $a_{1}, a_{0} \neq 0$), otherwise the terms combine into a single [[Monomial]]
+The [Powers](Exponent.md) must differ (and $a_{1}, a_{0} \neq 0$), otherwise the terms combine into a single [Monomial](Monomial.md)
 
 ## References
 

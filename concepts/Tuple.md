@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:15:17 pm
 
 ## Definition
 
-A [[Tuple]] $\mathcal{T}$ is an ordered list of [[Set Membership|Elements]] $(t_{1}, t_{2}, \dots, t_{n})$; unlike a [[Set]], the order of the [[Set Membership|Elements]] matters, so $(a, b) \neq (b, a)$ when $a \neq b$. An $n$-tuple can also be viewed as a [[Finite Sequence]] of length $n$. Formally, an [[concepts/Tuple|Ordered Pair]] is defined as the following [[Set]], and longer tuples can be defined inductively from ordered pairs [^1]
+A [Tuple](Tuple.md) $\mathcal{T}$ is an ordered list of [Elements](Set%20Membership.md) $(t_{1}, t_{2}, \dots, t_{n})$; unlike a [Set](Set.md), the order of the [Elements](Set%20Membership.md) matters, so $(a, b) \neq (b, a)$ when $a \neq b$. An $n$-tuple can also be viewed as a [Finite Sequence](Finite%20Sequence.md) of length $n$. Formally, an [Ordered Pair](Tuple.md) is defined as the following [Set](Set.md), and longer tuples can be defined inductively from ordered pairs [^1]
 
 $$
 (a, b) = \{ a, \{ a, b \} \}

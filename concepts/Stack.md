@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:07:21 pm
 
 ## Dynamic Definition
 
-A [[Stack]] is a container [[Abstract Data Type]] that follows the [[Stack|Last-In First-Out]] retrieval order for its [[Record|Records]] by supporting the [[Push Operation]] to insert [[Record|Records]] at the end or top of the [[Stack]], and the [[Pop Operation]] to remove [[Record|Records]] at the end or top of the [[Stack]] [^1]. When its size is not known in advance, it can be implemented dynamically as a [[Linked List|Singly Linked List]]. [^2]
+A [Stack](Stack.md) is a container [Abstract Data Type](Abstract%20Data%20Type.md) that follows the [Last-In First-Out](Stack.md) retrieval order for its [Records](Record.md) by supporting the [Push Operation](Push%20Operation.md) to insert [Records](Record.md) at the end or top of the [Stack](Stack.md), and the [Pop Operation](Pop%20Operation.md) to remove [Records](Record.md) at the end or top of the [Stack](Stack.md) [^1]. When its size is not known in advance, it can be implemented dynamically as a [Singly Linked List](Linked%20List.md). [^2]
 
 ## Demonstration
 
@@ -58,7 +58,7 @@ next0 --> Top
 next1 --> [*]
 ```
 
-Accessing the top node in this case would have a linear running time in the worst case, i.e. an [[Asymptotic Upper Bound]] of $O(n)$, since looking for the node with an [[concepts/Pointer|Empty Pointer]] for its next case requires checking every node. However, a [[concepts/Pointer]] can be kept on the current top node. With this, changing the current top node's [[concepts/Pointer]] to the new node will have a constant running time $O(1)$ in the worst case.
+Accessing the top node in this case would have a linear running time in the worst case, i.e. an [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) of $O(n)$, since looking for the node with an [Empty Pointer](Pointer.md) for its next case requires checking every node. However, a [Pointer](Pointer.md) can be kept on the current top node. With this, changing the current top node's [Pointer](Pointer.md) to the new node will have a constant running time $O(1)$ in the worst case.
 
 > [!info]
 > Make sure to update the [Pointer](Pointer.md) to the top node for [Push](Push%20Operation.md) and [Pop Operations](Pop%20Operation.md)
@@ -108,7 +108,7 @@ state Popped {
 next0 --> [*]
 ```
 
-Similar to the [[#Push Operation]], having constant time access $O(1)$ for a specific node removes the need for iteration that takes linear running time $O(n)$. In this case, a [[concepts/Pointer]] to the [[Predecessor Operation|Predecessor]] of the current top node can facilitate a single pop. However, after that pop the new top's predecessor is again unknown and must be found by iterating from the first node, so this extra [[concepts/Pointer]] alone does not make repeated pops $O(1)$.
+Similar to the [Push Operation](#Push%20Operation), having constant time access $O(1)$ for a specific node removes the need for iteration that takes linear running time $O(n)$. In this case, a [Pointer](Pointer.md) to the [Predecessor](Predecessor%20Operation.md) of the current top node can facilitate a single pop. However, after that pop the new top's predecessor is again unknown and must be found by iterating from the first node, so this extra [Pointer](Pointer.md) alone does not make repeated pops $O(1)$.
 
 ```mermaid
 stateDiagram-v2
@@ -132,7 +132,7 @@ next0 --> Top
 next1 --> [*]
 ```
 
-Alternatively, a [[Linked List|Doubly Linked List]] can be used to implement the [[Stack]] for constant $O(1)$ worst-case running time access to any node's predecessor without using an iterative [[Predecessor Operation]].
+Alternatively, a [Doubly Linked List](Linked%20List.md) can be used to implement the [Stack](Stack.md) for constant $O(1)$ worst-case running time access to any node's predecessor without using an iterative [Predecessor Operation](Predecessor%20Operation.md).
 
 ```mermaid
 stateDiagram-v2
@@ -161,11 +161,11 @@ prev1 --> Node0
 ```
 
 > [!tip] Top at the Head
-> The usual singly linked implementation avoids the problem entirely by making the [[Linked List|Head]] the top of the [[Stack]]: a [[Push Operation|Push]] inserts a new [[Linked List|Head]] whose [[Linked List|Next Pointer]] is the old top, and a [[Pop Operation|Pop]] replaces the [[Linked List|Head]] by its successor. Both take constant time $O(1)$ in the worst case without any predecessor [[concepts/Pointer]]. [^2] [^3]
+> The usual singly linked implementation avoids the problem entirely by making the [Head](Linked%20List.md) the top of the [Stack](Stack.md): a [Push](Push%20Operation.md) inserts a new [Head](Linked%20List.md) whose [Next Pointer](Linked%20List.md) is the old top, and a [Pop](Pop%20Operation.md) replaces the [Head](Linked%20List.md) by its successor. Both take constant time $O(1)$ in the worst case without any predecessor [Pointer](Pointer.md). [^2] [^3]
 
 ## Static Definition
 
-If a [[Stack]] has an upper limit on its [[Record|Records]] known in advance, then an [[Array]] can also be used to implement a [[Stack]] by keeping the [[concepts/Pointer|Index]] of the top [[Record]]. [^4] [^5]
+If a [Stack](Stack.md) has an upper limit on its [Records](Record.md) known in advance, then an [Array](Array.md) can also be used to implement a [Stack](Stack.md) by keeping the [Index](Pointer.md) of the top [Record](Record.md). [^4] [^5]
 
 ```mermaid
 

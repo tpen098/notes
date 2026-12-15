@@ -10,7 +10,7 @@ date modified: Tuesday, August 18th 2026, 9:51:30 pm
 
 ## Full Binary Tree
 
-Every parent [[Node]] of the binary [[Tree]] has either two or no children [^1]
+Every parent [Node](../Node.md) of the binary [Tree](Tree.md) has either two or no children [^1]
 
 ```mermaid
 graph TB;

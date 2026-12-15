@@ -15,7 +15,7 @@ $$
 h(x) = -\log(P(x))
 $$
 
-The [[Entropy]] of a discrete [[Random Variable]] $X$ is defined as the [[Expected Value]] of the information content over all outcomes $x \in X$ as shown in the following
+The [Entropy](Entropy.md) of a discrete [Random Variable](Random%20Variable.md) $X$ is defined as the [Expected Value](Expected%20Value.md) of the information content over all outcomes $x \in X$ as shown in the following
 
 $$
 H(X) = -\sum_{x \in X} P(x) \log{P(x)}
@@ -29,13 +29,13 @@ $$I(X, X) = H(X)$$
 
 ## Bounds in Variable Change
 
-Given a mapping of a discrete [[Random Variable]] $X$ to another [[Random Variable]] $Y = g(X)$, the [[Entropy]] of $X$ is bound to be greater or equal to the [[Entropy]] of $Y$
+Given a mapping of a discrete [Random Variable](Random%20Variable.md) $X$ to another [Random Variable](Random%20Variable.md) $Y = g(X)$, the [Entropy](Entropy.md) of $X$ is bound to be greater or equal to the [Entropy](Entropy.md) of $Y$
 
 $$Y = g(X): H(Y) \leq H(X)$$
 
 ## General Bounds
 
-The [[Entropy|Uncertainty]] of a discrete [[Random Variable]] $X$ is bound between $0$ (certain) and the log of the cardinality of its set of possible outcomes $\bar{X}$
+The [Uncertainty](Entropy.md) of a discrete [Random Variable](Random%20Variable.md) $X$ is bound between $0$ (certain) and the log of the cardinality of its set of possible outcomes $\bar{X}$
 
 $$0 \leq H(X) \leq \log{(c(\bar{X}))}$$
 

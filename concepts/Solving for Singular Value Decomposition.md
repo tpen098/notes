@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:58:41 pm
 
 ## Conversion to a Symmetric, Positive Semidefinite Matrix
 
-Convert the given [[Matrix]] $A$ to a [[Symmetric, Positive Semidefinite|Symmetric Positive Semidefinite Matrix]] $S$.
+Convert the given [Matrix](Matrix.md) $A$ to a [Symmetric Positive Semidefinite Matrix](Symmetric%2C%20Positive%20Semidefinite.md) $S$.
 
 $$
 S = A^{\top}A
@@ -25,7 +25,7 @@ $$
 
 ## Singular Value Matrix Construction
 
-The [[Singular Value Matrix]] is equal to the [[Diagonal Matrix]] $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$ (order the eigenvalues in descending order, and the columns of $P$ accordingly)
+The [Singular Value Matrix](Singular%20Value%20Matrix.md) is equal to the [Diagonal Matrix](Diagonal%20Matrix.md) $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$ (order the eigenvalues in descending order, and the columns of $P$ accordingly)
 
 > [!Note] Singular Value Matrix Dimensions
 > If the [Singular Value Matrix](Singular%20Value%20Matrix.md) dimension is different from the [Diagonal Matrix](Diagonal%20Matrix.md), pad zero rows or columns accordingly.
@@ -45,7 +45,7 @@ $$
 u_i = \dfrac{1}{\sigma_i} Av_i
 $$
 
-If $r < m$, the remaining columns $u_{r+1}, \ldots, u_m$ are chosen to complete an [[Orthonormal Basis]] of $\mathbb{R}^m$ (e.g. with [[Gram-Schmidt Orthogonalization]]).
+If $r < m$, the remaining columns $u_{r+1}, \ldots, u_m$ are chosen to complete an [Orthonormal Basis](Orthonormal%20Basis.md) of $\mathbb{R}^m$ (e.g. with [Gram-Schmidt Orthogonalization](Gram-Schmidt%20Orthogonalization.md)).
 
 ## Example
 

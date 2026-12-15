@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:56:50 pm
 
 ## Definition
 
-The product of two [[Gaussian Distribution|Gaussian]] densities $\mathcal{N}(x|a, A) \mathcal{N}(x|b, B)$ in the same variable $x$ is a [[Gaussian Distribution]] scaled by a constant $k$, i.e. $k \mathcal{N}(x|c, C)$ (unnormalized), with the following term definitions. Note that $k = \mathcal{N}(a|b, A+B)$. This is a product of density functions, not the distribution of a product of [[Random Variable|Random Variables]]
+The product of two [Gaussian](Gaussian%20Distribution.md) densities $\mathcal{N}(x|a, A) \mathcal{N}(x|b, B)$ in the same variable $x$ is a [Gaussian Distribution](Gaussian%20Distribution.md) scaled by a constant $k$, i.e. $k \mathcal{N}(x|c, C)$ (unnormalized), with the following term definitions. Note that $k = \mathcal{N}(a|b, A+B)$. This is a product of density functions, not the distribution of a product of [Random Variables](Random%20Variable.md)
 
 $$
 \begin{align}

@@ -62,7 +62,7 @@ $$
 \in \mathbb{R}^{N \times K}
 $$
 
-Thus, the [[Machine Learning Model|Model]] can be expressed as the [[Matrix Multiplication]] of the Design [[Matrix]] and the parameter vector. The parameter vector can be substituted with its optimized form using [[Parameter-Based Linear Regression (MAP)]] or [[Parameter-Based Linear Regression (MLE)]] application as shown, where the MLE requires $\Phi^{\top}\Phi$ to be [[Matrix Inverse|Invertible]] (e.g. $N \geq K$ distinct inputs) and the MAP estimate assumes the prior $\theta \sim \mathcal{N}(0, b^{2}I)$ and noise variance $\sigma^{2}$
+Thus, the [Model](Machine%20Learning%20Model.md) can be expressed as the [Matrix Multiplication](unrefined/Matrix%20Multiplication.md) of the Design [Matrix](Matrix.md) and the parameter vector. The parameter vector can be substituted with its optimized form using [Parameter-Based Linear Regression (MAP)](Parameter-Based%20Linear%20Regression%20%28MAP%29.md) or [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) application as shown, where the MLE requires $\Phi^{\top}\Phi$ to be [Invertible](Matrix%20Inverse.md) (e.g. $N \geq K$ distinct inputs) and the MAP estimate assumes the prior $\theta \sim \mathcal{N}(0, b^{2}I)$ and noise variance $\sigma^{2}$
 
 $$
 \begin{align}

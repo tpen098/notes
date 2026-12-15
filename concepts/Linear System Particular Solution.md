@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:12:07 am
 
 ## Definition
 
-The [[Linear System Particular Solution|Particular Solution]] or [[Linear System Particular Solution|Special Solutions]] of a [[Linear System]] is any one column [[Vector Space|Vector]] $x_p$ that solves $Ax = b$
+The [Particular Solution](Linear%20System%20Particular%20Solution.md) or [Special Solutions](Linear%20System%20Particular%20Solution.md) of a [Linear System](Linear%20System.md) is any one column [Vector](Vector%20Space.md) $x_p$ that solves $Ax = b$
 
 ## Example
 
@@ -29,7 +29,7 @@ $$
 \end{bmatrix}
 $$
 
-A particular solution is the following column [[Vector Space|Vector]]
+A particular solution is the following column [Vector](Vector%20Space.md)
 
 $$
 \begin{bmatrix}

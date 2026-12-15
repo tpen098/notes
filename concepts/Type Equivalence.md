@@ -13,11 +13,11 @@ There is [Data Type Equivalence](Type%20Equivalence.md) between two [Data Types]
 
 ### Name Type Equivalence
 
-This means two [[Program Variable|Program Variables]] have equivalent [[Data Type|Data Types]] if they are defined either in the same declaration or in declarations that use the same [[Name]] for a [[Data Type]]. [^1]
+This means two [Program Variables](Program%20Variable.md) have equivalent [Data Types](Data%20Type.md) if they are defined either in the same declaration or in declarations that use the same [Name](Name.md) for a [Data Type](Data%20Type.md). [^1]
 
 ### Structure Type Equivalence
 
-This means two [[Program Variable|Program Variables]] have equivalent [[Data Type|Data Types]] if their [[Data Type|Data Types]] have identical structures. [^1]
+This means two [Program Variables](Program%20Variable.md) have equivalent [Data Types](Data%20Type.md) if their [Data Types](Data%20Type.md) have identical structures. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6.14, p. 313

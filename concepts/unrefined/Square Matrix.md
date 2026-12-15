@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:14:25 pm
 
 ## Definition
 
-A [[Square Matrix]] is a [[Matrix]] wherein the number of rows and columns are the same ($m = n$). [^1]
+A [Square Matrix](Square%20Matrix.md) is a [Matrix](../Matrix.md) wherein the number of rows and columns are the same ($m = n$). [^1]
 
 $$
 A = \begin{bmatrix}

@@ -22,7 +22,7 @@ $$
 
 ## Definition Using the Probability Density Function
 
-Alternatively, the [[Cumulative Distribution Function]] can be thought of as the [[Probability]] given by the [[Probability Density Function]] over the range $(-\infty, x]$. Conversely, where $F_{X}$ is differentiable, the density is its [[Derivative]] $f(x) = \frac{d}{dx} F_{X}(x)$.
+Alternatively, the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) can be thought of as the [Probability](Probability.md) given by the [Probability Density Function](Probability%20Density%20Function.md) over the range $(-\infty, x]$. Conversely, where $F_{X}$ is differentiable, the density is its [Derivative](Derivative.md) $f(x) = \frac{d}{dx} F_{X}(x)$.
 
 $$
 \begin{align}
@@ -33,7 +33,7 @@ F_{X}(x)
 $$
 
 > [!warning] CDF vs. PDF
-> The two are not interchangeable: $F_{X}(x)$ is a [[Probability]] in $[0, 1]$, whereas $f(x)$ is a density that can exceed $1$. The integral form above only applies when $X$ has a [[Probability Density Function]]; $F_{X}(x) = P(X \leq x)$ is defined for every [[Random Variable]].
+> The two are not interchangeable: $F_{X}(x)$ is a [Probability](Probability.md) in $[0, 1]$, whereas $f(x)$ is a density that can exceed $1$. The integral form above only applies when $X$ has a [Probability Density Function](Probability%20Density%20Function.md); $F_{X}(x) = P(X \leq x)$ is defined for every [Random Variable](Random%20Variable.md).
 
 ## References
 

@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:39:54 pm
 
 ## Definition
 
-The [[Uniform Distribution]] is a [[Probability Density Function]] for a continuous [[Random Variable]] $X$ wherein its value is a constant $k = \frac{1}{b-a}$ if it's within the given range $[a, b]$; else, it's zero. [^1]
+The [Uniform Distribution](Uniform%20Distribution.md) is a [Probability Density Function](../Probability%20Density%20Function.md) for a continuous [Random Variable](../Random%20Variable.md) $X$ wherein its value is a constant $k = \frac{1}{b-a}$ if it's within the given range $[a, b]$; else, it's zero. [^1]
 
 $$
 p(x) =

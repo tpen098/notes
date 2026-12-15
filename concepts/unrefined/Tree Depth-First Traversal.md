@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 12:05:07 pm
 
 # Tree Depth-First Traversal
 
-A depth-first traversal fully explores one subtree of a [[Node]] before moving to the next, either [[Recursion|Recursively]] or iteratively with a [[Stack]]. Pre-order (root, left, right), in-order (left, root, right) and post-order (left, right, root) traversals are all depth-first. [^1]
+A depth-first traversal fully explores one subtree of a [Node](../Node.md) before moving to the next, either [Recursively](Recursion.md) or iteratively with a [Stack](../Stack.md). Pre-order (root, left, right), in-order (left, root, right) and post-order (left, right, root) traversals are all depth-first. [^1]
 
 ## Implementations
 
