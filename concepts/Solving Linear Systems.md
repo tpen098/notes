@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:12:35 pm
 
 ## Gaussian Elimination
 
-Using [[#Gaussian Elimination]], the [[Matrix]] can be converted into [[Matrix Row Echelon Form]]. In this form, the [[Matrix]] can be reverted into a system of [[Linear Equation|Linear Equations]] and more conveniently solved using back substitution
+Using [[Elementary Transformations#Gaussian Elimination|Gaussian Elimination]], the [[Matrix]] can be converted into [[Matrix Row Echelon Form]]. In this form, the [[Matrix]] can be reverted into a system of [[Linear Equation|Linear Equations]] and more conveniently solved using back substitution
 
 ### Example
 
@@ -34,7 +34,7 @@ $$
 
 ## Gauss-Jordan Reduction
 
-Using [[#Gauss-Jordan Reduction]], the [[Matrix]] can be converted into [[Matrix Row Reduced Row Echelon Form]]. When reverted back into a system of [[Linear Equation|Linear Equations]], the value of each variable is already apparent from the position of the leading entries.
+Using [[Elementary Transformations#Gauss-Jordan Reduction|Gauss-Jordan Reduction]], the [[Matrix]] can be converted into [[Matrix Row Reduced Row Echelon Form]]. When reverted back into a system of [[Linear Equation|Linear Equations]], the value of each variable is already apparent from the position of the leading entries.
 
 ### Example
 

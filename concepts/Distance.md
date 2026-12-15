@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:45:06 pm
 
 ## Statement
 
-Consider an [[Inner Product#Inner Product Space|Inner Product Space]] $(V, \langle \cdot, \cdot \rangle)$. The following is the distance between $x, y \in V$
+Consider an [[Inner Product|Inner Product Space]] $(V, \langle \cdot, \cdot \rangle)$. The following is the distance between $x, y \in V$
 
 $$
 d(x, y)

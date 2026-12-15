@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:55 am
 
 ## Unique Representation of Mapping
 
-Consider [[Vector Space|vector spaces]] $V, W$ with corresponding [[Basis#Ordered Basis|ordered bases]] $B, C$. Moreover, we consider a [[Linear Mapping]] $\Phi: V \rightarrow W$. For $j \in \{ 1, \ldots, n \}$, the following is a unique representation of $\Phi(b_j)$ with respect to $C$.
+Consider [[Vector Space|vector spaces]] $V, W$ with corresponding [[Ordered Basis|ordered bases]] $B, C$. Moreover, we consider a [[Linear Mapping]] $\Phi: V \rightarrow W$. For $j \in \{ 1, \ldots, n \}$, the following is a unique representation of $\Phi(b_j)$ with respect to $C$.
 
 $$
 \Phi(b_j) =
