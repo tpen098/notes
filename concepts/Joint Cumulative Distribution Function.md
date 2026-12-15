@@ -22,6 +22,6 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 181-182
-2. Applied Statistics and Probability for Engineers, p. 98
-3. Introduction to mathematical statistics, p. 74
+[^1]: Mathematics for Machine Learning, pp. 181-182
+[^2]: Applied Statistics and Probability for Engineers, p. 98
+[^3]: Introduction to Mathematical Statistics, p. 74
