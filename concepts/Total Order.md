@@ -15,4 +15,4 @@ A [[Partial Order]] that is a [[concepts/Total Relation]] is considered a [[Tota
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1160
+[^1]: Introduction to Algorithms, p. 1160
