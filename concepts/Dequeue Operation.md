@@ -11,6 +11,6 @@ date modified: Sunday, August 23rd 2026, 12:06:26 pm
 
 The [[Dequeue Operation]] $DEQUEUE(S)$ is a specific [[Delete Operation]] wherein it removes and returns the [[Set Membership|Element]] $x$ at the relative start of a [[Data Structure]] [^1]
 
-References
+## References
 
-[1]: The Algorithm Design Manual, p. 76
+[^1]: The Algorithm Design Manual, p. 76
