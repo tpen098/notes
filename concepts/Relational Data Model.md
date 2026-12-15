@@ -13,13 +13,13 @@ A [[Relational Data Model]] is a [[Record-Based Model]] that uses a collection o
 
 ## Example
 
- The following is an example of a [[Relational Data Model|Relation]] for Instructors.
+ The following is an example of a [[Relational Data Model|Relation]] for Instructors (adapted from Figure 1.1). [^2]
 
 | ID   | name     | department_name | salary |
 | ---- | -------- | --------------- | ------ |
-| 2222 | Einstein | Physics         | 95000  |
-| 1211 | Wu       | Finance         | 90000  |
-| 3231 | El Said  | History         | 60000  |
+| 22222 | Einstein | Physics         | 95000  |
+| 12121 | Wu       | Finance         | 90000  |
+| 32343 | El Said  | History         | 60000  |
 
 Here is another example of a [[Relational Data Model|Relation]] for Departments
 
@@ -27,10 +27,11 @@ Here is another example of a [[Relational Data Model|Relation]] for Departments
 | ---------------- | -------- | ------- |
 | Computer Science | Taylor   | 100000  |
 | Biology          | Watson   | 90000   |
-| Finance          | Packard  | 1200000 |
+| Finance          | Painter  | 120000  |
 
 Notice that the two [[Relational Data Model|Relations]] have a common column `department_name` that relates the two [[Relational Data Model|Relations]] or table.
 
 ## References
 
 [^1]: Database System Concepts, p. 8
+[^2]: Database System Concepts, pp. 9-10
