@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:45:24 pm
 
 Given [[Random Variable|Random Variables]] $X, Y$, the _Conditional [[Probability Mass Function]]_ $p(x|y)$ is defined as the [[Probability]] of $X=x_i$ given that $Y=y_j$ is guaranteed.
 
-From the [[concepts/Product Rule|Product Rule]], the [[Conditional Probability Mass Function]] can be defined using the [[Joint Probability Mass Function]] and [[Marginal Probability Mass Function]] as shown
+From the [[concepts/Product Rule|Product Rule]], the [[Conditional Probability Mass Function]] can be defined using the [[Joint Probability Mass Function]] and [[Marginal Probability Mass Function]] as shown (for $p(y) > 0$)
 
 $$
 p(x|y) = \frac{p(x, y)}{p(y)}
@@ -19,7 +19,11 @@ $$
 
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Conditional Probability Mass Function]] $p(x_{i}|y_{j})$ is defined as the intersection between $x_i$ and $y_j$ over the sum of all possible [[Probability|Probabilities]] with $x_i$ under the column $y_j$.
+Given [[Random Variable|Random Variables]] $X, Y$, the [[Conditional Probability Mass Function]] $p(x_{i}|y_{j})$ is the cell at the intersection of $x_i$ and $y_j$ divided by the sum of all cells in the column $y_j$ (the [[Marginal Probability Mass Function|Marginal Probability]] $p(y_{j})$)
+
+$$
+p(x_{i}|y_{j}) = \frac{p_{ij}}{\sum_{k=1}^{m} p_{kj}}
+$$
 
 $$
 \begin{matrix}
