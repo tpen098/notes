@@ -1,5 +1,5 @@
 ---
-aliases: [Union Data Types, Union Type, Union Types, Union, Unions]
+aliases: [Union Data Types, Union Type, Union Types]
 tags: [language, data-type]
 status: refined
 date created: Wednesday, August 26th 2026, 7:40:28 pm
