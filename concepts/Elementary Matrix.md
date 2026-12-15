@@ -51,10 +51,10 @@ $$
 
 ### Representation in Products
 
-Let $A, B$ be [[Square Matrix|Square Matrices]]. If $B$ is obtained from $A$ by applying one [[Elementary Row Operations|Elementary Row Operation]]:
+Let $A \in \mathbb{R}^{m \times n}$ and let $E$ be the $m \times m$ [[Elementary Matrix]] obtained by applying an [[Elementary Row Operations|Elementary Row Operation]] to $I_m$. If $B$ is obtained from $A$ by applying the same [[Elementary Row Operations|Elementary Row Operation]], then:
 
 $$B = EA$$
 
 ## References
 
-1. Elementary Linear Algebra, Ch. 2 pp. 87-88
+1. Elementary Linear Algebra, Ch. 2, pp. 87-88
