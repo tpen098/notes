@@ -9,7 +9,7 @@ date modified: Tuesday, August 18th 2026, 9:19:58 pm
 
 ## Definition
 
-The [[Beta Distribution]] is a [[Probability Density Function]] of a continuous [[Random Variable]] on a finite interval $\mu \in [0, 1]$. The definition uses the [[Gamma Function]] as shown:
+The [[Beta Distribution]] is a [[Probability Density Function]] of a continuous [[Random Variable]] on a finite interval $\mu \in [0, 1]$, with shape parameters $\alpha, \beta > 0$. The definition uses the [[Gamma Function]] as shown:
 
 $$
 p(\mu|\alpha, \beta) =
@@ -64,7 +64,7 @@ The canonical [[Conjugate Prior]] will then have the following form
 
 $$
 p(\mu|\alpha, \beta)
-= \frac{\mu}{1-\mu}
+= \frac{1}{\mu(1-\mu)}
 \exp\left(
 \alpha \log\frac{\mu}{1-\mu}
 + (\beta+\alpha)\log(1-\mu)
@@ -79,12 +79,10 @@ $$
 \alpha \\ \beta+\alpha
 \end{bmatrix}
 \atop
-h_{c}(\mu) := \begin{bmatrix}
-\dfrac{\mu}{1-\mu}
-\end{bmatrix}
+h_{c}(\mu) := \dfrac{1}{\mu(1-\mu)}
 $$
 
-Then the [[Conjugate Prior]] expression simplifies to the following
+Then the [[Conjugate Prior]] expression simplifies to the following, since $\alpha \log\frac{\mu}{1-\mu} + (\beta+\alpha)\log(1-\mu) = \alpha \log \mu + \beta \log(1-\mu)$ and $h_{c}(\mu)$ subtracts one from each exponent
 
 $$
 p(\mu|\alpha, \beta)
