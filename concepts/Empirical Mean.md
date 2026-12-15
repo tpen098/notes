@@ -15,6 +15,5 @@ $$
 \bar{x} := \frac{1}{N} \sum_{n=1}^Nx_{n}
 $$
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, pp. 192-193
