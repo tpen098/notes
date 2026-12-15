@@ -24,8 +24,8 @@ $$
 
 ## Properties
 
-- The [Rank](Rank.md) of the [[Characteristic Polynomial]] $rk(A - \lambda I_n)$ is less than $n$
-- The [Matrix Determinant](Matrix%20Determinant.md) of the [[Characteristic Polynomial]] $det(A - \lambda In)=0$
+- The [Rank](Rank.md) of the [[Matrix]] $A - \lambda I_n$ is less than $n$
+- The [Matrix Determinant](Matrix%20Determinant.md) $det(A - \lambda I_n)=0$, i.e. $\lambda$ is a root of the [[Characteristic Polynomial]]
 - The eigenvalue of a matrix is invariant under change of [Basis](Basis.md)
 
 ## Eigenvalues as Characteristic Polynomial Roots
