@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 4:04:48 pm
 
 ## Definition
 
-For a given [[Complex Number]] $z = a + bi$, the [[Complex Conjugate]] $\bar{z}$ is an [[concepts/Expression]] with the same result, except the [[Complex Number|Imaginary Part]] is negated [^1]
+For a given [[Complex Number]] $z = a + bi$, the [[Complex Conjugate]] $\bar{z}$ is the [[Complex Number]] with the same [[Complex Number|Real Part]], except the [[Complex Number|Imaginary Part]] is negated [^1]
 
 $$
 z = a \pm bi \atop
