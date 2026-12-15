@@ -20,7 +20,7 @@ $$
 
 ## Singular Value Maximum
 
-The [[Matrix Spectral Norm]] of a [[Matrix]] $A$ is the largest _singular value_ of its [[Singular Value Matrix]].
+The [[Matrix Spectral Norm]] of a [[Matrix]] $A$ is the largest _singular value_ $\sigma_1$ (see [[Singular Value Decomposition]]) of its [[Singular Value Matrix]].
 
 ## References
 
