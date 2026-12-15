@@ -45,11 +45,11 @@ The lowest level of abstraction that describes *how* the data is actually stored
 
 ### Logical Level
 
-The next-higher level of abstraction that describes *what* data are stored in the [[Database]] and what relationships exists among those data. This deals with [[Data Type|Data Types]] and [[Data Structure|Data Structures]][^3]
+The next-higher level of abstraction that describes *what* data are stored in the [[Database]] and what relationships exist among those data, using a small number of relatively simple structures (e.g. record [[Data Type|type]] definitions). The complex low-level [[Data Structure|Data Structures]] that implement them belong to the physical level. [^3]
 
 ### View Level
 
-The highest level of abstraction, which describes only part of the entire [[Database]]. This is the domain of application developers. [^3]
+The highest level of abstraction, which describes only part of the entire [[Database]]. It exists to simplify interaction for users who need only part of the data; the system may provide many views of the same [[Database]], and views also act as a security mechanism. [^3]
 
 ## History
 
@@ -68,6 +68,6 @@ Here are the summarized notes for the history of [[Database-Management System]],
 
 [^2]: Database System Concepts, pp. 6-7
 
-[^3]: Database System Concepts, pp. 9-10
+[^3]: Database System Concepts, pp. 9-12
 
 [^4]: Database System Concepts, pp. 25-28
