@@ -43,13 +43,13 @@ flowchart TB
 
 The lowest level of abstraction that describes *how* the data is actually stored in a physical system. [^3]
 
-### Logic Level
+### Logical Level
 
 The next-higher level of abstraction that describes *what* data are stored in the [[Database]] and what relationships exists among those data. This deals with [[Data Type|Data Types]] and [[Data Structure|Data Structures]][^3]
 
 ### View Level
 
-The highest level of abstraction only part of the entire [[Database]]. This is the domain of application developers. [^3]
+The highest level of abstraction, which describes only part of the entire [[Database]]. This is the domain of application developers. [^3]
 
 ## History
 
