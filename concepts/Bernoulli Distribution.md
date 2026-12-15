@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 4:00:23 pm
 
 ## Definition
 
-The [[Bernoulli Distribution]] is a [[Probability Mass Function]] for a single binary [[Random Variable]] $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents $X=1$
+The [[Bernoulli Distribution]] is a [[Probability Mass Function]] for a single binary [[Random Variable]] $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents the [[Probability]] $p(X=1)$
 
 $$
 p(x|\mu) = \mu^x (1-\mu)^{1-x}
@@ -66,7 +66,7 @@ $$
 
 ### Sigmoid Function
 
-The original $\mu$ parameter relates to $\theta$ using the [[Sigmoid Activation Function]] as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}$ to the limits of $\mu \in [0, 1]$
+The original $\mu$ parameter relates to $\theta$ using the [[Sigmoid Activation Function]] as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}$ into the open interval $\mu \in (0, 1)$ (the endpoints $\mu = 0, 1$ have no finite natural parameter $\theta$)
 
 $$
 \mu = \frac{1}{1+\exp(-\theta)}
