@@ -9,7 +9,7 @@ date modified: Tuesday, August 18th 2026, 9:19:58 pm
 
 ## Definition
 
-The [[Beta Distribution]] is a [[Probability Density Function]] of a continuous [[Random Variable]] on a finite interval $\mu = [0, 1]$. The definition uses the [[Gamma Function]] as shown:
+The [[Beta Distribution]] is a [[Probability Density Function]] of a continuous [[Random Variable]] on a finite interval $\mu \in [0, 1]$. The definition uses the [[Gamma Function]] as shown:
 
 $$
 p(\mu|\alpha, \beta) =
@@ -55,7 +55,7 @@ $$
 p(x|\mu)
 = \exp\left(
 x\log\left(
-\frac{\mu}{1+\mu} \right)
+\frac{\mu}{1-\mu} \right)
 + \log(1-\mu)
 \right)
 $$
