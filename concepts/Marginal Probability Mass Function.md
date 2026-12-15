@@ -17,17 +17,17 @@ $$
 
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Marginal Probability Mass Function]] $P(X=x_{i})$ is given as the sum of the entire row of $x_i$ if the following array were used to represent the probabilities
+Given [[Random Variable|Random Variables]] $X, Y$, the [[Marginal Probability Mass Function]] $P(X=x_{i})$ is given as the sum of the entire row of $x_i$ divided by the total count $N = \sum_{i, j} n_{ij}$, if the following array of counts $n_{ij}$ were used to represent the events
 
 $$
-P(X=x_{i}) = \frac{\sum_{j=1}^n n_{(i,j)}}{\sum n}
+P(X=x_{i}) = \frac{\sum_{j=1}^n n_{ij}}{N}
 $$
 
 $$
 \begin{matrix}
 x_{1} \\ x_{2} \\ \vdots \\ x_{m} \\
 \end{matrix}
-\begin{array}{| c | c | c | }
+\begin{array}{| c | c | c | c |}
 \hline
 n_{11} & n_{12} & \dots & n_{1n}\\
 \hline
@@ -35,7 +35,7 @@ n_{21} & n_{22} & \dots & n_{2n} \\
 \hline
 \vdots & \vdots & \ddots & \vdots \\
 \hline
-n_{m_{1}} & n_{m_{2}} & \dots & n_{mn} \\
+n_{m1} & n_{m2} & \dots & n_{mn} \\
 \hline
 \end{array}
 \atop
