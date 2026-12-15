@@ -145,3 +145,4 @@ $$A^{-1} = \dfrac{1}{det(A)} Adj(A)$$
 1. Elementary Linear Algebra, Ch. 2, pp. 73-82
 2. Elementary Linear Algebra, Ch. 3, pp. 159-160
 3. Mathematics for Machine Learning, Ch.2, pp. 24-25
+4. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1220
