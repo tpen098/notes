@@ -12,8 +12,8 @@ date modified: Friday, August 21st 2026, 3:47:58 pm
 
 ## Definition
 
-A [[Set]] $\mathcal{C}$ is a [[Convex]] if $\forall x, y \in \mathcal{C}$, and for any scalar $0 \leq \theta \leq 1$, the following is true
+A [[Set]] $\mathcal{C}$ is [[Convex Set|convex]] if $\forall x, y \in \mathcal{C}$, and for any scalar $0 \leq \theta \leq 1$, the following is true
 
 $$
-\theta x + (1 - \theta)y \in C
+\theta x + (1 - \theta)y \in \mathcal{C}
 $$
