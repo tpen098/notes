@@ -17,7 +17,7 @@ $$
 
 ## Univariate Discrete Definition
 
-The [[Expected Value]] of a [[Function]] $g: \mathbb{R} \to \mathbb{R}$ of a univariate, discrete [[Random Variable]] $X \sim p(x)$ by a [[Target Space]] $\mathcal{X}$ is given as the following
+The [[Expected Value]] of a [[Function]] $g: \mathbb{R} \to \mathbb{R}$ of a univariate, discrete [[Random Variable]] $X \sim p(x)$ by a [[Target Space]] $\mathcal{X}$ is given as the following [^1][^2]
 
 $$
 \mathbb{E}_{x}[g(x)] = \sum_{x \in \mathcal{X}} g(x)p(x)
@@ -69,4 +69,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 187-189, 194
+[^1]: Mathematics for Machine Learning, pp. 187-189, 194
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, pp. 1192-1193
