@@ -45,7 +45,7 @@ $$
 
 ### Symmetry Property
 
-Applying the [[#Reflexivity Property]] and [[#Transitivity Property]] results to the assertion that a [[Function]] $f(n)$ is equal to an [[Asymptotically Tight Bound]] $\Theta(g(n))$ if and only if $g(n) = \Theta(f(n))$ [^2]
+A [[Function]] $f(n)$ is equal to an [[Asymptotically Tight Bound]] $\Theta(g(n))$ if and only if $g(n) = \Theta(f(n))$. This follows from the definition, not from the [[#Reflexivity Property]] and [[#Transitivity Property]]: $c_{1} g(n) \leq f(n) \leq c_{2} g(n)$ gives $\frac{1}{c_{2}} f(n) \leq g(n) \leq \frac{1}{c_{1}} f(n)$ [^2]
 
 $$
 f(n) = \Theta(g(n)) \iff g(n) = \Theta(f(n))
