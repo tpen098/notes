@@ -14,6 +14,5 @@ A [[Weak Entity Set]] is an [[Entity Set]] whose existence is dependent on anoth
 > [!EXAMPLE] Example
 > A section [[Entity Set]] is a [[Weak Entity Set]] because there cannot be a section without the course [[Entity Set]]
 
-## Reference
-
-[1]: Database System Concepts, pp. 259-260
+## References
+[^1]: Database System Concepts, pp. 259-260
