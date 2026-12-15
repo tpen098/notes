@@ -13,6 +13,6 @@ A [[Linked Data Structure]] is a [[Data Structure]] that implements an [[Abstrac
 
 ## References
 
-[^1]: The Algorithm Design Manual, pp. 69, 74
+[^1]: The Algorithm Design Manual, Ch. 3.1, pp. 69-70
 
 [^2]: Data Structures, pp. 8-9
