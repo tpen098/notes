@@ -11,6 +11,5 @@ date modified: Saturday, October 3rd 2026, 2:13:51 pm
 
 A [[Subprogram Definition]] describes the interface to and the actions of the [[Subprogram]]. [^1]
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 9, p. 391
+## References
+[^1]: Concepts of Programming Languages, Ch. 9, p. 391
