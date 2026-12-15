@@ -58,7 +58,7 @@ next0 --> Top
 next1 --> [*]
 ```
 
-Accessing the top node in this case would have a [[Asymptotic Upper Bound|Worst-Case]] linear running time $O(n)$ since looking for the node with an [[concepts/Pointer|Empty Pointer]] for its next case requires checking every node. However, a [[concepts/Pointer]] can be kept on the current top node. With this, changing the current top node's [[concepts/Pointer]] to the new node will have a [[Asymptotic Upper Bound|Worst-Case]] constant running time $O(1)$.
+Accessing the top node in this case would have a linear running time in the worst case, i.e. an [[Asymptotic Upper Bound]] of $O(n)$, since looking for the node with an [[concepts/Pointer|Empty Pointer]] for its next case requires checking every node. However, a [[concepts/Pointer]] can be kept on the current top node. With this, changing the current top node's [[concepts/Pointer]] to the new node will have a constant running time $O(1)$ in the worst case.
 
 > [!info]
 > Make sure to update the [[concepts/Pointer]] to the top node for [[Push Operation|Push]] and [[Pop Operation|Pop Operations]]
@@ -132,7 +132,7 @@ next0 --> Top
 next1 --> [*]
 ```
 
-Alternatively, a [[Linked List|Doubly Linked List]] can be used to implement the [[Stack]] for constant [[Asymptotic Upper Bound|Worst-Case]] $O(1)$ running time access to any node's predecessor without using an iterative [[Predecessor Operation]].
+Alternatively, a [[Linked List|Doubly Linked List]] can be used to implement the [[Stack]] for constant $O(1)$ worst-case running time access to any node's predecessor without using an iterative [[Predecessor Operation]].
 
 ```mermaid
 stateDiagram-v2

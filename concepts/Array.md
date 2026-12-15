@@ -44,7 +44,7 @@ If the first [[Set Membership|Element]] of an [[Array]] starts at memory address
 
 ## Record Access
 
-Given the corresponding [[concepts/Pointer|Index]] of a [[Record]], direct access can be done in [[Asymptotic Upper Bound|Worst-Case]] constant running time $O(1)$ [^1]
+Given the corresponding [[concepts/Pointer|Index]] of a [[Record]], direct access can be done in constant running time in the worst case, i.e. with an [[Asymptotic Upper Bound]] of $O(1)$ [^1]
 
 ## Associative Definition
 
