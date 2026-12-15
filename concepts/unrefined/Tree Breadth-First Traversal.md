@@ -20,7 +20,7 @@ graph TB;
     C-->F((f))
 ```
 
-The result of the Breadth-First Traversal will be as follows
+The result of the Breadth-First Traversal will be as follows [^1]
 
 ```c++
 output = a, b, c, d, e, f
@@ -45,3 +45,7 @@ While the queue is not empty:
 
 **Time :** $O(n)$
 **Space :** $O(n)$
+
+## References
+
+[^1]: Data Structures (Quiwa), Session 6.2, p. 149 ("level order traversal")
