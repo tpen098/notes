@@ -9,12 +9,12 @@ date modified: Friday, August 21st 2026, 10:20:49 am
 
 ## Definition as a Linear Function Predictor
 
-A [[Machine Learning Model]] can be thought of as a [[Function]] that, given a particular [[Model Input]], produces a prediction. Assuming a [[Linear Mapping]], the [[Function]] applies a scaling factor $\theta$ to the input and adds a bias $\theta_{0}$
+A [[Machine Learning Model]] can be thought of as a [[Function]] that, given a particular [[Model Input]], produces a prediction. Assuming a linear [[Function]] of the input, the [[Function]] applies a scaling factor $\theta$ to the input and adds a bias $\theta_{0}$ (strictly an affine function; it is a [[Linear Mapping]] only when $\theta_{0} = 0$)
 
 $$
 \begin{align}
 f(x, \theta) &= \theta_{0} + \theta ^{\top} x \\
-f(x, \theta) &= \theta_{0} + \sum_{d=1}^{D} \theta_{d} x_{n}^{(d)} \\
+f(x, \theta) &= \theta_{0} + \sum_{d=1}^{D} \theta_{d} x^{(d)} \\
 \end{align}
 $$
 
