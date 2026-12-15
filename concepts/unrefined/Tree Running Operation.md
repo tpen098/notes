@@ -29,4 +29,4 @@ Return the operation of all the children of the current node while applying this
 ### Worst Case Complexities
 
 **Time :** $O(n)$ assuming constant time operation
-**Space :** $O(n)$ from the function stac
+**Space :** $O(n)$ from the function stack
