@@ -13,4 +13,4 @@ The [[Delete Operation]] $DELETE(S, x)$ is a [[Modifying Operation]] that, given
 
 ## References
 
-[1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, p. 250
