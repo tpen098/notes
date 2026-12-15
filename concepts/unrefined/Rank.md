@@ -30,3 +30,4 @@ $$rk(A) = rk(A^{\top})$$
 ## References
 
 1. Mathematics for Machine Learning, Ch.2, pp. 47-48
+2. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1220
