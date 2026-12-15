@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 2:10:12 pm
 A convenient method to generate all column vectors of the [[Linear System General Solution]].
 
 > [!note] Preliminary Step
-> Make sure the matrix is in [[Matrix Row Echelon Form]]
+> Make sure the matrix is in [[Matrix Row Reduced Row Echelon Form]] (leading entries equal to one, zeros elsewhere in the pivot columns)
 
 ## Procedure
 
