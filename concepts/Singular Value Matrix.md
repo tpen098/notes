@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:57:00 pm
 
 ## Definition
 
-The [[Singular Value Matrix]] $\Sigma \in \mathbb{R}^{m \times n}$ is similar to a [[Diagonal Matrix]] wherein it only has diagonal components $\sigma_i$ called _singular values_ and zero for all other elements. However, a key distinction is that it is not always a [[Square Matrix]] so it must use zero padding.
+The [[Singular Value Matrix]] $\Sigma \in \mathbb{R}^{m \times n}$ is similar to a [[Diagonal Matrix]] wherein it only has diagonal components $\sigma_i \geq 0$ called _singular values_ (ordered $\sigma_1 \geq \sigma_2 \geq \ldots$) and zero for all other elements. However, a key distinction is that it is not always a [[Square Matrix]] so it must use zero padding.
 
 ### $m > n$
 
@@ -41,7 +41,7 @@ $$
 
 ## Uniqueness of the Singular Value Matrix
 
-For a given [[Singular Value Decomposition]], the [[Singular Value Matrix]] is unique.
+For a given [[Matrix]] $A$, the [[Singular Value Matrix]] of its [[Singular Value Decomposition]] is unique (with the singular values in descending order), whereas $U$ and $V$ are in general not unique.
 
 ## References
 
