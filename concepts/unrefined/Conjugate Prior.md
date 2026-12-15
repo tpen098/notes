@@ -12,7 +12,7 @@ date modified: Sunday, August 16th 2026, 11:02:43 pm
 
 ## Definition
 
-Considering [[Bayes' Theorem]]. The _posterior_ is the component $p(x|y)$, the _likelihood_ is the component $p(x|y)$, the _prior_ is the component $p(y)$, and the component $p(x)$ is the evidence
+Considering [[Bayes' Theorem]]. The _posterior_ is the component $p(y|x)$, the _likelihood_ is the component $p(x|y)$, the _prior_ is the component $p(y)$, and the component $p(x)$ is the evidence
 
 $$
 p(y|x) = \dfrac{p(x|y)p(y)}{p(x)}
