@@ -10,7 +10,7 @@ date modified: Sunday, August 23rd 2026, 11:54:05 am
 ## Conditions
 
 1. The [[Matrix]] must be in [[Matrix Row Echelon Form]]
-2. All non-leading entries in a column are zero in value
+2. Each column that contains a leading entry has zeros in all its other entries
 
 > [!tip]
 > The [[Identity Matrix]] is a perfect example of a [[Matrix]] in [[Matrix Row Reduced Row Echelon Form|RREF]]. However, an [[Matrix Row Reduced Row Echelon Form|RREF Matrix]] can have fully zero rows or have zero diagonals if the diagonals aren't leading
