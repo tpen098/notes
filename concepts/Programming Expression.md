@@ -1,5 +1,5 @@
 ---
-aliases: [Programming Expressions, Expression, Expressions]
+aliases: [Programming Expressions]
 tags: [language]
 status: refined
 date created: Wednesday, August 26th 2026, 8:26:39 pm
