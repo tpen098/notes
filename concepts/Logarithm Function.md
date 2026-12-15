@@ -18,7 +18,7 @@ date modified: Friday, March 15th 2024, 1:20:03 pm
 
 ## Definition
 
-The [[Logarithm Function]] $\log_{a} x$ is the [[Inverse]] [[Function]] of the [[Exponential Function]] that, given a [[Variable]] [[Function|Argument]] $x$, returns the [[Exponent]] $y$ needed for a [[Exponent|Base]] $a$ to equal $x$ [^1]
+The [[Logarithm Function]] $\log_{a} x$ (with $a > 0, a \neq 1$) is the [[Inverse]] [[Function]] of the [[Exponential Function]] that, given a positive [[Variable]] [[Function|Argument]] $x$, returns the [[Exponent]] $y$ needed for a [[Exponent|Base]] $a$ to equal $x$ [^1]
 
 $$
 f(x) = \log_{a} x = y \iff a^{y} = x
@@ -44,7 +44,7 @@ $$
 
 ### Product Arguments and Logarithm Addition
 
-The [[Logarithm Function|Logarithm]] of a product of two [[Real Number|Real Numbers]] $ab$ is the sum of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
+The [[Logarithm Function|Logarithm]] of a product of two positive [[Real Number|Real Numbers]] $x, y$ is the sum of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
 
 $$
 \log_{a}(xy) = \log_{a} x + \log_{a} y
@@ -52,7 +52,7 @@ $$
 
 ### Quotient Arguments and Logarithm Difference
 
-The [[Logarithm Function|Logarithm]] of a quotient of two [[Real Number|Real Numbers]] $\dfrac{a}{b}$ is the difference of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
+The [[Logarithm Function|Logarithm]] of a quotient of two positive [[Real Number|Real Numbers]] $x, y$ is the difference of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
 
 $$
 \log_{a} \dfrac{x}{y} = \log_{a} x - \log_{a} y
