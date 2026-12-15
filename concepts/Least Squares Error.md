@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:00:34 am
 
 ## Definition
 
-The [[Loss Function]] can be defined using the [[Dot Product]]
+The [[Loss Function]] can be defined using the [[Dot Product]] [^1]
 
 $$
 \begin{align}
@@ -51,4 +51,4 @@ $$
 
 ## References
 
-[1]: Mathematics for Machine Learning, pp. 260-261
+[^1]: Mathematics for Machine Learning, pp. 260-261
