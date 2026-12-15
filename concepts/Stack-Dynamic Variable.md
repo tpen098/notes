@@ -1,5 +1,5 @@
 ---
-aliases: [Stack-Dynamic Variables, Static-Dynamic Variable, Static-Dynamic Variables]
+aliases: [Stack-Dynamic Variables]
 tags: [language]
 status: refined
 date created: Wednesday, September 30th 2026, 11:32:19 pm
