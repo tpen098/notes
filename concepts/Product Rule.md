@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:02:42 pm
 
 ## Definition
 
-The [[Product Rule]] relates the [[Joint Probability Density Function]] or [[Joint Probability Mass Function]] to the [[Conditional Probability Density Function]] or [[Conditional Probability Mass Function]] using the [[Marginal Probability Density Function]] or [[Marginal Probability Mass Function]] via the following [[concepts/Expression]]:
+The [[Product Rule]] relates the [[Joint Probability Density Function]] or [[Joint Probability Mass Function]] to the [[Conditional Probability Density Function]] or [[Conditional Probability Mass Function]] using the [[Marginal Probability Density Function]] or [[Marginal Probability Mass Function]] via the following [[concepts/Expression]]: [^1][^2]
 
 $$
 p(x, y) = p(y|x)p(x) = p(x|y)p(y)
@@ -30,4 +30,5 @@ For the continuous case in a [[Probability Density Function]], the [[Joint Proba
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 184-185
+[^1]: Mathematics for Machine Learning, pp. 184-185
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1189
