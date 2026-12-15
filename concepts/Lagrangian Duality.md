@@ -20,7 +20,7 @@ Where $\lambda$ are the [[Lagrange Multiplier|Dual Variables]] and the following
 
 $$
 \mathfrak{D}(\lambda)
-= \min_{x \in \mathbb{R}^D} \mathfrak{L}(\theta, \lambda)
+= \min_{\theta \in \mathbb{R}^D} \mathfrak{L}(\theta, \lambda)
 $$
 
 ## References
