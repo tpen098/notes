@@ -62,14 +62,16 @@ $$
 \in \mathbb{R}^{N \times K}
 $$
 
-Thus, the [[Machine Learning Model|Model]] can be expressed as the [[Matrix Multiplication]] of the Design [[Matrix]] and the parameter vector. The parameter vector can be substituted with its optimized form using [[Parameter-Based Linear Regression (MAP)]] or [[Parameter-Based Linear Regression (MLE)]] application as shown
+Thus, the [[Machine Learning Model|Model]] can be expressed as the [[Matrix Multiplication]] of the Design [[Matrix]] and the parameter vector. The parameter vector can be substituted with its optimized form using [[Parameter-Based Linear Regression (MAP)]] or [[Parameter-Based Linear Regression (MLE)]] application as shown, where the MLE requires $\Phi^{\top}\Phi$ to be [[Matrix Inverse|Invertible]] (e.g. $N \geq K$ distinct inputs) and the MAP estimate assumes the prior $\theta \sim \mathcal{N}(0, b^{2}I)$ and noise variance $\sigma^{2}$
 
 $$
 \begin{align}
 f
 &= \Phi\theta \\
-&\approx \Phi (\Phi^{\top}\Phi)^{-1} \Phi^{\top} y \\
-&\approx \Phi \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right)^{-1} \Phi ^{\top} y \\
+f_{ML}
+&= \Phi \theta_{ML} = \Phi (\Phi^{\top}\Phi)^{-1} \Phi^{\top} y \\
+f_{MAP}
+&= \Phi \theta_{MAP} = \Phi \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right)^{-1} \Phi ^{\top} y \\
 \end{align}
 $$
 
