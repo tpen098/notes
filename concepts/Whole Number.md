@@ -19,6 +19,6 @@ $$
 > [!note] Difference with Whole Number
 > In some text, the [[Natural Number|Set of Natural Numbers]] includes the number zero as well but use the version that exclude it and define the [[Whole Number|Set of Whole Numbers]] in case it's necessary.
 
-## ## References
+## References
 
-[1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, p. 1153
