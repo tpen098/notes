@@ -13,7 +13,7 @@ A [[Relationship Set]] is a [[Set]] of [[Relationship|Relationships]] for the sa
 
 ## Representation
 
-Formally, the [[Relationship Set]] $R$ is a relation on $n \ge 2$ [[Entity Set|Entity Sets]] $E_{1}, E_{2}, \dots$ such that it is a subset of the following [[Tuple]] [^1]
+Formally, the [[Relationship Set]] $R$ is a relation on $n \ge 2$ [[Entity Set|Entity Sets]] $E_{1}, E_{2}, \dots$ such that it is a subset of the following [[Cartesian Product]] [^1]
 
 $$
 	\{ 
