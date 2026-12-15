@@ -1,5 +1,5 @@
 ---
-aliases: [Sum Rule]
+aliases: []
 tags: [calculus]
 status: refined
 date created: Thursday, October 20th 2022, 5:51:04 pm
