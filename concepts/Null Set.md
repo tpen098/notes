@@ -4,7 +4,7 @@ aliases:
   - Empty Sets
   - Null Sets
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 4:33:47 am
 date modified: Tuesday, March 12th 2024, 4:34:35 am
 ---

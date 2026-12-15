@@ -4,7 +4,7 @@ aliases:
   - Collections
   - Set Collections
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 6:29:38 pm
 date modified: Tuesday, March 12th 2024, 6:46:11 pm
 ---

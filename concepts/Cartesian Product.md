@@ -2,7 +2,7 @@
 aliases:
   - Cartesian Products
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 9:08:18 pm
 date modified: Sunday, August 16th 2026, 4:02:57 pm
 ---
