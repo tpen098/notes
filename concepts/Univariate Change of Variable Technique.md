@@ -78,7 +78,7 @@ If $U$ is strictly decreasing instead, then the derivative term is taken by its 
 $$
 f(y) =
 f_{x}(U^{-1}(y))
-\left\lvert \frac{d}{dt} U^{-1}(y) \right\rvert
+\left\lvert \frac{d}{dy} U^{-1}(y) \right\rvert
 $$
 
 > [!note] Change in Unit Volume
