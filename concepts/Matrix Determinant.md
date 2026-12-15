@@ -212,5 +212,5 @@ $$
 ## References
 
 1. Elementary Linear Algebra, Ch. 3, pp. 122-148
-2. Mathematics for Machine Learning, Ch.4, pp. 99, 112
+2. Mathematics for Machine Learning, Ch. 4.1, pp. 99, 102, 112
 3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1221
