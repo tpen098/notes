@@ -9,14 +9,14 @@ date modified: Friday, August 21st 2026, 9:55:18 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{n} \} \in \mathbb{R}^D$, of a continuous [[Target Space]], the _Joint [[Cumulative Distribution Function]]_ of $X$ with states $x_{i} \in \mathcal{T}_{i}$ is defined as the following [^1][^2][^3]
+Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a continuous [[Target Space]], the _Joint [[Cumulative Distribution Function]]_ of $X$ with states $x_{i} \in \mathcal{T}_{i}$ is defined as the following (the integral form assumes a [[Joint Probability Density Function]] $f$ exists) [^1][^2][^3]
 
 $$
 \begin{align}
 F_{X}(x)
-&= P(X_{1} \leq x_{1}, \dots, X_{D} \leq x_{d}) \\
-&= \int_{-\infty}^{x_{n}} \dots \int_{-\infty}^{x_{1}}
-f(x_{1}, \dots, x_{D}) \; dx_1 \dots dx_D
+&= P(X_{1} \leq x_{1}, \dots, X_{D} \leq x_{D}) \\
+&= \int_{-\infty}^{x_{D}} \dots \int_{-\infty}^{x_{1}}
+f(t_{1}, \dots, t_{D}) \; dt_1 \dots dt_D
 \end{align}
 $$
 
