@@ -11,8 +11,8 @@ date modified: Sunday, August 16th 2026, 5:31:47 pm
 
 ## Definition
 
-A [[Sentence]] is a [[String]] $s$ of a [[Language]] $L$. ^1
+A [[Sentence]] is a [[String]] $s$ of a [[Language]] $L$. [^1]
 
 ## References
 
-[^1]: Concepts of Programming Languages, p. 135
+[^1]: Concepts of Programming Languages, Ch. 3, p. 135
