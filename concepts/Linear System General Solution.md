@@ -9,25 +9,16 @@ date modified: Friday, August 21st 2026, 10:10:55 am
 
 ## Definition
 
-The [[Linear System General Solution]] of a [[Linear System]] in [[Matrix]] form is the Variable Column Vector that solves $Ax = 0$.
+In this vault, the [[Linear System General Solution]] of a [[Linear System]] $Ax = b$ with $A \in \mathbb{R}^{m \times n}$ is the set of all solutions of the homogeneous system $Ax = 0$, i.e. the [[Kernel]] of $A$. It is written as all [[Linear Combination|Linear Combinations]] of $k = n - rk(A)$ [[Linear Independence|Linearly Independent]] vectors $x_1, \ldots, x_k \in \mathbb{R}^n$ (one per free variable).
 
 $$
-\lambda_1
-\begin{bmatrix}
-	x_{11} \\ x_{12} \\ \vdots \\ x_{1m}
-\end{bmatrix}
-\lambda_2
-\begin{bmatrix}
-	x_{21} \\ x_{22} \\ \vdots\\ x_{2m}
-\end{bmatrix}
-\ldots
-\\
-\lambda_m
-\begin{bmatrix}
-	x_{m1} \\ x_{m2} \\ \vdots\\ x_{mn}
-\end{bmatrix}
-
+x =
+\lambda_1 x_1 + \lambda_2 x_2 + \ldots + \lambda_k x_k,
+\quad \lambda_i \in \mathbb{R}
 $$
+
+> [!warning] Terminology
+> In Mathematics for Machine Learning and most textbooks, the "general solution" of $Ax = b$ means the set of **all** solutions $x_p + \sum_i \lambda_i x_i$, which this vault calls the [[Linear System Total Solution]]. The part described here is the solution set of the homogeneous system $Ax = 0$.
 
 > [!tip] Common Shortcut
 > The [[Minus 1 Trick]] is often used to determine the vectors.
