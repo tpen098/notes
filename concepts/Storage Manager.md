@@ -33,15 +33,15 @@ This is responsible for fetching data from disk storage into main memory, and de
 
 ### Data Files
 
-Stores the [[Database]] itself.
+Stores the [[Database]] itself. [^1]
 
 ### Data Dictionary
 
-This stores metadata about the [[Schema|Database Schema]].
+This stores metadata about the structure of the [[Database]], in particular the [[Schema|Database Schema]]. [^1]
 
 ### Indices
 
-The [[concepts/Pointer|Indices]] provide fast access to data items.
+Indices provide fast access to data items; an index provides [[Pointer|pointers]] to the data items that hold a particular value. [^1]
 
 ## References
 [^1]: Database System Concepts, p. 19
