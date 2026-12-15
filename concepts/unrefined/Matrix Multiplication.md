@@ -21,16 +21,16 @@ $$ c_{ij} = \sum_{k=1}^p a_{ik} b_{kj}$$
 
 $$
 A = \begin{bmatrix}
-	a_{11} & a_{12} & \ldots & a_{1n} \\
-	a_{21} & a_{22} & \ldots & a_{2n} \\
+	a_{11} & a_{12} & \ldots & a_{1p} \\
+	a_{21} & a_{22} & \ldots & a_{2p} \\
 	\vdots & \vdots & \ddots & \vdots \\
-	a_{m1} & a_{m2} & \ldots & a_{mn}
+	a_{m1} & a_{m2} & \ldots & a_{mp}
 	\end{bmatrix}
  , B = \begin{bmatrix}
 	b_{11} & b_{12} & \ldots & b_{1n} \\
 	b_{21} & b_{22} & \ldots & b_{2n} \\
 	\vdots & \vdots & \ddots & \vdots \\
-	b_{m1} & b_{m2} & \ldots & b_{mn}
+	b_{p1} & b_{p2} & \ldots & b_{pn}
 	\end{bmatrix}
  $$
 
@@ -39,38 +39,38 @@ C
 = AB
 =
 \begin{bmatrix}
-		a_{11} & a_{12} & \ldots & a_{1n} \\
-		a_{21} & a_{22} & \ldots & a_{2n} \\
+		a_{11} & a_{12} & \ldots & a_{1p} \\
+		a_{21} & a_{22} & \ldots & a_{2p} \\
 		\vdots & \vdots & \ddots & \vdots \\
-		a_{m1} & a_{m2} & \ldots & a_{mn}
+		a_{m1} & a_{m2} & \ldots & a_{mp}
 	\end{bmatrix}
 \begin{bmatrix}
 		b_{11} & b_{12} & \ldots & b_{1n} \\
 		b_{21} & b_{22} & \ldots & b_{2n} \\
 		\vdots & \vdots & \ddots & \vdots \\
-		b_{m1} & b_{m2} & \ldots & b_{mn}
+		b_{p1} & b_{p2} & \ldots & b_{pn}
 \end{bmatrix}
 $$
 
 $$
 C =
 \begin{bmatrix}
-	(a_{11}b_{11} + a_{12}b_{21} + \ldots + a_{1n}b_{m1}) &
-	(a_{11}b_{12} + a_{12}b_{22} + \ldots + a_{1n}b_{m2}) &
+	(a_{11}b_{11} + a_{12}b_{21} + \ldots + a_{1p}b_{p1}) &
+	(a_{11}b_{12} + a_{12}b_{22} + \ldots + a_{1p}b_{p2}) &
 	\ldots &
-	(a_{11}b_{1n} + a_{12}b_{2n} + \ldots + a_{1n}b_{mn}) \\
+	(a_{11}b_{1n} + a_{12}b_{2n} + \ldots + a_{1p}b_{pn}) \\
 
-	(a_{21}b_{11} + a_{22}b_{21} + \ldots + a_{2n}b_{m1}) &
-	(a_{21}b_{12} + a_{22}b_{22} + \ldots + a_{2n}b_{m2}) &
+	(a_{21}b_{11} + a_{22}b_{21} + \ldots + a_{2p}b_{p1}) &
+	(a_{21}b_{12} + a_{22}b_{22} + \ldots + a_{2p}b_{p2}) &
 	\ldots &
-	(a_{21}b_{1n} + a_{22}b_{2n} + \ldots + a_{2n}b_{mn}) \\
+	(a_{21}b_{1n} + a_{22}b_{2n} + \ldots + a_{2p}b_{pn}) \\
 
 	\vdots & \vdots & \ddots & \ldots \\
 
-	(a_{m1}b_{11} + a_{m2}b_{21} + \ldots + a_{mn}b_{m1}) &
-	(a_{m1}b_{12} + a_{m2}b_{22} + \ldots + a_{mn}b_{m2}) &
+	(a_{m1}b_{11} + a_{m2}b_{21} + \ldots + a_{mp}b_{p1}) &
+	(a_{m1}b_{12} + a_{m2}b_{22} + \ldots + a_{mp}b_{p2}) &
 	\ldots &
-	(a_{m1}b_{1n} + a_{m2}b_{2n} + \ldots + a_{mn}b_{mn}) \\
+	(a_{m1}b_{1n} + a_{m2}b_{2n} + \ldots + a_{mp}b_{pn}) \\
 \end{bmatrix}
 $$
 
@@ -83,9 +83,13 @@ $$A(BC) = (AB)C$$
 
 ## Noncommutativity
 
+In general (for $n > 1$, even for [[Square Matrix|Square Matrices]]) the product is not commutative:
+
 $$AB \neq BA$$
 
 ## Identity Property
+
+For $A \in \mathbb{R}^{m \times n}$:
 
 $$AI_n = I_m A = A$$
 
