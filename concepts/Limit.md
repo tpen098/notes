@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:06:06 am
 
 ## Definition
 
-The [[Limit]] of a [[Function]] $f(x)$ as the [[Function|Argument]] $x$ approaches or is arbitrarily close to $a$ results to the [[Function]] [[Function|Value]] that is sufficiently close but not equal to $L$ [^1]
+The [[Limit]] of a [[Function]] $f(x)$ as the [[Function|Argument]] $x$ approaches $a$ is $L$ if the [[Function|Values]] $f(x)$ can be made arbitrarily close to $L$ by taking $x$ sufficiently close to, but not equal to, $a$ [^1]
 
 $$
 \lim_{ x \to a } f(x) = L
@@ -27,6 +27,8 @@ $$
 $$
 
 ## Limit Laws
+
+The following laws assume that the [[Limit|Limits]] $\lim_{ x \to a } f(x)$ and $\lim_{ x \to a } g(x)$ exist [^2]
 
 ### Limit of a Sum
 
@@ -67,7 +69,7 @@ $$
 
 ### Limit of a Quotient
 
-The [[Limit]] of a quotient of [[Function|Functions]] is the quotient of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [[Limit]] of a quotient of [[Function|Functions]] is the quotient of the [[Limit|Limits]] of the [[Function|Functions]], provided the [[Limit]] of the denominator is not zero [^2]
 
 $$
 \lim_{ x \to a } \dfrac{f(x)}{g(x)} 
@@ -76,7 +78,7 @@ $$
 
 ### Limit of a Power
 
-The [[Limit]] of an [[Exponent]] of a [[Function]] is the [[Exponent]] of the [[Limit]] of the [[Function]] [^2]
+The [[Limit]] of a [[Exponent|Power]] of a [[Function]] is the [[Exponent|Power]] of the [[Limit]] of the [[Function]] [^2]
 
 $$
 \lim_{ x \to a } (f(x))^{n} 
@@ -86,7 +88,7 @@ $$
 
 ### Limit of a Root
 
-The [[Limit]] of a [[Equation|Root]] of a [[Function]] is the [[Equation|Root]] of the [[Limit]] of the [[Function]] [^2]
+The [[Limit]] of a [[Root]] of a [[Function]] is the [[Root]] of the [[Limit]] of the [[Function]] (if $n$ is even, the [[Limit]] of $f$ must be positive) [^2]
 
 $$
 \lim_{ x \to a } \sqrt[n]{f(x)} 
