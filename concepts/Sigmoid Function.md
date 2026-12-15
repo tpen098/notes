@@ -24,7 +24,7 @@ It can be thought of as a "soft" version of the Heaviside step function $H(x) = 
 
 - Symmetry: $1 - \sigma(x) = \sigma(-x)$ [^3]
 - [Derivative](Derivative.md): $\frac{d}{dx}\sigma(x) = \sigma(x)\bigl(1 - \sigma(x)\bigr)$ [^3]
-- Its [Inverse](Inverse.md) is the logit (log-odds) function $\sigma^{-1}(p) = \log\left(\frac{p}{1-p}\right)$, using the natural [Logarithm](Logarithm.md) [^3]
+- Its [Inverse](Inverse.md) is the logit (log-odds) function $\sigma^{-1}(p) = \log\left(\frac{p}{1-p}\right)$, using the natural [Logarithm](Logarithm%20Function.md) [^3]
 - It is related to the [Hyperbolic Tangent Function](Hyperbolic%20Tangent%20Function.md) by $\tanh(x) = 2\sigma(2x) - 1$ [^4]
 
 > [!NOTE] Use in Machine Learning

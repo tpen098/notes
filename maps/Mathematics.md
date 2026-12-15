@@ -41,7 +41,6 @@ Foundational mathematics: number sets, algebraic expressions and equations, sets
 - [Zero-Product Property](../concepts/Zero-Product%20Property.md): $ab = 0$ exactly when $a = 0$ or $b = 0$
 - [Quadratic Equation](../concepts/Quadratic%20Equation.md): second-degree polynomial equation $ax^2 + bx + c = 0$
 - [Natural Exponent](../concepts/Natural%20Exponent.md): exponential expression $e^x$ with base Euler's number
-- [Logarithm](../concepts/Logarithm.md): inverse of the exponential function $b^x$
 - [Binomial Theorem](../concepts/Binomial%20Theorem.md): expansion of $(x + y)^n$ using binomial coefficients
 - [Commutative](../concepts/Commutative.md): binary operation whose result does not depend on operand order
 
