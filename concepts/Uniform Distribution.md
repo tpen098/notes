@@ -4,8 +4,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Tuesday, November 8th 2022, 1:18:27 pm
-date modified: Friday, August 21st 2026, 3:39:54 pm
+date created: 2022-11-08T13:18:27
+date modified: 2026-08-21T15:39:54
 ---
 
 # Uniform Distribution

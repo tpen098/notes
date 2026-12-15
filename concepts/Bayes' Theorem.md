@@ -6,8 +6,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Wednesday, November 2nd 2022, 1:29:14 pm
-date modified: Thursday, August 20th 2026, 6:16:08 pm
+date created: 2022-11-02T13:29:14
+date modified: 2026-08-20T18:16:08
 ---
 
 # Bayes' Theorem

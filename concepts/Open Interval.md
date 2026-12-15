@@ -2,8 +2,8 @@
 aliases: [Open Intervals]
 tags: [mathematics/numbers]
 status: refined
-date created: Wednesday, March 13th 2024, 8:57:20 am
-date modified: Sunday, August 16th 2026, 4:30:13 pm
+date created: 2024-03-13T08:57:20
+date modified: 2026-08-16T16:30:13
 ---
 
 # Open Interval

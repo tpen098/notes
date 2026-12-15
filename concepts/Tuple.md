@@ -1,9 +1,9 @@
 ---
 aliases: [Ordered Pair, Ordered Pairs, Tuples]
-tags: [mathematics, data-type]
+tags: [mathematics/sets, data-type]
 status: refined
-date created: Tuesday, March 12th 2024, 8:59:34 pm
-date modified: Wednesday, September 30th 2026, 11:15:17 pm
+date created: 2024-03-12T20:59:34
+date modified: 2026-09-30T23:15:17
 ---
 
 # Tuple

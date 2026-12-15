@@ -2,8 +2,8 @@
 aliases: []
 tags: [linear-algebra]
 status: refined
-date created: Monday, October 17th 2022, 8:27:46 pm
-date modified: Tuesday, August 18th 2026, 9:30:55 pm
+date created: 2022-10-17T20:27:46
+date modified: 2026-08-18T21:30:55
 ---
 
 # Collinear

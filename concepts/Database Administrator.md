@@ -2,8 +2,8 @@
 aliases: [Database Administrators, DBA, DB Admin, DB Administrator, DB Administrators, DB Admins]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 9:21:09 pm
-date modified: Friday, August 21st 2026, 9:24:39 pm
+date created: 2026-08-21T21:21:09
+date modified: 2026-08-21T21:24:39
 ---
 
 # Database Administrator

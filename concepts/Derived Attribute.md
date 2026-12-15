@@ -2,8 +2,8 @@
 aliases: [Derived Attributes, Derived]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 1:55:26 pm
-date modified: Wednesday, September 2nd 2026, 1:56:43 pm
+date created: 2026-09-02T13:55:26
+date modified: 2026-09-02T13:56:43
 ---
 
 # Derived Attribute

@@ -1,9 +1,9 @@
 ---
-aliases: [Empirical Covariances, Population Covariance, Population Covariances, Sample Covariance, Sample Covariances]
+aliases: [Empirical Covariances, Sample Covariance, Sample Covariances]
 tags: [linear-algebra, statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 5:39:47 pm
-date modified: Thursday, August 20th 2026, 6:26:41 pm
+date created: 2022-11-06T17:39:47
+date modified: 2026-08-20T18:26:41
 ---
 
 # Empirical Covariance

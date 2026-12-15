@@ -2,8 +2,8 @@
 aliases: [Overfitting, Underfitting, Fitting, Capacity]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 6:04:28 pm
-date modified: Friday, August 21st 2026, 2:11:12 pm
+date created: 2022-11-13T18:04:28
+date modified: 2026-08-21T14:11:12
 ---
 
 # Model Fitting
@@ -18,7 +18,7 @@ The [Capacity](Model%20Fitting.md) or ability of a [Model](Machine%20Learning%20
 | High Capacity     | Overfitting     | Low Error     | High Error   |
 | Moderate Capacity | Optimal Fitting | Low Error     | Low Error             |
 
-![Model Fitting](Model%20Fitting.png)
+![Model Fitting](../attachments/Model%20Fitting.png)
 
 ## Underfitting
 

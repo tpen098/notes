@@ -2,8 +2,8 @@
 aliases: []
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 9:01:00 pm
-date modified: Wednesday, September 30th 2026, 9:02:32 pm
+date created: 2026-09-30T21:01:00
+date modified: 2026-09-30T21:02:32
 ---
 
 # Definedness

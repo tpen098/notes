@@ -2,8 +2,8 @@
 aliases: [Random Variables, Random]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 10:20:29 am
-date modified: Friday, August 21st 2026, 2:39:40 pm
+date created: 2022-11-01T10:20:29
+date modified: 2026-08-21T14:39:40
 ---
 
 # Random Variable

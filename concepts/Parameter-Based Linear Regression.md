@@ -2,8 +2,8 @@
 aliases: [Parameter-Based Linear Regression Problem, Parameter-Based Linear Regression Problems, Parameter-Based Linear Regressions]
 tags: [statistics-probability, machine-learning]
 status: refined
-date created: Saturday, November 26th 2022, 11:59:22 am
-date modified: Friday, August 21st 2026, 2:22:37 pm
+date created: 2022-11-26T11:59:22
+date modified: 2026-08-21T14:22:37
 ---
 
 # Parameter-Based Linear Regression

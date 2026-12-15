@@ -6,8 +6,8 @@ aliases:
 tags:
   - mathematics/numbers
 status: refined
-date created: Tuesday, March 12th 2024, 4:41:46 am
-date modified: Wednesday, March 13th 2024, 9:22:38 am
+date created: 2024-03-12T04:41:46
+date modified: 2024-03-13T09:22:38
 ---
 
 # Irrational Number

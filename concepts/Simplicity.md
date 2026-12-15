@@ -3,8 +3,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Wednesday, September 30th 2026, 5:01:54 pm
-date modified: Wednesday, September 30th 2026, 5:02:06 pm
+date created: 2026-09-30T17:01:54
+date modified: 2026-09-30T17:02:06
 ---
 
 # Simplicity

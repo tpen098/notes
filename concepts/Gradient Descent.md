@@ -4,8 +4,8 @@ tags:
   - optimization
   - machine-learning
 status: refined
-date created: Tuesday, November 15th 2022, 1:30:30 pm
-date modified: Friday, August 21st 2026, 9:42:18 am
+date created: 2022-11-15T13:30:30
+date modified: 2026-08-21T09:42:18
 ---
 
 # Gradient Descent

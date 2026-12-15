@@ -4,8 +4,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Tuesday, November 8th 2022, 3:52:48 pm
-date modified: Thursday, August 20th 2026, 6:16:30 pm
+date created: 2022-11-08T15:52:48
+date modified: 2026-08-20T18:16:30
 ---
 
 # Beta-Binomial Conjugacy

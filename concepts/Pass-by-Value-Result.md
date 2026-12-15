@@ -5,8 +5,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Saturday, October 3rd 2026, 2:40:47 pm
-date modified: Saturday, October 3rd 2026, 2:56:08 pm
+date created: 2026-10-03T14:40:47
+date modified: 2026-10-03T14:56:08
 ---
 
 # Pass-by-Value-Result

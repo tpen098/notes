@@ -2,8 +2,8 @@
 aliases: [Solving a Linear System]
 tags: [linear-algebra]
 status: refined
-date created: Monday, September 12th 2022, 3:27:47 pm
-date modified: Friday, August 21st 2026, 3:12:35 pm
+date created: 2022-09-12T15:27:47
+date modified: 2026-08-21T15:12:35
 ---
 
 # Solving Linear Systems

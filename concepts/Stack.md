@@ -2,8 +2,8 @@
 aliases: [Stacks]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, August 13th 2026, 8:46:04 pm
-date modified: Sunday, August 23rd 2026, 12:07:21 pm
+date created: 2026-08-13T20:46:04
+date modified: 2026-08-23T12:07:21
 ---
 
 # Stack

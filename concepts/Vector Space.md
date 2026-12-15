@@ -2,8 +2,8 @@
 aliases: [Vector Spaces, Vector, Vectors]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, September 15th 2022, 8:09:04 pm
-date modified: Friday, August 21st 2026, 3:43:07 pm
+date created: 2022-09-15T20:09:04
+date modified: 2026-08-21T15:43:07
 ---
 
 # Vector Space

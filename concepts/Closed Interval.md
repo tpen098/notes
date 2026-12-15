@@ -2,8 +2,8 @@
 aliases: [Closed Intervals]
 tags: [mathematics/numbers]
 status: refined
-date created: Tuesday, March 12th 2024, 9:14:12 pm
-date modified: Sunday, August 16th 2026, 4:03:34 pm
+date created: 2024-03-12T21:14:12
+date modified: 2026-08-16T16:03:34
 ---
 
 # Closed Interval

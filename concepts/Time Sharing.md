@@ -1,9 +1,9 @@
 ---
-aliases: [Time Switching, Concurrency]
+aliases: [Time Switching]
 tags: [computer-organization]
 status: refined
-date created: Saturday, August 15th 2026, 10:18:56 pm
-date modified: Friday, August 21st 2026, 3:38:39 pm
+date created: 2026-08-15T22:18:56
+date modified: 2026-08-21T15:38:39
 ---
 
 # Time Sharing

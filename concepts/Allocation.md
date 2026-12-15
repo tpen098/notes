@@ -2,8 +2,8 @@
 aliases: [Allocations, Allocated, Allocate]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 11:24:54 pm
-date modified: Thursday, October 1st 2026, 6:17:19 pm
+date created: 2026-09-30T23:24:54
+date modified: 2026-10-01T18:17:19
 ---
 
 # Allocation

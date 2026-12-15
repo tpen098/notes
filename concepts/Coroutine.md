@@ -2,8 +2,8 @@
 aliases: [Coroutines]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 2:59:27 pm
-date modified: Saturday, October 3rd 2026, 3:06:45 pm
+date created: 2026-10-03T14:59:27
+date modified: 2026-10-03T15:06:45
 ---
 
 # Coroutine

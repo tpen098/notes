@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/sets
 status: refined
-date created: Tuesday, March 12th 2024, 6:48:40 pm
-date modified: Sunday, August 16th 2026, 4:32:09 pm
+date created: 2024-03-12T18:48:40
+date modified: 2026-08-16T16:32:09
 ---
 
 # Power Set

@@ -2,8 +2,8 @@
 aliases: [Root Mean Squared Deviation, RMSE, RMDE]
 tags: [optimization, machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 10:42:46 am
-date modified: Friday, August 21st 2026, 2:43:51 pm
+date created: 2022-11-13T10:42:46
+date modified: 2026-08-21T14:43:51
 ---
 
 # Root Mean Squared Error

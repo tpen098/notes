@@ -4,8 +4,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Friday, August 21st 2026, 9:40:47 pm
-date modified: Friday, August 21st 2026, 9:42:56 pm
+date created: 2026-08-21T21:40:47
+date modified: 2026-08-21T21:42:56
 ---
 
 # Atomicity

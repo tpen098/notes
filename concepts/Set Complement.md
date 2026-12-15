@@ -2,8 +2,8 @@
 aliases: [Set Complements]
 tags: [mathematics/sets]
 status: refined
-date created: Tuesday, March 12th 2024, 5:17:09 am
-date modified: Sunday, August 16th 2026, 5:34:13 pm
+date created: 2024-03-12T05:17:09
+date modified: 2026-08-16T17:34:13
 ---
 
 # Set Complement

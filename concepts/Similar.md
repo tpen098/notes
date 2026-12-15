@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Similar, Similar Matrices]
-date created: Monday, October 17th 2022, 6:10:13 pm
-date modified: Sunday, August 23rd 2026, 10:34:33 am
+date created: 2022-10-17T18:10:13
+date modified: 2026-08-23T10:34:33
 ---
 
 # Similar

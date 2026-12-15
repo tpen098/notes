@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/sets
 status: refined
-date created: Tuesday, March 12th 2024, 4:43:00 am
-date modified: Sunday, August 16th 2026, 4:29:45 pm
+date created: 2024-03-12T04:43:00
+date modified: 2026-08-16T16:29:45
 ---
 
 # Multiset

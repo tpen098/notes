@@ -2,8 +2,8 @@
 aliases: [CDF]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 1:40:26 pm
-date modified: Sunday, August 16th 2026, 11:25:03 pm
+date created: 2022-11-01T13:40:26
+date modified: 2026-08-16T23:25:03
 ---
 
 # Cumulative Distribution Function

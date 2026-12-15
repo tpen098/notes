@@ -1,9 +1,9 @@
 ---
-aliases: [Exponential Distribution, Exponental Distributions]
+aliases: [Exponental Distributions]
 tags: [statistics-probability]
 status: refined
-date created: Wednesday, November 9th 2022, 11:08:21 am
-date modified: Sunday, August 23rd 2026, 11:51:09 am
+date created: 2022-11-09T11:08:21
+date modified: 2026-08-23T11:51:09
 ---
 
 # Exponential Family

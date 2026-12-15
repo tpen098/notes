@@ -2,8 +2,8 @@
 aliases: [Multivalued Attributes, Multivalued]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 1:53:10 pm
-date modified: Wednesday, September 2nd 2026, 1:55:21 pm
+date created: 2026-09-02T13:53:10
+date modified: 2026-09-02T13:55:21
 ---
 
 # Multivalued Attribute

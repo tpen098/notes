@@ -6,8 +6,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Saturday, October 3rd 2026, 12:43:00 pm
-date modified: Saturday, October 3rd 2026, 12:45:54 pm
+date created: 2026-10-03T12:43:00
+date modified: 2026-10-03T12:45:54
 ---
 
 # Operator

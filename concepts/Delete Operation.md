@@ -2,8 +2,8 @@
 aliases: [Delete Operations, Delete, Remove Operation, Remove Operations, Remove]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, March 14th 2024, 12:30:20 pm
-date modified: Sunday, August 23rd 2026, 12:06:22 pm
+date created: 2024-03-14T12:30:20
+date modified: 2026-08-23T12:06:22
 ---
 
 # Delete Operation

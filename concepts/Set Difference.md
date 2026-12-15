@@ -6,8 +6,8 @@ aliases:
 tags:
   - mathematics/sets
 status: refined
-date created: Tuesday, March 12th 2024, 4:51:10 am
-date modified: Tuesday, August 18th 2026, 9:41:55 pm
+date created: 2024-03-12T04:51:10
+date modified: 2026-08-18T21:41:55
 ---
 
 # Set Difference

@@ -1,9 +1,9 @@
 ---
-aliases: [Orthogonality]
+aliases: []
 tags: [linear-algebra]
 status: refined
-date created: Tuesday, September 20th 2022, 6:45:28 pm
-date modified: Friday, August 21st 2026, 2:18:46 pm
+date created: 2022-09-20T18:45:28
+date modified: 2026-08-21T14:18:46
 ---
 
 # Orthogonal
@@ -17,7 +17,7 @@ x \bot y:\langle x, y \rangle = 0
 $$
 
 > [!NOTE] General Concept of Perpendicularity
-> [Orthogonality](Orthogonal.md) is the generalization of the concept of perpendicularity to bilinear forms that do not have to be the [Dot Product](Dot%20Product.md)
+> [Orthogonality](Orthogonality.md) is the generalization of the concept of perpendicularity to bilinear forms that do not have to be the [Dot Product](Dot%20Product.md)
 
 > [!tip]
 > The $\bf{0}$-vector is [Orthogonal](Orthogonal.md) to every vector in the [Vector Space](Vector%20Space.md)

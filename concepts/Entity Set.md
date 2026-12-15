@@ -2,8 +2,8 @@
 aliases: [Entity Sets]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 9:41:26 pm
-date modified: Wednesday, September 2nd 2026, 2:24:26 pm
+date created: 2026-08-31T21:41:26
+date modified: 2026-09-02T14:24:26
 ---
 
 # Entity Set

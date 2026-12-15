@@ -2,8 +2,8 @@
 aliases: [Matrix Additions]
 tags: [linear-algebra]
 status: refined
-date created: Monday, September 12th 2022, 3:27:48 pm
-date modified: Friday, August 21st 2026, 10:25:33 am
+date created: 2022-09-12T15:27:48
+date modified: 2026-08-21T10:25:33
 ---
 
 # Matrix Addition

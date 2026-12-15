@@ -2,8 +2,8 @@
 aliases: [Quadratic Programming]
 tags: [optimization, machine-learning]
 status: refined
-date created: Tuesday, November 15th 2022, 3:44:01 pm
-date modified: Friday, August 21st 2026, 2:37:18 pm
+date created: 2022-11-15T15:44:01
+date modified: 2026-08-21T14:37:18
 ---
 
 # Quadratic Program

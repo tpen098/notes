@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/sets
 status: refined
-date created: Tuesday, March 12th 2024, 9:08:18 pm
-date modified: Sunday, August 16th 2026, 4:02:57 pm
+date created: 2024-03-12T21:08:18
+date modified: 2026-08-16T16:02:57
 ---
 
 # Cartesian Product

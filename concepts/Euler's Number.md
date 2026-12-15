@@ -3,11 +3,10 @@ aliases:
   - Euler Number
   - Euler's Numbers
 tags:
-  - mathematics
-  - constants
+  - mathematics/numbers
 status: refined
-date created: Friday, March 15th 2024, 12:17:38 pm
-date modified: Thursday, August 13th 2026, 9:04:38 pm
+date created: 2024-03-15T12:17:38
+date modified: 2026-08-13T21:04:38
 ---
 
 # Euler's Number

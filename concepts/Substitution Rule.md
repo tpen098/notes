@@ -1,9 +1,9 @@
 ---
 aliases: []
-tags: [mathematics, calculus]
+tags: [calculus]
 status: refined
-date created: Friday, August 21st 2026, 3:40:46 pm
-date modified: Sunday, August 23rd 2026, 12:03:50 pm
+date created: 2026-08-21T15:40:46
+date modified: 2026-08-23T12:03:50
 ---
 
 # Substitution Rule

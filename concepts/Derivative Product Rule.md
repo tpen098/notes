@@ -1,9 +1,9 @@
 ---
-aliases: [Product Rule]
+aliases: []
 tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:47:52 pm
-date modified: Friday, August 21st 2026, 2:33:41 pm
+date created: 2022-10-20T17:47:52
+date modified: 2026-08-21T14:33:41
 ---
 
 # Derivative Product Rule

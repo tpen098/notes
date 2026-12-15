@@ -6,8 +6,8 @@ tags:
   - optimization
   - machine-learning
 status: refined
-date created: Tuesday, November 15th 2022, 11:09:05 am
-date modified: Friday, August 21st 2026, 2:06:53 pm
+date created: 2022-11-15T11:09:05
+date modified: 2026-08-21T14:06:53
 ---
 
 # Mean Absolute Error

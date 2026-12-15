@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/abstract-algebra
 status: refined
-date created: Thursday, August 20th 2026, 7:02:44 pm
-date modified: Thursday, August 20th 2026, 7:07:28 pm
+date created: 2026-08-20T19:02:44
+date modified: 2026-08-20T19:07:28
 ---
 
 # Abelian Group

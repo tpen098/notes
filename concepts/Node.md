@@ -2,8 +2,8 @@
 aliases: [Nodes]
 tags: [computational-thinking]
 status: refined
-date created: Sunday, August 23rd 2026, 12:55:26 pm
-date modified: Sunday, August 23rd 2026, 1:22:43 pm
+date created: 2026-08-23T12:55:26
+date modified: 2026-08-23T13:22:43
 ---
 
 # Node

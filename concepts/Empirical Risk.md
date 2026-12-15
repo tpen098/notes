@@ -2,8 +2,8 @@
 aliases: [Empirical Risks]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 11:49:16 am
-date modified: Thursday, August 20th 2026, 6:27:50 pm
+date created: 2022-11-13T11:49:16
+date modified: 2026-08-20T18:27:50
 ---
 
 # Empirical Risk

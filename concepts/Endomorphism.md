@@ -1,9 +1,9 @@
 ---
 aliases: [Endomorphisms]
-tags: [mathematics, linear-algebra]
+tags: [linear-algebra]
 status: refined
-date created: Friday, September 16th 2022, 9:19:37 am
-date modified: Thursday, August 20th 2026, 6:28:37 pm
+date created: 2022-09-16T09:19:37
+date modified: 2026-08-20T18:28:37
 ---
 
 # Endomorphism

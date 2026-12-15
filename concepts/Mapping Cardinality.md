@@ -2,8 +2,8 @@
 aliases: [Mapping Cardinalities, Cardinality Ratio, Cardinality Ratios]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 1:58:00 pm
-date modified: Wednesday, September 2nd 2026, 2:53:23 pm
+date created: 2026-09-02T13:58:00
+date modified: 2026-09-02T14:53:23
 ---
 
 # Mapping Cardinality

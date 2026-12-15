@@ -4,8 +4,8 @@ tags:
 status: refined
 aliases:
   - Lower Triangular Matrices
-date created: Wednesday, October 19th 2022, 12:28:20 pm
-date modified: Friday, August 21st 2026, 10:20:02 am
+date created: 2022-10-19T12:28:20
+date modified: 2026-08-21T10:20:02
 ---
 
 # Lower Triangular Matrix

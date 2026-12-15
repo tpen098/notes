@@ -2,8 +2,8 @@
 aliases: [Single-Valued Attributes, Single-Valued]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 1:53:10 pm
-date modified: Wednesday, September 2nd 2026, 1:54:48 pm
+date created: 2026-09-02T13:53:10
+date modified: 2026-09-02T13:54:48
 ---
 
 # Single-Valued Attribute

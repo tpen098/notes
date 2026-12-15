@@ -6,8 +6,8 @@ aliases:
 tags:
   - mathematics/sequences-series
 status: refined
-date created: Friday, March 15th 2024, 11:32:52 am
-date modified: Friday, March 15th 2024, 11:38:05 am
+date created: 2024-03-15T11:32:52
+date modified: 2024-03-15T11:38:05
 ---
 
 ## Definition
@@ -21,7 +21,7 @@ $$
 
 ## Specific Value
 
-If the [Domain](Function.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
+If the [Domain](Domain.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
 
 $$
 a_{n} = a_{1} \cdot r^{n-1}

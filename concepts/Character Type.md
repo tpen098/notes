@@ -2,8 +2,8 @@
 aliases: [Character Type, Character Types, Character, Characters]
 tags: [language, data-type]
 status: refined
-date created: Wednesday, August 26th 2026, 6:52:10 pm
-date modified: Wednesday, August 26th 2026, 7:29:07 pm
+date created: 2026-08-26T18:52:10
+date modified: 2026-08-26T19:29:07
 ---
 
 # Character Type

@@ -2,8 +2,8 @@
 aliases: [Implicit Heap-Dynamic Variables]
 tags: [language]
 status: refined
-date created: Thursday, October 1st 2026, 6:19:22 pm
-date modified: Saturday, October 3rd 2026, 11:44:14 am
+date created: 2026-10-01T18:19:22
+date modified: 2026-10-03T11:44:14
 ---
 
 # Implicit Heap-Dynamic Variable

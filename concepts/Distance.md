@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Distances, Euclidean Distance, Euclidean Distances]
-date created: Tuesday, September 20th 2022, 3:27:26 pm
-date modified: Thursday, August 20th 2026, 6:45:06 pm
+date created: 2022-09-20T15:27:26
+date modified: 2026-08-20T18:45:06
 ---
 
 # Distance

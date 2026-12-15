@@ -2,8 +2,8 @@
 aliases: [Subschemas, Database Subschema, Database Subschemas, View Subschema, View Subschemas, View Database Subschema, View Database Subschemas]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 8:24:24 pm
-date modified: Sunday, August 23rd 2026, 11:55:30 am
+date created: 2026-08-21T20:24:24
+date modified: 2026-08-23T11:55:30
 ---
 
 # Subschema

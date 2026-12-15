@@ -6,8 +6,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Saturday, October 3rd 2026, 1:23:49 pm
-date modified: Saturday, October 3rd 2026, 1:23:51 pm
+date created: 2026-10-03T13:23:49
+date modified: 2026-10-03T13:23:51
 ---
 
 # Iterative Statement

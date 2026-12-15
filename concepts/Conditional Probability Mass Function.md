@@ -2,8 +2,8 @@
 aliases: [Conditional PMF]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 1:06:57 pm
-date modified: Friday, August 21st 2026, 3:45:24 pm
+date created: 2022-11-01T13:06:57
+date modified: 2026-08-21T15:45:24
 ---
 
 # Conditional Probability Mass Function

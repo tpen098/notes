@@ -8,8 +8,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Thursday, August 13th 2026, 9:41:33 pm
-date modified: Sunday, August 16th 2026, 4:25:09 pm
+date created: 2026-08-13T21:41:33
+date modified: 2026-08-16T16:25:09
 ---
 
 # Language

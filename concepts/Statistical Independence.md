@@ -2,8 +2,8 @@
 aliases: [Statistically Independent, Independent]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 6:22:12 pm
-date modified: Friday, August 21st 2026, 3:16:14 pm
+date created: 2022-11-06T18:22:12
+date modified: 2026-08-21T15:16:14
 ---
 
 # Statistical Independence

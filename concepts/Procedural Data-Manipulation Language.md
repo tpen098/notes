@@ -5,8 +5,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Friday, August 21st 2026, 8:43:52 pm
-date modified: Friday, August 21st 2026, 8:45:13 pm
+date created: 2026-08-21T20:43:52
+date modified: 2026-08-21T20:45:13
 ---
 
 # Procedural Data-Manipulation Language

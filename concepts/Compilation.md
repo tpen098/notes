@@ -2,8 +2,8 @@
 aliases: [Compilation Implementation, Compiler, Compilers, Compiler Implementation, Compiler Implementations]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 9:03:48 pm
-date modified: Wednesday, September 30th 2026, 9:25:33 pm
+date created: 2026-09-30T21:03:48
+date modified: 2026-09-30T21:25:33
 ---
 
 # Compilation

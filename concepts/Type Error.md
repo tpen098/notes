@@ -2,8 +2,8 @@
 aliases: [Type Errors, Data Type Error, Data Type Errors]
 tags: [language]
 status: refined
-date created: Wednesday, August 26th 2026, 9:34:20 pm
-date modified: Wednesday, August 26th 2026, 9:35:51 pm
+date created: 2026-08-26T21:34:20
+date modified: 2026-08-26T21:35:51
 ---
 
 # Type Error

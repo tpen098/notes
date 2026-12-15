@@ -2,8 +2,8 @@
 aliases: [Matrix Gradients]
 tags: [linear-algebra, calculus]
 status: refined
-date created: Monday, October 24th 2022, 8:53:46 am
-date modified: Friday, August 21st 2026, 1:24:56 pm
+date created: 2022-10-24T08:53:46
+date modified: 2026-08-21T13:24:56
 ---
 
 # Matrix Gradient

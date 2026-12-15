@@ -2,8 +2,8 @@
 aliases: [Joint Probability, Discrete Joint Probability]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 12:36:56 pm
-date modified: Sunday, August 23rd 2026, 11:53:44 am
+date created: 2022-11-01T12:36:56
+date modified: 2026-08-23T11:53:44
 ---
 
 # Joint Probability Mass Function

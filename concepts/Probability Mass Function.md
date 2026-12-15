@@ -2,8 +2,8 @@
 aliases: [PMF, Discrete Probability, Probability Mass Functions, Discrete Probabilities]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 12:18:34 pm
-date modified: Sunday, August 23rd 2026, 11:54:47 am
+date created: 2022-11-01T12:18:34
+date modified: 2026-08-23T11:54:47
 ---
 
 # Probability Mass Function

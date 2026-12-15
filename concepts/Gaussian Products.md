@@ -2,8 +2,8 @@
 aliases: [Gaussian Product]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 9:15:22 pm
-date modified: Thursday, August 20th 2026, 6:56:50 pm
+date created: 2022-11-06T21:15:22
+date modified: 2026-08-20T18:56:50
 ---
 
 # Gaussian Products

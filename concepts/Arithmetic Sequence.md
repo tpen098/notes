@@ -2,8 +2,8 @@
 aliases: [Arithmetic Sequences, Common Difference, Common Differences]
 tags: [mathematics/sequences-series]
 status: refined
-date created: Friday, March 15th 2024, 11:06:19 am
-date modified: Sunday, August 16th 2026, 3:53:54 pm
+date created: 2024-03-15T11:06:19
+date modified: 2026-08-16T15:53:54
 ---
 
 # Arithmetic Sequence
@@ -19,7 +19,7 @@ $$
 
 ## Specific Value
 
-If the [Domain](Function.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
+If the [Domain](Domain.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
 
 $$
 a_{n} = a_{1} + (n-1)d

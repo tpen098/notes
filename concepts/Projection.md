@@ -2,8 +2,8 @@
 aliases: [Projection Matrix, Projections, Projection Matrices]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, September 22nd 2022, 3:18:55 pm
-date modified: Friday, August 21st 2026, 2:36:16 pm
+date created: 2022-09-22T15:18:55
+date modified: 2026-08-21T14:36:16
 ---
 
 # Projection

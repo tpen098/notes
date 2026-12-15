@@ -2,8 +2,8 @@
 aliases: [Conditional CDF]
 tags: [statistics-probability]
 status: refined
-date created: Wednesday, November 2nd 2022, 12:59:55 pm
-date modified: Sunday, August 16th 2026, 10:58:52 pm
+date created: 2022-11-02T12:59:55
+date modified: 2026-08-16T22:58:52
 ---
 
 # Conditional Cumulative Distribution Function

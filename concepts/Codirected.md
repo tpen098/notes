@@ -1,9 +1,9 @@
 ---
 aliases: []
-tags: [mathematics, linear-algebra]
+tags: [linear-algebra]
 status: refined
-date created: Monday, October 17th 2022, 8:34:42 pm
-date modified: Tuesday, August 18th 2026, 9:30:10 pm
+date created: 2022-10-17T20:34:42
+date modified: 2026-08-18T21:30:10
 ---
 
 # Codirected

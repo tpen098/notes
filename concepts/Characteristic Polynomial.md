@@ -2,8 +2,8 @@
 aliases: [Characteristic Polynomials]
 tags: [linear-algebra]
 status: refined
-date created: Monday, October 17th 2022, 6:34:48 pm
-date modified: Sunday, August 16th 2026, 9:38:37 pm
+date created: 2022-10-17T18:34:48
+date modified: 2026-08-16T21:38:37
 ---
 
 # Characteristic Polynomial

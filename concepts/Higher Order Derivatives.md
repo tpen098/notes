@@ -2,8 +2,8 @@
 aliases: [Higher Order Derivative]
 tags: [calculus]
 status: refined
-date created: Monday, October 24th 2022, 6:29:24 pm
-date modified: Thursday, August 20th 2026, 7:14:03 pm
+date created: 2022-10-24T18:29:24
+date modified: 2026-08-20T19:14:03
 ---
 
 # Higher Order Derivatives

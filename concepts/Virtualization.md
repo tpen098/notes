@@ -2,8 +2,8 @@
 aliases: []
 tags: [computer-organization]
 status: refined
-date created: Saturday, August 15th 2026, 9:08:36 pm
-date modified: Sunday, August 23rd 2026, 12:07:30 pm
+date created: 2026-08-15T21:08:36
+date modified: 2026-08-23T12:07:30
 ---
 
 # Virtualization

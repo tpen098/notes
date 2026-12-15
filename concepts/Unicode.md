@@ -5,8 +5,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Wednesday, September 30th 2026, 10:58:05 pm
-date modified: Wednesday, September 30th 2026, 10:58:06 pm
+date created: 2026-09-30T22:58:05
+date modified: 2026-09-30T22:58:06
 ---
 
 # Unicode

@@ -1,9 +1,9 @@
 ---
 aliases: []
-tags: [mathematics, calculus]
+tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:29:34 pm
-date modified: Sunday, August 23rd 2026, 12:01:08 pm
+date created: 2022-10-20T17:29:34
+date modified: 2026-08-23T12:01:08
 ---
 
 # Analytical

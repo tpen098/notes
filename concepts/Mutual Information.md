@@ -2,8 +2,8 @@
 aliases: []
 tags: [statistics-probability, information-theory]
 status: refined
-date created: Monday, September 19th 2022, 6:39:05 pm
-date modified: Friday, August 21st 2026, 2:15:47 pm
+date created: 2022-09-19T18:39:05
+date modified: 2026-08-21T14:15:47
 ---
 
 # Mutual Information

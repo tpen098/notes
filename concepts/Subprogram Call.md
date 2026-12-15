@@ -2,8 +2,8 @@
 aliases: [Subprogram Calls]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 2:13:52 pm
-date modified: Saturday, October 3rd 2026, 2:14:44 pm
+date created: 2026-10-03T14:13:52
+date modified: 2026-10-03T14:14:44
 ---
 
 # Subprogram Call

@@ -2,8 +2,8 @@
 aliases: []
 tags: [statistics-probability]
 status: refined
-date created: Sunday, August 16th 2026, 11:00:37 pm
-date modified: Friday, August 21st 2026, 3:02:42 pm
+date created: 2026-08-16T23:00:37
+date modified: 2026-08-21T15:02:42
 ---
 
 # Product Rule

@@ -1,13 +1,12 @@
 ---
 aliases:
   - Asymptotic Lower Bounds
-  - Best-Case
   - Best-Case Complexity
 tags:
   - computational-thinking
 status: refined
-date created: Thursday, March 14th 2024, 1:41:14 pm
-date modified: Sunday, August 16th 2026, 3:55:08 pm
+date created: 2024-03-14T13:41:14
+date modified: 2026-08-16T15:55:08
 ---
 
 # Asymptotic Lower Bound

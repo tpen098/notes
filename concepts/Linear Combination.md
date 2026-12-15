@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Linear Combinations]
-date created: Thursday, September 15th 2022, 9:22:32 pm
-date modified: Friday, August 21st 2026, 10:07:09 am
+date created: 2022-09-15T21:22:32
+date modified: 2026-08-21T10:07:09
 ---
 
 # Linear Combination

@@ -2,8 +2,8 @@
 aliases: [Marginal PDF, Marginal Probability Density Functions]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 2:38:29 pm
-date modified: Friday, August 21st 2026, 1:21:45 pm
+date created: 2022-11-01T14:38:29
+date modified: 2026-08-21T13:21:45
 ---
 
 # Marginal Probability Density Function

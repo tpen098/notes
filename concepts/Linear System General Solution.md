@@ -2,8 +2,8 @@
 aliases: [General Solution, General Solutions, Linear System General Solutions]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, September 15th 2022, 6:25:16 pm
-date modified: Friday, August 21st 2026, 10:10:55 am
+date created: 2022-09-15T18:25:16
+date modified: 2026-08-21T10:10:55
 ---
 
 # Linear System General Solution

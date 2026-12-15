@@ -2,8 +2,8 @@
 aliases: [Simple Attributes, Simple]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 10:38:17 pm
-date modified: Wednesday, September 2nd 2026, 1:53:02 pm
+date created: 2026-08-31T22:38:17
+date modified: 2026-09-02T13:53:02
 ---
 
 # Simple Attribute

@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [RREF, RREF Matrix, RREF Matrices, Matrix Row Reduced Row Echelon Forms]
-date created: Sunday, August 16th 2026, 1:17:52 pm
-date modified: Sunday, August 23rd 2026, 11:54:05 am
+date created: 2026-08-16T13:17:52
+date modified: 2026-08-23T11:54:05
 ---
 
 # Matrix Row Reduced Echelon Form

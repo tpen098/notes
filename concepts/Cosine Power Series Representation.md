@@ -1,9 +1,9 @@
 ---
 aliases: [Cosine Power Series Representations]
-tags: [mathematics, calculus]
+tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:40:27 pm
-date modified: Sunday, August 16th 2026, 11:19:57 pm
+date created: 2022-10-20T17:40:27
+date modified: 2026-08-16T23:19:57
 ---
 
 # Cosine Power Series Representation
