@@ -42,6 +42,5 @@ state "Element 2" as block02 {
 }
 ```
 
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 6
+## References
+[^1]: Concepts of Programming Languages, Ch. 6
