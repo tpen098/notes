@@ -13,4 +13,8 @@ date modified: Friday, August 21st 2026, 9:38:41 am
 
 ## Definition
 
-A [[Stack Frame]] is a temporary block of [[Memory]] allocated on the [[Call Stack]] whenever a [[Function]] is called.
+A [[Stack Frame]] is a temporary block of [[Memory]] allocated on the [[Call Stack]] whenever a [[Function]] is called. [^1]
+
+## References
+
+[^1]: Concepts of Programming Languages, 11th ed. (Sebesta), Ch. 10.2, p. 444 ("activation record instance")
