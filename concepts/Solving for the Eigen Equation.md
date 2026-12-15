@@ -13,8 +13,8 @@ To obtain the [[Eigen Spectrum]] of a [Square Matrix](Matrix%20Special%20Types.m
 
 $$
 \begin{align}
-p_A(\lambda) &:= det(A - \lambda I) = 0 \\
-&:= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda^{n-1}+(-1)^n\lambda^n = 0 \\
+p_A(\lambda) &= det(A - \lambda I) = 0 \\
+&= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda^{n-1}+(-1)^n\lambda^n = 0 \\
 \end{align}
 $$
 
@@ -34,12 +34,12 @@ E_{\lambda_i}:
 	a_{11}-\lambda_i & a_{12} & \ldots & a_{1n} & 0 \\
 	a_{21} & a_{22}-\lambda_i & \ldots & a_{2n} & 0 \\
 	\vdots & \vdots & \ddots & \vdots & \vdots\\
-	a_{m1} & a_{m2} & \ldots & a_{mn}-\lambda_i & 0 \\
+	a_{n1} & a_{n2} & \ldots & a_{nn}-\lambda_i & 0 \\
 \end{array}\right]
 $$
 
 > [!tip]
-> Convert into [[Matrix Row Echelon Form]] and use the [[Minus 1 Trick]] last.
+> Convert into [[Matrix Row Reduced Row Echelon Form]] and use the [[Minus 1 Trick]] last.
 
 ## Example
 
