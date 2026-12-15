@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 5:18:30 pm
 
 ## Definition
 
-A [[Data Model]] is the underlying structure of a [[Database]]. It is a collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints. [^1]
+A [[Data Model]] is what underlies the structure of a [[Database]]. It is a collection of conceptual tools for describing data, data relationships, data semantics, and consistency constraints. [^1]
 
 ## References
 [^1]: Database System Concepts, p. 8
