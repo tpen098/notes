@@ -17,11 +17,14 @@ Computer professionals who write application [[Program|Programs]]. [^1]
 
 ## Sophisticated User
 
-Interacts with the system without writing [[Program|Programs]]. They make direct requests using [[Query Language|Query Languages]] or Data Analysis Tools. [^1]
+Interacts with the system without writing [[Program|Programs]]. They make direct requests using [[Query Language|Query Languages]] or data analysis tools, e.g. analysts exploring the data. [^1]
 
 ## Specialized User
 
-Writes specialized [[Database Application|Database Applications]] that do not fit the traditional data-processing framework. They store information like graphic data, audio, or video. [^1]
+Writes specialized [[Database Application|Database Applications]] that do not fit the traditional data-processing framework. They store information like graphic data, audio, or video.
+
+> [!NOTE]
+> This category comes from earlier editions of Database System Concepts; the 7th edition (p. 24) says there are four types but lists only the three above.
 
 ## References
 [^1]: Database System Concepts, p. 24
