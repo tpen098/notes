@@ -9,12 +9,12 @@ date modified: Wednesday, September 30th 2026, 11:16:32 pm
 
 ## Definition
 
-A [[Record]] is a mapping or a [[Function]] from an [[Function|Input]] known as a [[Record|Key]] or [[Record|Field]] to a [[Function|Output]] or [[Record|Satellite Data]] [^1]. A [[Record]] can be an aggregate of elements with different [[Data Type|Data Types]]. [^2]
+A [[Record]] is a collection of data consisting of a [[Record|Key]], the value used to identify the record (e.g. when sorting or searching), together with the remaining associated data, called [[Record|Satellite Data]]. [^1] In a [[Language|Programming Language]], a [[Record]] is an aggregate of elements, called [[Record|Fields]], that are identified by names and can have different [[Data Type|Data Types]]. [^2]
 
 > [!tip] Similar Data Type
-> You can think of [[Record|Records]] as [[Associative Array|Associative Arrays]] wherein the value can be more than one.
+> You can think of a [[Record]] as a small [[Associative Array]] from [[Record|Field]] names to values, except that its set of [[Record|Fields]] is fixed and each value can have a different [[Data Type]].
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 17
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 289 - 292
+[^1]: Introduction to Algorithms, Ch. 2.1, p. 17
+[^2]: Concepts of Programming Languages, Ch. 6.7, pp. 289-292
