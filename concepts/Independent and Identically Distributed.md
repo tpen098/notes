@@ -9,8 +9,7 @@ date modified: Friday, August 21st 2026, 9:44:16 am
 
 ## Definition
 
-It is common to assume for [[Dataset|Datasets]] that they are [[Independent and Identically Distributed]]. This means that any two data points $(x_{i}, y_{i}), (x_{j}, y{j})$ are [[Statistical Independence|Independent]] of each other and that the [[Empirical Mean]] is a good estimate of its [[Mean]]. [^1]
+It is common to assume for [[Dataset|Datasets]] that they are [[Independent and Identically Distributed]]. This means that any two data points $(x_{i}, y_{i}), (x_{j}, y_{j})$ are [[Statistical Independence|Independent]] of each other and that the [[Empirical Mean]] is a good estimate of its [[Mean]]. [^1]
 
-## Reference
-
-[1]:: Mathematics for Machine Learning, p. 260)
+## References
+[^1]: Mathematics for Machine Learning, p. 260
