@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:09:06 am
 
 ## Derivation
 
-The [[Constrained Optimization|Lagrangian]] of a [[Linear Program]] is given as the following
+The [[Lagrange Multiplier|Lagrangian]] of a [[Linear Program]] is given as the following
 
 $$
 \begin{align}
@@ -19,7 +19,7 @@ $$
 \end{align}
 $$
 
-The [[Constrained Optimization|Lagrangian]] is affine in $\theta$, so its minimum over $\theta$ is $-\infty$ unless the coefficient of $\theta$ vanishes. Setting the [[Derivative]] with respect to $\theta$ to zero gives this condition
+The [[Lagrange Multiplier|Lagrangian]] is affine in $\theta$, so its minimum over $\theta$ is $-\infty$ unless the coefficient of $\theta$ vanishes. Setting the [[Derivative]] with respect to $\theta$ to zero gives this condition
 
 $$
 c+A^{\top}\lambda = 0
