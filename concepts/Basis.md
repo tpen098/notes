@@ -22,7 +22,7 @@ Every [[Vector Space|Vector]] of $V$ is a [[Linear Combination]] of the [[Basis]
 
 1. Write the spanning [[Vector Space|Vectors]] as columns of a new [[Matrix]]
 2. Determine the [[Matrix Row Echelon Form]]
-3. The [[Span|Spanning]] [[Vector Space|Vectors]] associated with the pivot column are the [[Basis]]
+3. The [[Span|Spanning]] [[Vector Space|Vectors]] associated with the [[Matrix#Pivot|pivot columns]] are the [[Basis]]
 
 ### Example
 
