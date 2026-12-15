@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:06:30 pm
 
 ## Definition
 
-The [[Mean]] of a multivariate [[Random Variable]] $X \sim p(x)$ is defined as its [[Expected Value|Expectation]] if $g(x_{i}) = x_{i}$, as shown in the following [[Matrix]]
+The [[Mean]] of a multivariate [[Random Variable]] $X \sim p(x)$ is defined as its [[Expected Value|Expectation]] if $g(x_{i}) = x_{i}$, as shown in the following [[Matrix]] [^1][^2]
 
 $$
 \mathbb{E}_{X}[x] =
@@ -22,4 +22,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 187-188
+[^1]: Mathematics for Machine Learning, pp. 187-188
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192
