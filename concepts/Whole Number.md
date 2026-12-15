@@ -3,7 +3,7 @@ aliases:
   - Set of Whole Numbers
   - Whole Numbers
 tags:
-  - mathematics
+  - mathematics/numbers
 date created: Tuesday, March 12th 2024, 4:40:06 am
 date modified: Wednesday, March 13th 2024, 9:15:31 am
 ---

@@ -2,7 +2,7 @@
 aliases:
   - Half-Open Intervals
 tags:
-  - mathematics
+  - mathematics/numbers
 date created: Wednesday, March 13th 2024, 8:58:17 am
 date modified: Wednesday, March 13th 2024, 9:00:39 am
 ---

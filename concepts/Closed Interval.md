@@ -1,6 +1,6 @@
 ---
 aliases: [Closed Intervals]
-tags: [mathematics]
+tags: [mathematics/numbers]
 date created: Tuesday, March 12th 2024, 9:14:12 pm
 date modified: Sunday, August 16th 2026, 4:03:34 pm
 ---

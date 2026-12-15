@@ -4,7 +4,7 @@ aliases:
   - Real Numbers
   - Set of Real Numbers
 tags:
-  - mathematics
+  - mathematics/numbers
 date created: Tuesday, March 12th 2024, 4:39:35 am
 date modified: Wednesday, March 13th 2024, 9:27:25 am
 ---
