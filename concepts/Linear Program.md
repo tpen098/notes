@@ -9,10 +9,10 @@ date modified: Friday, August 21st 2026, 10:08:46 am
 
 ## Definition
 
-A [[Linear Program]] is a special case of the [[Constrained Optimization]] wherein a linear [[Function]] $c^{\top}\theta$ is minimized, with the constraint that the [[Matrix]] $A \in \mathbb{R}^{m \times d}$ [[Matrix Multiplication|Multiplied]] by $\theta$ must be less than or greater [[Vector Space|Vector]] $b\in \mathbb{R}^m$, as shown below. [^1]
+A [[Linear Program]] is a special case of the [[Constrained Optimization]] wherein a linear [[Function]] $c^{\top}\theta$ is minimized, with the constraint that the [[Matrix]] $A \in \mathbb{R}^{m \times d}$ [[Matrix Multiplication|Multiplied]] by $\theta$ must be less than or equal to the [[Vector Space|Vector]] $b\in \mathbb{R}^m$, as shown below. [^1]
 
 $$
-\min_{x \in \mathbb{R}^D} c^{\top}\theta, Ax \leq b
+\min_{\theta \in \mathbb{R}^d} c^{\top}\theta, A\theta \leq b
 $$
 
 ## References
