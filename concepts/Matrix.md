@@ -37,3 +37,4 @@ The leading (first nonzero) entry of a row in [[Matrix Row Echelon Form]] is cal
 
 1. Elementary Linear Algebra, Ch. 1, pp. 14-15
 2. Elementary Linear Algebra, Ch. 2, pp. 46-47
+3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1214
