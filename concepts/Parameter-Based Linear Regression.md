@@ -25,7 +25,7 @@ x^{\top}\theta + \epsilon,
 \epsilon \sim \mathcal{N}(0, \sigma^2)
 $$
 
-The collection of all [[Model Input|Model Inputs]] $x$ can be defined using the Design [[Transformation Matrix]] $X$
+The collection of all [[Model Input|Model Inputs]] $x$ can be defined using the Design [[Matrix]] $X$
 
 $$
 X
