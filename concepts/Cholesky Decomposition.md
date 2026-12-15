@@ -28,7 +28,7 @@ L = \begin{bmatrix}
 	l_{n1} & l_{n2} & \ldots & l_{nn}
 \end{bmatrix},
 L^{\top} = \begin{bmatrix}
-	l_{11} & l_{21} & \ldots & a_{n1} \\
+	l_{11} & l_{21} & \ldots & l_{n1} \\
 	0 & l_{22} & \ldots & l_{n2} \\
 	\vdots & \vdots & \ddots & \vdots \\
 	0 & 0 & \ldots & l_{nn}
@@ -44,7 +44,7 @@ A =
 	l_{n1} & l_{n2} & \ldots & l_{nn}
 \end{bmatrix}
 \begin{bmatrix}
-	l_{11} & l_{21} & \ldots & a_{n1} \\
+	l_{11} & l_{21} & \ldots & l_{n1} \\
 	0 & l_{22} & \ldots & l_{n2} \\
 	\vdots & \vdots & \ddots & \vdots \\
 	0 & 0 & \ldots & l_{nn}
