@@ -28,5 +28,5 @@ $$
 ## References
 
 1. Mathematics for Machine Learning, Ch.3, pp. 72 - 74
-2. Mathematics for Machine Learning, Ch.4, p. 106
+2. Mathematics for Machine Learning, Ch. 4.2, p. 111
 3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1222
