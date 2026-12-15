@@ -26,19 +26,19 @@ $$
 \frac{ \partial f_{K} }{ \partial \theta_{K-1} } \\
 \frac{ \partial L }{ \partial \theta_{K-2} } &=
 \frac{ \partial L }{ \partial f_{K} }
-\frac{ \partial f_{K} }{ \partial \theta_{K-1} }
+\frac{ \partial f_{K} }{ \partial f_{K-1} }
 \frac{ \partial f_{K-1} }{ \partial \theta_{K-2} } \\
 \frac{ \partial L }{ \partial \theta_{K-3} } &=
 \frac{ \partial L }{ \partial f_{K} }
-\frac{ \partial f_{K} }{ \partial \theta_{K-1} }
-\frac{ \partial f_{K-1} }{ \partial \theta_{K-2} }
+\frac{ \partial f_{K} }{ \partial f_{K-1} }
+\frac{ \partial f_{K-1} }{ \partial f_{K-2} }
 \frac{ \partial f_{K-2} }{ \partial \theta_{K-3} } \\
 &\vdots \\
 \frac{ \partial L }{ \partial \theta_{i} } &=
 \frac{ \partial L }{ \partial f_{K} }
-\frac{ \partial f_{K} }{ \partial \theta_{K-1} }
+\frac{ \partial f_{K} }{ \partial f_{K-1} }
 \dots
-\frac{ \partial f_{i+2} }{ \partial \theta_{i+1} }
+\frac{ \partial f_{i+2} }{ \partial f_{i+1} }
 \frac{ \partial f_{i+1} }{ \partial \theta_{i} }
 \end{align}
 $$
@@ -48,9 +48,9 @@ The method generalizes to the following
 $$
 \frac{ \partial L }{ \partial \theta_{i} } =
 \frac{ \partial L }{ \partial f_{K} }
-\frac{ \partial f_{K} }{ \partial \theta_{K-1} }
+\frac{ \partial f_{K} }{ \partial f_{K-1} }
 \dots
-\frac{ \partial f_{i+2} }{ \partial \theta_{i+1} }
+\frac{ \partial f_{i+2} }{ \partial f_{i+1} }
 \frac{ \partial f_{i+1} }{ \partial \theta_{i} }
 $$
 
