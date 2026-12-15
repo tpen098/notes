@@ -53,7 +53,7 @@ $$
 
 ## Covariance of an Affine Transformation
 
-Given a [[Random Variable]] $X$ with an Affine Transformation $y = Ax + b$, the [[Covariance]] is defined as the following
+Given a [[Random Variable]] $X$ with [[Mean]] $\mu = \mathbb{E}[x]$ and an [[Affine Transformation]] $y = Ax + b$, the [[Covariance]] is defined as the following
 
 $$
 \begin{align}
