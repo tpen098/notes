@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:05:40 pm
 
 ## Definition
 
-Given a [[Empirical Risk]] with [[Loss Function]] as [[Least Squares Error|L2 Loss]] to utilize the [[Mean Squared Error]] definition for a [[Machine Learning Model|Predictor]] $f$, the weight penalty adds the scaled [[Dot Product]] of the parameter vector with itself to discourage certain values.
+Given a [[Empirical Risk]] with [[Loss Function]] as [[Least Squares Error|L2 Loss]] to utilize the [[Mean Squared Error]] definition for a [[Machine Learning Model|Predictor]] $f$, the weight penalty adds the scaled [[Dot Product]] of the parameter vector with itself to discourage parameters with large magnitude, as in the [[Regularized Least-Squares Problem]].
 
 $$
 R_{emp}(f, X, y) =
