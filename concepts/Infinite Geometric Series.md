@@ -15,7 +15,6 @@ If the [[Absolute Value]] of the [[concepts/Geometric Sequence|Common Ratio]] of
 $$
 \lim_{ n \to \infty } S_{n} 
 = \lim_{ n \to \infty } a \frac{1-r^{n}}{1 - r} 
-= \lim_{ n \to \infty } \frac{a}{1 - r}
 = \frac{a}{1 - r}
 $$
 
