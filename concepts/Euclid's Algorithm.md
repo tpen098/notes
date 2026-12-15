@@ -13,6 +13,8 @@ An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Po
 
 ## Definition
 
+The following form is Knuth's Algorithm E as given by Quiwa [^2]
+
 1. Divide $m$ by $n$ and let $r$ be the remainder
 2. If $r$ is zero, return $GCD=n$
 3. Set $m \leftarrow n, n \leftarrow r$ and go back to step 1
@@ -52,4 +54,5 @@ Let $m=48, n=18$. The [[Greatest Common Divisor]] is $GCD=6$ given the use of [[
 
 ## References
 
-[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 1, p. 4
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 1.1, p. 4
+[^2]: Data Structures (Quiwa), Session 1.3, p. 6
