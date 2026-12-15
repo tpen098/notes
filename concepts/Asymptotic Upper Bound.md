@@ -58,7 +58,7 @@ The definition of the [[Asymptotic Upper Bound]] requires that every [[Function]
 
 ### Transitivity Property
 
-The [[Function|Argument]] of an [[Asymptotic Upper Bound]] that is an [[Function|Argument]] of another [[Asymptotic Upper Bound]] can be simplified to just the an [[Asymptotic Upper Bound]] with the innermost [[Function|Argument]] as shown [^2]
+The [[Function|Argument]] of an [[Asymptotic Upper Bound]] that is an [[Function|Argument]] of another [[Asymptotic Upper Bound]] can be simplified to just an [[Asymptotic Upper Bound]] with the innermost [[Function|Argument]] as shown [^2]
 
 $$
 f(n) = O(g(n)), g(n) = O(h(n)) \implies f(n) = O(h(n))
@@ -82,6 +82,6 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, pp. 50, 54-55
+[^1]: Introduction to Algorithms, pp. 50, 54-55
 
-[2]: Introduction to Algorithms, pp. 61-62
+[^2]: Introduction to Algorithms, pp. 61-62
