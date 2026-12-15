@@ -13,7 +13,7 @@ For a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, the set of all [Eigenve
 
 ## Solution Space
 
-If $\lambda$ is an [Eigenvalue](Eigenvalue%20Equation.md) of [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, then the corresponding eigenspace $E_{\lambda}$ is the solution space of the homogeneous system of linear equations $(A - \lambda I)x = 0$.
+If $\lambda$ is an [Eigenvalue](Eigenvalue%20Equation.md) of [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, then the corresponding eigenspace $E_{\lambda}$ is the solution space of the [[Linear System General Solution|homogeneous system of linear equations]] $(A - \lambda I)x = 0$.
 
 > [!NOTE]
 > Alternatively, the eigenspace $E_{\lambda}$ is the [Kernel](Kernel.md) of $A - \lambda I$
