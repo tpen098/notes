@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:20:59 pm
 
 ## Statement
 
-Two [Vectors](Vector%20Space.md), $x, y$ are [Orthonormal](Orthonormal.md) if they are [Orthogonal](Orthogonal.md) and if the [Norm](unrefined/Norm.md) of each [Vector](Vector%20Space.md) equals one.
+Two [Vectors](Vector%20Space.md), $x, y$ are [Orthonormal](Orthonormal.md) if they are [Orthogonal](Orthogonal.md) and if the [Norm](Norm.md) of each [Vector](Vector%20Space.md) equals one.
 
 $$
 \lVert x \rVert = \lVert y \rVert = 1

@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:55:11 pm
 
 ## Definition
 
-A [Linked Data Structure](Linked%20Data%20Structure.md) is a [Data Structure](Data%20Structure.md) that implements an [Abstract Data Type](Abstract%20Data%20Type.md), composed of distinct chunks of [Memory](unrefined/Memory.md) called [Nodes](Node.md) that contain one or more [Record](Record.md), and [Pointers](Pointer.md) to other [Nodes](Node.md) [^1][^2]
+A [Linked Data Structure](Linked%20Data%20Structure.md) is a [Data Structure](Data%20Structure.md) that implements an [Abstract Data Type](Abstract%20Data%20Type.md), composed of distinct chunks of [Memory](Memory.md) called [Nodes](Node.md) that contain one or more [Record](Record.md), and [Pointers](Pointer.md) to other [Nodes](Node.md) [^1][^2]
 
 ## References
 

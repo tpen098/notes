@@ -11,7 +11,7 @@ date modified: Sunday, August 23rd 2026, 11:51:34 am
 
 ## Definition
 
-The [Gamma Function](Gamma%20Function.md) $\Gamma(\cdot)$ is a [Function](Function.md) defined by the following [Integral](unrefined/Integral.md):
+The [Gamma Function](Gamma%20Function.md) $\Gamma(\cdot)$ is a [Function](Function.md) defined by the following [Integral](Integral.md):
 
 $$
 \begin{align}

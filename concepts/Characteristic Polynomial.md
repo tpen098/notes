@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 9:38:37 pm
 
 ## Definition
 
-For $\lambda \in \mathbb{R}$ and a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$, the [Characteristic Polynomial](Characteristic%20Polynomial.md) is defined as the following.
+For $\lambda \in \mathbb{R}$ and a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$, the [Characteristic Polynomial](Characteristic%20Polynomial.md) is defined as the following.
 
 $$
 \begin{align}

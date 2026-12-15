@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 12:11:00 pm
 
 ## Definition
 
-A [Program Variable](Program%20Variable.md) is an [Abstraction](unrefined/Abstraction.md) of one or more [Memory Cells](unrefined/Memory.md). [^1] It can be characterized by six attributes:
+A [Program Variable](Program%20Variable.md) is an [Abstraction](Abstraction.md) of one or more [Memory Cells](Memory.md). [^1] It can be characterized by six attributes:
 - [Name](Name.md)
 - [Address](Memory%20Address.md)
 - Value or R-values

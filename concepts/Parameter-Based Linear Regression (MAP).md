@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:23:00 pm
 
 ## Motivation
 
-For a known [Dataset](Dataset.md), the [Posterior](unrefined/Bayes%27%20Theorem.md) $p(\theta|\mathcal{X,Y})$ can be determined using [Bayes' Theorem](unrefined/Bayes%27%20Theorem.md)
+For a known [Dataset](Dataset.md), the [Posterior](Bayes%27%20Theorem.md) $p(\theta|\mathcal{X,Y})$ can be determined using [Bayes' Theorem](Bayes%27%20Theorem.md)
 
 $$
 p(\theta|\mathcal{X,Y}) = \frac{
@@ -20,7 +20,7 @@ $$
 
 ## Parameter Estimation
 
-Applying [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.md), the [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Prior Knowledge](unrefined/Bayes%27%20Theorem.md) and [Likelihood Function](unrefined/Bayes%27%20Theorem.md) must be minimized with respect to the parameters $\theta$. Thus, the [Gradient](Partial%20Derivative.md) of the [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Posterior](unrefined/Bayes%27%20Theorem.md) must be the zero vector.
+Applying [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.md), the [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Prior Knowledge](Bayes%27%20Theorem.md) and [Likelihood Function](Bayes%27%20Theorem.md) must be minimized with respect to the parameters $\theta$. Thus, the [Gradient](Partial%20Derivative.md) of the [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Posterior](Bayes%27%20Theorem.md) must be the zero vector.
 
 $$
 \frac{d}{d\theta} (-\log(p(\theta|\mathcal{X, Y})))
@@ -28,7 +28,7 @@ $$
 + \frac{d}{d\theta} (-\log(p(\theta))) = 0^{\top}
 $$
 
-With a [Conjugate Prior](unrefined/Conjugate%20Prior.md) $p(\theta) = \mathcal{N}(0, b^2 I)$, and using the derivation in [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) for the [Likelihood Function](unrefined/Bayes%27%20Theorem.md), the [Gradient](Partial%20Derivative.md) can be evaluated further to obtain the optimal parameters $\theta_{MAP}$
+With a [Conjugate Prior](Conjugate%20Prior.md) $p(\theta) = \mathcal{N}(0, b^2 I)$, and using the derivation in [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) for the [Likelihood Function](Bayes%27%20Theorem.md), the [Gradient](Partial%20Derivative.md) can be evaluated further to obtain the optimal parameters $\theta_{MAP}$
 
 $$
 \begin{align}
@@ -50,7 +50,7 @@ $$
 
 ## Regularization Term
 
-The [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Prior Knowledge](unrefined/Bayes%27%20Theorem.md) functions as a [Regularizer](Regularization.md). The term $\dfrac{\sigma^2}{b^2}I$ is the only difference of the [Parameter-Based Linear Regression (MAP)](Parameter-Based%20Linear%20Regression%20%28MAP%29.md) with [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md). It serves to adjust the [Model](Machine%20Learning%20Model.md) such that it generalizes and minimizes [Overfitting](Model%20Fitting.md).
+The [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Prior Knowledge](Bayes%27%20Theorem.md) functions as a [Regularizer](Regularization.md). The term $\dfrac{\sigma^2}{b^2}I$ is the only difference of the [Parameter-Based Linear Regression (MAP)](Parameter-Based%20Linear%20Regression%20%28MAP%29.md) with [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md). It serves to adjust the [Model](Machine%20Learning%20Model.md) such that it generalizes and minimizes [Overfitting](Model%20Fitting.md).
 
 ## References
 

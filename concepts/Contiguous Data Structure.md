@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:53:33 pm
 
 ## Definition
 
-A [Contiguous Data Structure](Contiguous%20Data%20Structure.md) is a [Data Structure](Data%20Structure.md) that implements an [Abstract Data Type](Abstract%20Data%20Type.md), composed of single slabs of [Memory](unrefined/Memory.md) [^1][^2]
+A [Contiguous Data Structure](Contiguous%20Data%20Structure.md) is a [Data Structure](Data%20Structure.md) that implements an [Abstract Data Type](Abstract%20Data%20Type.md), composed of single slabs of [Memory](Memory.md) [^1][^2]
 
 | `x1`      | `x2`      | `x3`      | `x4`      | `x5`      | ...   |
 | --------- | --------- | --------- | --------- | --------- | ---- |

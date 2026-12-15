@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:41:26 pm
 
 ## Intuition Using Substitution Rule
 
-The idea _change of variables_ comes from the idea of changing the variable of integration when faced with a difficult [Integral](unrefined/Integral.md). For univariate functions, the [Substitution Rule](unrefined/Substitution%20Rule.md) is used
+The idea _change of variables_ comes from the idea of changing the variable of integration when faced with a difficult [Integral](Integral.md). For univariate functions, the [Substitution Rule](Substitution%20Rule.md) is used
 
 $$
 \begin{align}
@@ -41,7 +41,7 @@ P(U(X) \leq y)
 = P(X \leq U^{-1}(y))
 $$
 
-This can then be expressed formally using the [Integral](unrefined/Integral.md) definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) as shown
+This can then be expressed formally using the [Integral](Integral.md) definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) as shown
 
 $$
 P(X \leq U^{-1}(y)) = \int _{a}^{U^{-1}(y)} f(x) \, dx
@@ -57,7 +57,7 @@ f(y)
 = \frac{d}{dy} \int _{a}^{U^{-1}(y)} f(x) \, dx
 $$
 
-However, this representation is in terms of $x$. Using the [Substitution Rule](unrefined/Substitution%20Rule.md) with $x = U^{-1}(s)$, $dx = (U^{-1})'(s) \, ds$, the integration variable and its limits change from $x \in [a, U^{-1}(y)]$ to $s \in [U(a), y]$
+However, this representation is in terms of $x$. Using the [Substitution Rule](Substitution%20Rule.md) with $x = U^{-1}(s)$, $dx = (U^{-1})'(s) \, ds$, the integration variable and its limits change from $x \in [a, U^{-1}(y)]$ to $s \in [U(a), y]$
 
 $$
 f(y) =
@@ -66,7 +66,7 @@ f(y) =
 f_{x}(U^{-1}(s)) \, (U^{-1})'(s) \, ds
 $$
 
-By the Fundamental Theorem of Calculus, the [Derivative](Derivative.md) of an [Integral](unrefined/Integral.md) with respect to its upper limit is the integrand evaluated at that limit, giving the following form
+By the Fundamental Theorem of Calculus, the [Derivative](Derivative.md) of an [Integral](Integral.md) with respect to its upper limit is the integrand evaluated at that limit, giving the following form
 
 $$
 f(y) = f_{x}(U^{-1}(y)) \cdot

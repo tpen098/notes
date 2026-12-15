@@ -22,7 +22,7 @@ if the following properties also hold
 
 ### Abelian
 
-$(\mathcal{V}, +)$ must be an [Abelian Group](unrefined/Abelian%20Group.md#Abelian%20Group)
+$(\mathcal{V}, +)$ must be an [Abelian Group](Abelian%20Group.md#Abelian%20Group)
 
 ### Distributivity
 
@@ -54,7 +54,7 @@ $$
 ## Examples
 
 1. $\mathcal{V} = \mathbb{R}^n, n\in \mathbb{N}$ is a vector space with component wise addition and scaling
-2. $\mathcal{V} = \mathbb{R}^{(m \times n)}, m, n \in \mathbb{N}$ is a vector space with [Matrix Addition](Matrix%20Addition.md) and [Matrix Scaling](unrefined/Matrix%20Scaling.md)
+2. $\mathcal{V} = \mathbb{R}^{(m \times n)}, m, n \in \mathbb{N}$ is a vector space with [Matrix Addition](Matrix%20Addition.md) and [Matrix Scaling](Matrix%20Scaling.md)
 
 ## References
 

@@ -62,7 +62,7 @@ $$
 
 ## Variance of an Affine Transformation
 
-Given a [Random Variable](Random%20Variable.md) $X$ with an [Affine Transformation](unrefined/Affine%20Transformation.md) $y = Ax + b$, the [Variance](Variance.md) is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ with an [Affine Transformation](Affine%20Transformation.md) $y = Ax + b$, the [Variance](Variance.md) is defined as the following
 
 $$
 \mathbb{V}_{Y}[y]

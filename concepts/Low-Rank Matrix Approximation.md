@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 10:18:25 am
 
 Consider a [Singular Value Decomposition](Singular%20Value%20Decomposition.md) of a [Matrix](Matrix.md) $A$ wherein _singular values_ in the [Singular Value Matrix](Singular%20Value%20Matrix.md) are in descending order.
 
-The [Rank](unrefined/Rank.md) $k$ approximation of $A$ is defined as the following
+The [Rank](Rank.md) $k$ approximation of $A$ is defined as the following
 
 $$
 A \approx \hat{A}(k)=\sum_{i=1}^k \sigma_i u_i v_i^{\top}

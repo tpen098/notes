@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:22:34 pm
 
 ## Statement
 
-A [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ can be factored into the following if and only if it is [Diagonalizable](Diagonalizable.md) (i.e. not [Defective](Defective.md))
+A [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ can be factored into the following if and only if it is [Diagonalizable](Diagonalizable.md) (i.e. not [Defective](Defective.md))
 
 $$
 A = PDP^{-1}
@@ -18,7 +18,7 @@ $$
 Where $P = [p_1 \ldots p_n]$ are [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md) of $A$ that should form a [Basis](Basis.md) for $\mathbb{R}^n$, and $D$ is a [Diagonal Matrix](Diagonal%20Matrix.md) whose diagonal entries are the [Eigenvalues](Eigenvalue%20Equation.md) of $A$.
 
 > [!Note] Orthogonality of $P$
-> In general $P$ is only invertible. If $A$ is a [Symmetric Matrix](unrefined/Symmetric%20Matrix.md), $P$ can be chosen to be an [Orthogonal Matrix](Orthogonal%20Matrix.md) so that $P^{-1} = P^{\top}$ (see [Spectral Theorem](Spectral%20Theorem.md))
+> In general $P$ is only invertible. If $A$ is a [Symmetric Matrix](Symmetric%20Matrix.md), $P$ can be chosen to be an [Orthogonal Matrix](Orthogonal%20Matrix.md) so that $P^{-1} = P^{\top}$ (see [Spectral Theorem](Spectral%20Theorem.md))
 
 ## Geometrical Intuition
 
