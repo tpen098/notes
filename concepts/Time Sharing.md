@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:38:39 pm
 
 ## Definition
 
-[[Time Sharing]] is a [[Central Processing Unit|CPU]] [[Virtualization]] technique wherein the [[Operating System]] cycle between [[Process|Processes]] very quickly to provide the illusion of parallel execution. Each [[Process]] is given the illusion that the entire [[Central Processing Unit|CPU]] is reserved for them. [^1]
+[[Time Sharing]] is a [[Central Processing Unit|CPU]] [[Virtualization]] technique wherein the [[Operating System]] cycles between [[Process|Processes]] very quickly to provide the illusion of parallel execution. Each [[Process]] is given the illusion that the entire [[Central Processing Unit|CPU]] is reserved for them. [^1]
 
 | Process 1 | x   |     |     |     | x   |     |     |     |
 | --------- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,6 +17,5 @@ date modified: Friday, August 21st 2026, 3:38:39 pm
 | Process 3 |     |     | x   |     |     |     | x   |     |
 | Process 4 |     |     |     | x   |     |     |     | x   |
 
-## Reference
-
+## References
 [^1]: Operating Systems - Three Easy Pieces, p. 25
