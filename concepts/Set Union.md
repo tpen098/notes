@@ -40,7 +40,7 @@ $$
 Given two [[Set|Sets]] $A, B$, their order in a [[Set Union]] does not matter [^1]
 
 $$
-A \cap B = B \cap A
+A \cup B = B \cup A
 $$
 
 ### Associative Law
@@ -69,10 +69,10 @@ $$
 
 ### De Morgan's Law
 
-Given three [[Set|Sets]] $A, B, C$, the [[Set Difference]] of $A$ with the [[Set Union]] $B \cap C$ can be distributed to $B, C$ individually by inverting the [[Set Union]] to [[Set Intersection]] [^1]
+Given three [[Set|Sets]] $A, B, C$, the [[Set Difference]] of $A$ with the [[Set Union]] $B \cup C$ can be distributed to $B, C$ individually by inverting the [[Set Union]] to [[Set Intersection]] [^1]
 
 $$
-A - (B \cup C) = (A - B) \cap (B - C)
+A - (B \cup C) = (A - B) \cap (A - C)
 $$
 
 Using the [[Set Complement]] definition, the [[#De Morgan's Law]] can be redefined as the distribution of the [[Set Complement]] to the individual [[Set|Sets]] of a [[Set Union]] by converting it into a [[Set Intersection]] [^1]
