@@ -25,23 +25,23 @@ A convenient method to generate all column vectors of the [[Linear System Genera
 Consider the matrix below.
 
 $$
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 1 & 0 & 9 \\
 	0 & 0 & 0 & 1 & -4 \\
 \end{array}\right]
 $$
 
-Append after the first row and at the end to make the [[Linear System#Augmented Matrix Form|augmented matrix]] a $5\times 5$ Square Matrix.
+Append after the first row and at the end to make the [[Matrix]] a $5\times 5$ Square Matrix.
 
 $$
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 1 & 0 & 9 \\
 	0 & 0 & 0 & 1 & -4 \\
 \end{array}\right]
 \rightarrow
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 0 & 0 & 0 \\
 	0 & 0 & 1 & 0 & 9 \\
@@ -53,7 +53,7 @@ $$
 Set the inserted rows to have a leading value of $-1$ in the entry where each diagonal entry will be filled.
 
 $$
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 0 & 0 & 0 \\
 	0 & 0 & 1 & 0 & 9 \\
@@ -61,7 +61,7 @@ $$
 	0 & 0 & 0 & 0 & 0 \\
 \end{array}\right]
 \rightarrow
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & -1 & 0 & 0 & 0 \\
 	0 & 0 & 1 & 0 & 9 \\
@@ -78,6 +78,7 @@ x =
 \begin{bmatrix}
 	3 \\ -1 \\ 0 \\ 0 \\ 0
 \end{bmatrix}
++
 \lambda_2
 \begin{bmatrix}
 	3 \\ 0 \\ 9 \\ -4 \\ -1
