@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:01:41 pm
 
 ## Definition
 
-The [[Event Space]] is the space of potential results of the experiment. Alternatively, it is the collection of [[Subset|Subsets]] of $\Omega$.
+The [[Event Space]] is the space of potential results of the experiment. Alternatively, it is the collection of [[Subset|Subsets]] of $\Omega$. [^1][^2]
 
 A [[Subset]] $A$ of the [[Sample Space]] called an [[Event Space|Event]] is in the [[Event Space]] $\mathcal{A}$ if, at the end of the experiment, it can be observed whether the [[Sample Space|Outcome]] $\omega \in \Omega$ is in $A$.
 
@@ -18,4 +18,5 @@ A [[Subset]] $A$ of the [[Sample Space]] called an [[Event Space|Event]] is in t
 
 ## References
 
-1. Mathematics for Machine Learning, p. 175
+[^1]: Mathematics for Machine Learning, p. 175
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1185
