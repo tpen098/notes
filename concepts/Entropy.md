@@ -15,7 +15,7 @@ $$
 h(x) = -\log(P(x))
 $$
 
-For a group of outcomes $x_i \in X$, the [[Entropy]] is defined using the [[Mean]] of its singular form as shown in the following
+For a group of outcomes $x_i \in X$, the [[Entropy]] is defined as the [[Mean]] of the information content as shown in the following
 
 $$
 H(X) = -\sum_{x \in X} P(x) \log{P(x)}
@@ -37,16 +37,16 @@ $$Y = g(X): H(Y) \leq H(X)$$
 
 The [[Entropy|Uncertainty]] of an outcome $x$ is bound between $0$ (certain), or the log of the cardinality of the [[Sample Space]] $\bar{X}$
 
-$$0 \leq H(x) \leq -\log{(c(\bar{X}))}$$
+$$0 \leq H(X) \leq \log{(c(\bar{X}))}$$
 
 ### Minimum Uncertainty
 
-$$P(x) = 1, x \in \bar{X}: H(x) = 0$$
+$$P(x) = 1, x \in \bar{X}: H(X) = 0$$
 
 ### Maximum Uncertainty
 
 $$
-P(x) = \dfrac{1}{c(\bar{X})} \forall x \in \bar{X}: H(x) = -\log{(c(\bar{X}))}
+P(x) = \dfrac{1}{c(\bar{X})} \forall x \in \bar{X}: H(X) = \log{(c(\bar{X}))}
 $$
 
 ## References
