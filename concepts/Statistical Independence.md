@@ -12,9 +12,9 @@ date modified: Friday, August 21st 2026, 3:16:14 pm
 Two [[Random Variable|Random Variables]] $X, Y$ are [[Statistical Independence|Statistically Independent]] if the value of $y$ doesn't add any additional information about $x$ or vice versa. Alternatively, the [[Conditional Probability Density Function|Conditional PDF]], [[Conditional Cumulative Distribution Function|Conditional CDF]], or [[Conditional Probability Mass Function|Conditional PMF]] only yields the [[Marginal Probability Density Function|Marginal PDF]], [[Marginal Cumulative Distribution Function|Marginal CDF]], or [[Marginal Probability Mass Function|Marginal PMF]] respectively as shown. [^1]
 
 $$
-p(y|x) = p(x)
+p(y|x) = p(y)
 \atop
-p(x|y) = p(y)
+p(x|y) = p(x)
 $$
 
 Mathematically, this is if and only if the following holds
@@ -39,8 +39,7 @@ $$
 The [[Variance]] of the sums of the [[Random Variable|Random Variables]] is simply the sum of the [[Variance]] of $X$ and the [[Variance]] of $Y$ as the [[Covariance|Covariances]] are zero
 
 $$
-\mathbb{V}_{X, Y}[x, y]
-= \mathbb{V}_{Y, X}[y, x]
+\mathbb{V}_{X, Y}[x + y]
 = \mathbb{V}_{X}[x] + \mathbb{V}_{Y}[y]
 $$
 
