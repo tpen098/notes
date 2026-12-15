@@ -16,7 +16,7 @@ A = \begin{bmatrix}
 	a_{11} & a_{12} & \ldots & a_{1n} \\
 	a_{21} & a_{22} & \ldots & a_{2n} \\
 	\vdots & \vdots & \ddots & \vdots \\
-	a_{m1} & a_{m2} & \ldots & a_{mn}
+	a_{n1} & a_{n2} & \ldots & a_{nn}
 \end{bmatrix}
 $$
 
@@ -115,4 +115,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, ch.4, p. 114-115
+1. Mathematics for Machine Learning, Ch. 4, pp. 114-115
