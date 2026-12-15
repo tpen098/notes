@@ -1,6 +1,6 @@
 ---
 aliases: [Asymptotically Tight Bounds, Average-Case, Average-Case Complexity]
-tags: [optimization]
+tags: [computational-thinking]
 date created: Thursday, March 14th 2024, 2:21:12 pm
 date modified: Tuesday, August 18th 2026, 9:06:23 pm
 ---
