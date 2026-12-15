@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:51:04 pm
 
 ## Definition
 
-The [[Sample Space]], $\Omega$ is the [[Set]] of all possible outcomes
+The [[Sample Space]], $\Omega$ is the [[Set]] of all possible outcomes [^1][^2]
 
 ## Example
 
@@ -21,4 +21,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, p. 175
+[^1]: Mathematics for Machine Learning, p. 175
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1185
