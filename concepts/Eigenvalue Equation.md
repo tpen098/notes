@@ -32,7 +32,7 @@ $$
 
 The scalar $\lambda \in \mathbb{R}$ is an [Eigenvalue](Eigenvalue%20Equation.md) of $A \in \mathbb{R}^{n \times n}$ if and only if $\lambda$ is a root of the [Characteristic Polynomial](Characteristic%20Polynomial.md) $p_A$ of $A$.
 
-## Uniqueness of Eigenvectors
+## Non-uniqueness of Eigenvectors
 
 If $x$ is an [Eigenvector](Eigenvalue%20Equation.md) of $A$ associated with [Eigenvalue](Eigenvalue%20Equation.md) $\lambda$, then for any $c \in \mathbb{R} \setminus \{ 0 \}$ it holds that $cx$ is an eigenvector of $A$ with the same eigenvalue.
 
