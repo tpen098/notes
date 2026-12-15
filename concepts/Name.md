@@ -12,4 +12,4 @@ date modified: Wednesday, September 30th 2026, 11:19:29 pm
 A [[Name]] or [[Name|Identifier]] is a [[String]] of [[Character Type|Characters]] used to identify some entity in the [[Program]]. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 5, pp. 223 - 224
+[^1]: Concepts of Programming Languages, Ch. 5.2.2, p. 223

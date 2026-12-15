@@ -20,4 +20,4 @@ This is [[Type Checking|Data Type Checking]] at compilation or before run time. 
 This is [[Type Checking|Data Type Checking]] at run time. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 6, pp. 311-312
+[^1]: Concepts of Programming Languages, Ch. 6.12, pp. 311-312

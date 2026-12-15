@@ -12,4 +12,4 @@ date modified: Wednesday, August 26th 2026, 9:35:51 pm
 A [[Type Error]] is the application of an operator to an operand of an inappropriate or incompatible [[Data Type]] [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 6, pp. 311 - 312
+[^1]: Concepts of Programming Languages, Ch. 6.12, p. 311

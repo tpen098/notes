@@ -17,4 +17,4 @@ A [[Stack Frame]] is a temporary block of [[Memory]] allocated on the [[Call Sta
 
 ## References
 
-[^1]: Concepts of Programming Languages, 11th ed. (Sebesta), Ch. 10.2, p. 444 ("activation record instance")
+[^1]: Concepts of Programming Languages, 11th ed. (Sebesta), Ch. 10.2-10.3, pp. 444, 447 ("activation record instance")
