@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 9:58:51 am
 
 ---
 
-Given a [[Constrained Optimization|Constrained Optimization]] problem, the constraint $g_{i}(\theta) \leq 0, \forall i$ can be embedded into the base [[Function]] $f$ linearly by scaling each constraint with a multiplier $\lambda \geq 0$, known as the [[Lagrange Multiplier|Lagrange Multipliers]]. [^1]
+Given a [[Constrained Optimization|Constrained Optimization]] problem, the constraint $g_{i}(\theta) \leq 0, \forall i$ can be embedded into the base [[Function]] $f$ linearly by scaling each constraint with a multiplier $\lambda \geq 0$, known as the [[Lagrange Multiplier|Lagrange Multipliers]]. The result is the _Lagrangian_ used in [[Lagrangian Duality]]. [^1]
 
 $$
 \begin{align}
