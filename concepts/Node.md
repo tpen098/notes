@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 1:22:43 pm
 
 # Node
 
-A [[Node]] is an accessible [[Memory Address]] pointing to named segments called _fields_. [^1]
+A [[Node]] is an addressable unit of [[Memory]], referred to through its [[Memory Address]], which consists of named segments called _fields_. [^1]
 
 ```mermaid
 graph LR
@@ -18,7 +18,7 @@ graph LR
 	x("Address") --> x1
 ```
 
-Given a [[Pointer]] $\alpha$ pointing to information $x$, with a link to a [[concepts/Pointer|Null Pointer]] $\Lambda$, the following [[Node]] can be written with the following notation:
+Given a [[Node]] at address ([[Pointer]]) $\alpha$ whose INFO field holds the information $x$ and whose LINK field holds a [[concepts/Pointer|Null Pointer]] $\Lambda$, the [[Node]] and the assignments to its fields can be written with the following notation: [^1]
 
 $$
 	\alpha: 
@@ -40,4 +40,4 @@ $$
 
 ## References
 
-[^1]: Data Structures, p. 9
+[^1]: Data Structures, Session 1.4.2, pp. 9-10
