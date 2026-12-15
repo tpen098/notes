@@ -36,6 +36,9 @@ $$
 > [!info]
 > By definition, the [[Asymptotic Upper Bound]] also covers for excessively larger $g(n)$. For example, if a running time $r(n) \in O(n^{2})$ then it is also $r(n) \in O(n^{3}), O(n^{4}), \dots$
 
+> [!warning] Not the Same as Worst Case
+> $O$ bounds a [[Function]] from above; it does not mean "worst case". Any case can be bounded from above, e.g. the best-case running time of insertion sort is $O(n)$ while its worst-case running time is $\Omega(n^{2})$. [^3]
+
 For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = n^{2}$
 
 $$
@@ -83,3 +86,5 @@ $$
 [^1]: Introduction to Algorithms, pp. 50, 54-55
 
 [^2]: Introduction to Algorithms, pp. 61-62
+
+[^3]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 52, 56-57

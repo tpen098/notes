@@ -36,6 +36,9 @@ $$
 > [!info]
 > By definition, the [[Asymptotic Lower Bound]] also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in \Omega(n^{2}), \Omega(n^{1}), \dots$
 
+> [!warning] Not the Same as Best Case
+> $\Omega$ bounds a [[Function]] from below; it does not mean "best case". Any case can be bounded from below, e.g. the worst-case running time of insertion sort is $\Omega(n^{2})$ while its best-case running time is $O(n)$. [^3]
+
 For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = n^{2}$
 
 $$
@@ -79,3 +82,5 @@ $$
 [^1]: Introduction to Algorithms, pp. 51, 55-56
 
 [^2]: Introduction to Algorithms, pp. 61-62
+
+[^3]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 52, 56-57
