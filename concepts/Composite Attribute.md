@@ -17,6 +17,5 @@ A [[Composite Attribute]] are [[Attribute|Attributes]] that can be further divid
 > [!EXAMPLE] Common Example
 > An example of a [[Composite Attribute]] is a `Name` that can be further divided into `Given Name`, `Middle Name`, and `Last Name`.
 
-## Reference
-
+## References
 [^1]: Database System Concepts, p. 250
