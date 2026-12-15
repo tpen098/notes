@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:39:40 pm
 
 ## Definition
 
-A [[Random Variable]] $X$ is a [[Linear Mapping]] between the [[Sample Space]] and the [[Target Space]].
+A [[Random Variable]] $X$ is a [[Function]] (mapping) from the [[Sample Space]] and the [[Target Space]].
 
 $$
 X: \Omega \to \mathcal{T}
