@@ -21,7 +21,7 @@ $$
 
 ## Specific Value
 
-If the [Domain](Function.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
+If the [Domain](Domain.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
 
 $$
 a_{n} = a_{1} \cdot r^{n-1}

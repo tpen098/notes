@@ -20,7 +20,7 @@ $$
 
 ## Solution
 
-The values of the [Variables](Variable.md) in the [Equations](Equation.md) that make the equality true are called the [Roots](Equation.md) or [Solutions](Equation.md) of the [Equation](Equation.md). [^1]
+The values of the [Variables](Variable.md) in the [Equations](Equation.md) that make the equality true are called the [Roots](Root.md) or [Solutions](Equation.md) of the [Equation](Equation.md). [^1]
 
 ## References
 

@@ -17,7 +17,7 @@ x \bot y:\langle x, y \rangle = 0
 $$
 
 > [!NOTE] General Concept of Perpendicularity
-> [Orthogonality](Orthogonal.md) is the generalization of the concept of perpendicularity to bilinear forms that do not have to be the [Dot Product](Dot%20Product.md)
+> [Orthogonality](Orthogonality.md) is the generalization of the concept of perpendicularity to bilinear forms that do not have to be the [Dot Product](Dot%20Product.md)
 
 > [!tip]
 > The $\bf{0}$-vector is [Orthogonal](Orthogonal.md) to every vector in the [Vector Space](Vector%20Space.md)
