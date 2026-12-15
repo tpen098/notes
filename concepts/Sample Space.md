@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:51:04 pm
 
 ## Definition
 
-The [[Sample Space]], $\Omega$ is the [[Set]] of all possible outcomes [^1][^2]
+The [Sample Space](Sample%20Space.md), $\Omega$ is the [Set](Set.md) of all possible outcomes [^1][^2]
 
 ## Example
 

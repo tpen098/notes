@@ -19,7 +19,7 @@ where $V$ is a [Vector Space](Vector%20Space.md).
 
 ## Generation Using Self Matrix Transpose
 
-Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, a [[Symmetric, Positive Semidefinite]] [[Square Matrix]] $S \in \mathbb{R}^{n \times n}$ can be obtained through self [[Matrix Transpose]].
+Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, a [Symmetric, Positive Semidefinite](Symmetric%2C%20Positive%20Semidefinite.md) [Square Matrix](unrefined/Square%20Matrix.md) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
 
 $$
 S := A^{\top}A

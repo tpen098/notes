@@ -81,7 +81,7 @@ $$
 1. $det(A^{\top}) = det(A)$
 2. $det(A) = 0$ if it has a zero column or zero row
 3. $det(A) = 0$ if it has two identical columns or rows
-4. $det(AB) = det(A)det(B)$ for square matrices $A, B$ of the same size (e.g. when $A$ is an [[Elementary Matrix]])
+4. $det(AB) = det(A)det(B)$ for square matrices $A, B$ of the same size (e.g. when $A$ is an [Elementary Matrix](Elementary%20Matrix.md))
 5. $det(A^{-1}) = \dfrac{1}{det(A)}$ if A is invertible
 6. The determinant is invariant to the choice of a [Basis](Basis.md) of a [Linear Mapping](Linear%20Mapping.md)
 
@@ -140,7 +140,7 @@ $$
 
 ## Row Echelon Form Shortcut
 
-The determinant of a triangular matrix (e.g. a square matrix in row echelon form) is the product of its diagonal entries. So reduce $A$ to an [[Upper Triangular Matrix]] with row operations, take the product of the diagonal entries, and correct for the operations used
+The determinant of a triangular matrix (e.g. a square matrix in row echelon form) is the product of its diagonal entries. So reduce $A$ to an [Upper Triangular Matrix](unrefined/Upper%20Triangular%20Matrix.md) with row operations, take the product of the diagonal entries, and correct for the operations used
 1. Multiply the determinant by $(-1)^s$ where $s$ is the number of row swaps done
 2. Divide the determinant by every factor $k$ a row was scaled with (equivalently, factor $k$ out of the row as in the example below)
 3. Adding a multiple of a row to another row needs no correction
@@ -203,7 +203,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [[Matrix Determinant|Determinant]] of a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
+The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 det(A) = \prod_{i=1}^{n}\lambda_i

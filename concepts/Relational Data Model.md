@@ -13,7 +13,7 @@ A [Relational Data Model](Relational%20Data%20Model.md) is a [Record-Based Model
 
 ## Example
 
- The following is an example of a [[Relational Data Model|Relation]] for Instructors (adapted from Figure 1.1). [^2]
+ The following is an example of a [Relation](Relational%20Data%20Model.md) for Instructors (adapted from Figure 1.1). [^2]
 
 | ID   | name     | department_name | salary |
 | ---- | -------- | --------------- | ------ |

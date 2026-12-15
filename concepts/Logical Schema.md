@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 8:24:12 pm
 
 ## Definition
 
-The [[Logical Schema]] describes the [[Schema]] at the [[Database-Management System#Logical Level|Logical Level]] [^1]
+The [Logical Schema](Logical%20Schema.md) describes the [Schema](Schema.md) at the [Logical Level](Database-Management%20System.md#Logical%20Level) [^1]
 
 ## References
 [^1]: Database System Concepts, Ch. 1.3.4, p. 12

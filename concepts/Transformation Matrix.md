@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:55 am
 
 ## Unique Representation of Mapping
 
-Consider [[Vector Space|vector spaces]] $V, W$ with corresponding [[Ordered Basis|ordered bases]] $B, C$. Moreover, we consider a [[Linear Mapping]] $\Phi: V \rightarrow W$. For $j \in \{ 1, \ldots, n \}$, the following is a unique representation of $\Phi(b_j)$ with respect to $C$.
+Consider [vector spaces](Vector%20Space.md) $V, W$ with corresponding [ordered bases](Ordered%20Basis.md) $B, C$. Moreover, we consider a [Linear Mapping](Linear%20Mapping.md) $\Phi: V \rightarrow W$. For $j \in \{ 1, \ldots, n \}$, the following is a unique representation of $\Phi(b_j)$ with respect to $C$.
 
 $$
 \Phi(b_j) =
@@ -32,7 +32,7 @@ $$
 
 ### Example
 
-Consider a [[Homomorphism#Homomorphism|homomorphism]] $\Phi: V \rightarrow W$ with [[Ordered Basis]] $B = (b_1, \ldots, b_3)$ of $V$ and $C = (c_1, \ldots, c_4)$ of $W$ with the following:
+Consider a [homomorphism](Homomorphism.md#Homomorphism) $\Phi: V \rightarrow W$ with [Ordered Basis](Ordered%20Basis.md) $B = (b_1, \ldots, b_3)$ of $V$ and $C = (c_1, \ldots, c_4)$ of $W$ with the following:
 
 $$
 \begin{align}

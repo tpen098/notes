@@ -69,7 +69,7 @@ $$
 
 ### De Morgan's Law
 
-Given three [[Set|Sets]] $A, B, C$, the [[Set Difference]] of $A$ with the [[Set Intersection]] $B \cap C$ can be distributed to $B, C$ individually by inverting the [[Set Intersection]] to [[Set Union]] [^1]
+Given three [Sets](Set.md) $A, B, C$, the [Set Difference](unrefined/Set%20Difference.md) of $A$ with the [Set Intersection](Set%20Intersection.md) $B \cap C$ can be distributed to $B, C$ individually by inverting the [Set Intersection](Set%20Intersection.md) to [Set Union](Set%20Union.md) [^1]
 
 $$
 A - (B \cap C) = (A - B) \cup (A - C)

@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:08:09 pm
 
 ## Statement
 
-The following mapping on a [[Vector Space]] $V$ is called a [[Metric]] if it satisfies the properties below
+The following mapping on a [Vector Space](../Vector%20Space.md) $V$ is called a [Metric](Metric.md) if it satisfies the properties below
 
 $$
 \begin{align}
@@ -21,7 +21,7 @@ d: V \times V \rightarrow \mathbb{R} \\
 $$
 
 > [!tldr] TLDR
-> [[Metric]] is a measure of [[Distance|distance]], e.g. the one induced by an [[Inner Product]] $d(x, y) = \lVert x - y \rVert = \sqrt{ \langle x - y, x - y \rangle }$
+> [Metric](Metric.md) is a measure of [distance](../Distance.md), e.g. the one induced by an [Inner Product](../Inner%20Product.md) $d(x, y) = \lVert x - y \rVert = \sqrt{ \langle x - y, x - y \rangle }$
 
 ## Positive Definite Property
 

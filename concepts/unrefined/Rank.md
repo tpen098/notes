@@ -25,7 +25,7 @@ $$rk(A) = rk(A^{\top})$$
 
 ## Matrix Inversion
 
-[[Matrix Inverse|Matrix inversion]] can only be done ($A$ is invertible) if and only if $rk(A) = n$ for a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$
+[Matrix inversion](../Matrix%20Inverse.md) can only be done ($A$ is invertible) if and only if $rk(A) = n$ for a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$
 
 ## References
 

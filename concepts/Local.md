@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 12:14:10 pm
 
 ## Definition
 
-A [[Program Variable|Variable]] is [[Local]] in a [[Block]] if it is declared there. [^1]
+A [Variable](Program%20Variable.md) is [Local](Local.md) in a [Block](Block.md) if it is declared there. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 5, p. 235

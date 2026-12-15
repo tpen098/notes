@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:36:27 pm
 
 # Projective Transformation
 
-A [[Projective Transformation]] (homography) maps a point $p = [x, y, 1]^{\top}$ in homogeneous coordinates to $p'$ via a $3 \times 3$ [[Matrix]] $H$. $H$ can be estimated from four point correspondences by solving a homogeneous [[Linear System]], using the [[Eigendecomposition]] of the [[Symmetric, Positive Semidefinite|symmetric positive semidefinite]] matrix $A^{\top}A$.
+A [Projective Transformation](Projective%20Transformation.md) (homography) maps a point $p = [x, y, 1]^{\top}$ in homogeneous coordinates to $p'$ via a $3 \times 3$ [Matrix](../Matrix.md) $H$. $H$ can be estimated from four point correspondences by solving a homogeneous [Linear System](../Linear%20System.md), using the [Eigendecomposition](../Eigendecomposition.md) of the [symmetric positive semidefinite](../Symmetric%2C%20Positive%20Semidefinite.md) matrix $A^{\top}A$.
 
 $$
 \begin{align}

@@ -17,7 +17,7 @@ p(\theta|\mathcal{D})
 \propto p(\mathcal{D}|\theta)p(\theta)
 $$
 
-Instead of estimating the minimum of the negative log-likelihood as in [[Maximum Likelihood Estimation]], the minimum of the negative log-posterior can be estimated instead, known as the [[Maximum A Posteriori Principle|Maximum A Posteriori Estimation]] as shown. The term $\log(p(\mathcal{D}))$ is constant in $\theta$ and drops out of the $\arg\max$
+Instead of estimating the minimum of the negative log-likelihood as in [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md), the minimum of the negative log-posterior can be estimated instead, known as the [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.md) as shown. The term $\log(p(\mathcal{D}))$ is constant in $\theta$ and drops out of the $\arg\max$
 
 $$
 \begin{align}

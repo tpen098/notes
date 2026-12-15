@@ -9,11 +9,11 @@ date modified: Friday, August 21st 2026, 2:30:32 pm
 
 ## Definition
 
-With each [[Event Space|Event]] in the [[Event Space]] $A \in \mathcal{A}$, a [[Probability]] or [[Function]] is associated $P(A)$ that measures the degree of belief that an [[Event Space|Event]] will occur. [^1][^2]
+With each [Event](Event%20Space.md) in the [Event Space](Event%20Space.md) $A \in \mathcal{A}$, a [Probability](Probability.md) or [Function](Function.md) is associated $P(A)$ that measures the degree of belief that an [Event](Event%20Space.md) will occur. [^1][^2]
 
 ### Output Ranges
 
-The [[Codomain]] of the [[Probability]] is the real interval $[0, 1]$
+The [Codomain](Codomain.md) of the [Probability](Probability.md) is the real interval $[0, 1]$
 
 > [!Note] Probability of the Sample Space
 > The [Probability](Probability.md) of the [Sample Space](Sample%20Space.md) is $P(\Omega)=1$

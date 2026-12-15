@@ -57,7 +57,7 @@ f(y)
 = \frac{d}{dy} \int _{a}^{U^{-1}(y)} f(x) \, dx
 $$
 
-However, this representation is in terms of $x$. Using the [[Substitution Rule]] with $x = U^{-1}(s)$, $dx = (U^{-1})'(s) \, ds$, the integration variable and its limits change from $x \in [a, U^{-1}(y)]$ to $s \in [U(a), y]$
+However, this representation is in terms of $x$. Using the [Substitution Rule](unrefined/Substitution%20Rule.md) with $x = U^{-1}(s)$, $dx = (U^{-1})'(s) \, ds$, the integration variable and its limits change from $x \in [a, U^{-1}(y)]$ to $s \in [U(a), y]$
 
 $$
 f(y) =
@@ -66,7 +66,7 @@ f(y) =
 f_{x}(U^{-1}(s)) \, (U^{-1})'(s) \, ds
 $$
 
-By the Fundamental Theorem of Calculus, the [[Derivative]] of an [[Integral]] with respect to its upper limit is the integrand evaluated at that limit, giving the following form
+By the Fundamental Theorem of Calculus, the [Derivative](Derivative.md) of an [Integral](unrefined/Integral.md) with respect to its upper limit is the integrand evaluated at that limit, giving the following form
 
 $$
 f(y) = f_{x}(U^{-1}(y)) \cdot

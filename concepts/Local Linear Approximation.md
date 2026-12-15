@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:16:30 am
 
 ## Definition
 
-The [[Local Linear Approximation]] of a [[Function]] $f$ is an approximation of the function around the point $x_0$, given by the first-order [[Taylor Polynomial]]
+The [Local Linear Approximation](Local%20Linear%20Approximation.md) of a [Function](Function.md) $f$ is an approximation of the function around the point $x_0$, given by the first-order [Taylor Polynomial](Taylor%20Polynomial.md)
 
 $$
 f(x) \approx f(x_{0}) + ((\nabla_{x}f)(x_{0}))(x-x_{0})

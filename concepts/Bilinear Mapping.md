@@ -13,7 +13,7 @@ date modified: Tuesday, August 18th 2026, 9:22:16 pm
 
 ## Statement
 
-Let $V$ be a [[Vector Space]] and $\Omega: V \times V \rightarrow \mathbb{R}$ be a [[Bilinear Mapping]] that takes two [[Vector Space|Vectors]] and maps them to a real number.
+Let $V$ be a [Vector Space](Vector%20Space.md) and $\Omega: V \times V \rightarrow \mathbb{R}$ be a [Bilinear Mapping](Bilinear%20Mapping.md) that takes two [Vectors](Vector%20Space.md) and maps them to a real number.
 
 ## Properties
 

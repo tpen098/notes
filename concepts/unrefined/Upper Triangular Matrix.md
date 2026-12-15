@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:42:06 pm
 
 ## Definition
 
-An [[Upper Triangular Matrix]] is a [[Square Matrix]] wherein all elements to the left and below the diagonal components are zero. [^1]
+An [Upper Triangular Matrix](Upper%20Triangular%20Matrix.md) is a [Square Matrix](Square%20Matrix.md) wherein all elements to the left and below the diagonal components are zero. [^1]
 
 $$
 A = [a_{ij}]:

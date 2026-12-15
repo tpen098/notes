@@ -13,7 +13,7 @@ date modified: Friday, August 21st 2026, 9:56:31 am
 
 ---
 
-Given [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a continuous [[Target Space]], the _Joint [[Probability Density Function]]_ is the non-negative [[Function]] $f(x_{1}, \dots, x_{D})$ whose [[Integral]] gives the [[Probability]] of $X$ having states $x_{i} \in \mathcal{T}_{i}$ within corresponding ranges $[a_{i}, b_{i}]$ as defined in the following: [^1][^2]
+Given [Random Variables](Random%20Variable.md) $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a continuous [Target Space](Target%20Space.md), the _Joint [Probability Density Function](Probability%20Density%20Function.md)_ is the non-negative [Function](Function.md) $f(x_{1}, \dots, x_{D})$ whose [Integral](unrefined/Integral.md) gives the [Probability](Probability.md) of $X$ having states $x_{i} \in \mathcal{T}_{i}$ within corresponding ranges $[a_{i}, b_{i}]$ as defined in the following: [^1][^2]
 
 $$
 P(a \leq X \leq b)

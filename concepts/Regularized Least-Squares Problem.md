@@ -17,7 +17,7 @@ $$
 \boxed{+\lambda \lVert \theta \rVert_{2}^{2}}
 $$
 
-This [[Weight Penalty Regularization|weight penalty]] penalizes large parameter values which often increase during overfitting
+This [weight penalty](unrefined/Weight%20Penalty%20Regularization.md) penalizes large parameter values which often increase during overfitting
 
 ## References
 

@@ -9,11 +9,11 @@ date modified: Wednesday, September 30th 2026, 11:34:01 pm
 
 ## Definition
 
-A [[Stack-Dynamic Variable]] is a [[Program Variable]] whose storage is [[Binding|Bound]] when its declaration statement is elaborated (at run time) but whose type is [[Binding|Statically Bound]]. [^1]
+A [Stack-Dynamic Variable](Stack-Dynamic%20Variable.md) is a [Program Variable](Program%20Variable.md) whose storage is [Bound](Binding.md) when its declaration statement is elaborated (at run time) but whose type is [Statically Bound](Binding.md). [^1]
 
 
 > [!Example] Example
-> An example of a [[Stack-Dynamic Variable]] is a variable declared in a Java, C++, or C# method: by default its storage is [[Allocation|Allocated]] when the method is called and [[Deallocation|Deallocated]] when it returns.
+> An example of a [Stack-Dynamic Variable](Stack-Dynamic%20Variable.md) is a variable declared in a Java, C++, or C# method: by default its storage is [Allocated](Allocation.md) when the method is called and [Deallocated](Deallocation.md) when it returns.
 
 
 ## References

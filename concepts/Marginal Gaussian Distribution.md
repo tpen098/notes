@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:23:20 am
 
 ## Definition
 
-Given a [[Joint Gaussian Distribution]] of two [[Random Variable|Random Variables]] $X, Y$, the [[Marginal Gaussian Distribution]] can be computed by applying the [[Sum Rule]] as shown in the following
+Given a [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) of two [Random Variables](Random%20Variable.md) $X, Y$, the [Marginal Gaussian Distribution](Marginal%20Gaussian%20Distribution.md) can be computed by applying the [Sum Rule](Sum%20Rule.md) as shown in the following
 
 $$
 \begin{align}

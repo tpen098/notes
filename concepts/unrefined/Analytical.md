@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:01:08 pm
 
 ## Definition
 
-A [[Function]] is considered [[Analytical]] if it equals its [[Taylor Series]] $T_{\infty}$ (in a neighbourhood of the expansion point $x_0$):
+A [Function](../Function.md) is considered [Analytical](Analytical.md) if it equals its [Taylor Series](../Taylor%20Series.md) $T_{\infty}$ (in a neighbourhood of the expansion point $x_0$):
 
 $$f(x)=T_{\infty}(x)$$
 

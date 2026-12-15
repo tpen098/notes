@@ -40,7 +40,7 @@ $$
 
 ## Covariance Matrix
 
- Alternatively, the [[Covariance]] between two multivariate [[Random Variable|Random Variables]] $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be arranged into a [[Matrix]] known as the cross-[[Covariance|Covariance Matrix]] as shown below. When $Y = X$, this is the [[Covariance|Covariance Matrix]] $\mathbb{V}_{X}[x] = Cov[x, x]$, which is symmetric positive semidefinite
+ Alternatively, the [Covariance](Covariance.md) between two multivariate [Random Variables](Random%20Variable.md) $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be arranged into a [Matrix](Matrix.md) known as the cross-[Covariance Matrix](Covariance.md) as shown below. When $Y = X$, this is the [Covariance Matrix](Covariance.md) $\mathbb{V}_{X}[x] = Cov[x, x]$, which is symmetric positive semidefinite
 
 $$
 Cov_{X, Y}[x, y] =
@@ -53,7 +53,7 @@ $$
 
 ## Covariance of an Affine Transformation
 
-Given a [[Random Variable]] $X$ with [[Mean]] $\mu = \mathbb{E}[x]$ and an [[Affine Transformation]] $y = Ax + b$, the [[Covariance]] is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ with [Mean](Mean.md) $\mu = \mathbb{E}[x]$ and an [Affine Transformation](unrefined/Affine%20Transformation.md) $y = Ax + b$, the [Covariance](Covariance.md) is defined as the following
 
 $$
 \begin{align}

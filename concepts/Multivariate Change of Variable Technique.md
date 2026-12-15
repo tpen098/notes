@@ -73,7 +73,7 @@ f_{x}(A^{-1}y)
 = \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 $$
 
-The [[Partial Derivative]] of the [[Matrix]]-vector product $A^{-1}y$ with respect to the vector $y$ is $A^{-1}$ (see [[Matrix Gradient Identities]]), so the absolute value of its [[Matrix Determinant|Determinant]] is
+The [Partial Derivative](Partial%20Derivative.md) of the [Matrix](Matrix.md)-vector product $A^{-1}y$ with respect to the vector $y$ is $A^{-1}$ (see [Matrix Gradient Identities](unrefined/Matrix%20Gradient%20Identities.md)), so the absolute value of its [Determinant](Matrix%20Determinant.md) is
 
 $$
 \left\lvert \det\left(

@@ -9,15 +9,15 @@ date modified: Wednesday, September 2nd 2026, 1:42:09 pm
 
 ## Definition
 
-A [[Descriptive Attribute]] is an [[Attribute]] of a [[Relationship Set]], e.g. *grade* on the *takes* relationship between *student* and *section*. [^1]
+A [Descriptive Attribute](Descriptive%20Attribute.md) is an [Attribute](Attribute.md) of a [Relationship Set](Relationship%20Set.md), e.g. *grade* on the *takes* relationship between *student* and *section*. [^1]
 
 ## Representation
 
-Visually, a [[Descriptive Attribute]] is represented by an undivided rectangle, linked with a dashed line to the diamond of its [[Relationship Set]]. [^2]
+Visually, a [Descriptive Attribute](Descriptive%20Attribute.md) is represented by an undivided rectangle, linked with a dashed line to the diamond of its [Relationship Set](Relationship%20Set.md). [^2]
 
 ![Descriptive Attribute](Descriptive%20Attribute.png)
 
-Crow's-foot notation (Mermaid's `erDiagram`) has no diamonds, so a relationship with descriptive attributes is drawn as an associative [[Entity]] holding them, as shown below
+Crow's-foot notation (Mermaid's `erDiagram`) has no diamonds, so a relationship with descriptive attributes is drawn as an associative [Entity](Entity.md) holding them, as shown below
 
 ```mermaid
 erDiagram

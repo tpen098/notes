@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:26:41 pm
 
 ## Definition
 
-The [[Empirical Covariance]] is a [[Symmetric, Positive Semidefinite]] $D \times D$ [[Matrix]] estimating the [[Covariance]] from a finite [[Dataset]] of $N$ observations $x_1, \dots, x_N \in \mathbb{R}^D$, where each $x_n = [x_{n1}, \dots, x_{nD}]^{\top}$ holds one value per [[Variable]]. It is defined with the [[Empirical Mean]] $\bar{x}$ as shown in the following
+The [Empirical Covariance](Empirical%20Covariance.md) is a [Symmetric, Positive Semidefinite](Symmetric%2C%20Positive%20Semidefinite.md) $D \times D$ [Matrix](Matrix.md) estimating the [Covariance](Covariance.md) from a finite [Dataset](Dataset.md) of $N$ observations $x_1, \dots, x_N \in \mathbb{R}^D$, where each $x_n = [x_{n1}, \dots, x_{nD}]^{\top}$ holds one value per [Variable](Variable.md). It is defined with the [Empirical Mean](Empirical%20Mean.md) $\bar{x}$ as shown in the following
 
 $$
 \Sigma :=

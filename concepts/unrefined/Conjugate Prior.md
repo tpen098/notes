@@ -12,7 +12,7 @@ date modified: Sunday, August 16th 2026, 11:02:43 pm
 
 ## Definition
 
-Considering [[Bayes' Theorem]]. The _posterior_ is the component $p(y|x)$, the _likelihood_ is the component $p(x|y)$, the _prior_ is the component $p(y)$, and the component $p(x)$ is the evidence
+Considering [Bayes' Theorem](Bayes%27%20Theorem.md). The _posterior_ is the component $p(y|x)$, the _likelihood_ is the component $p(x|y)$, the _prior_ is the component $p(y)$, and the component $p(x)$ is the evidence
 
 $$
 p(y|x) = \dfrac{p(x|y)p(y)}{p(x)}
@@ -27,9 +27,9 @@ A _prior_ is a [Conjugate](Conjugate%20Prior.md) for the _likelihood_ if it has 
 
 | Likelihood                 | Conjugate Prior           | Posterior                 |
 | -------------------------- | ------------------------- | ------------------------- |
-| [[Bernoulli Distribution]] | [[Beta Distribution]]     | [[Beta Distribution]] ([[Beta-Bernoulli Conjugacy\|derivation]])     |
-| [[Binomial Distribution]]  | [[Beta Distribution]]     | [[Beta Distribution]] ([[Beta-Binomial Conjugacy\|derivation]])     |
-| [[Gaussian Distribution]] (known variance)  | [[Gaussian Distribution]] (on the mean) | [[Gaussian Distribution]] |
+| [Bernoulli Distribution](../Bernoulli%20Distribution.md) | [Beta Distribution](../Beta%20Distribution.md)     | [Beta Distribution](../Beta%20Distribution.md) ([derivation](Beta-Bernoulli%20Conjugacy.md))     |
+| [Binomial Distribution](../Binomial%20Distribution.md)  | [Beta Distribution](../Beta%20Distribution.md)     | [Beta Distribution](../Beta%20Distribution.md) ([derivation](Beta-Binomial%20Conjugacy.md))     |
+| [Gaussian Distribution](../Gaussian%20Distribution.md) (known variance)  | [Gaussian Distribution](../Gaussian%20Distribution.md) (on the mean) | [Gaussian Distribution](../Gaussian%20Distribution.md) |
 
 ## References
 

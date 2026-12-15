@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:54:05 am
 
 ## Conditions
 
-1. The [[Matrix]] must be in [[Matrix Row Echelon Form]]
+1. The [Matrix](Matrix.md) must be in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
 2. Each column that contains a leading entry has zeros in all its other entries
 
 > [!tip]

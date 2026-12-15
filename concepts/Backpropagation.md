@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:45:08 pm
 
 ## Motivation
 
-To train a [[Deep Neural Network]] $f_{i} = \sigma_{i}(A_{i-1}f_{i-1}+b_{i-1})$, $f_{0} = x$, with [[Gradient Descent]], the [[Partial Derivative|Gradient]] of the [[Loss Function]] $L(\theta)$ with respect to every parameter is required, where $\theta = \{ A_{0}, b_{0}, \dots, A_{K-1}, b_{K-1} \}$ and $\theta_{i} = \{ A_{i}, b_{i} \}$ are the scaling weight $A_{i}$ and additive bias $b_{i}$ of layer $i+1$. At a (local) minimum this [[Partial Derivative|Gradient]] is zero (a necessary condition). [^1]
+To train a [Deep Neural Network](Deep%20Neural%20Network.md) $f_{i} = \sigma_{i}(A_{i-1}f_{i-1}+b_{i-1})$, $f_{0} = x$, with [Gradient Descent](Gradient%20Descent.md), the [Gradient](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) $L(\theta)$ with respect to every parameter is required, where $\theta = \{ A_{0}, b_{0}, \dots, A_{K-1}, b_{K-1} \}$ and $\theta_{i} = \{ A_{i}, b_{i} \}$ are the scaling weight $A_{i}$ and additive bias $b_{i}$ of layer $i+1$. At a (local) minimum this [Gradient](Partial%20Derivative.md) is zero (a necessary condition). [^1]
 
 $$
 \frac{ dL(\theta) }{ d\theta } = 0
@@ -17,7 +17,7 @@ $$
 
 ## Inner and Outer Partial Derivatives
 
-Through the repeated use of the [[Chain Rule]], the [[Partial Derivative|Partial Derivatives]] of the layer functions with respect to their inputs $\frac{ \partial f_{i} }{ \partial f_{i-1} }$ and with respect to their parameters $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ are multiplied to obtain the [[Partial Derivative|Partial Derivatives]] of the [[Loss Function]] $L$. [^1]
+Through the repeated use of the [Chain Rule](Chain%20Rule.md), the [Partial Derivatives](Partial%20Derivative.md) of the layer functions with respect to their inputs $\frac{ \partial f_{i} }{ \partial f_{i-1} }$ and with respect to their parameters $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ are multiplied to obtain the [Partial Derivatives](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) $L$. [^1]
 
 $$
 \begin{align}
@@ -74,7 +74,7 @@ $$
 \frac{ \partial f_{K} }{ \partial z_{K} }
 $$
 
-Since $z_{i+1}$ depends on $z_{i}$ only through $f_{i}$, the [[Chain Rule]] splits each factor into a product of two [[Partial Derivative|Partial Derivatives]] with $f_i$ as the dependency.
+Since $z_{i+1}$ depends on $z_{i}$ only through $f_{i}$, the [Chain Rule](Chain%20Rule.md) splits each factor into a product of two [Partial Derivatives](Partial%20Derivative.md) with $f_i$ as the dependency.
 
 $$
 \frac{ \partial z_{i+1} }{ \partial z_{i} } =
@@ -102,7 +102,7 @@ $$
 
 ## Layer Parameters
 
-The weight $A_{i-1}$ and _bias_ $b_{i-1}$ parameters can be solved by using the [[Chain Rule]] with the pre-activation $z_{i}$ as the dependency variable. With $\frac{ \partial L }{ \partial z_{i} }$ as a row vector, entry-wise $\frac{ \partial L }{ \partial (A_{i-1})_{jk} } = \left( \frac{ \partial L }{ \partial z_{i} } \right)_{j} (f_{i-1})_{k}$, i.e.
+The weight $A_{i-1}$ and _bias_ $b_{i-1}$ parameters can be solved by using the [Chain Rule](Chain%20Rule.md) with the pre-activation $z_{i}$ as the dependency variable. With $\frac{ \partial L }{ \partial z_{i} }$ as a row vector, entry-wise $\frac{ \partial L }{ \partial (A_{i-1})_{jk} } = \left( \frac{ \partial L }{ \partial z_{i} } \right)_{j} (f_{i-1})_{k}$, i.e.
 
 $$
 \begin{align}

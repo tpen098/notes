@@ -15,11 +15,11 @@ The [Transaction Manager](Transaction%20Management.md) is a module of the [Datab
 
 ### Concurrency-Control Manager
 
-This is responsible for controlling the interaction among concurrent [[Transaction|Transactions]] to ensure [[Consistency|Database Consistency]]. [^1]
+This is responsible for controlling the interaction among concurrent [Transactions](Transaction.md) to ensure [Database Consistency](Consistency.md). [^1]
 
 ### Recovery Manager
 
-This is responsible for performing failure recovery, ensuring both [[Atomicity]] and [[Durability|Database Durability]]. [^1]
+This is responsible for performing failure recovery, ensuring both [Atomicity](Atomicity.md) and [Database Durability](Durability.md). [^1]
 
 ## References
 

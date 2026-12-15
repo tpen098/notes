@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:07:24 pm
 
 ## Definition
 
-The [[Successor Operation]] $SUCCESSOR(S, x)$ is a [[Query Operation]] that, given an [[Set Membership|Element]] $x$ whose [[Record|Key]] is from a [[Total Order|Totally Ordered]] [[Dynamic Set]] $S$, returns a [[concepts/Pointer]] to the next larger [[Set Membership|Element]] in $S$, or $NIL$ if $x$ is the maximum [[Set Membership|Element]] [^1]
+The [Successor Operation](Successor%20Operation.md) $SUCCESSOR(S, x)$ is a [Query Operation](Query%20Operation.md) that, given an [Element](Set%20Membership.md) $x$ whose [Key](Record.md) is from a [Totally Ordered](Total%20Order.md) [Dynamic Set](Dynamic%20Set.md) $S$, returns a [Pointer](Pointer.md) to the next larger [Element](Set%20Membership.md) in $S$, or $NIL$ if $x$ is the maximum [Element](Set%20Membership.md) [^1]
 
 ## References
 

@@ -12,7 +12,7 @@ date modified: Sunday, August 23rd 2026, 12:41:32 pm
 An [Abstract Data Type](Abstract%20Data%20Type.md) is a [Set](Set.md) of Data [Elements](Set%20Membership.md) with a set of operations defined on the Data [Elements](Set%20Membership.md). [^1]
 
 > [!TLDR] TLDR
-> It is the conceptual model of a [[Data Type]] that allows the discussion of data handling without directly considering the implementation, which is a [[Data Structure]].
+> It is the conceptual model of a [Data Type](Data%20Type.md) that allows the discussion of data handling without directly considering the implementation, which is a [Data Structure](Data%20Structure.md).
 
 ## References
 

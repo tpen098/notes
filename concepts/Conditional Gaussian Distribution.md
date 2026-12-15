@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 10:59:43 pm
 
 ## Definition
 
-Given a [[Joint Gaussian Distribution]] of $x$ and $y$, the [[Conditional Gaussian Distribution]] $p(x|y)$ is a [[Gaussian Distribution]] given as the following
+Given a [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) of $x$ and $y$, the [Conditional Gaussian Distribution](Conditional%20Gaussian%20Distribution.md) $p(x|y)$ is a [Gaussian Distribution](Gaussian%20Distribution.md) given as the following
 
 $$
 \begin{align}

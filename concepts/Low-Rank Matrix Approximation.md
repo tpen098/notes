@@ -19,7 +19,7 @@ $$
 
 ## Element Count
 
-For a [[Matrix]] with dimensions $m \times n$, a rank $k$ approximation only needs to store $k(m+n+1)$ numbers, which is a saving whenever the following holds.
+For a [Matrix](Matrix.md) with dimensions $m \times n$, a rank $k$ approximation only needs to store $k(m+n+1)$ numbers, which is a saving whenever the following holds.
 
 $$
 m \times n > k(m+n+1)

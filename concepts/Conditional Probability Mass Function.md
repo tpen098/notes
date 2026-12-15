@@ -9,9 +9,9 @@ date modified: Friday, August 21st 2026, 3:45:24 pm
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X, Y$, the _Conditional [[Probability Mass Function]]_ $p(x|y)$ is defined as the [[Probability]] of $X=x_i$ given that $Y=y_j$ is guaranteed. [^1][^2][^3]
+Given [Random Variables](Random%20Variable.md) $X, Y$, the _Conditional [Probability Mass Function](Probability%20Mass%20Function.md)_ $p(x|y)$ is defined as the [Probability](Probability.md) of $X=x_i$ given that $Y=y_j$ is guaranteed. [^1][^2][^3]
 
-From the [[concepts/Product Rule|Product Rule]], the [[Conditional Probability Mass Function]] can be defined using the [[Joint Probability Mass Function]] and [[Marginal Probability Mass Function]] as shown (for $p(y) > 0$)
+From the [Product Rule](Product%20Rule.md), the [Conditional Probability Mass Function](Conditional%20Probability%20Mass%20Function.md) can be defined using the [Joint Probability Mass Function](Joint%20Probability%20Mass%20Function.md) and [Marginal Probability Mass Function](Marginal%20Probability%20Mass%20Function.md) as shown (for $p(y) > 0$)
 
 $$
 p(x|y) = \frac{p(x, y)}{p(y)}
@@ -19,7 +19,7 @@ $$
 
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Conditional Probability Mass Function]] $p(x_{i}|y_{j})$ is the cell at the intersection of $x_i$ and $y_j$ divided by the sum of all cells in the column $y_j$ (the [[Marginal Probability Mass Function|Marginal Probability]] $p(y_{j})$)
+Given [Random Variables](Random%20Variable.md) $X, Y$, the [Conditional Probability Mass Function](Conditional%20Probability%20Mass%20Function.md) $p(x_{i}|y_{j})$ is the cell at the intersection of $x_i$ and $y_j$ divided by the sum of all cells in the column $y_j$ (the [Marginal Probability](Marginal%20Probability%20Mass%20Function.md) $p(y_{j})$)
 
 $$
 p(x_{i}|y_{j}) = \frac{p_{ij}}{\sum_{k=1}^{m} p_{kj}}

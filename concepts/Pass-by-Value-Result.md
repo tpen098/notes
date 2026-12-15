@@ -12,7 +12,7 @@ date modified: Saturday, October 3rd 2026, 2:56:08 pm
 
 ## Definition
 
-[[Pass-by-Value-Result]] is an implementation model for parameter passing in [[Subprogram Parameter|Subprogram Parameters]] where the [[Subprogram Parameter|Actual Parameter]]'s value is copied into the corresponding [[Subprogram Parameter|Formal Parameter]] and, at the end of the [[Subprogram]], emits the final value of the [[Subprogram Parameter|Formal Parameter]] back to the [[Subprogram Parameter|Actual Parameter]]. It is a combination of [[Pass-by-Value]] and [[Pass-by-Result]] [^1]
+[Pass-by-Value-Result](Pass-by-Value-Result.md) is an implementation model for parameter passing in [Subprogram Parameters](Subprogram%20Parameter.md) where the [Actual Parameter](Subprogram%20Parameter.md)'s value is copied into the corresponding [Formal Parameter](Subprogram%20Parameter.md) and, at the end of the [Subprogram](Subprogram.md), emits the final value of the [Formal Parameter](Subprogram%20Parameter.md) back to the [Actual Parameter](Subprogram%20Parameter.md). It is a combination of [Pass-by-Value](Pass-by-Value.md) and [Pass-by-Result](Pass-by-Result.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 9.5.2.3, p. 405

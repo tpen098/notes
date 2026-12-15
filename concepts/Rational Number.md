@@ -11,7 +11,7 @@ date modified: Wednesday, March 13th 2024, 9:19:55 am
 
 ## Definition
 
-The [[Rational Number|Set of Rational Numbers]] is the [[Set]] consisting of numbers $r$ that can be expressed as a ratio of [[Integer|Integers]] [^1]
+The [Set of Rational Numbers](Rational%20Number.md) is the [Set](Set.md) consisting of numbers $r$ that can be expressed as a ratio of [Integers](Integer.md) [^1]
 
 $$
 \mathbb{Q} = \left\{  r: r = \frac{m}{n}, m, n \in \mathbb{Z}, n \neq 0 \right\}

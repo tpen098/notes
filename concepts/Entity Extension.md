@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:24:28 pm
 
 ## Definition
 
-An [[Entity Extension]] is the actual collection of [[Entity|Entities]] that belong to an [[Entity Set]] [^1]
+An [Entity Extension](Entity%20Extension.md) is the actual collection of [Entities](Entity.md) that belong to an [Entity Set](Entity%20Set.md) [^1]
 
 ## References
 [^1]: Database System Concepts, Ch. 6.2.1, p. 245

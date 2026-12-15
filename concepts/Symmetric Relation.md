@@ -10,7 +10,7 @@ date modified: Wednesday, March 13th 2024, 10:17:07 am
 
 ## Definition
 
-A [[Binary Relation]] $R \subseteq A \times A$ is [[Symmetric Relation|Symmetric]] if the inclusion of the [[concepts/Tuple|Ordered Pair]] $(a, b)$ in the [[Binary Relation]] implies the inclusion of $(b, a)$ as well [^1]
+A [Binary Relation](Binary%20Relation.md) $R \subseteq A \times A$ is [Symmetric](Symmetric%20Relation.md) if the inclusion of the [Ordered Pair](Tuple.md) $(a, b)$ in the [Binary Relation](Binary%20Relation.md) implies the inclusion of $(b, a)$ as well [^1]
 
 $$
 \forall a, b \in A: (a, b) \in R \implies (b, a) \in R

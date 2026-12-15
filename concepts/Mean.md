@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:06:30 pm
 
 ## Definition
 
-The [[Mean]] of a multivariate [[Random Variable]] $X \sim p(x)$ is defined as its [[Expected Value|Expectation]] if $g(x_{i}) = x_{i}$, as shown in the following [[Matrix]] [^1][^2]
+The [Mean](Mean.md) of a multivariate [Random Variable](Random%20Variable.md) $X \sim p(x)$ is defined as its [Expectation](Expected%20Value.md) if $g(x_{i}) = x_{i}$, as shown in the following [Matrix](Matrix.md) [^1][^2]
 
 $$
 \mathbb{E}_{X}[x] =

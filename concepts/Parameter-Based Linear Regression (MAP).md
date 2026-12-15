@@ -28,7 +28,7 @@ $$
 + \frac{d}{d\theta} (-\log(p(\theta))) = 0^{\top}
 $$
 
-With a [[Conjugate Prior]] $p(\theta) = \mathcal{N}(0, b^2 I)$, and using the derivation in [[Parameter-Based Linear Regression (MLE)]] for the [[Bayes' Theorem|Likelihood Function]], the [[Partial Derivative|Gradient]] can be evaluated further to obtain the optimal parameters $\theta_{MAP}$
+With a [Conjugate Prior](unrefined/Conjugate%20Prior.md) $p(\theta) = \mathcal{N}(0, b^2 I)$, and using the derivation in [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) for the [Likelihood Function](unrefined/Bayes%27%20Theorem.md), the [Gradient](Partial%20Derivative.md) can be evaluated further to obtain the optimal parameters $\theta_{MAP}$
 
 $$
 \begin{align}

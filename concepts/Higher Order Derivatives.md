@@ -27,7 +27,7 @@ $$
 f
 $$
 
-Here $a_{i}$ is the number of times the [[Partial Derivative]] with respect to $x_{i}$ is applied, so the total order of the [[Derivative]] is $a_{1} + \dots + a_{n}$.
+Here $a_{i}$ is the number of times the [Partial Derivative](Partial%20Derivative.md) with respect to $x_{i}$ is applied, so the total order of the [Derivative](Derivative.md) is $a_{1} + \dots + a_{n}$.
 
 ## References
 

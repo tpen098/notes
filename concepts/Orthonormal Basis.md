@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:21:36 pm
 
 Consider an $n$-dimensional [Vector Space](Vector%20Space.md) $V$ and [Basis](Basis.md) $B = \{ b_1, \ldots, b_n \}$ of $V$.
 
-If the following holds (the basis vectors are pairwise [[Orthogonal]] and each has unit [[Norm]], i.e. they are [[Orthonormal]]) then the basis is an [[Orthonormal Basis]]
+If the following holds (the basis vectors are pairwise [Orthogonal](Orthogonal.md) and each has unit [Norm](unrefined/Norm.md), i.e. they are [Orthonormal](Orthonormal.md)) then the basis is an [Orthonormal Basis](Orthonormal%20Basis.md)
 
 $$
 \begin{cases}

@@ -40,15 +40,15 @@ state "Element 2" as block02 {
 }
 ```
 
-If the first [[Set Membership|Element]] of an [[Array]] starts at memory address $a$, and each [[Set Membership|Element]] takes $b$ bytes, then, with indexing starting at $0$, the $i$-th [[Set Membership|Element]] occupies bytes $a + bi$ to $a + bi + b - 1$ [^2]
+If the first [Element](Set%20Membership.md) of an [Array](Array.md) starts at memory address $a$, and each [Element](Set%20Membership.md) takes $b$ bytes, then, with indexing starting at $0$, the $i$-th [Element](Set%20Membership.md) occupies bytes $a + bi$ to $a + bi + b - 1$ [^2]
 
 ## Record Access
 
-Given the corresponding [[concepts/Pointer|Index]] of a [[Record]], direct access can be done in constant running time in the worst case, i.e. with an [[Asymptotic Upper Bound]] of $O(1)$ [^1]
+Given the corresponding [Index](Pointer.md) of a [Record](Record.md), direct access can be done in constant running time in the worst case, i.e. with an [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) of $O(1)$ [^1]
 
 ## Associative Definition
 
-Rather than sequential integer [[concepts/Pointer|Indices]], values of other [[Data Type|Data Types]], called [[Record|Keys]], can be used to access an [[Set Membership|Element]]. Such an [[Associative Array]] is an unordered collection of [[Set Membership|Elements]] indexed by an equal number of [[Record|Keys]], which must be stored with the values. Examples of this include hash maps or dictionaries [^4]
+Rather than sequential integer [Indices](Pointer.md), values of other [Data Types](Data%20Type.md), called [Keys](Record.md), can be used to access an [Element](Set%20Membership.md). Such an [Associative Array](Associative%20Array.md) is an unordered collection of [Elements](Set%20Membership.md) indexed by an equal number of [Keys](Record.md), which must be stored with the values. Examples of this include hash maps or dictionaries [^4]
 
 ## References
 

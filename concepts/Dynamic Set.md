@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:50:52 am
 
 ## Definition
 
-A [[Dynamic Set]] is a [[Set]] of [[Set Membership|Elements]], manipulated by an [[Algorithm]], that can grow, shrink, or otherwise change over time, e.g. by adding or removing [[Set Membership|Elements]]. It is represented on a computer by a [[Data Structure]]. [^1]
+A [Dynamic Set](Dynamic%20Set.md) is a [Set](Set.md) of [Elements](Set%20Membership.md), manipulated by an [Algorithm](Algorithm.md), that can grow, shrink, or otherwise change over time, e.g. by adding or removing [Elements](Set%20Membership.md). It is represented on a computer by a [Data Structure](Data%20Structure.md). [^1]
 
 ## References
 

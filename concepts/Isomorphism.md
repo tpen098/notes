@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:54:15 am
 
 ## Definition
 
-An [[Isomorphism]] is a [[Linear Mapping]] (a vector space [[Homomorphism]]) that has the [[Bijective Property]] [^1]
+An [Isomorphism](Isomorphism.md) is a [Linear Mapping](Linear%20Mapping.md) (a vector space [Homomorphism](Homomorphism.md)) that has the [Bijective Property](Bijective%20Property.md) [^1]
 
 $$
 \Phi: V \rightarrow W

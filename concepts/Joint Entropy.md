@@ -26,7 +26,7 @@ $$
 
 ## General Bounds
 
-The [[Joint Entropy]] is at most the sum of the [[Entropy]] values of the individual [[Random Variable|Random Variables]] $X_i$, with equality if and only if their [[Probability|Probabilities]] are [[Statistical Independence|Statistically Independent]]
+The [Joint Entropy](Joint%20Entropy.md) is at most the sum of the [Entropy](Entropy.md) values of the individual [Random Variables](Random%20Variable.md) $X_i$, with equality if and only if their [Probabilities](Probability.md) are [Statistically Independent](Statistical%20Independence.md)
 
 $$
 H(X_{1}, \dots, X_{N}) \leq \sum_{i=1}^{N} H(X_{i})

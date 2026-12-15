@@ -21,7 +21,7 @@ All [Symmetric Matrices](unrefined/Symmetric%20Matrix.md) are [Diagonalizable](D
 
 ## Diagonalizability of Defective Matrices
 
-A [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$ is [[Diagonalizable]] if and only if it is not [[Defective]], i.e. if and only if its [[Eigenvalue Equation|Eigenvectors]] form a [[Basis]] of $\mathbb{R}^n$.
+A [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ is [Diagonalizable](Diagonalizable.md) if and only if it is not [Defective](Defective.md), i.e. if and only if its [Eigenvectors](Eigenvalue%20Equation.md) form a [Basis](Basis.md) of $\mathbb{R}^n$.
 
 ## References
 

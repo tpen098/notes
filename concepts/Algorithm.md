@@ -12,7 +12,7 @@ date modified: Sunday, August 23rd 2026, 12:48:00 pm
 
 ## Definition
 
-An [[Algorithm]] is a sequence of unambiguous instructions for solving a problem (as specified in the [[Problem Domain]]), i.e., for obtaining a required [[Codomain|Output]] for any legitimate [[Domain|Input]] in a finite amount of time [^1]
+An [Algorithm](Algorithm.md) is a sequence of unambiguous instructions for solving a problem (as specified in the [Problem Domain](Problem%20Domain.md)), i.e., for obtaining a required [Output](Codomain.md) for any legitimate [Input](Domain.md) in a finite amount of time [^1]
 
 ```mermaid
 flowchart TD

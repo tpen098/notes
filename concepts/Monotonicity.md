@@ -23,7 +23,7 @@ $$
 
 ## Decreasing Definition
 
-A [[Function]] $f(n)$ is [[Monotonicity|Monotonically Decreasing]] if using a larger [[Function|Input]] results in a smaller or equal [[Function|Value]] [^1]
+A [Function](Function.md) $f(n)$ is [Monotonically Decreasing](Monotonicity.md) if using a larger [Input](Function.md) results in a smaller or equal [Value](Function.md) [^1]
 
 $$
 f: m \leq n \implies f(m) \geq f(n)

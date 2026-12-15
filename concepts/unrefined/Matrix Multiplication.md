@@ -15,7 +15,7 @@ date modified: Friday, August 21st 2026, 1:27:58 pm
 
 ## Statement
 
-Let $A = [a_{ij}] \in M_{m \times p} (\mathbb{R}), B = [b_{ij}] \in M_{p \times n} (\mathbb{R})$. The [[Matrix]] Product $AB$ is $C = [c_{ij}] \in M_{m \times n} (\mathbb{R})$ defined as the following
+Let $A = [a_{ij}] \in M_{m \times p} (\mathbb{R}), B = [b_{ij}] \in M_{p \times n} (\mathbb{R})$. The [Matrix](../Matrix.md) Product $AB$ is $C = [c_{ij}] \in M_{m \times n} (\mathbb{R})$ defined as the following
 
 $$ c_{ij} = \sum_{k=1}^p a_{ik} b_{kj}$$
 
@@ -83,7 +83,7 @@ $$A(BC) = (AB)C$$
 
 ## Noncommutativity
 
-In general (for $n > 1$, even for [[Square Matrix|Square Matrices]]) the product is not commutative:
+In general (for $n > 1$, even for [Square Matrices](Square%20Matrix.md)) the product is not commutative:
 
 $$AB \neq BA$$
 

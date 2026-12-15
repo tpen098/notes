@@ -9,7 +9,7 @@ date modified: Wednesday, August 26th 2026, 9:35:51 pm
 
 ## Definition
 
-A [[Type Error]] is the application of an [[Operator]] to an operand of an inappropriate or incompatible [[Data Type]] [^1]
+A [Type Error](Type%20Error.md) is the application of an [Operator](Operator.md) to an operand of an inappropriate or incompatible [Data Type](Data%20Type.md) [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6.12, p. 311

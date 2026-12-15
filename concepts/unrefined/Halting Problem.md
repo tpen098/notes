@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:51:52 am
 
 ## Definition
 
-Given a program $Q$, and an input $x$, determine whether $Q$ will halt on $x$ or continue working indefinitely. No [[Algorithm]] solves this problem. [^1] [^2]
+Given a program $Q$, and an input $x$, determine whether $Q$ will halt on $x$ or continue working indefinitely. No [Algorithm](../Algorithm.md) solves this problem. [^1] [^2]
 
 ## Unsolvability
 

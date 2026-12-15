@@ -21,7 +21,7 @@ $$
 
 ## Intuition
 
-Consider a [[Function]] that describes a running time for an [[Algorithm]] $r(n)$. The lower bound of the running time $r(n)$ as $n$ increases is $c n^2$ because there exists a constant $c$ such that $r(n) \geq c n^2$. To formally describe this, the following expression is used
+Consider a [Function](Function.md) that describes a running time for an [Algorithm](Algorithm.md) $r(n)$. The lower bound of the running time $r(n)$ as $n$ increases is $c n^2$ because there exists a constant $c$ such that $r(n) \geq c n^2$. To formally describe this, the following expression is used
 
 $$
 r(n) \in \Omega(n^2)
@@ -34,10 +34,10 @@ r(n) = \Omega(n^2)
 $$
 
 > [!info]
-> By definition, the [[Asymptotic Lower Bound]] also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in \Omega(n^{2}), \Omega(n^{1}), \dots$
+> By definition, the [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in \Omega(n^{2}), \Omega(n^{1}), \dots$
 
 > [!warning] Not the Same as Best Case
-> $\Omega$ bounds a [[Function]] from below; it does not mean "best case". Any case can be bounded from below, e.g. the worst-case running time of insertion sort is $\Omega(n^{2})$ while its best-case running time is $O(n)$. [^3]
+> $\Omega$ bounds a [Function](Function.md) from below; it does not mean "best case". Any case can be bounded from below, e.g. the worst-case running time of insertion sort is $\Omega(n^{2})$ while its best-case running time is $O(n)$. [^3]
 
 For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = n^{2}$
 
@@ -71,7 +71,7 @@ $$
 
 ### Transpose Symmetry Property
 
-A [[Function]] $f(n)$ is in the [[Asymptotic Lower Bound]] $\Omega(g(n))$ if and only if $g(n)$ is in the [[Asymptotic Upper Bound]] $O(f(n))$. Note that $\Omega$ itself is **not** symmetric. [^2]
+A [Function](Function.md) $f(n)$ is in the [Asymptotic Lower Bound](Asymptotic%20Lower%20Bound.md) $\Omega(g(n))$ if and only if $g(n)$ is in the [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) $O(f(n))$. Note that $\Omega$ itself is **not** symmetric. [^2]
 
 $$
 f(n) = \Omega(g(n)) \iff g(n) = O(f(n))

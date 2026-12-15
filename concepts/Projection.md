@@ -25,7 +25,7 @@ P_{\pi}^2
 P_{\pi}
 $$
 
-For the orthogonal [[Projection]] onto $U = span[b_1, \ldots, b_m]$, where the [[Basis]] vectors are the columns of $B = [b_1, \ldots, b_m]$, the Projection Matrix is
+For the orthogonal [Projection](Projection.md) onto $U = span[b_1, \ldots, b_m]$, where the [Basis](Basis.md) vectors are the columns of $B = [b_1, \ldots, b_m]$, the Projection Matrix is
 
 $$
 P_{\pi}

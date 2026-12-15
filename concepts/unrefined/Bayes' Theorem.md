@@ -13,7 +13,7 @@ date modified: Thursday, August 20th 2026, 6:16:08 pm
 
 ## Derivation from Product Rule
 
-Using the [[concepts/Product Rule|Product Rule]], [[Bayes' Theorem]] can be derived as follows
+Using the [Product Rule](../Product%20Rule.md), [Bayes' Theorem](Bayes%27%20Theorem.md) can be derived as follows
 
 $$
 \begin{align}
@@ -25,7 +25,7 @@ $$
 
 ## Definition
 
-From the prior derivation, [[Bayes' Theorem]] takes the forms below [^1][^2]
+From the prior derivation, [Bayes' Theorem](Bayes%27%20Theorem.md) takes the forms below [^1][^2]
 
 $$
 \begin{align}
