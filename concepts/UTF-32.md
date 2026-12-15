@@ -1,6 +1,6 @@
 ---
 aliases: []
-tags: []
+tags: [language]
 date created: Wednesday, September 30th 2026, 11:01:13 pm
 date modified: Wednesday, September 30th 2026, 11:02:38 pm
 ---
