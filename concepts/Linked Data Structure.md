@@ -1,6 +1,6 @@
 ---
 aliases: [Linked, Linked Data Structures, Linked Design, Linked Designs]
-tags: [mathematics]
+tags: [computational-thinking]
 date created: Thursday, March 14th 2024, 12:56:15 pm
 date modified: Sunday, August 23rd 2026, 12:55:11 pm
 ---
