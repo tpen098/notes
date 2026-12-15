@@ -7,7 +7,7 @@ date modified: Friday, August 21st 2026, 2:17:56 pm
 
 # Ordered Basis
 
-Definition
+## Definition
 
 Consider a [[Basis]] $\{ b_1, \ldots, b_n \}$ of an $n$-dimensional [[Vector Space]] $V$. If the order of the [[Basis]] is important then it can be written as an $n$-tuple called the [[Ordered Basis|Ordered Bases]] of $V$
 
