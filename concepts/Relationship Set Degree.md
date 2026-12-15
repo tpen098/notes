@@ -1,6 +1,6 @@
 ---
 aliases: [Relationship Set Degrees, Degree of a Relationship Set, Degree, Degrees]
-tags: []
+tags: [database]
 date created: Monday, August 31st 2026, 10:34:26 pm
 date modified: Wednesday, September 2nd 2026, 1:46:32 pm
 ---

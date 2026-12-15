@@ -1,6 +1,6 @@
 ---
 aliases: [Rotations in 3D]
-tags: ["", linear-algebra]
+tags: [linear-algebra]
 date created: Thursday, September 22nd 2022, 7:37:55 pm
 date modified: Friday, August 21st 2026, 2:45:14 pm
 ---
