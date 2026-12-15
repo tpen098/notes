@@ -15,6 +15,8 @@ $$
 a_{2} x^{k_{2}} + a_{1} x^{k_{1}} + a_{0} x^{k_{0}}
 $$
 
+The [[Exponent|Powers]] $k_{2}, k_{1}, k_{0}$ must be distinct (and the coefficients nonzero), otherwise like terms combine into fewer [[Monomial|Monomials]]
+
 ## References
 
 [^1]: Precalculus - Mathematics for Calculus, p. 25
