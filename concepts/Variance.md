@@ -17,7 +17,7 @@ $$
 = \mathbb{E}_{X, X}[x^2] - \mathbb{E}_{X}[x]^2
 $$
 
-Alternatively, if the [[Mean]] of the [[Random Variable]] $\mu$ is known, then the [[Covariance]] can be defined as the following
+Alternatively, if the [[Mean]] of the [[Random Variable]] $\mu$ is known, then the [[Variance]] can be defined as the following
 
 $$
 \mathbb{V}_{X}[x] := \mathbb{E}_{X}[(x-\mu)^2]
@@ -30,7 +30,7 @@ $$
 $$
 \mathbb{V}_{X}[x] = Cov_{X, X}[x, x] =
 \begin{bmatrix}
-Cov[x_{1}, x_{1}] & \dots & Cov[x_{1}, y_{D}] \\
+Cov[x_{1}, x_{1}] & \dots & Cov[x_{1}, x_{D}] \\
 \vdots & \ddots & \vdots \\
 Cov[x_{D}, x_{1}] & \dots & Cov[x_{D}, x_{D}]
 \end{bmatrix}
@@ -38,7 +38,7 @@ $$
 
 ## Variance of Random Variable Sums
 
-The [[Variance]] of the sum of two [[Random Variable]] $X, Y$ can be redefined as the following
+The [[Variance]] of the sum of two [[Random Variable|Random Variables]] $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x+y]
@@ -50,7 +50,7 @@ $$
 
 ## Variance of Random Variable Differences
 
-The [[Variance]] of the difference of two [[Random Variable]] $X, Y$ can be redefined as the following
+The [[Variance]] of the difference of two [[Random Variable|Random Variables]] $X, Y$ can be redefined as the following
 
 $$
 \mathbb{V}[x-y]
@@ -68,7 +68,7 @@ $$
 \mathbb{V}_{Y}[y]
 = V_{X}[Ax+b]
 = V_{X}[Ax]
-= A V_{X}[x] A^{-\top}
+= A V_{X}[x] A^{\top}
 $$
 
 > [!NOTE] Bias
