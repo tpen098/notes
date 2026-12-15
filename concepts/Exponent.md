@@ -21,7 +21,7 @@ a^{n} &= a \times a \times \dots \times a
 \end{align}
 $$
 
-For $a \neq 0$, the definition extends to negative [[Integer|Integers]] by $a^{-n} = \dfrac{1}{a^{n}}$, and to [[Rational Number|Rational]] [[Exponent|Exponents]] through the [[Root]] $a^{m/n} = \sqrt[n]{ a^{m} }$ [^1]
+For $a \neq 0$, the definition extends to negative [[Integer|Integers]] by $a^{-n} = \dfrac{1}{a^{n}}$, and to [[Rational Number|Rational]] [[Exponent|Exponents]] through the [[Root]] $a^{m/n} = \sqrt[n]{ a^{m} }$ ($n$ a positive [[Integer]], and $a \geq 0$ if $n$ is even) [^1]
 
 ## Exponent Laws
 
