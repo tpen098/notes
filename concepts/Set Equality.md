@@ -2,7 +2,7 @@
 aliases:
   - Set Equalities
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 4:29:40 am
 date modified: Tuesday, March 12th 2024, 4:50:47 am
 ---

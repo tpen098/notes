@@ -4,7 +4,7 @@ aliases:
   - Union
   - Unions
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 5:05:06 am
 date modified: Tuesday, March 12th 2024, 6:23:29 pm
 ---

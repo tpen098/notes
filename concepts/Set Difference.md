@@ -4,7 +4,7 @@ aliases:
   - Differences
   - Set Differences
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 4:51:10 am
 date modified: Tuesday, August 18th 2026, 9:41:55 pm
 ---

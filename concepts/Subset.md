@@ -2,7 +2,7 @@
 aliases:
   - Subsets
 tags:
-  - mathematics
+  - mathematics/sets
 date created: Tuesday, March 12th 2024, 4:44:07 am
 date modified: Tuesday, March 12th 2024, 4:46:33 am
 ---
