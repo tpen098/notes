@@ -21,7 +21,7 @@ date modified: Friday, March 15th 2024, 1:20:03 pm
 The [[Logarithm Function]] $\log_{a} x$ is the [[Inverse]] [[Function]] of the [[Exponential Function]] that, given a [[Variable]] [[Function|Argument]] $x$, returns the [[Exponent]] $y$ needed for a [[Exponent|Base]] $a$ to equal $x$ [^1]
 
 $$
-f(x) = \log_{a} x = y \iff f'(x) = x = a^{y}
+f(x) = \log_{a} x = y \iff a^{y} = x
 $$
 
 ## Common Definition
@@ -55,7 +55,7 @@ $$
 The [[Logarithm Function|Logarithm]] of a quotient of two [[Real Number|Real Numbers]] $\dfrac{a}{b}$ is the difference of [[Logarithm Function|Logarithms]] of the given [[Real Number|Real Numbers]] [^4]
 
 $$
-\log_{a} \dfrac{x}{y} = \log_{a} x - \log_{b} y
+\log_{a} \dfrac{x}{y} = \log_{a} x - \log_{a} y
 $$
 
 ### Argument Powers and Scaling
@@ -76,7 +76,7 @@ $$
 = \log_{b} x
 $$
 
-An extension of this rule is that if $a =1$ and $x = a$, then the formula can be reinterpreted such that inverting the [[Exponent|Base]] and the [[Function|Argument]] can be done by getting the [[Reciprocal]] first [^4]
+An extension of this rule is that if $x = a$, then the formula can be reinterpreted such that inverting the [[Exponent|Base]] and the [[Function|Argument]] can be done by getting the [[Reciprocal]] first [^4]
 
 $$
 \log_{b} a = \dfrac{1}{\log_{a} b}
