@@ -11,7 +11,7 @@ date modified: Friday, March 15th 2024, 1:24:17 pm
 
 ## Definition
 
-If the [[Limit]] of the [[Partial Sum]] as $n$ approaches the finite [[Function|Value]] $c$, then the [[Infinite Series]] is [[Convergent]] [^1]
+If the [[Limit]] of the [[Partial Sum]] as $n$ approaches infinity is the finite [[Function|Value]] $c$, then the [[Infinite Series]] is [[Convergent]] [^1]
 
 $$
 \lim_{ n \to \infty } S = c
