@@ -23,16 +23,16 @@ $$
 
 ## Decreasing Definition
 
-A [[Function]] $f(n)$ is [[Monotonicity|Monotonically Decreasing]] if using a smaller [[Function|Input]] results in a smaller or equal [[Function|Value]] [^1]
+A [[Function]] $f(n)$ is [[Monotonicity|Monotonically Decreasing]] if using a larger [[Function|Input]] results in a smaller or equal [[Function|Value]] [^1]
 
 $$
-f: m \geq n \implies f(m) \geq f(n)
+f: m \leq n \implies f(m) \geq f(n)
 $$
 
 If using a larger [[Function|Input]] results in a strictly smaller [[Function|Value]], then the [[Function]] is [[Monotonicity|Strictly Decreasing]] [^1]
 
 $$
-f: m \gt n \implies f(m) \gt f(n)
+f: m \lt n \implies f(m) \gt f(n)
 $$
 
 ## References
