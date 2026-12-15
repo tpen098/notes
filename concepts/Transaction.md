@@ -17,4 +17,4 @@ A [[Transaction]] is a collection of operations that perform a single logical fu
 
 ## References
 
-[1]: Database System Concepts, p. 20
+[^1]: Database System Concepts, p. 20
