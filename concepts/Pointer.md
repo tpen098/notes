@@ -13,7 +13,7 @@ A [[Pointer]] is a [[Data Type]] that represents a [[Memory Address]] [^1] [^2]
 
 ## Null Definition
 
-A [[concepts/Pointer|Null Pointer]] $NIL$ is a [[Pointer]] that does not point to any location in memory
+A [[concepts/Pointer|Null Pointer]] $NIL$ is a special [[Pointer]] value that does not point to any location in memory; it denotes structure-terminating or unassigned [[Pointer|Pointers]] [^1] [^2]
 
 ## References
 
