@@ -9,8 +9,7 @@ date modified: Wednesday, September 2nd 2026, 1:53:02 pm
 
 ## Definition
 
-A [[Simple Attribute]] is an [[Attribute]] that are not divisible into simpler subparts. [^1]
+A [[Simple Attribute]] is an [[Attribute]] that is not divisible into simpler subparts. [^1]
 
-## Reference
-
+## References
 [^1]: Database System Concepts, p. 250
