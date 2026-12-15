@@ -13,4 +13,4 @@ An [[Algorithm]] is considered [[Correct Algorithm|Correct]] if, for every [[Fun
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 6
+[^1]: Introduction to Algorithms, Ch. 1.1, p. 6

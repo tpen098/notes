@@ -17,5 +17,5 @@ A [[concepts/Pointer|Null Pointer]] $NIL$ is a [[Pointer]] that does not point t
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 71
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 299 - 304
+[^1]: The Algorithm Design Manual, Ch. 3.1.2, p. 71
+[^2]: Concepts of Programming Languages, Ch. 6.11, pp. 299-304

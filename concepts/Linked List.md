@@ -99,4 +99,4 @@ next3 --> [*]
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 72
+[^1]: The Algorithm Design Manual, Ch. 3.1.2, p. 72

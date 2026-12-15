@@ -16,4 +16,4 @@ An [[Abstract Data Type]] is a [[Set]] of Data [[Set Membership|Elements]] with 
 
 ## References
 
-[^1]: Data Structures, p. 4
+[^1]: Data Structures, Session 1.2, p. 4

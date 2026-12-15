@@ -13,4 +13,4 @@ The [[Dequeue Operation]] $DEQUEUE(S)$ is a specific [[Delete Operation]] wherei
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 76
+[^1]: The Algorithm Design Manual, Ch. 3.2, p. 76
