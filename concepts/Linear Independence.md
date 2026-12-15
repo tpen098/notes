@@ -21,3 +21,4 @@ If only the trivial solution exists $\lambda_1 = \ldots = \lambda_k = 0$, then t
 ## References
 
 1. Mathematics for Machine Learning, Ch.2, pp. 40-44
+2. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1220
