@@ -16,11 +16,11 @@ $$
 \lambda \geq 0
 $$
 
-Where $\lambda$ are the [Dual Variables](Lagrange%20Multiplier.md) and the following holds
+Where $\lambda$ are the [Dual Variables](Lagrange%20Multiplier.md) and the dual function is the minimum of the [Lagrangian](Lagrange%20Multiplier.md) $\mathfrak{L}$ over the primal variables
 
 $$
 \mathfrak{D}(\lambda)
-= \min_{x \in \mathbb{R}^D} \mathfrak{L}(\theta, \lambda)
+= \min_{\theta \in \mathbb{R}^D} \mathfrak{L}(\theta, \lambda)
 $$
 
 ## References

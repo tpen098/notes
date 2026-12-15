@@ -12,7 +12,7 @@ date modified: Friday, August 21st 2026, 2:10:12 pm
 A convenient method to generate all column vectors of the [Linear System General Solution](Linear%20System%20General%20Solution.md).
 
 > [!note] Preliminary Step
-> Make sure the matrix is in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
+> Make sure the matrix is in [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md) (leading entries equal to one, zeros elsewhere in the pivot columns)
 
 ## Procedure
 
@@ -25,23 +25,23 @@ A convenient method to generate all column vectors of the [Linear System General
 Consider the matrix below.
 
 $$
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 1 & 0 & 9 \\
 	0 & 0 & 0 & 1 & -4 \\
 \end{array}\right]
 $$
 
-Append after the first row and at the end to make the [augmented matrix](Linear%20System.md#Augmented%20Matrix%20Form) a $5\times 5$ Square Matrix.
+Append after the first row and at the end to make the [Matrix](Matrix.md) a $5\times 5$ Square Matrix.
 
 $$
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 1 & 0 & 9 \\
 	0 & 0 & 0 & 1 & -4 \\
 \end{array}\right]
 \rightarrow
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 0 & 0 & 0 \\
 	0 & 0 & 1 & 0 & 9 \\
@@ -53,7 +53,7 @@ $$
 Set the inserted rows to have a leading value of $-1$ in the entry where each diagonal entry will be filled.
 
 $$
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & 0 & 0 & 0 & 0 \\
 	0 & 0 & 1 & 0 & 9 \\
@@ -61,7 +61,7 @@ $$
 	0 & 0 & 0 & 0 & 0 \\
 \end{array}\right]
 \rightarrow
-\left[\begin{array}{rrrr|r}
+\left[\begin{array}{rrrrr}
 	1 & 3 & 0 & 0 & 3 \\
 	0 & -1 & 0 & 0 & 0 \\
 	0 & 0 & 1 & 0 & 9 \\
@@ -78,6 +78,7 @@ x =
 \begin{bmatrix}
 	3 \\ -1 \\ 0 \\ 0 \\ 0
 \end{bmatrix}
++
 \lambda_2
 \begin{bmatrix}
 	3 \\ 0 \\ 9 \\ -4 \\ -1

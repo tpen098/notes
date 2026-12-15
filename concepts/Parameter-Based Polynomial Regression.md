@@ -43,12 +43,12 @@ $$
 \Phi
 :=
 \begin{bmatrix}
-\phi_{0} ^{\top}(x_{0}) \\
-\phi_{1} ^{\top}(x_{1}) \\
-\phi_{2} ^{\top}(x_{2}) \\
-\phi_{3} ^{\top}(x_{3}) \\
+\phi ^{\top}(x_{0}) \\
+\phi ^{\top}(x_{1}) \\
+\phi ^{\top}(x_{2}) \\
+\phi ^{\top}(x_{3}) \\
 \vdots \\
-\phi ^{\top}(x_{N})
+\phi ^{\top}(x_{N-1})
 \end{bmatrix}
 =
 \begin{bmatrix}
@@ -62,14 +62,16 @@ $$
 \in \mathbb{R}^{N \times K}
 $$
 
-Thus, the [Model](Machine%20Learning%20Model.md) can be expressed as the [Matrix Multiplication](unrefined/Matrix%20Multiplication.md) of the Design [Matrix](Matrix.md) and the parameter vector. The parameter vector can be substituted with its optimized form using [Parameter-Based Linear Regression (MAP)](Parameter-Based%20Linear%20Regression%20%28MAP%29.md) or [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) application as shown
+Thus, the [Model](Machine%20Learning%20Model.md) can be expressed as the [Matrix Multiplication](unrefined/Matrix%20Multiplication.md) of the Design [Matrix](Matrix.md) and the parameter vector. The parameter vector can be substituted with its optimized form using [Parameter-Based Linear Regression (MAP)](Parameter-Based%20Linear%20Regression%20%28MAP%29.md) or [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) application as shown, where the MLE requires $\Phi^{\top}\Phi$ to be [Invertible](Matrix%20Inverse.md) (e.g. $N \geq K$ distinct inputs) and the MAP estimate assumes the prior $\theta \sim \mathcal{N}(0, b^{2}I)$ and noise variance $\sigma^{2}$
 
 $$
 \begin{align}
 f
 &= \Phi\theta \\
-&\approx \Phi (\Phi^{\top}\Phi)^{-1} \Phi^{\top} y \\
-&\approx \Phi \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right)^{-1} \Phi ^{\top} y \\
+f_{ML}
+&= \Phi \theta_{ML} = \Phi (\Phi^{\top}\Phi)^{-1} \Phi^{\top} y \\
+f_{MAP}
+&= \Phi \theta_{MAP} = \Phi \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right)^{-1} \Phi ^{\top} y \\
 \end{align}
 $$
 

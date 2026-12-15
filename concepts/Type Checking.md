@@ -9,7 +9,7 @@ date modified: Wednesday, August 26th 2026, 8:09:03 pm
 
 ## Definition
 
-[Type Checking](Type%20Checking.md) is the activity of ensuring that the operands of an operator are of compatible [Data Types](Data%20Type.md). [^1]
+[Type Checking](Type%20Checking.md) is the activity of ensuring that the operands of an [Operator](Operator.md) are of compatible [Data Types](Data%20Type.md). [^1]
 
 ## Static Type Checking
 
@@ -20,4 +20,4 @@ This is [Data Type Checking](Type%20Checking.md) at compilation or before run ti
 This is [Data Type Checking](Type%20Checking.md) at run time. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 6, pp. 311-312
+[^1]: Concepts of Programming Languages, Ch. 6.12, pp. 311-312

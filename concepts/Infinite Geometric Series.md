@@ -10,15 +10,15 @@ date modified: Sunday, August 16th 2026, 4:24:20 pm
 
 ## Definition
 
-If the [Absolute Value](Absolute%20Value.md) of the [Common Ratio](Geometric%20Sequence.md) of an [Geometric Sequence](Geometric%20Sequence.md) is less than 1, then the [Infinite Geometric Series](Infinite%20Geometric%20Series.md) is [Convergent](Convergent.md) to the following [Expression](Expression.md) [^1]
+If the [Absolute Value](Absolute%20Value.md) of the [Common Ratio](Geometric%20Sequence.md) of an [Geometric Sequence](Geometric%20Sequence.md) is less than 1, then the [Infinite Geometric Series](Infinite%20Geometric%20Series.md) is [Convergent](Convergent.md) to the following [Expression](Expression.md), where $a$ is the first term [^1][^2]
 
 $$
 \lim_{ n \to \infty } S_{n} 
 = \lim_{ n \to \infty } a \frac{1-r^{n}}{1 - r} 
-= \lim_{ n \to \infty } \frac{a}{1 - r}
 = \frac{a}{1 - r}
 $$
 
 ## References
 
 [^1]: Precalculus - Mathematics for Calculus, p. 863
+[^2]: Introduction to Algorithms, App. A.1, p. 1142

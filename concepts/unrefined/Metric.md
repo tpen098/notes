@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 2:08:09 pm
 
 ## Statement
 
-The following [Bilinear Mapping](../Bilinear%20Mapping.md) is called a [Metric](Metric.md)
+The following mapping on a [Vector Space](../Vector%20Space.md) $V$ is called a [Metric](Metric.md) if it satisfies the properties below
 
 $$
 \begin{align}
@@ -21,7 +21,7 @@ d: V \times V \rightarrow \mathbb{R} \\
 $$
 
 > [!tldr] TLDR
-> [Metric](Metric.md) is a measure of distance that uses an [Inner Product](../Inner%20Product.md)
+> [Metric](Metric.md) is a measure of [distance](../Distance.md), e.g. the one induced by an [Inner Product](../Inner%20Product.md) $d(x, y) = \lVert x - y \rVert = \sqrt{ \langle x - y, x - y \rangle }$
 
 ## Positive Definite Property
 
@@ -43,7 +43,7 @@ $$
 ## Triangle Inequality Property
 
 $$
-d(x, z) \leq d(x, z) + d(y, z),
+d(x, z) \leq d(x, y) + d(y, z),
 \forall x, y, z \in V
 $$
 

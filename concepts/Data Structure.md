@@ -18,4 +18,5 @@ A [Data Structure](Data%20Structure.md) is a way to store and organize a [Collec
 
 ## References
 
-[^1]: Data Structures, p. 19
+[^1]: Data Structures, Session 1.2, p. 4
+[^2]: Introduction to Algorithms, Ch. 1.1, p. 9

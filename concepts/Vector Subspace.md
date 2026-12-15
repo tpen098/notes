@@ -1,6 +1,6 @@
 ---
 aliases: [Vector Subspaces]
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 date created: Thursday, September 15th 2022, 9:10:38 pm
 date modified: Thursday, August 20th 2026, 6:33:47 pm
 ---
@@ -35,8 +35,8 @@ $$
 
 ## Inheritance of Properties
 
-The vector subspace naturally inherits many properties directly from the vector subspace as they hold for all $x \in \mathcal{U} \subseteq \mathcal{V}$
-- Abelian Group Properties
+The vector subspace naturally inherits many properties directly from the vector space as they hold for all $x \in \mathcal{U} \subseteq \mathcal{V}$
+- [Abelian Group](unrefined/Abelian%20Group.md) Properties
 - Distributivity
 - Associativity
 - Neutral Element

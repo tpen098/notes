@@ -21,7 +21,7 @@ A [Permutation](Permutation.md) of a finite [Set](Set.md) $S$ is a [Finite Seque
 Furthermore, a [Permutation](Permutation.md) can have a length $k$ smaller than the [Cardinality](Set%20Cardinality.md) of the [Set](Set.md) $n = \lvert S \rvert$ [^1]
 
 > [!example]
-> Given a [Set](Set.md) $S = \{ a, b, c \}$ then $S$ has twelve possible [Permutations](Permutation.md) of length $k=2$
+> Given a [Set](Set.md) $S = \{ a, b, c, d \}$ then $S$ has twelve possible [Permutations](Permutation.md) of length $k=2$
 > 
 > $$
 > ab, ac, ad, ba, bc, bd, ca, cb, cd, da, db, dc
@@ -29,7 +29,7 @@ Furthermore, a [Permutation](Permutation.md) can have a length $k$ smaller than 
 
 ## Possible Variations
 
-For a given [Set](Set.md) $S$ of length $n$, the number of possible [Permutations](Permutation.md) $p$ with length $k$ is defined as the following [^1]
+For a given [Set](Set.md) $S$ of length $n$, the number of possible [Permutations](Permutation.md) $p$ with length $k$ is defined using the [Factorial](Factorial.md) as the following [^1]
 
 $$
 p = \frac{n!}{(n - k)!}

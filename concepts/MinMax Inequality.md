@@ -15,12 +15,13 @@ $$
 \max_{y}\min_{x} f(x, y) \leq \min_{x}\max_{y} f(x, y)
 $$
 
-This intuition is derived from the following inequality
+This intuition is derived from the following inequality, which holds for every fixed $x', y'$
 
 $$
-\forall x, y,
-\min_{x} f(x, y) \leq \max_{y}f (x, y)
+\min_{x} f(x, y') \leq f(x', y') \leq \max_{y} f(x', y)
 $$
+
+The left side depends only on $y'$ and the right side only on $x'$, so maximizing the left side over $y'$ and minimizing the right side over $x'$ preserves the inequality.
 
 ## References
 

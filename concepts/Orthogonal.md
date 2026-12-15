@@ -25,7 +25,7 @@ $$
 
 $$
 \langle \sin{x}, \cos{x} \rangle |_{-\pi}^{+\pi}
-= \int_{-\pi}^{+\pi} \sin{x} \cos{x} = 0
+= \int_{-\pi}^{+\pi} \sin{x} \cos{x} \, dx = 0
 $$
 
 ## References

@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 4:00:23 pm
 
 ## Definition
 
-The [Bernoulli Distribution](Bernoulli%20Distribution.md) is a [Probability Mass Function](Probability%20Mass%20Function.md) for a single binary [Random Variable](Random%20Variable.md) $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents $X=1$
+The [Bernoulli Distribution](Bernoulli%20Distribution.md) is a [Probability Mass Function](Probability%20Mass%20Function.md) for a single binary [Random Variable](Random%20Variable.md) $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents the [Probability](Probability.md) $p(X=1)$ [^1][^2]
 
 $$
 p(x|\mu) = \mu^x (1-\mu)^{1-x}
@@ -47,9 +47,9 @@ $$
 \begin{align}
 p(x|\mu)
 &= \exp(\log(\mu^x (1-\mu)^{1-x})) \\
-&= \exp(x \log(\mu)+(1-x)\log(1-\mu))) \\
-&= \exp(x \log(\mu)-x\log(1-\mu)+\log(1-\mu))) \\
-&= \exp\left( x\log\left( \frac{\mu}{1+\mu} \right) + \log(1-\mu) \right)
+&= \exp(x \log(\mu)+(1-x)\log(1-\mu)) \\
+&= \exp(x \log(\mu)-x\log(1-\mu)+\log(1-\mu)) \\
+&= \exp\left( x\log\left( \frac{\mu}{1-\mu} \right) + \log(1-\mu) \right)
 \end{align}
 $$
 
@@ -66,11 +66,13 @@ $$
 
 ### Sigmoid Function
 
-The original $\mu$ parameter relates to $\theta$ using the [Sigmoid Activation Function](unrefined/Sigmoid%20Activation%20Function.md) as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}^D$ to the limits of $\mu \in [0, 1]$
+The original $\mu$ parameter relates to $\theta$ using the [Sigmoid Activation Function](unrefined/Sigmoid%20Activation%20Function.md) as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}$ into the open interval $\mu \in (0, 1)$ (the endpoints $\mu = 0, 1$ have no finite natural parameter $\theta$)
 
 $$
 \mu = \frac{1}{1+\exp(-\theta)}
 $$
 
 ## References
-1. Mathematics for Machine Learning, pp. 205-206, 212-213
+
+[^1]: Mathematics for Machine Learning, pp. 205-206, 212-213
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.4, pp. 1196, 1199-1200

@@ -59,3 +59,4 @@ $$
 ## References
 
 1. Mathematics for Machine Learning, Ch.4, pp. 115-116
+2. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1215

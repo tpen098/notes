@@ -19,9 +19,8 @@ $$
 A - B = \{ x: x \in A, x \not\in B\}
 $$
 
-## Associativity Law
-
-Given two [Sets](../Set.md) m
+> [!warning] Not Associative
+> Unlike [Set Union](../Set%20Union.md) and [Set Intersection](../Set%20Intersection.md), the [Set Difference](Set%20Difference.md) is neither commutative nor associative. For example, with $A = B = C = \{ 1 \}$, $(A - B) - C = \emptyset$ but $A - (B - C) = \{ 1 \}$
 
 ## References
 

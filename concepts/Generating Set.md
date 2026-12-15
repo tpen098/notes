@@ -13,4 +13,4 @@ Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.2, pp. 44
+1. Mathematics for Machine Learning, Ch.2, p. 44

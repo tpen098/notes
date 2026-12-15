@@ -9,7 +9,7 @@ date modified: Tuesday, August 18th 2026, 9:36:09 pm
 
 ## Definition
 
-Given a [Real Number](Real%20Number.md) $a$, called the [Base](Exponent.md), and [Rational Number](Rational%20Number.md) $n$, called the [Exponent](Exponent.md), the $n-th$ [Power](Exponent.md) of $a$ as demonstrated by the following [Expressions](Expression.md) [^1]
+Given a [Real Number](Real%20Number.md) $a$, called the [Base](Exponent.md), and a positive [Integer](Integer.md) $n$, called the [Exponent](Exponent.md), the $n-th$ [Power](Exponent.md) $a^{n}$ is the product of $n$ factors of $a$, as demonstrated by the following [Expressions](Expression.md) (where $a^{0} = 1$ requires $a \neq 0$) [^1]
 
 $$
 \begin{align}
@@ -20,6 +20,8 @@ a^{3} &= a \times a \times a \\
 a^{n} &= a \times a \times \dots \times a
 \end{align}
 $$
+
+For $a \neq 0$, the definition extends to negative [Integers](Integer.md) by $a^{-n} = \dfrac{1}{a^{n}}$, and to [Rational](Rational%20Number.md) [Exponents](Exponent.md) through the [Root](Root.md) $a^{m/n} = \sqrt[n]{ a^{m} }$ ($n$ a positive [Integer](Integer.md), and $a \geq 0$ if $n$ is even) [^1]
 
 ## Exponent Laws
 
@@ -33,7 +35,7 @@ $$
 
 ### Exponent Subtraction
 
-Given two expressions with the same [Base](Exponent.md) $a$ and two different [Exponents](Exponent.md) $m, n$, the quotient can be reinterpreted as an [Expression](Expression.md) with the same [Base](Exponent.md) $a$ but the [Exponent](Exponent.md) is the difference of the original [Exponents](Exponent.md) [^1]
+Given two expressions with the same [Base](Exponent.md) $a$ and two different [Exponents](Exponent.md) $m, n$, the quotient can be reinterpreted as an [Expression](Expression.md) with the same [Base](Exponent.md) $a \neq 0$ but the [Exponent](Exponent.md) is the difference of the original [Exponents](Exponent.md) [^1]
 
 $$
 \frac{a^{m}}{a^{n}} = a^{m - n}

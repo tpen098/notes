@@ -7,9 +7,9 @@ date modified: Friday, August 21st 2026, 2:58:41 pm
 
 # Solving for Singular Value Decomposition
 
-## Conversion to a Symmetric, Positive Definite Matrix
+## Conversion to a Symmetric, Positive Semidefinite Matrix
 
-Convert the given [Matrix](Matrix.md) $A$ to a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) $S$.
+Convert the given [Matrix](Matrix.md) $A$ to a [Symmetric Positive Semidefinite Matrix](Symmetric%2C%20Positive%20Semidefinite.md) $S$.
 
 $$
 S = A^{\top}A
@@ -25,7 +25,7 @@ $$
 
 ## Singular Value Matrix Construction
 
-The [Singular Value Matrix](Singular%20Value%20Matrix.md) is equal to the [Diagonal Matrix](Diagonal%20Matrix.md) $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$
+The [Singular Value Matrix](Singular%20Value%20Matrix.md) is equal to the [Diagonal Matrix](Diagonal%20Matrix.md) $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$ (order the eigenvalues in descending order, and the columns of $P$ accordingly)
 
 > [!Note] Singular Value Matrix Dimensions
 > If the [Singular Value Matrix](Singular%20Value%20Matrix.md) dimension is different from the [Diagonal Matrix](Diagonal%20Matrix.md), pad zero rows or columns accordingly.
@@ -39,11 +39,13 @@ The [Matrix](Matrix.md) $V$ is simply equal to the [Matrix](Matrix.md) $P$ from 
 
 ## Left-Side Change of Basis $U$ Construction
 
-Each column $u_i$ of $U$ is defined as the following
+Each column $u_i$ of $U$ with $\sigma_i \neq 0$ (i.e. $i \leq r = rk(A)$) is defined as the following
 
 $$
 u_i = \dfrac{1}{\sigma_i} Av_i
 $$
+
+If $r < m$, the remaining columns $u_{r+1}, \ldots, u_m$ are chosen to complete an [Orthonormal Basis](Orthonormal%20Basis.md) of $\mathbb{R}^m$ (e.g. with [Gram-Schmidt Orthogonalization](Gram-Schmidt%20Orthogonalization.md)).
 
 ## Example
 
@@ -54,7 +56,7 @@ A =
 \end{bmatrix}
 $$
 
-### Conversion to a Symmetric, Positive Definite Matrix
+### Conversion to a Symmetric, Positive Semidefinite Matrix
 
 $$
 A^{\top}A =
@@ -137,13 +139,13 @@ u_1 &= \dfrac{1}{\sigma_1} Av_1
 \\
 u_2 &= \dfrac{1}{\sigma_2} A v_2
 =
-\dfrac{1}{\sigma_1}
+\dfrac{1}{\sigma_2}
 \begin{bmatrix}
 	1 & 0 & 1 \\ -2 & 1 & 0
 \end{bmatrix}
 \begin{bmatrix}
 	0 \\
-	-\dfrac{1}{\sqrt{5}} \\
+	\dfrac{1}{\sqrt{5}} \\
 	\dfrac{2}{\sqrt{5}} \\
 \end{bmatrix}
 =

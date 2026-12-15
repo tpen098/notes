@@ -9,14 +9,14 @@ date modified: Friday, August 21st 2026, 2:37:51 pm
 
 ## Derivation
 
-The [Lagrangian](Constrained%20Optimization.md) of a [Quadratic Program](Quadratic%20Program.md) is given as the following
+The [Lagrangian](Lagrange%20Multiplier.md) of a [Quadratic Program](Quadratic%20Program.md) is given as the following
 
 $$
 \begin{align}
 \mathfrak{L}(\theta, \lambda) &
 = \dfrac{1}{2} \theta ^{\top} Q \theta
 + c^{\top}\theta
-+ \lambda(Ax-b) \\
++ \lambda^{\top}(A\theta-b) \\
 &
 = \dfrac{1}{2} \theta ^{\top} Q \theta
 + (c+A^{\top}\lambda)^{\top}\theta
@@ -30,15 +30,15 @@ $$
 Q\theta + (c+A^{\top}\lambda) = 0
 $$
 
-Assuming $Q$ is [Invertible](Matrix%20Inverse.md), the form changes to the following
+Assuming $Q$ is [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) (so the [Lagrangian](Lagrange%20Multiplier.md) is strictly [Convex](unrefined/Convex.md) in $\theta$, the stationary point is its minimum, and $Q$ is [Invertible](Matrix%20Inverse.md)), the form changes to the following
 
 $$
-\theta = 0Q^{-1}(c+A^{\top}\lambda)
+\theta = -Q^{-1}(c+A^{\top}\lambda)
 $$
 
 ## Definition
 
-Substituting the value of $\theta$ into the [Lagrangian](Constrained%20Optimization.md), the [Lagrangian Duality](Lagrangian%20Duality.md) takes the following form
+Substituting the value of $\theta$ into the [Lagrangian](Lagrange%20Multiplier.md), the [Lagrangian Duality](Lagrangian%20Duality.md) takes the following form
 
 $$
 \begin{align}

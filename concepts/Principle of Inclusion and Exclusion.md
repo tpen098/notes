@@ -10,7 +10,7 @@ date modified: Sunday, August 16th 2026, 4:32:18 pm
 
 ## Statement
 
-The [Principle of Inclusion and Exclusion](Principle%20of%20Inclusion%20and%20Exclusion.md) states that the [Set Cardinality](Set%20Cardinality.md) of a [Set Union](Set%20Union.md) of a [Set Collection](Set%20Collection.md) $\lvert A_{1} \cup A_{2} \cup \dots \cup A_{n} \rvert$ consists of the sum of the [Set Cardinality](Set%20Cardinality.md) of every [Set Intersection](Set%20Intersection.md) of every [Combination](Combination.md) from the [Set Collection](Set%20Collection.md), wherein the term is positive if the [Set Union](Set%20Union.md) has an odd number of operands, else it is negative as shown below [^1]
+The [Principle of Inclusion and Exclusion](Principle%20of%20Inclusion%20and%20Exclusion.md) states that the [Set Cardinality](Set%20Cardinality.md) of a [Set Union](Set%20Union.md) of a [Set Collection](Set%20Collection.md) $\lvert A_{1} \cup A_{2} \cup \dots \cup A_{n} \rvert$ consists of the sum of the [Set Cardinality](Set%20Cardinality.md) of every [Set Intersection](Set%20Intersection.md) of every [Combination](Combination.md) from the [Set Collection](Set%20Collection.md), wherein the term is positive if the [Set Intersection](Set%20Intersection.md) has an odd number of operands, else it is negative as shown below [^1]
 
 $$
 \begin{align}
@@ -29,7 +29,7 @@ $$
 
 $$
 \lvert A \cup B \rvert 
-= \lvert A \rvert + \lvert B \rvert - \lvert A \rvert
+= \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert
 $$
 
 ### Application on Three Sets

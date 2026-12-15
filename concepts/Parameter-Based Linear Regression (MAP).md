@@ -25,10 +25,10 @@ Applying [Maximum A Posteriori Estimation](Maximum%20A%20Posteriori%20Principle.
 $$
 \frac{d}{d\theta} (-\log(p(\theta|\mathcal{X, Y})))
 = \frac{d}{d\theta} (-\log(p(\mathcal{Y|X, \theta})))
-- \frac{d}{d\theta} (-\log(p(\theta))) = 0^{\top}
++ \frac{d}{d\theta} (-\log(p(\theta))) = 0^{\top}
 $$
 
-With a [Conjugate Prior](unrefined/Conjugate%20Prior.md) $p(\theta) = \mathcal{N}(0, b^2 I)$, and using the derivation in [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) for the [Likelihood Function](unrefined/Bayes%27%20Theorem.md), the [Gradient](Partial%20Derivative.md) can be evaluated further to obtain the optimal parameters $\theta_{ML}$
+With a [Conjugate Prior](unrefined/Conjugate%20Prior.md) $p(\theta) = \mathcal{N}(0, b^2 I)$, and using the derivation in [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md) for the [Likelihood Function](unrefined/Bayes%27%20Theorem.md), the [Gradient](Partial%20Derivative.md) can be evaluated further to obtain the optimal parameters $\theta_{MAP}$
 
 $$
 \begin{align}
@@ -43,7 +43,7 @@ y^{\top}\Phi
 &= \theta^{\top} \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right) \\
 \theta ^{\top}
 &= y^{\top}\Phi \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right)^{-1} \\
-\theta_{ML}
+\theta_{MAP}
 &= \left( \Phi ^{\top}\Phi+\frac{\sigma^2}{b^2}I \right)^{-1} \Phi ^{\top} y
 \end{align}
 $$

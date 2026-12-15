@@ -1,6 +1,7 @@
 ---
 tags:
   - mathematics
+  - linear-algebra
 aliases:
   - Angles
 date created: Tuesday, September 20th 2022, 6:34:30 pm
@@ -11,7 +12,7 @@ date modified: Thursday, August 20th 2026, 8:42:24 pm
 
 ## Statement
 
-Assume $x \neq 0, y \neq 0$. Using the [Cauchy-Schwarz Inequality](Cauchy-Schwarz%20Inequality.md), the following holds:
+Assume $x \neq 0, y \neq 0$, with an [Inner Product](Inner%20Product.md) $\langle \cdot, \cdot \rangle$ and its induced [Norm](unrefined/Norm.md) $\lVert \cdot \rVert$. Using the [Cauchy-Schwarz Inequality](Cauchy-Schwarz%20Inequality.md), the following holds:
 
 $$
 -1

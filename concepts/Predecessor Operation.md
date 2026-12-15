@@ -3,7 +3,7 @@ aliases:
   - Predecessor
   - Predecessor Operations
 tags:
-  - mathematics
+  - computational-thinking
 date created: Thursday, March 14th 2024, 12:38:13 pm
 date modified: Thursday, March 14th 2024, 1:04:56 pm
 ---

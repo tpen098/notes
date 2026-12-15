@@ -16,4 +16,4 @@ A [Search Operation](Search%20Operation.md) $SEARCH(S, k)$ is a [Query Operation
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250

@@ -7,14 +7,14 @@ date modified: Sunday, August 23rd 2026, 12:29:49 pm
 
 # Machine Domain
 
-The [Machine Domain](Machine%20Domain.md) is the domain of the problem-solving process that describes a storage medium consisting of serially arranged bits that are organized into [Address Spaces](Address%20Space.md), and [Processors](Central%20Processing%20Unit.md) that allow basic operations [^1]
+The [Machine Domain](Machine%20Domain.md) is the domain of the problem-solving process that describes a storage medium consisting of serially arranged bits that are organized into addressable units called bytes, which in turn are grouped into machine words, and [Processors](Central%20Processing%20Unit.md) that allow basic operations [^1]
 
 ```mermaid
 flowchart TD
 	subgraph SG1["Storage Medium"]
 		x1["Bits"]
-		x1["Bytes"]
-		x1["Words"]
+		x2["Bytes"]
+		x3["Words"]
 	end
 	subgraph SG2["Processing Units"]
 		y1["Addition"]
@@ -29,4 +29,4 @@ flowchart TD
 ```
 
 ## References
-[^1]: Data Structures, p. 2
+[^1]: Data Structures, Session 1.1, p. 2

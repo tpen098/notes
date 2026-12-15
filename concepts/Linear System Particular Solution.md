@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:12:07 am
 
 ## Definition
 
-The [Particular Solution](Linear%20System%20Particular%20Solution.md) or [Special Solutions](Linear%20System%20Particular%20Solution.md) of a [Linear System](Linear%20System.md) is the variable column [Vector](Vector%20Space.md) that solves $Ax = b$
+The [Particular Solution](Linear%20System%20Particular%20Solution.md) or [Special Solutions](Linear%20System%20Particular%20Solution.md) of a [Linear System](Linear%20System.md) is any one column [Vector](Vector%20Space.md) $x_p$ that solves $Ax = b$
 
 ## Example
 
@@ -29,7 +29,7 @@ $$
 \end{bmatrix}
 $$
 
-The solution would be the following column [Vector](Vector%20Space.md)
+A particular solution is the following column [Vector](Vector%20Space.md)
 
 $$
 \begin{bmatrix}
@@ -41,8 +41,8 @@ $$
 \end{bmatrix}
 $$
 
-> [!tip] Empty Elements
-> For empty or undefined elements, simply convert the element to zero
+> [!tip] Free Variables
+> Set the free variables (those of the non-pivot columns, here $x_3, x_4$) to zero; the pivot variables can then be read off the right-hand side
 
 ## References
 

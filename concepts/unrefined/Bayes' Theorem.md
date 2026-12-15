@@ -13,7 +13,7 @@ date modified: Thursday, August 20th 2026, 6:16:08 pm
 
 ## Derivation from Product Rule
 
-Using [Marginalization](../Sum%20Rule.md), [Bayes' Theorem](Bayes%27%20Theorem.md) can be derived as follows
+Using the [Product Rule](../Product%20Rule.md), [Bayes' Theorem](Bayes%27%20Theorem.md) can be derived as follows
 
 $$
 \begin{align}
@@ -25,7 +25,7 @@ $$
 
 ## Definition
 
-From the prior derivation, [Bayes' Theorem](Bayes%27%20Theorem.md) takes the forms below
+From the prior derivation, [Bayes' Theorem](Bayes%27%20Theorem.md) takes the forms below [^1][^2]
 
 $$
 \begin{align}
@@ -39,4 +39,6 @@ $$
 With a subjective, prior knowledge of $\omega$ via $p(\omega)$, a likelihood $p(\theta | \omega)$ that relates $\theta$ and $\omega$, under the _evidence_ $p(\theta)$, a conclusion can be made for $\omega$ given knowledge on $\theta$.
 
 ## References
-1. Mathematics for Machine Learning, p. 185
+
+[^1]: Mathematics for Machine Learning, p. 185
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1189

@@ -9,15 +9,17 @@ date modified: Sunday, August 16th 2026, 10:58:52 pm
 
 ## Definition
 
-Given [Random Variables](Random%20Variable.md) $X, Y$, the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) $p(x|y)$ is defined as the [Probability](Probability.md) of $X \le x$ given that $Y \leq y$ is guaranteed.
-
-From the [Product Rule](Product%20Rule.md), the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) can be defined using the [Joint Cumulative Distribution Function](Joint%20Cumulative%20Distribution%20Function.md) and [Marginal Cumulative Distribution Function](Marginal%20Cumulative%20Distribution%20Function.md) as shown
+Given [Random Variables](Random%20Variable.md) $X, Y$, the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) $F_{X|Y}(x|y)$ is the [Probability](Probability.md) of $X \le x$ given that $Y = y$ is observed. For continuous $X, Y$ it is obtained by integrating the [Conditional Probability Density Function](Conditional%20Probability%20Density%20Function.md) $p(x|y) = \frac{p(x, y)}{p(y)}$ (for $p(y) > 0$)
 
 $$
-p(x|y) = \frac{p(x, y)}{p(y)}
+F_{X|Y}(x|y) = P(X \leq x | Y = y) = \int_{-\infty}^{x} p(t|y) \, dt
 $$
+
+> [!warning] Not a ratio of CDFs
+> The ratio of the [Joint Cumulative Distribution Function](Joint%20Cumulative%20Distribution%20Function.md) and the [Marginal Cumulative Distribution Function](Marginal%20Cumulative%20Distribution%20Function.md) is the [Probability](Probability.md) of $X \leq x$ conditioned on the _event_ $Y \leq y$, which is a different quantity:
+>
+> $$P(X \leq x | Y \leq y) = \frac{F_{X, Y}(x, y)}{F_{Y}(y)} \neq F_{X|Y}(x|y) \text{ in general}$$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 184-185
-2. Introduction to Mathematical Statistics, pp. 94-95
+1. Introduction to Mathematical Statistics, pp. 94-95

@@ -20,4 +20,4 @@ flowchart LR
 ```
 
 ## References
-[^1]: Data Structures, p. 2
+[^1]: Data Structures, Session 1.1, p. 2

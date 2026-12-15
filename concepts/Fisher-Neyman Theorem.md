@@ -18,7 +18,7 @@ $$
 p(x|\theta) = h(x)g_{\theta}(\phi(x))
 $$
 
-wherein $h(x)$ is a distribution [Independent](Statistical%20Independence.md) of $\theta$ and $g_{\theta}$ captures all the dependencies of $\theta$ via sufficient statistics $\phi(x)$
+wherein $h(x)$ is a non-negative [Function](Function.md) that does not depend on $\theta$ (it need not be a distribution itself) and $g_{\theta}$ captures all the dependencies of $\theta$ via sufficient statistics $\phi(x)$
 
 ## Sufficient Statistics
 

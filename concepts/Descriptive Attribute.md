@@ -9,15 +9,15 @@ date modified: Wednesday, September 2nd 2026, 1:42:09 pm
 
 ## Definition
 
-A [Descriptive Attribute](Descriptive%20Attribute.md) is an [Attribute](Attribute.md) of a [Relationship](Relationship.md). [^1]
+A [Descriptive Attribute](Descriptive%20Attribute.md) is an [Attribute](Attribute.md) of a [Relationship Set](Relationship%20Set.md), e.g. *grade* on the *takes* relationship between *student* and *section*. [^1]
 
 ## Representation
 
-Visually, a [Descriptive Attribute](Descriptive%20Attribute.md) can be represented as its own square, but connected to the [Relationship Instance](Relationship%20Instance.md) via a dotted line. [^2]
+Visually, a [Descriptive Attribute](Descriptive%20Attribute.md) is represented by an undivided rectangle, linked with a dashed line to the diamond of its [Relationship Set](Relationship%20Set.md). [^2]
 
 ![Descriptive Attribute](Descriptive%20Attribute.png)
 
-Using a standard [Entity-Relationship Model](Entity-Relationship%20Data%20Model.md) diagram, it's represented as another [Entity](Entity.md) as shown below
+Crow's-foot notation (Mermaid's `erDiagram`) has no diamonds, so a relationship with descriptive attributes is drawn as an associative [Entity](Entity.md) holding them, as shown below
 
 ```mermaid
 erDiagram
@@ -47,5 +47,5 @@ erDiagram
 
 ## References
 
-[^1]: Database System Concepts, p. 246
-[^2]: Database System Concepts, p. 248
+[^1]: Database System Concepts, Ch. 6.2.2, p. 248
+[^2]: Database System Concepts, Ch. 6.2.2, p. 248

@@ -13,4 +13,4 @@ The [Frame Pointer](Frame%20Pointer.md) is a special [CPU](Central%20Processing%
 
 ## References
 
-[^1]: Operating Systems - Three Easy Pieces, p. 37.
+[^1]: Operating Systems - Three Easy Pieces, Ch. 4.1, p. 3

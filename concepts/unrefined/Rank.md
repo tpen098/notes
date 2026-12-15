@@ -19,14 +19,15 @@ $$
 rk(A)
 $$
 
-## Invariance on Matrix Trace
+## Invariance under Matrix Transpose
 
 $$rk(A) = rk(A^{\top})$$
 
 ## Matrix Inversion
 
-[Matrix inversion](../Matrix%20Inverse.md) can only be done ($A$ is invertible) if and only if $rk(A) = n$
+[Matrix inversion](../Matrix%20Inverse.md) can only be done ($A$ is invertible) if and only if $rk(A) = n$ for a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$
 
 ## References
 
 1. Mathematics for Machine Learning, Ch.2, pp. 47-48
+2. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1220

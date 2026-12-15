@@ -40,18 +40,19 @@ state "Element 2" as block02 {
 }
 ```
 
-If the first [Element](Set%20Membership.md) of an [Array](Array.md) starts at memory address $a$, and each [Element](Set%20Membership.md) takes $b$ bytes, then the $i-th$ [Element](Set%20Membership.md) occupies bytes $a + bi$ to $a + bi + b - 1$ [^2]
+If the first [Element](Set%20Membership.md) of an [Array](Array.md) starts at memory address $a$, and each [Element](Set%20Membership.md) takes $b$ bytes, then, with indexing starting at $0$, the $i$-th [Element](Set%20Membership.md) occupies bytes $a + bi$ to $a + bi + b - 1$ [^2]
 
 ## Record Access
 
-Given the corresponding [Index](Pointer.md) of a [Record](Record.md), direct access can be done in [Worst-Case](Asymptotic%20Upper%20Bound.md) constant running time $O(1)$ [^1]
+Given the corresponding [Index](Pointer.md) of a [Record](Record.md), direct access can be done in constant running time in the worst case, i.e. with an [Asymptotic Upper Bound](Asymptotic%20Upper%20Bound.md) of $O(1)$ [^1]
 
 ## Associative Definition
 
-Rather than [Memory Addresses](Memory%20Address.md), other [Data Types](Data%20Type.md) can be used to access a [Record](Record.md). Examples of this include hash set or mappings [^1]
+Rather than sequential integer [Indices](Pointer.md), values of other [Data Types](Data%20Type.md), called [Keys](Record.md), can be used to access an [Element](Set%20Membership.md). Such an [Associative Array](Associative%20Array.md) is an unordered collection of [Elements](Set%20Membership.md) indexed by an equal number of [Keys](Record.md), which must be stored with the values. Examples of this include hash maps or dictionaries [^4]
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 70
-[^2]: Introduction to Algorithms, p. 252
-[^3]: Concepts of Programming Languages, Ch. 6, pp. 274 - 289
+[^1]: The Algorithm Design Manual, Ch. 3.1.1, p. 70
+[^2]: Introduction to Algorithms, Ch. 10.1.1, p. 252
+[^3]: Concepts of Programming Languages, Ch. 6.5, p. 274
+[^4]: Concepts of Programming Languages, Ch. 6.6, p. 285

@@ -13,4 +13,4 @@ date modified: Sunday, August 23rd 2026, 12:07:30 pm
 
 ## References
 
-[^1]: Operating Systems - Three Easy Pieces, p. 14
+[^1]: Operating Systems - Three Easy Pieces, Ch. 2, p. 2

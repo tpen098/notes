@@ -1,6 +1,6 @@
 ---
 aliases: []
-tags: [statistics-probability]
+tags: [statistics-probability, information-theory]
 date created: Monday, September 19th 2022, 6:39:05 pm
 date modified: Friday, August 21st 2026, 2:15:47 pm
 ---
@@ -15,11 +15,11 @@ $$
 I(X;Y) = H(X) - H(X|Y) = H(Y) - H(Y|X) = I(Y;X)
 $$
 
-It also follows from [Bayes' Theorem](unrefined/Bayes%27%20Theorem.md)
+The symmetry $I(X;Y) = I(Y;X)$ follows from the chain rule of [Joint Entropy](Joint%20Entropy.md), $H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)$
 
 ## General Bounds
 
-$$0 \leq I(X, Y) \leq \min \{H(X), H(Y)\}$$
+$$0 \leq I(X;Y) \leq \min \{H(X), H(Y)\}$$
 
 ## Independent Events
 
@@ -42,4 +42,4 @@ $$
 
 1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
 2. [_Introduction to Information Theory Part 2_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=twzLpppO6ug)
-3. Information Theory, Inference, and Learning Algorithms, p. 151
+3. Information Theory, Inference, and Learning Algorithms, Ch. 8.1, p. 139

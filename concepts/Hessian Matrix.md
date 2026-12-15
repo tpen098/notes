@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 7:13:27 pm
 
 ## Definition
 
-The [Hessian Matrix](Hessian%20Matrix.md) $\nabla^2_{x_{1}, x_{2}, \dots, x_{n}} f(x_{1}, x_{2}, \dots, x_{n})$ is defined as the collection of all second-order, [Higher Order Derivatives](Higher%20Order%20Derivatives.md) of the [Function](Function.md) $f$ with respect to [Variables](Variable.md) $x_1, \dots, x_n$, represented using a [Symmetric](unrefined/Symmetric%20Matrix.md) [Square Matrix](unrefined/Square%20Matrix.md) as shown
+The [Hessian Matrix](Hessian%20Matrix.md) $\nabla^2_{x_{1}, x_{2}, \dots, x_{n}} f(x_{1}, x_{2}, \dots, x_{n})$ is defined as the collection of all second-order, [Higher Order Derivatives](Higher%20Order%20Derivatives.md) of the [Function](Function.md) $f$ with respect to [Variables](Variable.md) $x_1, \dots, x_n$, represented using a [Square Matrix](unrefined/Square%20Matrix.md) as shown. If $f$ is twice continuously differentiable, the mixed partial derivatives are equal and the [Hessian Matrix](Hessian%20Matrix.md) is [Symmetric](unrefined/Symmetric%20Matrix.md).
 
 $$
 \begin{bmatrix}
@@ -31,4 +31,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, p. 165
+1. Mathematics for Machine Learning, Ch. 5, p. 165

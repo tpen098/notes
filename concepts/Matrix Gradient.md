@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:24:56 pm
 
 ## Definition via Projection
 
-Given two [Matrices](Matrix.md) $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, assumed to be [Linear Mapping](Linear%20Mapping.md)
+Given two [Matrices](Matrix.md) $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, where the entries of $A$ are differentiable [Functions](Function.md) of the entries of $B$
 
 $$
 A =
@@ -41,7 +41,7 @@ B =
 \end{bmatrix} \\
 $$
 
-The resulting [Jacobian](Partial%20Derivative.md) will be the following [Matrix](Matrix.md)
+The resulting [Jacobian](Partial%20Derivative.md) of the reshaped vectors is an $mn \times pq$ [Matrix](Matrix.md); equivalently, it can be arranged as the following $(m \times n) \times (p \times q)$ tensor
 
 $$
 \frac{ dA }{ dB } =
@@ -98,4 +98,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 155-157
+1. Mathematics for Machine Learning, Ch. 5, pp. 155-157

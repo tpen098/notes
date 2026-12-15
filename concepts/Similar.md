@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 10:34:33 am
 
 ## Definition
 
-A group of [Matrices](Matrix.md) are considered [Similar Matrices](Similar.md) if they possess the same [Matrix Determinant](Matrix%20Determinant.md).
+Two [Square Matrices](unrefined/Square%20Matrix.md) $A, \tilde{A}$ are considered [Similar Matrices](Similar.md) if there exists an invertible [Matrix](Matrix.md) $S$ such that $\tilde{A} = S^{-1}AS$. Similar matrices share the same [Matrix Determinant](Matrix%20Determinant.md), but the converse does not hold.
 
 ## Property
 
@@ -25,8 +25,8 @@ $$
 
 ## Eigenvalue Similarity Between Similar Matrices
 
-Similar matrices posses the same [Eigenvalues](Eigenvalue%20Equation.md).
+Similar matrices possess the same [Eigenvalues](Eigenvalue%20Equation.md).
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.2, pp. 103, 106
+1. Mathematics for Machine Learning, Ch. 2.7.2, p. 56; Ch. 4, pp. 103, 106

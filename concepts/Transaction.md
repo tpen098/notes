@@ -17,4 +17,4 @@ A [Transaction](Transaction.md) is a collection of operations that perform a sin
 
 ## References
 
-[^1]: Database System Concepts, p. 20
+[^1]: Database System Concepts, Ch. 1.6.3, p. 20

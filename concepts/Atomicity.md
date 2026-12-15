@@ -11,8 +11,8 @@ date modified: Friday, August 21st 2026, 9:42:56 pm
 
 ## Definition
 
-[Atomicity](Atomicity.md) is the concept of guaranteeing all operations in a [Transaction](Transaction.md) succeed; Otherwise, the entire [Transaction](Transaction.md) will not be executed. [^1]
+[Atomicity](Atomicity.md) is the all-or-none requirement on a [Transaction](Transaction.md): either all of its operations are reflected in the [Database](Database.md), or none are. If a [Transaction](Transaction.md) fails partway, its partial effects must be undone so the [Database](Database.md) is restored to the state before it started. [^1]
 
 ## References
 
-[^1]: Database System Concepts, p. 20
+[^1]: Database System Concepts, Ch. 1.6.3, pp. 20-21

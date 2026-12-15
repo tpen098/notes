@@ -16,4 +16,4 @@ This criteria can be divided into four sections: [Simplicity](Simplicity.md), [O
 
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 1, pp. 31 - 33
+[^1]: Concepts of Programming Languages, Ch. 1.3.1, pp. 31 - 36

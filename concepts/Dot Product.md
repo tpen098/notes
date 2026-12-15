@@ -1,5 +1,5 @@
 ---
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 aliases: [Scalar Product, Scalar, Dot Products]
 date created: Tuesday, September 20th 2022, 5:41:57 pm
 date modified: Thursday, August 20th 2026, 6:18:52 pm
@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:18:52 pm
 
 ## Definition
 
-The [Scalar](Dot%20Product.md) or [Dot Product](Dot%20Product.md) in $\mathbb{R}$ is given by the following
+The [Scalar Product](Dot%20Product.md) or [Dot Product](Dot%20Product.md) in $\mathbb{R}^n$ is a particular [Inner Product](Inner%20Product.md), given by the following
 
 $$
 x^{\top}y = \sum_{i=1}^n x_i y_i = x \cdot y

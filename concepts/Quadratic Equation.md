@@ -21,10 +21,10 @@ $$
 
 ### Solution
 
-The [Solution](Equation.md) of a [Quadratic Equation](Quadratic%20Equation.md) $a x^2 + b x + c = 0 \; (a \neq 0)$, is defined using the [Quadratic Equation](Quadratic%20Equation.md) as shown [^1]
+The [Solution](Equation.md) of a [Quadratic Equation](Quadratic%20Equation.md) $a x^2 + b x + c = 0 \; (a \neq 0)$, is defined using the Quadratic Formula as shown [^1]
 
 $$
-x = \frac{{-b \pm \sqrt{ b_{2} - 4ac }}}{2a}
+x = \frac{{-b \pm \sqrt{ b^{2} - 4ac }}}{2a}
 $$
 
 ## Discriminant
@@ -36,8 +36,8 @@ D = b^{2} - 4 ac
 $$
 
  - If the [Discriminant](Quadratic%20Equation.md) is greater than zero, then it has two distinct, [Real](Real%20Number.md) [Solutions](Equation.md)
- - If the [Discriminant](Quadratic%20Equation.md) is exactly zero, then it has two similar (or simply one) [Real](Real%20Number.md) [Solution](Equation.md)
- - If the [Discriminant](Quadratic%20Equation.md) is less than zero, then it has a [Complex](Complex%20Number.md) [Solution](Equation.md)
+ - If the [Discriminant](Quadratic%20Equation.md) is exactly zero, then it has one repeated [Real](Real%20Number.md) [Solution](Equation.md)
+ - If the [Discriminant](Quadratic%20Equation.md) is less than zero, then it has two [Complex Conjugate](Complex%20Conjugate.md) [Solutions](Equation.md)
 
 ## References
 

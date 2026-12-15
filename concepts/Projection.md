@@ -23,12 +23,18 @@ $$
 P_{\pi}^2
 =
 P_{\pi}
+$$
+
+For the orthogonal [Projection](Projection.md) onto $U = span[b_1, \ldots, b_m]$, where the [Basis](Basis.md) vectors are the columns of $B = [b_1, \ldots, b_m]$, the Projection Matrix is
+
+$$
+P_{\pi}
 =
 B(B^{\top}B)^{-1} B^{\top}
 $$
 
 > [!tip]
-> When projecting onto a line, $P_{\pi}=\dfrac{bb^{\top}}{\lVert b \rVert^2}$
+> When projecting orthogonally onto a line spanned by $b$, $P_{\pi}=\dfrac{bb^{\top}}{\lVert b \rVert^2}$
 
 ### Orthonormal Basis Projection Matrix
 

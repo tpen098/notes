@@ -13,4 +13,4 @@ An [Insert Operation](Insert%20Operation.md) $INSERT(S, x)$ is a [Modifying Oper
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, Part III Introduction, p. 250

@@ -13,4 +13,4 @@ A [One-to-one](One-to-one%20Mapping%20Cardinality.md) [Mapping Cardinality](Mapp
 
 ## References
 
-[^1]: Database System Concepts, pp. 252-254
+[^1]: Database System Concepts, Ch. 6.4, p. 252

@@ -19,7 +19,7 @@ p(x) &
 \\
 p(y) &
 = \int p(x, y) \, dx
-= \mathcal{N}(x|\mu_{y}, \Sigma_{yy})
+= \mathcal{N}(y|\mu_{y}, \Sigma_{yy})
 \end{align}
 $$
 

@@ -3,6 +3,7 @@ aliases:
   - Probabilistic PCA
 tags:
   - statistics-probability
+  - machine-learning
 date created: Wednesday, November 30th 2022, 6:06:23 pm
 date modified: Friday, August 21st 2026, 2:29:53 pm
 ---
@@ -13,7 +14,7 @@ Given a [Model Input](../Model%20Input.md) [IID Dataset](../Independent%20and%20
 
 $$
 S
-= \frac{1}{N} \sum_{n=1}^N x_{n} x^{\top},
+= \frac{1}{N} \sum_{n=1}^N x_{n} x_{n}^{\top}
 = \frac{1}{N} X X^{\top}
 , X \in \mathbb{R}^{D \times N}
 $$

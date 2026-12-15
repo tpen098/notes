@@ -17,6 +17,6 @@ A [Contiguous Data Structure](Contiguous%20Data%20Structure.md) is a [Data Struc
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 69
+[^1]: The Algorithm Design Manual, Ch. 3.1, pp. 69-70
 
-[^2]: Data Structures, p. 8
+[^2]: Data Structures, Session 1.4.1, p. 8

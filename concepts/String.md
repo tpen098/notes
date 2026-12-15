@@ -25,4 +25,4 @@ A [String](String.md), as a [Data Type](Data%20Type.md), consists of a [Finite S
 ## References
 
 [^1]: Introduction to Algorithms, p. 1179
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 266 - 271
+[^2]: Concepts of Programming Languages, Ch. 6, pp. 266-271

@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 4:29:45 pm
 
 ## Definition
 
-A [Multiset](Multiset.md) $\mathcal{M}$ is a variation of the [Set](Set.md) wherein [Elements](Set%20Membership.md) are not distinct [^1]
+A [Multiset](Multiset.md) $\mathcal{M}$ is a variation of the [Set](Set.md) wherein [Elements](Set%20Membership.md) need not be distinct [^1]
 
 ## References
 

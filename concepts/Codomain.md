@@ -15,7 +15,7 @@ date modified: Tuesday, August 18th 2026, 9:30:41 pm
 
 ## Definition
 
-The [Codomain](Codomain.md) or [Image](Codomain.md) $\mathbb{R}^C$ is the set of all possible [Function](Function.md) [Values](Function.md) or [Targets](Model%20Label.md) $f(x) \in \mathbb{R}^C$
+The [Codomain](Codomain.md) $\mathbb{R}^C$ is the set that contains all possible [Function](Function.md) [Values](Function.md) or [Targets](Model%20Label.md) $f(x) \in \mathbb{R}^C$
 
 ## References
 

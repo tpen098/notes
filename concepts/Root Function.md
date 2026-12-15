@@ -13,7 +13,7 @@ date modified: Friday, March 15th 2024, 12:56:13 pm
 
 ## Definition
 
-The $n-th$ [Root Function](Root%20Function.md) is a [Function](Function.md) that takes an [Variable](Variable.md) [Argument](Function.md) $x$ and returns the $n-th$ [Root](Equation.md) of $x$ [^1] 
+The $n-th$ [Root Function](Root%20Function.md) is a [Function](Function.md) that takes an [Variable](Variable.md) [Argument](Function.md) $x$ and returns the $n-th$ [Root](Root.md) of $x$ [^1] 
 
 $$
 f(x) = \sqrt[n]{ x  }

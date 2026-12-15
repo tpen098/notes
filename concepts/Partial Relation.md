@@ -7,7 +7,7 @@ date modified: Wednesday, September 2nd 2026, 2:56:28 pm
 
 # Partial Relation
 
-A [Relationship Set](Relationship%20Set.md) is [Partial](Partial%20Relation.md) if not all [Entity](Entity.md) $e$ in the [Entity Set](Entity%20Set.md) $E$ participates in at least one [Relationship](Relationship.md) in $R$ [^1]
+The participation of an [Entity Set](Entity%20Set.md) $E$ in a [Relationship Set](Relationship%20Set.md) $R$ is [Partial](Partial%20Relation.md) if it is possible that some [Entities](Entity.md) $e$ in $E$ do not participate in any [Relationship](Relationship.md) in $R$ (the opposite of [Total Participation](Total%20Relation%201.md)). [^1]
 
 ## References
-[^1]: Database System Concepts, p. 255
+[^1]: Database System Concepts, Ch. 6.4, p. 255

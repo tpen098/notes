@@ -11,14 +11,14 @@ date modified: Sunday, August 23rd 2026, 11:53:38 am
 
 ---
 
-Given two continuous, multivariate [Random Variables](Random%20Variable.md) $X, Y$ with [Gaussian Distributions](Gaussian%20Distribution.md) $p(X) \sim \mathcal{N}(\mu_{X}, \Sigma_{X}), p(Y) \sim \mathcal{N}(\mu_{Y}, \Sigma_{Y})$ the [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) is also a [Gaussian Distribution](Gaussian%20Distribution.md), written in the following notation
+Given two continuous, multivariate [Random Variables](Random%20Variable.md) $X, Y$ that are jointly Gaussian with marginals $p(X) \sim \mathcal{N}(\mu_{X}, \Sigma_{X}), p(Y) \sim \mathcal{N}(\mu_{Y}, \Sigma_{Y})$, the [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) is written in the following notation
 
 $$
 p(x, y) = \mathcal{N}
 \left(
 \begin{bmatrix}
 \mu_{x} \\ \mu_{y}
-\end{bmatrix}
+\end{bmatrix},
 \begin{bmatrix}
 \Sigma_{xx} & \Sigma_{xy} \\
 \Sigma_{yx} & \Sigma_{yy}

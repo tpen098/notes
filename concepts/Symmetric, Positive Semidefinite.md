@@ -19,7 +19,7 @@ where $V$ is a [Vector Space](Vector%20Space.md).
 
 ## Generation Using Self Matrix Transpose
 
-Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, a [Symmetric, Positive Semidefinite](Symmetric%2C%20Positive%20Semidefinite.md) [Square Matrix](Matrix%20Special%20Types.md#Square%20Matrix) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
+Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, a [Symmetric, Positive Semidefinite](Symmetric%2C%20Positive%20Semidefinite.md) [Square Matrix](unrefined/Square%20Matrix.md) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
 
 $$
 S := A^{\top}A
@@ -28,4 +28,5 @@ $$
 ## References
 
 1. Mathematics for Machine Learning, Ch.3, pp. 72 - 74
-2. Mathematics for Machine Learning, Ch.4, p. 106
+2. Mathematics for Machine Learning, Ch. 4.2, p. 111
+3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1222

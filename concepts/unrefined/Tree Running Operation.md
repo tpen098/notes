@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 12:05:22 pm
 
 # Tree Running Operation
 
-The generalization of applying a singular operation to every node. The order of application mustn't matter. The method usually utilizes [Recursion](Recursion.md) for conciseness. However, an iterative approach will also work.
+The generalization of applying a singular operation to every [Node](../Node.md) of a [Tree](Tree.md). The order of application mustn't matter. The method usually utilizes [Recursion](Recursion.md) for conciseness. However, an iterative approach will also work.
 
 > [!Example]+
 > Examples of this include running sum of a tree's node values, running product, global equality check, inclusion check, etc.

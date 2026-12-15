@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 1:19:30 pm
 
 ## Definition
 
-A [Linked List](Linked%20List.md) is a [Linked Data Structure](Linked%20Data%20Structure.md) that has a starting [Node](Node.md), called a [Head](Linked%20List.md), and a final [Node](Node.md) called [Tail](Linked%20List.md) [^1]
+A [Linked List](Linked%20List.md) is a [Linked Data Structure](Linked%20Data%20Structure.md) that has a starting [Node](Node.md), called a [Head](Linked%20List.md), and a final [Node](Node.md) called [Tail](Linked%20List.md) [^1] [^2]
 
 ### Singly Linked Definition
 
@@ -54,7 +54,7 @@ next4 --> [*]
 
 ### Doubly Linked Definition
 
-A [Doubly Linked List](Linked%20List.md) has nodes that can have two [Pointers](Pointer.md), a [Next Pointer](Linked%20List.md), which is still restricted to point to another distinct node, and a [Previous Pointer](Linked%20List.md), which points to the node that has the current node in its [Next Pointer](Linked%20List.md) [^1] In this case, the [Head](Linked%20List.md)'s [Previous Pointer](Linked%20List.md) is a [Null Pointer](Pointer.md) by definition.
+A [Doubly Linked List](Linked%20List.md) has nodes that can have two [Pointers](Pointer.md), a [Next Pointer](Linked%20List.md), which is still restricted to point to another distinct node, and a [Previous Pointer](Linked%20List.md), which points to the node that has the current node in its [Next Pointer](Linked%20List.md) [^1] In this case, the [Head](Linked%20List.md)'s [Previous Pointer](Linked%20List.md) is a [Null Pointer](Pointer.md) by definition. [^2]
 
 ```mermaid
 stateDiagram-v2
@@ -99,4 +99,5 @@ next3 --> [*]
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 72
+[^1]: The Algorithm Design Manual, Ch. 3.1.2, p. 72
+[^2]: Introduction to Algorithms, Ch. 10.2, pp. 258-259
