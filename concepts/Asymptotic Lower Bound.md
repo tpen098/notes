@@ -34,9 +34,9 @@ r(n) = \Omega(n^2)
 $$
 
 > [!info]
-> By definition, the [[Asymptotic Lower Bound]] also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in O(n^{2}), O(n^{1}), \dots$
+> By definition, the [[Asymptotic Lower Bound]] also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in \Omega(n^{2}), \Omega(n^{1}), \dots$
 
-For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 500$ with $g(n) = cn^{2}$
+For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = cn^{2}$
 
 $$
 \begin{align}
@@ -68,12 +68,12 @@ $$
 f(n) = \Omega(f(n))
 $$
 
-### Symmetry Property
+### Transpose Symmetry Property
 
-Applying the [[#Reflexivity Property]] and [[#Transitivity Property]] results to the assertion that a [[Function]] $f(n)$ is equal to a [[Asymptotic Lower Bound]] $\Theta(g(n))$ if and only if $g(n) = \Omega(f(n))$ [^2]
+A [[Function]] $f(n)$ is in the [[Asymptotic Lower Bound]] $\Omega(g(n))$ if and only if $g(n)$ is in the [[Asymptotic Upper Bound]] $O(f(n))$. Note that $\Omega$ itself is **not** symmetric. [^2]
 
 $$
-f(n) = \Omega(g(n)) \iff g(n) = \Omega(f(n))
+f(n) = \Omega(g(n)) \iff g(n) = O(f(n))
 $$
 
 ## References
