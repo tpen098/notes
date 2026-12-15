@@ -13,7 +13,7 @@ date modified: Friday, August 21st 2026, 3:45:15 pm
 
 ## Definition
 
-The [[Categorical Cross Entropy|Discrete Cross Entropy]] or [[Categorical Cross Entropy]] of the [[Model Label|Ground Truth]] and prediction $y, \hat{y}$, both in terms of the discrete [[Random Variable]] $X$, is defined as the [[Mean]] with respect to $P$ of the [[Entropy|Entropies]] of $Q$, or the [[Entropy]] of $P$ minus the [[Kullback–Leibler Divergence|Relative Entropy]] between $P, Q$.
+The [[Categorical Cross Entropy|Discrete Cross Entropy]] or [[Categorical Cross Entropy]] of the [[Model Label|Ground Truth]] and prediction $y, \hat{y}$, both in terms of the discrete [[Random Variable]] $X$, is defined as the [[Mean]] with respect to $P$ of the [[Entropy|Entropies]] of $Q$, or the [[Entropy]] of $P$ plus the [[Kullback–Leibler Divergence|Relative Entropy]] between $P, Q$.
 
 $$
 \begin{align}
