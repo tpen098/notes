@@ -19,7 +19,7 @@ This is responsible for controlling the interaction among concurrent [[Transacti
 
 ### Recovery Manager
 
-This is responsible for performing failure recovery and ensuring [[Durability|Database Durability]]. [^1]
+This is responsible for performing failure recovery, ensuring both [[Atomicity]] and [[Durability|Database Durability]]. [^1]
 
 ## References
 
