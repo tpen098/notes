@@ -10,7 +10,7 @@ date modified: Thursday, August 20th 2026, 4:04:56 pm
 
 ## Statement
 
-The _primal values_ in a [[Constrained Optimization]] problem are always greater than or equal to the _duality values_ in a [[Lagrangian Duality]] using the [[MinMax Inequality]]
+The optimal value of the _primal problem_ in a [[Constrained Optimization]] problem is always greater than or equal to the optimal value of its [[Lagrangian Duality|Lagrangian Dual Problem]], by the [[MinMax Inequality]]. The left side below equals the primal problem, since $\max_{\lambda \geq 0} \mathfrak{L}(\theta, \lambda)$ is $f(\theta)$ for feasible $\theta$ and $\infty$ otherwise
 
 $$
 \min_{\theta \in \mathbb{R}^D}
