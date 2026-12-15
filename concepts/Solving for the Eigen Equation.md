@@ -14,7 +14,7 @@ To obtain the [[Eigen Spectrum]] of a [Square Matrix](Matrix%20Special%20Types.m
 $$
 \begin{align}
 p_A(\lambda) &:= det(A - \lambda I) = 0 \\
-&:= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda_{n-1}+(-1)^n\lambda_n = 0 \\
+&:= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda^{n-1}+(-1)^n\lambda^n = 0 \\
 \end{align}
 $$
 
@@ -26,7 +26,7 @@ $$
 
 To solve for the [[Eigen Space]] of each [[Eigenvalue Equation|Eigenvalue]] $\lambda_i$ in the [[Eigen Spectrum]] solve for the [[Linear System General Solution]].
 
-$$E_{\lambda_i}:A-\lambda I = 0$$
+$$E_{\lambda_i}:(A-\lambda_i I)x = 0$$
 
 $$
 E_{\lambda_i}:
@@ -76,7 +76,7 @@ $$
 Ap_1 &= \lambda_1 p_1 \\
 \begin{bmatrix}
 	\dfrac{5}{2} & -1 \\ -1 & \dfrac{5}{2} \\
-\end{bmatrix}
+\end{bmatrix} p_1
 &=
 \dfrac{7}{2} p_1
 \end{align}
@@ -122,7 +122,7 @@ $$
 Ap_2 &= \lambda_2 p_2 \\
 \begin{bmatrix}
 	\dfrac{5}{2} & -1 \\ -1 & \dfrac{5}{2} \\
-\end{bmatrix}
+\end{bmatrix} p_2
 &=
 \dfrac{3}{2} p_2
 \end{align}
