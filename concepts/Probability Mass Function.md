@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:54:47 am
 
 ## Definition
 
-Given a discrete [[Target Space]], the [[Probability Mass Function]] is a [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$ that defines the [[Probability]] $f(x_{i}) = P(X =x_{i})$ that a [[Random Variable]] $X$ will take a particular value $x \in \mathcal{T}$.
+Given a discrete [[Target Space]], the [[Probability Mass Function]] is a [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$ that defines the [[Probability]] $f(x_{i}) = P(X =x_{i})$ that a [[Random Variable]] $X$ will take a particular value $x \in \mathcal{T}$. [^1][^2][^3]
 
 ## Properties
 
@@ -24,5 +24,6 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, p. 178
-2. Applied Statistics and Probability for Engineers, p. 46
+[^1]: Mathematics for Machine Learning, p. 178
+[^2]: Applied Statistics and Probability for Engineers, p. 46
+[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1191
