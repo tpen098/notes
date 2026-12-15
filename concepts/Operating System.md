@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:37:31 am
 
 ## Definition
 
-The layer or body of software responsible for programs to run conveniently, share memory, and enable interaction with devices. Because the [Operating System](Operating%20System.md) uses [Virtualization](Virtualization.md) of physical resources (the [CPU](Central%20Processing%20Unit.md), [Memory](unrefined/Memory.md), disks), it is also called a [Virtual Machine](Operating%20System.md) [^1]
+The layer or body of software responsible for programs to run conveniently, share memory, and enable interaction with devices. Because the [Operating System](Operating%20System.md) uses [Virtualization](Virtualization.md) of physical resources (the [CPU](Central%20Processing%20Unit.md), [Memory](Memory.md), disks), it is also called a [Virtual Machine](Operating%20System.md) [^1]
 
 ## History
 

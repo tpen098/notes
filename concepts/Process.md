@@ -13,7 +13,7 @@ A [Process](Process.md) is a running [Program](Program.md) in an [Operating Syst
 
 ## Interface
 
-An [Operating System](Operating%20System.md) must support the following in its [Process](Process.md) [API](unrefined/Application%20Programming%20Interface.md) [^1]
+An [Operating System](Operating%20System.md) must support the following in its [Process](Process.md) [API](Application%20Programming%20Interface.md) [^1]
 
 1. **Create:** An [Operating System](Operating%20System.md) must enable new [Processes](Process.md) to be created
 2. **Destroy:** An [Operating System](Operating%20System.md) must enable existing [Processes](Process.md) to be destroyed forcefully (e.g. to halt a runaway [Process](Process.md) that does not exit by itself).

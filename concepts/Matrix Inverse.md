@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:26:57 pm
 
 ## Row Reduced Echelon Form Method
 
-The [Matrix Inverse](Matrix%20Inverse.md) of a [Square Matrix](unrefined/Square%20Matrix.md) can be obtained by treating its [Identity Matrix](Identity%20Matrix.md) as the solution in an [augmented matrix](Linear%20System.md#Augmented%20Matrix%20Form), and then converting the left side into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md).
+The [Matrix Inverse](Matrix%20Inverse.md) of a [Square Matrix](Square%20Matrix.md) can be obtained by treating its [Identity Matrix](Identity%20Matrix.md) as the solution in an [augmented matrix](Linear%20System.md#Augmented%20Matrix%20Form), and then converting the left side into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md).
 
 $$
 \begin{align}

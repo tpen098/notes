@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:20:19 pm
 
 ## Condition
 
-A [Square Matrix](unrefined/Square%20Matrix.md) is an [Orthogonal Matrix](Orthogonal%20Matrix.md) if and only if its columns are [Orthonormal](Orthonormal.md)
+A [Square Matrix](Square%20Matrix.md) is an [Orthogonal Matrix](Orthogonal%20Matrix.md) if and only if its columns are [Orthonormal](Orthonormal.md)
 
 $$
 A A^{\top} = I = A^{\top} A
@@ -25,7 +25,7 @@ $$
 
 ## Length Invariance
 
-Using the [Dot Product](Dot%20Product.md), the [Length](unrefined/Norm.md) of a [Vector](Vector%20Space.md) $x$ is not changed when [transformed](Transformation%20Matrix.md) using an [Orthogonal Matrix](Orthogonal%20Matrix.md) $A$.
+Using the [Dot Product](Dot%20Product.md), the [Length](Norm.md) of a [Vector](Vector%20Space.md) $x$ is not changed when [transformed](Transformation%20Matrix.md) using an [Orthogonal Matrix](Orthogonal%20Matrix.md) $A$.
 
 $$
 \lVert A x\rVert^2

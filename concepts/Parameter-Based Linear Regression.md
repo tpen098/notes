@@ -34,7 +34,7 @@ $$
 
 ## Parameter Estimation
 
-Given a [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) setting with a given [Dataset](Dataset.md), the [Likelihood function](unrefined/Bayes%27%20Theorem.md) for [Codomain](Codomain.md) $\mathcal{Y}$ is defined as shown
+Given a [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) setting with a given [Dataset](Dataset.md), the [Likelihood function](Bayes%27%20Theorem.md) for [Codomain](Codomain.md) $\mathcal{Y}$ is defined as shown
 
 $$
 \begin{align}
@@ -45,7 +45,7 @@ p(\mathcal{Y}|\mathcal{X}, \theta)
 \end{align}
 $$
 
-The parameters $\theta$ must maximize the [Likelihood Function](unrefined/Bayes%27%20Theorem.md) to minimize the [Loss](unrefined/Loss%20Function.md)
+The parameters $\theta$ must maximize the [Likelihood Function](Bayes%27%20Theorem.md) to minimize the [Loss](Loss%20Function.md)
 
 $$
 \theta_{ML}
@@ -55,7 +55,7 @@ $$
 
 ## Featured Model Representation
 
-For nonlinear [Functions](Function.md), an arbitrary nonlinear transformation $\phi: \mathbb{R}^D \to \mathbb{R}^K$ can be applied for [Domain](Domain.md) $x \in \mathbb{R}^D$ to retain the [Linear Combination](Linear%20Combination.md). This changes the [Model](Machine%20Learning%20Model.md) [Function](Function.md) and [Probability](Probability.md) [Likelihood Function](unrefined/Bayes%27%20Theorem.md) to the following
+For nonlinear [Functions](Function.md), an arbitrary nonlinear transformation $\phi: \mathbb{R}^D \to \mathbb{R}^K$ can be applied for [Domain](Domain.md) $x \in \mathbb{R}^D$ to retain the [Linear Combination](Linear%20Combination.md). This changes the [Model](Machine%20Learning%20Model.md) [Function](Function.md) and [Probability](Probability.md) [Likelihood Function](Bayes%27%20Theorem.md) to the following
 
 $$
 \begin{align}
@@ -84,7 +84,7 @@ $$
 \in \mathbb{R}^{N \times K}
 $$
 
-The parameter vector $\theta$ that best approximates the [Model](Machine%20Learning%20Model.md) or provides the [Model](Machine%20Learning%20Model.md) [Codomain](Codomain.md) with minimal [Loss](unrefined/Loss%20Function.md) is determined via [Unconstrained Optimization](Unconstrained%20Optimization.md) or [Constrained Optimization](Constrained%20Optimization.md) techniques on Statistical Learning Theories
+The parameter vector $\theta$ that best approximates the [Model](Machine%20Learning%20Model.md) or provides the [Model](Machine%20Learning%20Model.md) [Codomain](Codomain.md) with minimal [Loss](Loss%20Function.md) is determined via [Unconstrained Optimization](Unconstrained%20Optimization.md) or [Constrained Optimization](Constrained%20Optimization.md) techniques on Statistical Learning Theories
 
 ## References
 

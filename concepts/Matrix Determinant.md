@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:24:12 pm
 
 ## Recursive Definition Using Cofactor or Laplace Expansion
 
-Let $A$ be a [Square Matrix](unrefined/Square%20Matrix.md). The [Matrix Determinant](Matrix%20Determinant.md) of $A$ is recursively defined as the following
+Let $A$ be a [Square Matrix](Square%20Matrix.md). The [Matrix Determinant](Matrix%20Determinant.md) of $A$ is recursively defined as the following
 
 $$
 		det(A) = |A| = \sum_{j=1}^n (-1)^{(1+j)} a_{1j} M_{1j}
@@ -140,7 +140,7 @@ $$
 
 ## Row Echelon Form Shortcut
 
-The determinant of a triangular matrix (e.g. a square matrix in row echelon form) is the product of its diagonal entries. So reduce $A$ to an [Upper Triangular Matrix](unrefined/Upper%20Triangular%20Matrix.md) with row operations, take the product of the diagonal entries, and correct for the operations used
+The determinant of a triangular matrix (e.g. a square matrix in row echelon form) is the product of its diagonal entries. So reduce $A$ to an [Upper Triangular Matrix](Upper%20Triangular%20Matrix.md) with row operations, take the product of the diagonal entries, and correct for the operations used
 1. Multiply the determinant by $(-1)^s$ where $s$ is the number of row swaps done
 2. Divide the determinant by every factor $k$ a row was scaled with (equivalently, factor $k$ out of the row as in the example below)
 3. Adding a multiple of a row to another row needs no correction
@@ -203,7 +203,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
+The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 det(A) = \prod_{i=1}^{n}\lambda_i
