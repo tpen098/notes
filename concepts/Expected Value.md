@@ -59,7 +59,7 @@ $$
 
 ## Mean of an Affine Transformation
 
-Given a [Random Variable](Random%20Variable.md) $X$ with an [Affine Transformation](unrefined/Affine%20Transformation.md) $y = Ax + b$, the [Mean](Mean.md) is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ with an [Affine Transformation](Affine%20Transformation.md) $y = Ax + b$, the [Mean](Mean.md) is defined as the following
 
 $$
 \mathbb{E}_{Y}[y]

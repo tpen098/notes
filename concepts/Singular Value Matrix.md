@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:57:00 pm
 
 ## Definition
 
-The [Singular Value Matrix](Singular%20Value%20Matrix.md) $\Sigma \in \mathbb{R}^{m \times n}$ is similar to a [Diagonal Matrix](Diagonal%20Matrix.md) wherein it only has diagonal components $\sigma_i \geq 0$ called _singular values_ (ordered $\sigma_1 \geq \sigma_2 \geq \ldots$) and zero for all other elements. However, a key distinction is that it is not always a [Square Matrix](unrefined/Square%20Matrix.md) so it must use zero padding.
+The [Singular Value Matrix](Singular%20Value%20Matrix.md) $\Sigma \in \mathbb{R}^{m \times n}$ is similar to a [Diagonal Matrix](Diagonal%20Matrix.md) wherein it only has diagonal components $\sigma_i \geq 0$ called _singular values_ (ordered $\sigma_1 \geq \sigma_2 \geq \ldots$) and zero for all other elements. However, a key distinction is that it is not always a [Square Matrix](Square%20Matrix.md) so it must use zero padding.
 
 ### $m > n$
 

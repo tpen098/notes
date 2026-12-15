@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:02:30 pm
 
 ## Definition
 
-The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A$ is defined as the sum of the [Matrix](Matrix.md)'s diagonal elements.
+The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](Square%20Matrix.md) $A$ is defined as the sum of the [Matrix](Matrix.md)'s diagonal elements.
 
 $$
 tr(A) := \sum_{i=1}^{n} a_{ii}
@@ -17,7 +17,7 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](unrefined/Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the sum of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
+The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the sum of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
 
 $$
 tr(A) = \sum_{i=1}^{n}\lambda_i

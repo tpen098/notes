@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 5:34:13 pm
 
 ## Definition
 
-Given a [Set Universe](Set%20Universe.md) $U$ and [Set](Set.md) $A$, the [Set Complement](Set%20Complement.md) $\bar{A}$ is the [Set Difference](unrefined/Set%20Difference.md) of the [Set Universe](Set%20Universe.md) $U$ and the [Set](Set.md) $A$ [^1]
+Given a [Set Universe](Set%20Universe.md) $U$ and [Set](Set.md) $A$, the [Set Complement](Set%20Complement.md) $\bar{A}$ is the [Set Difference](Set%20Difference.md) of the [Set Universe](Set%20Universe.md) $U$ and the [Set](Set.md) $A$ [^1]
 
 $$
 \bar{A} 

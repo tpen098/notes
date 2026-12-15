@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 1:22:43 pm
 
 # Node
 
-A [Node](Node.md) is an addressable unit of [Memory](unrefined/Memory.md), referred to through its [Memory Address](Memory%20Address.md), which consists of named segments called _fields_. [^1]
+A [Node](Node.md) is an addressable unit of [Memory](Memory.md), referred to through its [Memory Address](Memory%20Address.md), which consists of named segments called _fields_. [^1]
 
 ```mermaid
 graph LR

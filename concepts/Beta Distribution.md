@@ -42,7 +42,7 @@ The [Variable](Variable.md) $\alpha$ moves the distribution towards $1$, whereas
 
 ### Special Cases
 
-- For $\alpha = \beta = 1$, the [Beta Distribution](Beta%20Distribution.md) becomes a [Uniform Distribution](unrefined/Uniform%20Distribution.md) $\mathcal{U}[0, 1]$
+- For $\alpha = \beta = 1$, the [Beta Distribution](Beta%20Distribution.md) becomes a [Uniform Distribution](Uniform%20Distribution.md) $\mathcal{U}[0, 1]$
 - For $\alpha, \beta < 1$, the [Beta Distribution](Beta%20Distribution.md) spikes at $0$ and $1$
 - For $\alpha, \beta > 1$, the [Beta Distribution](Beta%20Distribution.md) is unimodal or has one spike
 - For $\alpha = \beta > 1$, the [Beta Distribution](Beta%20Distribution.md) is unimodal, symmetric, and centered (the [Mean](Mean.md) is $\frac{1}{2}$)
@@ -60,7 +60,7 @@ x\log\left(
 \right)
 $$
 
-The canonical [Conjugate Prior](unrefined/Conjugate%20Prior.md) will then have the following form
+The canonical [Conjugate Prior](Conjugate%20Prior.md) will then have the following form
 
 $$
 p(\mu|\alpha, \beta)
@@ -82,7 +82,7 @@ $$
 h_{c}(\mu) := \dfrac{1}{\mu(1-\mu)}
 $$
 
-Then the [Conjugate Prior](unrefined/Conjugate%20Prior.md) expression simplifies to the following, since $\alpha \log\frac{\mu}{1-\mu} + (\beta+\alpha)\log(1-\mu) = \alpha \log \mu + \beta \log(1-\mu)$ and $h_{c}(\mu)$ subtracts one from each exponent
+Then the [Conjugate Prior](Conjugate%20Prior.md) expression simplifies to the following, since $\alpha \log\frac{\mu}{1-\mu} + (\beta+\alpha)\log(1-\mu) = \alpha \log \mu + \beta \log(1-\mu)$ and $h_{c}(\mu)$ subtracts one from each exponent
 
 $$
 p(\mu|\alpha, \beta)

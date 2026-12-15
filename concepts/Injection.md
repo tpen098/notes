@@ -20,7 +20,7 @@ a \neq a' \implies f(a) \neq f(a')
 $$
 
 > [!example]
-> The [Function](Function.md) $f(n) = 2n$ is an [Injective](Injection.md) [Function](Function.md) from $\mathbb{N}$ to $\mathbb{N}$ since each [Value](Function.md) $b$ is an [Image](unrefined/Image.md) under $f$ of at most one [Argument](Function.md) $\dfrac{b}{2}$
+> The [Function](Function.md) $f(n) = 2n$ is an [Injective](Injection.md) [Function](Function.md) from $\mathbb{N}$ to $\mathbb{N}$ since each [Value](Function.md) $b$ is an [Image](Image.md) under $f$ of at most one [Argument](Function.md) $\dfrac{b}{2}$
 
 ## References
 

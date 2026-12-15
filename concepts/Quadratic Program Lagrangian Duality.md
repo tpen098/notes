@@ -30,7 +30,7 @@ $$
 Q\theta + (c+A^{\top}\lambda) = 0
 $$
 
-Assuming $Q$ is [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) (so the [Lagrangian](Lagrange%20Multiplier.md) is strictly [Convex](unrefined/Convex.md) in $\theta$, the stationary point is its minimum, and $Q$ is [Invertible](Matrix%20Inverse.md)), the form changes to the following
+Assuming $Q$ is [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) (so the [Lagrangian](Lagrange%20Multiplier.md) is strictly [Convex](Convex.md) in $\theta$, the stationary point is its minimum, and $Q$ is [Invertible](Matrix%20Inverse.md)), the form changes to the following
 
 $$
 \theta = -Q^{-1}(c+A^{\top}\lambda)

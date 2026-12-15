@@ -22,7 +22,7 @@ $$
 
 ## Layer Parameters
 
-Each [Function](Function.md) $f_i$ in the $i$-th layer of the [Deep Neural Network](Deep%20Neural%20Network.md) is recursively defined as the past output $f_{i-1}$ scaled by a _weight_ parameter $A_{i-1}$ and offset by a _bias_ parameter $b_{i-1}$ being fed into an [Activation Function](unrefined/Activation%20Function.md) $\sigma_{i}(\cdot)$ as shown in the following
+Each [Function](Function.md) $f_i$ in the $i$-th layer of the [Deep Neural Network](Deep%20Neural%20Network.md) is recursively defined as the past output $f_{i-1}$ scaled by a _weight_ parameter $A_{i-1}$ and offset by a _bias_ parameter $b_{i-1}$ being fed into an [Activation Function](Activation%20Function.md) $\sigma_{i}(\cdot)$ as shown in the following
 
 $$
 \begin{align}
@@ -31,7 +31,7 @@ f_{i} &:= \sigma_{i}(A_{i-1} f_{i-1} + b_{i-1}), \quad i = 1, \dots, K \\
 \end{align}
 $$
 
-The [Gradients](Partial%20Derivative.md) of a [Loss Function](unrefined/Loss%20Function.md) with respect to $A_{i}, b_{i}$ are computed with [Backpropagation](Backpropagation.md).
+The [Gradients](Partial%20Derivative.md) of a [Loss Function](Loss%20Function.md) with respect to $A_{i}, b_{i}$ are computed with [Backpropagation](Backpropagation.md).
 
 ## References
 
