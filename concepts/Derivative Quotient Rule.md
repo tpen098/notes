@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:38:22 pm
 
 ## Definition
 
-The [[Derivative]] of the factor of two differentiable [[Function|Functions]] $f(x), g(x)$ is defined as the following
+The [[Derivative]] of the quotient of two differentiable [[Function|Functions]] $f(x), g(x)$ is defined as the following
 
 $$
 \frac{ d }{ dx } \frac{f(x)}{g(x)}
