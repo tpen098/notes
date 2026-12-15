@@ -27,7 +27,7 @@ Averaging the loss of a [Predictor](../Machine%20Learning%20Model.md) over the t
 - Zero-one loss $f(y, \hat{y}) = \mathbb{I}(y \neq \hat{y})$ for classification, whose empirical risk is the misclassification rate [^2]
 - [L2 Loss](../Least%20Squares%20Error.md) $(y - \hat{y})^2$ for regression, whose empirical risk is the [Mean Squared Error](Mean%20Squared%20Error.md) [^4]
 - [L1 Loss](Least%20Absolute%20Error.md) $\lvert y - \hat{y} \rvert$, a more robust alternative to the L2 loss [^5]
-- Negative log probability $-\log p(y \mid \hat{y})$ for probabilistic models, which leads to the [Cross Entropy](Cross%20Entropy.md) loss for classification [^6]
+- Negative log probability $-\log p(y \mid \hat{y})$ for probabilistic models, which leads to the [Cross Entropy](Cross%20Entropy.md) loss for classification [^6] [^8]
 
 > [!NOTE] Choosing a Loss
 > The choice of loss determines which statistic of $y$ the model predicts: the squared loss is minimized by the conditional [Mean](../Mean.md) and the absolute loss by the conditional median. [^7]
@@ -41,3 +41,4 @@ Averaging the loss of a [Predictor](../Machine%20Learning%20Model.md) over the t
 [^5]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.5.2, p. 176
 [^6]: Probabilistic Machine Learning - An Introduction, Ch. 1.2.1.6, p. 8
 [^7]: Dive into Deep Learning, Ch. 2.1.3.3, p. 84
+[^8]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.6.1, p. 178
