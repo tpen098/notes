@@ -19,4 +19,4 @@ The [[Data-Definition Language]] is provided by a [[Database-Management System]]
 
 ## References
 
-[1]: Database System Concepts, p. 13
+[^1]: Database System Concepts, p. 13
