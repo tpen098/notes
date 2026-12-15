@@ -42,7 +42,7 @@ $$
 
 ## Inner Product Matrix
 
-The [[Symmetric Positive Definite]] $A$ is an [[Inner Product]] with respect to [[Basis]] $B$
+The [[Symmetric Positive Definite]] [[Matrix]] $A$ represents the [[Inner Product]] with respect to [[Basis]] $B$ (it is not itself the inner product)
 
 $$
 A
