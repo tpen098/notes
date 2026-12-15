@@ -9,7 +9,7 @@ date modified: Monday, August 31st 2026, 9:38:17 pm
 
 ## Definition
 
-[[Database Incompleteness]] is the configuration of the [[Schema]] such that certain aspects of the system being modelled is difficult or impossible to model. [^1]
+[[Database Incompleteness]] is the configuration of the [[Schema]] such that certain aspects of the system being modelled are difficult or impossible to model. [^1]
 
 ## References
 
