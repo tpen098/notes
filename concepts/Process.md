@@ -13,13 +13,14 @@ A [[Process]] is a running [[Program]] in an [[Operating System]]. Part of its d
 
 ## Interface
 
-A [[Process]] must support the following in its [[Application Programming Interface|API]] [^1]
+An [[Operating System]] must support the following in its [[Process]] [[Application Programming Interface|API]] [^1]
 
 1. **Create:** An [[Operating System]] must enable new [[Process|Processes]] to be created
-2. **Destroy:** An [[Operating System]] must enable existing [[Process|Processes]] to be destroyed, either voluntarily or inadvertently.
-3. **Wait:** An [[Operating System]] must enable existing [[Process|Processes]] to stop running and wait for a trigger to occur before proceeding
-4. **Status:** An [[Operating System]] must provide an interface to get information on a [[Process]]. This can be the state or lifetime metrics of a [[Process]].
+2. **Destroy:** An [[Operating System]] must enable existing [[Process|Processes]] to be destroyed forcefully (e.g. to halt a runaway [[Process]] that does not exit by itself).
+3. **Wait:** An [[Operating System]] usually provides an interface to wait for a [[Process]] to stop running.
+4. **Miscellaneous Control:** Other controls, e.g. suspending a [[Process]] and later resuming it.
+5. **Status:** An [[Operating System]] usually provides an interface to get status information on a [[Process]], such as how long it has run or what state it is in.
 
 ## References
 
-[^1]: Operating Systems - Three Easy Pieces, pp. 36-37.
+[^1]: Operating Systems - Three Easy Pieces, Ch. 4.1-4.2, pp. 1-3
