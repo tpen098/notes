@@ -13,4 +13,4 @@ A [[Singleton]] $S$ is a [[Set]] with a [[Set Cardinality]] of 1 [^1]
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1156
+[^1]: Introduction to Algorithms, p. 1156
