@@ -1,6 +1,6 @@
 ---
 aliases: [Relative Entropy]
-tags: [statistics-probability]
+tags: [statistics-probability, information-theory]
 date created: Sunday, November 13th 2022, 9:23:37 pm
 date modified: Friday, August 21st 2026, 9:58:20 am
 ---

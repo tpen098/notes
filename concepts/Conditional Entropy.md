@@ -1,6 +1,6 @@
 ---
 aliases: [Conditional Entropies]
-tags: [statistics-probability]
+tags: [statistics-probability, information-theory]
 date created: Monday, September 19th 2022, 7:22:00 pm
 date modified: Sunday, August 16th 2026, 10:59:28 pm
 ---
