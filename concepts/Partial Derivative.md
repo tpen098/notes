@@ -42,10 +42,10 @@ $$
 \frac{ \partial f_{m} }{ \partial x_{i} } \\
 \end{bmatrix}
 = \begin{bmatrix}
-\lim_{ h_ \to 0 } \frac{f_{1}(x_{1},\dots,x_{i-1},x_{i}+h,x_{i+1},\dots,x_{n}) - f_{1}(x)}{h} \\
+\lim_{ h \to 0 } \frac{f_{1}(x_{1},\dots,x_{i-1},x_{i}+h,x_{i+1},\dots,x_{n}) - f_{1}(x)}{h} \\
 \vdots \\
 
-\lim_{ h_ \to 0 } \frac{f_{1}(x_{1},\dots,x_{i-1},x_{i}+h,x_{i+1},\dots,x_{n}) - f_{m}(x)}{h} \\
+\lim_{ h \to 0 } \frac{f_{m}(x_{1},\dots,x_{i-1},x_{i}+h,x_{i+1},\dots,x_{n}) - f_{m}(x)}{h} \\
 \end{bmatrix}
 $$
 
@@ -77,7 +77,7 @@ $$
 >= \frac{ df }{ dx }
 >= \begin{bmatrix}
 >\frac{ \partial f(x) }{ \partial x_{1} } &
->\frac{ \partial f(x) }{ \partial x_{1} } &
+>\frac{ \partial f(x) }{ \partial x_{2} } &
 >\dots &
 >\frac{ \partial f(x) }{ \partial x_{n} } &
 >\end{bmatrix} \in \mathbb{R}^{1 \times n}
