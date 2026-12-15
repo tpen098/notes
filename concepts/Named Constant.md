@@ -14,4 +14,4 @@ date modified: Saturday, October 3rd 2026, 12:41:30 pm
 A [[Named Constant]] is a [[Variable]] that is [[Binding|Bound]] to a value only once. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 5, p. 249
+[^1]: Concepts of Programming Languages, Ch. 5, p. 248
