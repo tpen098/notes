@@ -16,7 +16,7 @@ date modified: Sunday, August 16th 2026, 3:55:16 pm
 The [[Asymptotic Upper Bound]] $O$-notation is the [[Function]] $O(\cdot)$ that takes a [[Function]] $g(n)$ to produce the [[Set]] of [[Function|Functions]] $O(g(n))$ containing [[Function|Functions]] $f(n)$ such that $f(n) \leq c g(n)$ for sufficiently large $n$. [^1]
 
 $$
-\forall n \geq n_{0}, O(g(n)) =\{ 0 \leq f(n) \leq c g(n) \}
+O(g(n)) = \{ f(n) : \exists c > 0, n_{0} > 0 \text{ such that } 0 \leq f(n) \leq c g(n), \forall n \geq n_{0} \}
 $$
 
 ## Intuition

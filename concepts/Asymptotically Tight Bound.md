@@ -12,7 +12,7 @@ date modified: Tuesday, August 18th 2026, 9:06:23 pm
 The [[Asymptotically Tight Bound]] $\Theta$-notation is the [[Function]] $\Theta(\cdot)$ that takes a [[Function]] $g(n)$ to produce the [[Set]] of [[Function|Functions]] $\Theta(g(n))$ containing [[Function|Functions]] $f(n)$ such that $c_{1} g(n) \leq f(n) \leq c_{2} g(n)$ for sufficiently large $n$ [^1]
 
 $$
-\forall n \geq n_{0}, \Theta(g(n)) = \{ 0 \leq c_{1} g(n) \leq f(n) \leq c_{2} g(n)\}
+\Theta(g(n)) = \{ f(n) : \exists c_{1}, c_{2} > 0, n_{0} > 0 \text{ such that } 0 \leq c_{1} g(n) \leq f(n) \leq c_{2} g(n), \forall n \geq n_{0} \}
 $$
 
 ## Intuition
