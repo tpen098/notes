@@ -2,8 +2,6 @@
 aliases:
   - Data-Manipulation Languages
   - DML
-  - Query Language
-  - Query Languages
 tags:
   - database
 status: refined
