@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:21:46 pm
 
 ## Definition
 
-There is [[Type Equivalence|Data Type Equivalent]] between two [[Data Type|Data Types]] if an operand of one [[Data Type]] in a [[Programming Expression]] is substituted for one of the other type without needing [[Type Coercion]]. [^1]
+There is [[Type Equivalence|Data Type Equivalence]] between two [[Data Type|Data Types]] if an operand of one [[Data Type]] in a [[Programming Expression]] is substituted for one of the other type without needing [[Type Coercion]]. [^1]
 
 ### Name Type Equivalence
 
@@ -19,6 +19,5 @@ This means two [[Program Variable|Program Variables]] are equivalent if they are
 
 This means two [[Program Variable|Program Variables]] are equivalent if their [[Data Type|Data Types]] have identical structures. [^1]
 
-## Reference
-
+## References
 [^1]: Concepts of Programming Languages, Ch. 6, p. 313
