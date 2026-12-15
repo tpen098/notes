@@ -21,7 +21,7 @@ A = \begin{bmatrix}
  , B = \begin{bmatrix}
 	b_{11} & b_{12} & \ldots & b_{1n} \\
 	b_{21} & b_{22} & \ldots & b_{2n} \\
-	\vdots & \vdots & \ddots & \vdots \\>
+	\vdots & \vdots & \ddots & \vdots \\
 	b_{m1} & b_{m2} & \ldots & b_{mn}
 	\end{bmatrix}
  $$
