@@ -21,7 +21,7 @@ $$
 
 ## Intuition
 
-Consider a [[Function]] that describes a running time for an [[Algorithm]] $r(n)$. The lower bound of the running time $r(n)$ as $n$ is at least $c n^2$ because there exists a constant $c$ such that $r(n) \geq c n^2$. To formally describe this, the following expression is used
+Consider a [[Function]] that describes a running time for an [[Algorithm]] $r(n)$. The lower bound of the running time $r(n)$ as $n$ increases is $c n^2$ because there exists a constant $c$ such that $r(n) \geq c n^2$. To formally describe this, the following expression is used
 
 $$
 r(n) \in \Omega(n^2)
@@ -36,19 +36,17 @@ $$
 > [!info]
 > By definition, the [[Asymptotic Lower Bound]] also covers for excessively smaller $g(n)$. For example, if a running time $r(n) \in \Omega(n^{3})$ then it is also $r(n) \in \Omega(n^{2}), \Omega(n^{1}), \dots$
 
-For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = cn^{2}$
+For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = n^{2}$
 
 $$
 \begin{align}
 r(n) & \geq c n^{2} \\
 4 n^{2} + 100 n + 400 &\geq c n^2 \\
-4 + \frac{100}{n} + \frac{400}{n^{2}} &\geq c \\
-\lim_{ n \to \infty } 4 + \frac{100}{n} + \frac{400}{n^{2}} &\geq \lim_{ n \to \infty } c \\
-4  \geq c
+4 + \frac{100}{n} + \frac{400}{n^{2}} &\geq c
 \end{align}
 $$
 
-Given that the required constant $c$ is viable for the definition, $r(n) \in \Omega(g(n))$
+Since $4 + \frac{100}{n} + \frac{400}{n^{2}} \geq 4$ for every $n \geq 1$, the constants $c = 4$ and $n_{0} = 1$ satisfy the definition, so $r(n) \in \Omega(g(n))$ [^1]
 
 ## Properties
 
