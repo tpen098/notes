@@ -79,7 +79,7 @@ $$
 >\frac{ \partial f(x) }{ \partial x_{1} } &
 >\frac{ \partial f(x) }{ \partial x_{2} } &
 >\dots &
->\frac{ \partial f(x) }{ \partial x_{n} } &
+>\frac{ \partial f(x) }{ \partial x_{n} }
 >\end{bmatrix} \in \mathbb{R}^{1 \times n}
 >
 >$$
