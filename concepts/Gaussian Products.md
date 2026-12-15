@@ -15,8 +15,8 @@ $$
 \begin{align}
 C &= (A^{-1}+B^{-1})^{-1} \\
 c &= C(A^{-1}a + B^{-1}b) \\
-k &= (2\pi)^{-D/2}|A+B|^{1/2}
-\exp\left( -\frac{1}{2} (a-b)^{\top} \\
+k &= (2\pi)^{-D/2}|A+B|^{-1/2}
+\exp\left( -\frac{1}{2} (a-b)^{\top}
 (A+B)^{-1}(a-b) \right)
 \end{align}
 $$
