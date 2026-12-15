@@ -22,4 +22,4 @@ A [[Process]] must support the following in its [[Application Programming Interf
 
 ## References
 
-[^1]: Operating Systems, - Three Easy Pieces, pp. 36-37.
+[^1]: Operating Systems - Three Easy Pieces, pp. 36-37.
