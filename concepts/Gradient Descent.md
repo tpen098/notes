@@ -1,6 +1,7 @@
 ---
 aliases: []
 tags:
+  - optimization
   - machine-learning
 date created: Tuesday, November 15th 2022, 1:30:30 pm
 date modified: Friday, August 21st 2026, 9:42:18 am
