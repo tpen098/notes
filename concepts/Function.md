@@ -10,7 +10,7 @@ aliases:
   - Value
   - Values
 tags:
-  - mathematics
+  - mathematics/functions
 date created: Wednesday, March 13th 2024, 10:59:32 am
 date modified: Wednesday, March 13th 2024, 11:12:42 am
 ---

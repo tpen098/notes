@@ -1,6 +1,6 @@
 ---
 aliases: [Monotone, Monotonic, Monotonic Function, Monotonically Decreasing, Monotonically Increasing, Strictly Decreasing, Strictly Increasing]
-tags: [mathematics]
+tags: [mathematics/functions]
 date created: Thursday, March 14th 2024, 2:58:26 pm
 date modified: Thursday, August 13th 2026, 9:22:24 pm
 ---
