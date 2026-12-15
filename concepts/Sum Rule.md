@@ -14,9 +14,12 @@ date modified: Friday, August 21st 2026, 3:31:09 pm
 For [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Discrete [[Target Space]], the [[Marginal Probability Mass Function]] $p(x_{i})$ can be defined as sequential summations of the [[Joint Probability Mass Function]] $p(x_{1}, \dots, x_{n})$ with respect to every [[Target Space]] except $\mathcal{T}_{i}$
 
 $$ p(x_{i}) =
-\sum_{X_{n}}
+\sum_{x_{1}}
 \dots
-\sum_{X_{1}}
+\sum_{x_{i-1}}
+\sum_{x_{i+1}}
+\dots
+\sum_{x_{n}}
 p(x_{1}, \dots, x_{n}) $$
 
 Where the summations are over all points in the range of $X = \{ X_1,\dots, X_{n} \} \setminus \{ X_{i} \}$ where $X_{i} = x_{i}$
