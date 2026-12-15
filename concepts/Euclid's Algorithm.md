@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:51:03 am
 
 ## Description
 
-An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Positive Integers]] $m$ and $n$
+An [[Algorithm]] for finding the [[Greatest Common Divisor]] of two [[Integer|Positive Integers]] $m$ and $n$ [^1]
 
 ## Definition
 
@@ -49,3 +49,7 @@ Let $m=48, n=18$. The [[Greatest Common Divisor]] is $GCD=6$ given the use of [[
 
   The remainder is $r = 0$.
 * **Step 2:** $r = 0$. Return $\textbf{GCD} = 6$.
+
+## References
+
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 1, p. 4
