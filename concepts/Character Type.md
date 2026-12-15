@@ -1,6 +1,6 @@
 ---
 aliases: [Character Type, Character Types, Character, Characters]
-tags: [language]
+tags: [language, data-type]
 date created: Wednesday, August 26th 2026, 6:52:10 pm
 date modified: Wednesday, August 26th 2026, 7:29:07 pm
 ---

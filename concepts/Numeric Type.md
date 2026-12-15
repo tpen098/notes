@@ -1,6 +1,6 @@
 ---
 aliases: [Numeric Types, Numeric, Numerics]
-tags: [language]
+tags: [language, data-type]
 date created: Wednesday, August 26th 2026, 6:34:56 pm
 date modified: Wednesday, August 26th 2026, 7:11:52 pm
 ---
