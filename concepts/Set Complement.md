@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 5:34:13 pm
 
 ## Definition
 
-Given a [[Set Universe]] $U$ and [[Set]] $A$, the [[Set Complement]] $\bar{A}$ is the [[Set Difference]] of the [[Set Universe]] $U$ and the [[Set]] $A$ [^1]
+Given a [Set Universe](Set%20Universe.md) $U$ and [Set](Set.md) $A$, the [Set Complement](Set%20Complement.md) $\bar{A}$ is the [Set Difference](unrefined/Set%20Difference.md) of the [Set Universe](Set%20Universe.md) $U$ and the [Set](Set.md) $A$ [^1]
 
 $$
 \bar{A} 
@@ -18,11 +18,11 @@ $$
 $$
 
 > [!tip] Simpler Terms
-> The [[Set Complement]] is basically all the [[Set Membership|Elements]] that are not in the original [[Set]] $A$. A [[Set Universe]] is given since it's a referential value.
+> The [Set Complement](Set%20Complement.md) is basically all the [Elements](Set%20Membership.md) that are not in the original [Set](Set.md) $A$. A [Set Universe](Set%20Universe.md) is given since it's a referential value.
 
 ## Double Complement
 
-Applying the [[Set Complement]] to a [[Set Complement]] is the original [[Set]] [^1]
+Applying the [Set Complement](Set%20Complement.md) to a [Set Complement](Set%20Complement.md) is the original [Set](Set.md) [^1]
 
 $$
 \bar{\bar{A}} = A

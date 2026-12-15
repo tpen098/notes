@@ -13,7 +13,7 @@ Given a discrete [[Target Space]], the [[Probability Mass Function]] is a [[Func
 
 ## Properties
 
-All outputs of the [[Probability Mass Function]] is within the range $[0, 1]$ and the sum of all possible outputs equal exactly $1$.
+All outputs of the [Probability Mass Function](Probability%20Mass%20Function.md) is within the range $[0, 1]$ and the sum of all possible outputs equal exactly $1$.
 
 $$
 \begin{align}

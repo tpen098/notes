@@ -17,7 +17,7 @@ $$
 
 ## Double Definition
 
-The [[Limit]] of a [[Function]] $f(x)$ is $L$ as $x$ approaches $a$ if and only if the same is true for the [[Left-Hand Limit]] and the [[Right-Hand Limit]] [^1]
+The [Limit](Limit.md) of a [Function](Function.md) $f(x)$ is $L$ as $x$ approaches $a$ if and only if the same is true for the [Left-Hand Limit](Left-Hand%20Limit.md) and the [Right-Hand Limit](Right-Hand%20Limit.md) [^1]
 
 $$
 \lim_{ x \to a } f(x) = L \iff 
@@ -32,7 +32,7 @@ The following laws assume that the [[Limit|Limits]] $\lim_{ x \to a } f(x)$ and 
 
 ### Limit of a Sum
 
-The [[Limit]] of a sum of [[Function|Functions]] is the sum of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a sum of [Functions](Function.md) is the sum of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } f(x) + g(x) 
@@ -42,7 +42,7 @@ $$
 
 ### Limit of a Difference
 
-The [[Limit]] of a difference of [[Function|Functions]] is the difference of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a difference of [Functions](Function.md) is the difference of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } f(x) - g(x) 
@@ -52,7 +52,7 @@ $$
 
 ### Limit of a Constant Multiple
 
-The [[Limit]] of a [[Function]] multiplied by a constant $c$ is the constant multiplied by the [[Limit]] of the [[Function]] [^2]
+The [Limit](Limit.md) of a [Function](Function.md) multiplied by a constant $c$ is the constant multiplied by the [Limit](Limit.md) of the [Function](Function.md) [^2]
 
 $$
 \lim_{ x \to a } c f(x) = c \lim_{ x \to a } f(x)
@@ -60,7 +60,7 @@ $$
 
 ### Limit of a Product
 
-The [[Limit]] of a product of [[Function|Functions]] is the product of the [[Limit|Limits]] of the [[Function|Functions]] [^2]
+The [Limit](Limit.md) of a product of [Functions](Function.md) is the product of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
 \lim_{ x \to a } f(x) g(x) 

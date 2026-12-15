@@ -18,7 +18,7 @@ y &= (f_K \circ f_{K-1} \circ \dots \circ f_{1})(x) \\
 \end{align}
 $$
 
-![[Deep Neural Network.png]]
+![Deep Neural Network](Deep%20Neural%20Network.png)
 
 ## Layer Parameters
 

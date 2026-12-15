@@ -9,10 +9,10 @@ date modified: Wednesday, September 30th 2026, 11:06:09 pm
 
 ## Definition
 
-A [[String]] over a finite [[Set]] $S$ is a [[Finite Sequence]] of [[Set Membership|Elements]] of $S$ [^1]
+A [String](String.md) over a finite [Set](Set.md) $S$ is a [Finite Sequence](Finite%20Sequence.md) of [Elements](Set%20Membership.md) of $S$ [^1]
 
 > [!example]
-> For example, given a binary [[Set]] $B = \{ 0, 1 \}$, all the possible [[String|Strings]] of length $3$ are the following:
+> For example, given a binary [Set](Set.md) $B = \{ 0, 1 \}$, all the possible [Strings](String.md) of length $3$ are the following:
 >
 > $$
 > 000, 001, 010, 011, 100, 101, 110, 111 
@@ -20,7 +20,7 @@ A [[String]] over a finite [[Set]] $S$ is a [[Finite Sequence]] of [[Set Members
 
 ## Programming Definition
 
-A [[String]], as a [[Data Type]], consists of a [[Finite Sequence]] of [[Character Type|Character Types]]. Depending on the [[Language|Programming Language]], it can be a special kind of [[Character Type|Character]] [[Array|Array]] or a [[Primitive Data Type]]. Another design consideration is whether the length of the [[String]] is static or dynamic. [^2]
+A [String](String.md), as a [Data Type](Data%20Type.md), consists of a [Finite Sequence](Finite%20Sequence.md) of [Character Types](Character%20Type.md). Depending on the [Programming Language](Language.md), it can be a special kind of [Character](Character%20Type.md) [Array](Array.md) or a [Primitive Data Type](Primitive%20Data%20Type.md). Another design consideration is whether the length of the [String](String.md) is static or dynamic. [^2]
 
 ## References
 

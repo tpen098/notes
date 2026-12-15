@@ -13,7 +13,7 @@ Two [[Square Matrix|Square Matrices]] $A, \tilde{A}$ are considered [[Similar|Si
 
 ## Property
 
-For two [[Similar|Similar Matrices]] $A, \tilde{A} \in \mathbb{R}^{n \times n}, \exists S \in \mathbb{R}^{n \times n}$ such that the following holds:
+For two [Similar Matrices](Similar.md) $A, \tilde{A} \in \mathbb{R}^{n \times n}, \exists S \in \mathbb{R}^{n \times n}$ such that the following holds:
 
 $$
 \tilde{A} = S^{-1}AS

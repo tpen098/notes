@@ -9,14 +9,14 @@ date modified: Sunday, August 16th 2026, 10:59:28 pm
 
 ## Definition
 
-Given that a [[Random Variable]] $X$ takes a specific value $X=x$, then the [[Entropy]] of a [[Random Variable]] $Y$ that's assumed to be dependent on $X$ is defined as the following
+Given that a [Random Variable](Random%20Variable.md) $X$ takes a specific value $X=x$, then the [Entropy](Entropy.md) of a [Random Variable](Random%20Variable.md) $Y$ that's assumed to be dependent on $X$ is defined as the following
 
 $$
 H(Y|X = x)
 	= - \sum_{y \in Y} P(Y = y| X = x) \log{P(Y = y| X = x)}
 $$
 
-The [[Mean|Average]] for all possible values $x \in X$, the [[Conditional Entropy]] of $Y$ given $X$ is defined as the following
+The [Average](Mean.md) for all possible values $x \in X$, the [Conditional Entropy](Conditional%20Entropy.md) of $Y$ given $X$ is defined as the following
 
 $$
 H(Y|X)
@@ -26,7 +26,7 @@ $$
 
 ## General Bounds
 
-The [[Conditional Entropy]] is maximized when the [[Random Variable|Random Variables]] $X, Y$ have [[Statistical Independence]] which leads to a value $H(X)$.
+The [Conditional Entropy](Conditional%20Entropy.md) is maximized when the [Random Variables](Random%20Variable.md) $X, Y$ have [Statistical Independence](Statistical%20Independence.md) which leads to a value $H(X)$.
 
 $$
 0 \leq H(X|Y) \leq H(X)

@@ -28,7 +28,7 @@ B =
 \end{bmatrix}
 $$
 
-Using the [[Isomorphism]] between a space $\mathbb{R}^{a \times b}$ and $\mathbb{R}^{a b}$, the [[Matrix|Matrices]] can be reshaped into the following vectors instead
+Using the [Isomorphism](Isomorphism.md) between a space $\mathbb{R}^{a \times b}$ and $\mathbb{R}^{a b}$, the [Matrices](Matrix.md) can be reshaped into the following vectors instead
 
 $$
 A =

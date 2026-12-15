@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:14 am
 
 ## Statement
 
-A [[Symmetric Matrix]] $A$ that satisfies the following condition for positive definiteness is a symmetric, positive definite matrix (where $V$ is a [[Vector Space]]).
+A [Symmetric Matrix](unrefined/Symmetric%20Matrix.md) $A$ that satisfies the following condition for positive definiteness is a symmetric, positive definite matrix (where $V$ is a [Vector Space](Vector%20Space.md)).
 
 $$
 \forall x \in V \setminus \{0\}: x^{\top}Ax > 0
@@ -59,11 +59,11 @@ The [[Kernel#Kernel|kernel]] of a [[Symmetric Positive Definite|Symmetric Positi
 
 ## Positive Diagonal Elements
 
-The diagonal elements of a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] are all positive
+The diagonal elements of a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) are all positive
 
 ## Positive Eigenvalues
 
-A [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] always has positive, real [Eigenvalues](Eigenvalue%20Equation.md)
+A [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) always has positive, real [Eigenvalues](Eigenvalue%20Equation.md)
 
 ## References
 

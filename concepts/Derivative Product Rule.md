@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:33:41 pm
 
 ## Definition
 
-The [[Derivative]] or [[Partial Derivative]] of the product of two differentiable [[Function|Functions]] $f(x), g(x)$ is defined as the following
+The [Derivative](Derivative.md) or [Partial Derivative](Partial%20Derivative.md) of the product of two differentiable [Functions](Function.md) $f(x), g(x)$ is defined as the following
 
 $$
 \frac{ \partial (f(x)g(x)) }{ \partial x }

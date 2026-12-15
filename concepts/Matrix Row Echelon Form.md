@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:18:09 pm
 
 ## Conditions
 
-1. All zero rows appear at the bottom of the [[Matrix]]
+1. All zero rows appear at the bottom of the [Matrix](Matrix.md)
 2. For each nonzero row, the first nonzero entry or leading entry must be to the right of the preceding row's leading entry
 3. The nonzero leading entry must be equal to one
 

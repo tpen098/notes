@@ -23,7 +23,7 @@ $$
 
 For a suitable _step size_ or _learning rate_ $\epsilon_{i}$, commonly $\epsilon \in [1\mu, 1]$, the sequence $f(\theta_{0}) \geq f(\theta_{1}) \geq \dots$ converges to a local minimum
 
-If the step size is too small, the [[Gradient Descent]] can be slow but if the step size is too big then the [[Gradient Descent]] can overshoot, fail to converge, or may even diverge.
+If the step size is too small, the [Gradient Descent](Gradient%20Descent.md) can be slow but if the step size is too big then the [Gradient Descent](Gradient%20Descent.md) can overshoot, fail to converge, or may even diverge.
 
 Variants include [[Gradient Descent Momentum]] and [[Stochastic Gradient Descent]].
 

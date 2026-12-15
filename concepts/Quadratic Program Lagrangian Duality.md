@@ -24,7 +24,7 @@ $$
 \end{align}
 $$
 
-If the [[Derivative]] of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
+If the [Derivative](Derivative.md) of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
 
 $$
 Q\theta + (c+A^{\top}\lambda) = 0

@@ -17,7 +17,7 @@ $$
 $$
 
 > [!example]
-> An example of a [[Reflexive Relation|Reflexive]] [[Binary Relation]] is the equality related operators $=, \leq, \geq$ but not the strict operators $\lt, \gt$.
+> An example of a [Reflexive](Reflexive%20Relation.md) [Binary Relation](Binary%20Relation.md) is the equality related operators $=, \leq, \geq$ but not the strict operators $\lt, \gt$.
 
 ## References
 

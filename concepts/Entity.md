@@ -7,7 +7,7 @@ date modified: Monday, August 31st 2026, 9:47:08 pm
 
 # Entity
 
-An [[Entity]] is a distinctly identifiable item. [^1] It is represented by a [[Set]] of [[Attribute|Attributes]].
+An [Entity](Entity.md) is a distinctly identifiable item. [^1] It is represented by a [Set](Set.md) of [Attributes](Attribute.md).
 [^2]
 
 ## References

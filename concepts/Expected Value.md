@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:46:21 pm
 
 ## Univariate Continuous Definition
 
-The [[Expected Value]] of a [[Function]] $g: \mathbb{R} \to \mathbb{R}$ of a univariate, continuous [[Random Variable]] $X \sim p(x)$ by a [[Target Space]] $\mathcal{X}$ is given as the following
+The [Expected Value](Expected%20Value.md) of a [Function](Function.md) $g: \mathbb{R} \to \mathbb{R}$ of a univariate, continuous [Random Variable](Random%20Variable.md) $X \sim p(x)$ by a [Target Space](Target%20Space.md) $\mathcal{X}$ is given as the following
 
 $$
 \mathbb{E}_{x}[g(x)] = \int_{\mathcal{X}} g(x)p(x) \, dx
@@ -25,7 +25,7 @@ $$
 
 ## Multivariate Definition
 
-The [[Expected Value]] of a multivariate [[Random Variable]] $X \sim p(x)$ by a [[Target Space]] $\mathcal{X}$ is given as the following [[Matrix]]
+The [Expected Value](Expected%20Value.md) of a multivariate [Random Variable](Random%20Variable.md) $X \sim p(x)$ by a [Target Space](Target%20Space.md) $\mathcal{X}$ is given as the following [Matrix](Matrix.md)
 
 $$
 \mathbb{E}_{x}[g(x)] =
@@ -38,14 +38,14 @@ $$
 
 ## Linearity
 
-Given a real-valued [[Function]] as shown in the following
+Given a real-valued [Function](Function.md) as shown in the following
 
 $$
 f(x) = ag(x) + bh(x), \;
 a, b \in \mathbb{R}, x \in \mathbb{R}^D
 $$
 
-It can be shown that the [[Expected Value|Expectation]] is a linear operator
+It can be shown that the [Expectation](Expected%20Value.md) is a linear operator
 
 $$
 \begin{align}
@@ -59,7 +59,7 @@ $$
 
 ## Mean of an Affine Transformation
 
-Given a [[Random Variable]] $X$ with an [[Affine Transformation]] $y = Ax + b$, the [[Mean]] is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ with an [Affine Transformation](unrefined/Affine%20Transformation.md) $y = Ax + b$, the [Mean](Mean.md) is defined as the following
 
 $$
 \mathbb{E}_{Y}[y]

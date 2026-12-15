@@ -11,7 +11,7 @@ date modified: Sunday, August 23rd 2026, 11:51:09 am
 
 ---
 
-The [[Exponential Family]] is a family of [[Probability|Probability Distribution]], parameterized by $\theta \in \mathbb{R}^D$ of the following form
+The [Exponential Family](Exponential%20Family.md) is a family of [Probability Distribution](Probability.md), parameterized by $\theta \in \mathbb{R}^D$ of the following form
 
 $$
 p(x|\theta)
@@ -19,11 +19,11 @@ p(x|\theta)
 \exp(\langle \theta, \phi(x) \rangle - A(\theta))
 $$
 
-Where $\phi(x)$ is the vector of the [[Fisher-Neyman Theorem|Sufficient Statistic]].
+Where $\phi(x)$ is the vector of the [Sufficient Statistic](Fisher-Neyman%20Theorem.md).
 
 ### Vector Product
 
-Generally, an [[Inner Product]] can be used for an [[Exponential Family]], but the [[Dot Product]] is often used
+Generally, an [Inner Product](Inner%20Product.md) can be used for an [Exponential Family](Exponential%20Family.md), but the [Dot Product](Dot%20Product.md) is often used
 
 $$
 \langle \theta, \phi(x) \rangle
@@ -32,11 +32,11 @@ $$
 
 ### Normalization Constant
 
-The $A(\theta)$ is the _normalization constant_ called the _log-partition_ [[Function]] that ensures the distribution sums up (discrete) or integrates (continuous) to one
+The $A(\theta)$ is the _normalization constant_ called the _log-partition_ [Function](Function.md) that ensures the distribution sums up (discrete) or integrates (continuous) to one
 
 ## Natural Parameters
 
-When the normalization constant and $h(x)$ term is ignored, the [[Exponential Family]] takes the following form
+When the normalization constant and $h(x)$ term is ignored, the [Exponential Family](Exponential%20Family.md) takes the following form
 
 $$
 p(x|\theta) \propto \exp(\theta ^{\top} \phi(x))
@@ -48,7 +48,7 @@ In this form, the $\theta$ parameters are called the _natural parameters_
 
 ---
 
-Consider a [[Random Variable]] $X$ as a member of the [[Exponential Family]] with the following form.
+Consider a [Random Variable](Random%20Variable.md) $X$ as a member of the [Exponential Family](Exponential%20Family.md) with the following form.
 
 $$
 p(x|\theta)
@@ -56,7 +56,7 @@ p(x|\theta)
 \exp(\langle \theta, \phi(x) \rangle - A(\theta))
 $$
 
-Every member of the [[Exponential Family]] has a [[Conjugate Prior]] with the following form
+Every member of the [Exponential Family](Exponential%20Family.md) has a [Conjugate Prior](unrefined/Conjugate%20Prior.md) with the following form
 
 $$
 p(\theta|\gamma) =

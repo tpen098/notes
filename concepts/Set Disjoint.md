@@ -11,7 +11,7 @@ date modified: Tuesday, March 12th 2024, 6:29:03 pm
 
 ## Definition
 
-Given two [[Set|Sets]] $A, B$, they are [[Set Disjoint]] if their [[Set Intersection]] is the [[Null Set|Empty Set]] [^1]
+Given two [Sets](Set.md) $A, B$, they are [Set Disjoint](Set%20Disjoint.md) if their [Set Intersection](Set%20Intersection.md) is the [Empty Set](Null%20Set.md) [^1]
 
 $$
 A \cap B = \emptyset

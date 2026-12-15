@@ -26,7 +26,7 @@ p(x, y) = \mathcal{N}
 \right)
 $$
 
-Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [[Covariance|Covariance Matrices]] for the [[Variance]] of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[[Covariance|Covariance Matrices]] between $x$ and $y$.
+Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [Covariance Matrices](Covariance.md) for the [Variance](Variance.md) of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[Covariance Matrices](Covariance.md) between $x$ and $y$.
 
 ## References
 

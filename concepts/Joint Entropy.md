@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:53:32 am
 
 ## Definition
 
-For [[Random Variable|Random Variables]] $X_1, X_2, \ldots, X_n$, with [[Joint Probability Mass Function]] $P(X_1 \cap X_2 \cap \ldots \cap X_n) = P(X_1, X_2, \ldots, X_n)$, the _Joint [[Entropy]]_ is defined by the following
+For [Random Variables](Random%20Variable.md) $X_1, X_2, \ldots, X_n$, with [Joint Probability Mass Function](Joint%20Probability%20Mass%20Function.md) $P(X_1 \cap X_2 \cap \ldots \cap X_n) = P(X_1, X_2, \ldots, X_n)$, the _Joint [Entropy](Entropy.md)_ is defined by the following
 
 $$
 H(X_1, \ldots, X_n) =
@@ -22,7 +22,7 @@ P(x_1, \ldots, x_n)
 $$
 
 > [!tip]
-> [[Joint Entropy]] is determining the [[Entropy]] of the entire system by determining the value of all the [[Random Variable|Random Variables]] simultaneously
+> [Joint Entropy](Joint%20Entropy.md) is determining the [Entropy](Entropy.md) of the entire system by determining the value of all the [Random Variables](Random%20Variable.md) simultaneously
 
 ## General Bounds
 
@@ -34,7 +34,7 @@ $$
 
 ## Definition Using Conditional Entropy
 
-The [[Joint Entropy]] of two [[Random Variable|Random Variables]] $X, Y$ can be defined as the sum of the first [[Random Variable]]'s [[Entropy]] and the [[Conditional Entropy]] of the second [[Random Variable]] given the first
+The [Joint Entropy](Joint%20Entropy.md) of two [Random Variables](Random%20Variable.md) $X, Y$ can be defined as the sum of the first [Random Variable](Random%20Variable.md)'s [Entropy](Entropy.md) and the [Conditional Entropy](Conditional%20Entropy.md) of the second [Random Variable](Random%20Variable.md) given the first
 
 $$
 \begin{align}

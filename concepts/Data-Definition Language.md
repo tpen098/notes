@@ -9,10 +9,10 @@ date modified: Friday, August 21st 2026, 8:36:23 pm
 
 ## Definition
 
-The [[Data-Definition Language]] is provided by the [[Database-Management System]] to specify the [[Schema|Database Schema]] and specify additional properties of the data [^1]
+The [Data-Definition Language](Data-Definition%20Language.md) is provided by the [Database-Management System](Database-Management%20System.md) to specify the [Database Schema](Schema.md) and specify additional properties of the data [^1]
 
 > [!note]
-> Often, the [[Data-Definition Language]] and [[Data-Manipulation Language]] are not two separate [[Language|Languages]]. They instead form a single [[Database]] [[Language]]. [^1]
+> Often, the [Data-Definition Language](Data-Definition%20Language.md) and [Data-Manipulation Language](Data-Manipulation%20Language.md) are not two separate [Languages](Language.md). They instead form a single [Database](Database.md) [Language](Language.md). [^1]
 
 ## References
 

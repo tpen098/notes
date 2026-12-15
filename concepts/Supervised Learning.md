@@ -38,7 +38,7 @@ p(y_{n}|x_{n}, \theta) =
 \mathcal{N}(y_{n}|x_{n}^{\top}\theta, \sigma^2)
 $$
 
-Under an [[Independent and Identically Distributed|IID Dataset]], this is further expressed as the following
+Under an [IID Dataset](Independent%20and%20Identically%20Distributed.md), this is further expressed as the following
 
 $$
 \begin{align}

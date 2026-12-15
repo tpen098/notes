@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 12:27:06 pm
 
 # Problem Domain
 
-The [[Problem Domain]] is the domain of the problem-solving process that describes the raw data or [[Domain|Inputs]] and the expected Processed data or [[Codomain|Outputs]]. [^1]
+The [Problem Domain](Problem%20Domain.md) is the domain of the problem-solving process that describes the raw data or [Inputs](Domain.md) and the expected Processed data or [Outputs](Codomain.md). [^1]
 
 ```mermaid
 flowchart LR

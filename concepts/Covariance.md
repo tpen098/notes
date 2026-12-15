@@ -8,14 +8,14 @@ date modified: Sunday, August 16th 2026, 11:20:58 pm
 
 ## Univariate Definition
 
-The [[Covariance]] between two univariate [[Random Variable|Random Variables]] $X, Y \in \mathbb{R}$ is given by the expected product of their deviations from their respective means as shown
+The [Covariance](Covariance.md) between two univariate [Random Variables](Random%20Variable.md) $X, Y \in \mathbb{R}$ is given by the expected product of their deviations from their respective means as shown
 
 $$
 Cov_{X, Y}[x, y] := \mathbb{E}_{X, Y}
 [(x-\mathbb{E}_{X}[x])(y-\mathbb{E}_{Y}[y])]
 $$
 
-Using the linearity of [[Expected Value|Expectations]], the definition can be rewritten as the [[Expected Value]] of the products minus the product of the [[Mean|Means]] as shown
+Using the linearity of [Expectations](Expected%20Value.md), the definition can be rewritten as the [Expected Value](Expected%20Value.md) of the products minus the product of the [Means](Mean.md) as shown
 
 $$
 Cov_{X, Y}
@@ -25,7 +25,7 @@ $$
 
 ## Multivariate Definition
 
-The [[Covariance]] between two multivariate [[Random Variable|Random Variables]] $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be defined using [[Matrix Transpose]] as shown in the following
+The [Covariance](Covariance.md) between two multivariate [Random Variables](Random%20Variable.md) $X \in \mathbb{R}^D, Y \in \mathbb{R}^E$ can be defined using [Matrix Transpose](Matrix%20Transpose.md) as shown in the following
 
 $$
 \begin{align}
@@ -71,7 +71,7 @@ Cov[x, y]
 $$
 
 > [!NOTE] Bias
-> The Bias of the Affine Transformation doesn't affect the final [[Covariance]]
+> The Bias of the Affine Transformation doesn't affect the final [Covariance](Covariance.md)
 
 ## References
 

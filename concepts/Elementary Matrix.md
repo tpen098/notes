@@ -9,10 +9,10 @@ date modified: Thursday, August 20th 2026, 6:24:27 pm
 
 ## Definition
 
-An [[Elementary Matrix]] is an [[Identity Matrix]] with one applied [[Elementary Row Operations|Elementary Row Operation]]
+An [Elementary Matrix](Elementary%20Matrix.md) is an [Identity Matrix](Identity%20Matrix.md) with one applied [Elementary Row Operation](Elementary%20Row%20Operations.md)
 
 > [!info]
-> The [[Identity Matrix]] is, by definition, an [[Elementary Matrix]].
+> The [Identity Matrix](Identity%20Matrix.md) is, by definition, an [Elementary Matrix](Elementary%20Matrix.md).
 
 ## Swapped Rows
 

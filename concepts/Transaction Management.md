@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:40 am
 
 ## Definition
 
-The [[Transaction Management|Transaction Manager]] is a module of the [[Database Engine]] for handling [[Transaction|Transactions]]. [^1]
+The [Transaction Manager](Transaction%20Management.md) is a module of the [Database Engine](Database%20Engine.md) for handling [Transactions](Transaction.md). [^1]
 
 ## Components
 

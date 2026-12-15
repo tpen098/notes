@@ -24,7 +24,7 @@ $$
 
 ## Solving for the Eigen Spaces
 
-To solve for the [[Eigen Space]] of each [[Eigenvalue Equation|Eigenvalue]] $\lambda_i$ in the [[Eigen Spectrum]] solve for the [[Linear System General Solution]].
+To solve for the [Eigen Space](Eigen%20Space.md) of each [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$ in the [Eigen Spectrum](Eigen%20Spectrum.md) solve for the [Linear System General Solution](Linear%20System%20General%20Solution.md).
 
 $$E_{\lambda_i}:(A-\lambda_i I)x = 0$$
 
@@ -82,7 +82,7 @@ Ap_1 &= \lambda_1 p_1 \\
 \end{align}
 $$
 
-Reduce the augmented matrix into [[Matrix Row Echelon Form]]
+Reduce the augmented matrix into [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
 
 $$
 \begin{align}
@@ -128,7 +128,7 @@ Ap_2 &= \lambda_2 p_2 \\
 \end{align}
 $$
 
-Reduce the augmented matrix into [[Matrix Row Echelon Form]]
+Reduce the augmented matrix into [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md)
 
 $$
 \begin{align}

@@ -21,7 +21,7 @@ The following form follows Algorithm E in Quiwa [^2]
 
 ## Example
 
-Let $m=48, n=18$. The [[Greatest Common Divisor]] is $GCD=6$ given the use of [[Euclid's Algorithm]]
+Let $m=48, n=18$. The [Greatest Common Divisor](Greatest%20Common%20Divisor.md) is $GCD=6$ given the use of [Euclid's Algorithm](Euclid%27s%20Algorithm.md)
 
 ### Iteration 1
 

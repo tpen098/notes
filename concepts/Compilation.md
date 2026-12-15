@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 9:25:33 pm
 
 ## Definition
 
-[[Compilation]] is a method wherein [[Program|Programs]] can be translated into machine language that can be executed directly on the computer. [^1]
+[Compilation](Compilation.md) is a method wherein [Programs](Program.md) can be translated into machine language that can be executed directly on the computer. [^1]
 
 ## Process
 

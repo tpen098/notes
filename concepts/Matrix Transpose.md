@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:03:36 pm
 
 ## Statement
 
-Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R})$. The [[Matrix Transpose]] of $A$ is the $n \times m$ [[Matrix|matrix]] $A^{\top}=[a_{ij}^{\top} = a_{ji}]$
+Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R})$. The [Matrix Transpose](Matrix%20Transpose.md) of $A$ is the $n \times m$ [matrix](Matrix.md) $A^{\top}=[a_{ij}^{\top} = a_{ji}]$
 
 $$
 A = \begin{bmatrix}
@@ -47,7 +47,7 @@ $$(AB)^{\top} = B^{\top}A^{\top}$$
 
 ## Eigenvalue Consistency
 
-A [[Matrix]] and its [[Matrix Transpose|Transpose]] have the same [Eigenvalues](Eigenvalue%20Equation.md), but not necessarily the same [Eigenvectors](Eigenvalue%20Equation.md)
+A [Matrix](Matrix.md) and its [Transpose](Matrix%20Transpose.md) have the same [Eigenvalues](Eigenvalue%20Equation.md), but not necessarily the same [Eigenvectors](Eigenvalue%20Equation.md)
 
 ## References
 

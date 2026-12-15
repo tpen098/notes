@@ -11,10 +11,10 @@ date modified: Sunday, August 16th 2026, 4:01:29 pm
 
 ## Definition
 
-A [[Binary Relation]] $R$ on two [[Set|Sets]] $A, B$ is a [[Subset]] of the [[Cartesian Product]] $A \times B$ [^1]
+A [Binary Relation](Binary%20Relation.md) $R$ on two [Sets](Set.md) $A, B$ is a [Subset](Subset.md) of the [Cartesian Product](Cartesian%20Product.md) $A \times B$ [^1]
 
 > [!NOTE] Notation
-> Given a [[concepts/Tuple]] $(a, b)$ and [[Binary Relation]] $R$, the [[Set Membership|Set Containment]] $(a, b) \in R$ can also be written as $a \; R \; b$
+> Given a [Tuple](Tuple.md) $(a, b)$ and [Binary Relation](Binary%20Relation.md) $R$, the [Set Containment](Set%20Membership.md) $(a, b) \in R$ can also be written as $a \; R \; b$
 
 ## References
 

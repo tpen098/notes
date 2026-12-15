@@ -45,7 +45,7 @@ y_{j}
 $$
 
 > [!note] Non-Intersecting
-> The numerator in a [[Conditional Probability Mass Function]] can be zero if $x_i$ and $y_j$ has no intersection.
+> The numerator in a [Conditional Probability Mass Function](Conditional%20Probability%20Mass%20Function.md) can be zero if $x_i$ and $y_j$ has no intersection.
 
 ## References
 

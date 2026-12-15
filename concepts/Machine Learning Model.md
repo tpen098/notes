@@ -20,7 +20,7 @@ $$
 
 ## Definition as a Probabilistic Predictor
 
-Given that [[Model Input|Model Inputs]] may be noisy, there is a need to quantify the effect of the noise and express a level of confidence or certainty on the output, or prediction. A [[Machine Learning Model]] [[Function]] can then be thought of as a [[Probability|Probability Distribution]].
+Given that [Model Inputs](Model%20Input.md) may be noisy, there is a need to quantify the effect of the noise and express a level of confidence or certainty on the output, or prediction. A [Machine Learning Model](Machine%20Learning%20Model.md) [Function](Function.md) can then be thought of as a [Probability Distribution](Probability.md).
 
 ## References
 

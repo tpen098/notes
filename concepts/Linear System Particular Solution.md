@@ -13,7 +13,7 @@ The [[Linear System Particular Solution|Particular Solution]] or [[Linear System
 
 ## Example
 
-Given the following [[Matrix]] already in [[Matrix Row Reduced Row Echelon Form]]
+Given the following [Matrix](Matrix.md) already in [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md)
 
 $$
 \begin{bmatrix}

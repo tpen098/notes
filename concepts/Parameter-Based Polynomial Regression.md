@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:26:46 pm
 
 ## Model Definition
 
-A [[Parameter-Based Polynomial Regression]] is a special case of a Featured [[Parameter-Based Linear Regression]] $y = \phi ^{\top}(x)\theta+\epsilon$ with [[Model Input|Feature]] $x \in \mathbb{R}$ and parameters $\theta \in \mathbb{R}^K$. The transformation $\phi(x)$ often defined as the following
+A [Parameter-Based Polynomial Regression](Parameter-Based%20Polynomial%20Regression.md) is a special case of a Featured [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) $y = \phi ^{\top}(x)\theta+\epsilon$ with [Feature](Model%20Input.md) $x \in \mathbb{R}$ and parameters $\theta \in \mathbb{R}^K$. The transformation $\phi(x)$ often defined as the following
 
 $$
 \phi(x)
@@ -29,7 +29,7 @@ $$
 \in \mathbb{R}^{K}
 $$
 
-Thus, the [[Machine Learning Model|Model]] is a [[Linear Combination]] of monomials of increasing degree
+Thus, the [Model](Machine%20Learning%20Model.md) is a [Linear Combination](Linear%20Combination.md) of monomials of increasing degree
 
 $$
 f(x) = \sum_{k=0}^{K-1} \theta_{k}x^k = \phi ^{\top}(x)\theta
@@ -37,7 +37,7 @@ $$
 
 ## Multivariate Model Definition
 
-For a given [[Dataset]] with $0, \dots, N-1$ [[Model Input|Model Inputs]] $x$, the Design [[Matrix]] $\Phi$ is used
+For a given [Dataset](Dataset.md) with $0, \dots, N-1$ [Model Inputs](Model%20Input.md) $x$, the Design [Matrix](Matrix.md) $\Phi$ is used
 
 $$
 \Phi

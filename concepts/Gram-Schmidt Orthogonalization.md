@@ -22,7 +22,7 @@ $$
 
 ## Dot Product Formulation
 
-Using the [[Dot Product]] as the [[Inner Product]]. The generating formula reduces to the following
+Using the [Dot Product](Dot%20Product.md) as the [Inner Product](Inner%20Product.md). The generating formula reduces to the following
 
 $$
 u_k

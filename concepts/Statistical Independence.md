@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:16:14 pm
 
 ## Definition
 
-Two [[Random Variable|Random Variables]] $X, Y$ are [[Statistical Independence|Statistically Independent]] if the value of $y$ doesn't add any additional information about $x$ or vice versa. Alternatively, the [[Conditional Probability Density Function|Conditional PDF]], [[Conditional Cumulative Distribution Function|Conditional CDF]], or [[Conditional Probability Mass Function|Conditional PMF]] only yields the [[Marginal Probability Density Function|Marginal PDF]], [[Marginal Cumulative Distribution Function|Marginal CDF]], or [[Marginal Probability Mass Function|Marginal PMF]] respectively as shown. [^1]
+Two [Random Variables](Random%20Variable.md) $X, Y$ are [Statistically Independent](Statistical%20Independence.md) if the value of $y$ doesn't add any additional information about $x$ or vice versa. Alternatively, the [Conditional PDF](Conditional%20Probability%20Density%20Function.md), [Conditional CDF](Conditional%20Cumulative%20Distribution%20Function.md), or [Conditional PMF](Conditional%20Probability%20Mass%20Function.md) only yields the [Marginal PDF](Marginal%20Probability%20Density%20Function.md), [Marginal CDF](Marginal%20Cumulative%20Distribution%20Function.md), or [Marginal PMF](Marginal%20Probability%20Mass%20Function.md) respectively as shown. [^1]
 
 $$
 p(y|x) = p(y)
@@ -25,18 +25,18 @@ $$
 
 ## Covariance
 
-The [[Covariance]] of the two [[Random Variable|Random Variables]] is zero as a result.
+The [Covariance](Covariance.md) of the two [Random Variables](Random%20Variable.md) is zero as a result.
 
 $$
 Cov_{X, Y}[x, y] = Cov_{Y, X}[y, x] = 0
 $$
 
 > [!warning] The Converse doesn't hold
-> Two [[Random Variable|Random Variables]] can have zero [[Covariance]] but not be [[Statistical Independence|Statistically Independent]].
+> Two [Random Variables](Random%20Variable.md) can have zero [Covariance](Covariance.md) but not be [Statistically Independent](Statistical%20Independence.md).
 
 ## Variance
 
-The [[Variance]] of the sums of the [[Random Variable|Random Variables]] is simply the sum of the [[Variance]] of $X$ and the [[Variance]] of $Y$ as the [[Covariance|Covariances]] are zero
+The [Variance](Variance.md) of the sums of the [Random Variables](Random%20Variable.md) is simply the sum of the [Variance](Variance.md) of $X$ and the [Variance](Variance.md) of $Y$ as the [Covariances](Covariance.md) are zero
 
 $$
 \mathbb{V}_{X, Y}[x + y]

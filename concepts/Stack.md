@@ -13,7 +13,7 @@ A [[Stack]] is a container [[Abstract Data Type]] that follows the [[Stack|Last-
 
 ## Demonstration
 
-Consider an initial [[Stack]] with a single node as shown. By definition, this node is the top of the [[Stack]] since its next component has a [[concepts/Pointer|Null Pointer]]. For further visualizations, the data component is omitted for brevity.
+Consider an initial [Stack](Stack.md) with a single node as shown. By definition, this node is the top of the [Stack](Stack.md) since its next component has a [Null Pointer](Pointer.md). For further visualizations, the data component is omitted for brevity.
 
 ```mermaid
 stateDiagram-v2
@@ -34,7 +34,7 @@ next0 --> [*]
 
 ### Push Operation
 
-Performing a [[Push Operation]] transfers the memory address in the top node's [[concepts/Pointer]] to the new node's memory address, thereby making it the new top of the [[Stack]].
+Performing a [Push Operation](Push%20Operation.md) transfers the memory address in the top node's [Pointer](Pointer.md) to the new node's memory address, thereby making it the new top of the [Stack](Stack.md).
 
 ```mermaid
 stateDiagram-v2
@@ -61,7 +61,7 @@ next1 --> [*]
 Accessing the top node in this case would have a linear running time in the worst case, i.e. an [[Asymptotic Upper Bound]] of $O(n)$, since looking for the node with an [[concepts/Pointer|Empty Pointer]] for its next case requires checking every node. However, a [[concepts/Pointer]] can be kept on the current top node. With this, changing the current top node's [[concepts/Pointer]] to the new node will have a constant running time $O(1)$ in the worst case.
 
 > [!info]
-> Make sure to update the [[concepts/Pointer]] to the top node for [[Push Operation|Push]] and [[Pop Operation|Pop Operations]]
+> Make sure to update the [Pointer](Pointer.md) to the top node for [Push](Push%20Operation.md) and [Pop Operations](Pop%20Operation.md)
 
 ```mermaid
 stateDiagram-v2
@@ -87,7 +87,7 @@ next1 --> [*]
 
 ### Pop Operation
 
-Performing a [[Pop Operation]] changes the memory address of the [[concepts/Pointer]] of the node preceding the top node to a [[concepts/Pointer|Null Pointer]]. By definition, this makes the preceding node into the current top node. A variation of the [[Pop Operation]] also returns the memory address of the removed node.
+Performing a [Pop Operation](Pop%20Operation.md) changes the memory address of the [Pointer](Pointer.md) of the node preceding the top node to a [Null Pointer](Pointer.md). By definition, this makes the preceding node into the current top node. A variation of the [Pop Operation](Pop%20Operation.md) also returns the memory address of the removed node.
 
 > [!warning]
 > Make sure to keep a reference to the popped node to properly deallocate it

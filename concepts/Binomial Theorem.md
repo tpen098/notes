@@ -14,7 +14,7 @@ date modified: Tuesday, August 18th 2026, 9:24:31 pm
 
 ## Definition
 
-The [[Binomial Theorem]] is an [[Equation]] that describes the expansion of [[Exponent|Powers]] of [[Binomial|Binomials]] [^1]
+The [Binomial Theorem](Binomial%20Theorem.md) is an [Equation](Equation.md) that describes the expansion of [Powers](Exponent.md) of [Binomials](Binomial.md) [^1]
 
 $$
 (x + y)^{n} = \sum_{k=0}^{n} {n \choose k} x^{k} y^{n-k}
@@ -22,7 +22,7 @@ $$
 
 ### Initial Application
 
-The following [[concepts/Expression|Expressions]] show the implementation of the [[Binomial Theorem]] on the first two, nontrivial [[Exponent|Powers]] $\{ 2, 3 \}$ of a [[Binomial]]
+The following [Expressions](Expression.md) show the implementation of the [Binomial Theorem](Binomial%20Theorem.md) on the first two, nontrivial [Powers](Exponent.md) $\{ 2, 3 \}$ of a [Binomial](Binomial.md)
 
 $$
 \begin{align}

@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 7:04:57 pm
 
 ## Conditions
 
-Consider a [[Set]] $\mathscr{G}$, and an operation $\otimes: \mathscr{G} \times \mathscr{G} \rightarrow \mathscr{G}$ defined on $\mathscr{G}$, then $G := (\mathscr{G}, \otimes)$ is called a [[Group]] if the following hold:
+Consider a [Set](Set.md) $\mathscr{G}$, and an operation $\otimes: \mathscr{G} \times \mathscr{G} \rightarrow \mathscr{G}$ defined on $\mathscr{G}$, then $G := (\mathscr{G}, \otimes)$ is called a [Group](Group.md) if the following hold:
 
 ### Closure
 

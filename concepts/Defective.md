@@ -9,14 +9,14 @@ date modified: Sunday, August 16th 2026, 11:29:59 pm
 
 ## Definition
 
-A [[Square Matrix]] is [[Defective]] if it possesses fewer than $n$ [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md).
+A [Square Matrix](unrefined/Square%20Matrix.md) is [Defective](Defective.md) if it possesses fewer than $n$ [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md).
 
 > [!warning]
 > A non-defective matrix does not necessarily require $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) but it does require that the [Eigenvectors](Eigenvalue%20Equation.md) form a basis of $\mathbb{R}^n$.
 
 ## Algebraic Multiplicity of a Defective Matrix
 
-A [[Defective]] [[Square Matrix]] has at least one [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$ with an [Algebraic Multiplicity](Algebraic%20Multiplicity.md) $m > 1$
+A [Defective](Defective.md) [Square Matrix](unrefined/Square%20Matrix.md) has at least one [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$ with an [Algebraic Multiplicity](Algebraic%20Multiplicity.md) $m > 1$
 
 ## Geometric Multiplicity of a Defective Matrix
 

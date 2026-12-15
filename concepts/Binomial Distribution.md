@@ -17,7 +17,7 @@ $$
 
 ## Mean
 
-The [[Mean]] of a [[Binomial Distribution]] is equal to its describing parameter $\mu$ times by $N$ shown in the following
+The [Mean](Mean.md) of a [Binomial Distribution](Binomial%20Distribution.md) is equal to its describing parameter $\mu$ times by $N$ shown in the following
 
 $$
 \mathbb{E}[m] = N\mu
@@ -25,7 +25,7 @@ $$
 
 ## Variance
 
-The [[Variance]] of a [[Binomial Distribution]] is equal to the product of parameter $\mu$ by $(1-\mu)$ times $N$ as shown in the following
+The [Variance](Variance.md) of a [Binomial Distribution](Binomial%20Distribution.md) is equal to the product of parameter $\mu$ by $(1-\mu)$ times $N$ as shown in the following
 
 $$
 \mathbb{V}[m] = N \mu (1-\mu)

@@ -9,7 +9,7 @@ date created: Monday, October 24th 2022, 1:49:54 pm
 
 ## Examples
 
-- [[Identity Activation Function]]
-- [[Rectified Linear Unit Activation Function]]
-- [[Sigmoid Activation Function]]
-- [[Hyperbolic Tangent Activation Function]]
+- [Identity Activation Function](Identity%20Activation%20Function.md)
+- [Rectified Linear Unit Activation Function](Rectified%20Linear%20Unit%20Activation%20Function.md)
+- [Sigmoid Activation Function](Sigmoid%20Activation%20Function.md)
+- [Hyperbolic Tangent Activation Function](Hyperbolic%20Tangent%20Activation%20Function.md)

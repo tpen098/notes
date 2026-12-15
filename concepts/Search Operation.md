@@ -9,10 +9,10 @@ date modified: Sunday, August 23rd 2026, 12:07:17 pm
 
 ## Definition
 
-A [[Search Operation]] $SEARCH(S, k)$ is a [[Query Operation]] on a given [[Data Structure]] $S$ with [[Function|Argument]] [[Record|Key]] $k$ that returns a [[concepts/Pointer]] to a [[Record]] of the [[Data Structure]] $x$ such that $x.key = k$. If the [[Record]] is not found in the [[Data Structure]], it returns an [[concepts/Pointer|Empty Pointer]] $NIL$ [^1]
+A [Search Operation](Search%20Operation.md) $SEARCH(S, k)$ is a [Query Operation](Query%20Operation.md) on a given [Data Structure](Data%20Structure.md) $S$ with [Argument](Function.md) [Key](Record.md) $k$ that returns a [Pointer](Pointer.md) to a [Record](Record.md) of the [Data Structure](Data%20Structure.md) $x$ such that $x.key = k$. If the [Record](Record.md) is not found in the [Data Structure](Data%20Structure.md), it returns an [Empty Pointer](Pointer.md) $NIL$ [^1]
 
 > [!NOTE]
-> A variation of the [[Search Operation]] for a [[Data Structure]] $S$ that contains general [[Set Membership|Elements]] $x$ would search for the [[Set Membership|Element]] itself by value $x.value = k$ or the [[Set Membership|Element]] itself $x = k$
+> A variation of the [Search Operation](Search%20Operation.md) for a [Data Structure](Data%20Structure.md) $S$ that contains general [Elements](Set%20Membership.md) $x$ would search for the [Element](Set%20Membership.md) itself by value $x.value = k$ or the [Element](Set%20Membership.md) itself $x = k$
 
 ## References
 

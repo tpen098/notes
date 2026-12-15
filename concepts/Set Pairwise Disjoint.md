@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 5:36:27 pm
 
 ## Definition
 
-A [[Set Collection]] $\mathfrak{S}$ is considered [[Set Pairwise Disjoint]] if all possible [[Set]] Pairs $S_{i}, S_{j}$ are [[Set Disjoint|Disjoint]] [^1]
+A [Set Collection](Set%20Collection.md) $\mathfrak{S}$ is considered [Set Pairwise Disjoint](Set%20Pairwise%20Disjoint.md) if all possible [Set](Set.md) Pairs $S_{i}, S_{j}$ are [Disjoint](Set%20Disjoint.md) [^1]
 
 ## References
 

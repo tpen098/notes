@@ -13,11 +13,11 @@ date modified: Wednesday, August 26th 2026, 8:09:03 pm
 
 ## Static Type Checking
 
-This is [[Type Checking|Data Type Checking]] at compilation or before run time. [^1]
+This is [Data Type Checking](Type%20Checking.md) at compilation or before run time. [^1]
 
 ## Dynamic Type Checking
 
-This is [[Type Checking|Data Type Checking]] at run time. [^1]
+This is [Data Type Checking](Type%20Checking.md) at run time. [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 6.12, pp. 311-312

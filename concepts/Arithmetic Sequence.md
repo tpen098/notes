@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 3:53:54 pm
 
 ## Definition
 
-The [[Arithmetic Sequence]] is an [[Infinite Sequence]] wherein there is a [[Arithmetic Sequence|Common Difference]] $d$ between a value $a_{i}$ and the previous value $a_{i - 1}$ [^1]
+The [Arithmetic Sequence](Arithmetic%20Sequence.md) is an [Infinite Sequence](Infinite%20Sequence.md) wherein there is a [Common Difference](Arithmetic%20Sequence.md) $d$ between a value $a_{i}$ and the previous value $a_{i - 1}$ [^1]
 
 $$
 f(n) = f(n-1) + d  \atop
@@ -18,7 +18,7 @@ $$
 
 ## Specific Value
 
-If the [[Function|Domain]] is the [[Natural Number|Set of Natural Numbers]] $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
+If the [Domain](Function.md) is the [Set of Natural Numbers](Natural%20Number.md) $\mathbb{N}$, then the $n-th$ term is adjusted to the following [^1]
 
 $$
 a_{n} = a_{1} + (n-1)d

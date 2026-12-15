@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:02:24 pm
 
 ## Definition
 
-The [[Activation Function]] can be defined using the input itself
+The [Activation Function](Activation%20Function.md) can be defined using the input itself
 
 $$
 \sigma(x) = x

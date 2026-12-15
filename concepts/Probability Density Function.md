@@ -18,7 +18,7 @@ $$
 
 ## Properties
 
-All outputs of the [[Probability Density Function]] are non-negative and the integral of all possible outputs equal exactly $1$.
+All outputs of the [Probability Density Function](Probability%20Density%20Function.md) are non-negative and the integral of all possible outputs equal exactly $1$.
 
 $$
 \begin{align}

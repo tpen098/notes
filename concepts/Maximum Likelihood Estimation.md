@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:06:01 pm
 
 ## Definition
 
-Given the [[Conditional Probability Mass Function]] or the likelihood function $p(x|\theta)$ that represents the probability of $x$ in an [[Independent and Identically Distributed|IID]] [[Dataset]] given parameters $\theta$, the [[Maximum Likelihood Estimation|Negative-Log Likelihood Function]] is given by
+Given the [Conditional Probability Mass Function](Conditional%20Probability%20Mass%20Function.md) or the likelihood function $p(x|\theta)$ that represents the probability of $x$ in an [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md) given parameters $\theta$, the [Negative-Log Likelihood Function](Maximum%20Likelihood%20Estimation.md) is given by
 
 $$
 \mathcal{L}_{x}(\theta) = - \log(p(x|\theta))
@@ -18,7 +18,7 @@ $$
 > [!NOTE] Fixed Dataset, Varying Parameters
 > The variables $x$ are implied to be constant as opposed to the parameters $\theta$ that might change. Thus, $\mathcal{L}_{x}$ can be written as $\mathcal{L}$ instead.
 
-The [[Maximum Likelihood Estimation|Negative-Log Likelihood Function]] tells how likely the particular setting of $\theta$ is for the fixed observation $x$ from the [[Dataset]].
+The [Negative-Log Likelihood Function](Maximum%20Likelihood%20Estimation.md) tells how likely the particular setting of $\theta$ is for the fixed observation $x$ from the [Dataset](Dataset.md).
 
 ## Intuition for the Use of the Log Function
 

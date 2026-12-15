@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:33:47 pm
 
 ## Statement
 
-Let $V = (\mathcal{V}, +, \cdot)$ be a [[Vector Space]] and $\mathcal{U} \subseteq \mathcal{V}, \mathcal{U} \neq \emptyset$, then $U = (\mathcal{U}, +, \cdot)$ is a [[Vector Subspace]] of $V$ with vector space operations $(+, \cdot)$ restricted to $\mathcal{U} \times \mathcal{U}$ and $\mathbb{R} \times \mathcal{U}$
+Let $V = (\mathcal{V}, +, \cdot)$ be a [Vector Space](Vector%20Space.md) and $\mathcal{U} \subseteq \mathcal{V}, \mathcal{U} \neq \emptyset$, then $U = (\mathcal{U}, +, \cdot)$ is a [Vector Subspace](Vector%20Subspace.md) of $V$ with vector space operations $(+, \cdot)$ restricted to $\mathcal{U} \times \mathcal{U}$ and $\mathbb{R} \times \mathcal{U}$
 
 ### Not Null
 

@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:17:56 pm
 
 ## Definition
 
-A [[Pointer]] is a [[Data Type]] that represents a [[Memory Address]] [^1] [^2]
+A [Pointer](Pointer.md) is a [Data Type](Data%20Type.md) that represents a [Memory Address](Memory%20Address.md) [^1] [^2]
 
 ## Null Definition
 

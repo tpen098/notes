@@ -21,7 +21,7 @@ $$
 > [!Note]
 > The evidence is a normalizing factor for the posterior.
 
-A _prior_ is a [[Conjugate Prior|Conjugate]] for the _likelihood_ if it has the same form or type as the _posterior_. This [[Conjugate Prior|Conjugacy]] makes calculation of the product $p(x|y)p(y)$ algebraically convenient.
+A _prior_ is a [Conjugate](Conjugate%20Prior.md) for the _likelihood_ if it has the same form or type as the _posterior_. This [Conjugacy](Conjugate%20Prior.md) makes calculation of the product $p(x|y)p(y)$ algebraically convenient.
 
 ## Summary Table
 

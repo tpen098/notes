@@ -16,9 +16,9 @@ $$
 $$
 
 > [!NOTE]
-> A common [[Tuple]] is a [[Tuple]] with two elements $(a, b)$ called an [[concepts/Tuple|Ordered Pair]]
+> A common [Tuple](Tuple.md) is a [Tuple](Tuple.md) with two elements $(a, b)$ called an [Ordered Pair](Tuple.md)
 
-A [[Tuple]] is similar to a [[Record]] except the elements are not named. [^2]
+A [Tuple](Tuple.md) is similar to a [Record](Record.md) except the elements are not named. [^2]
 
 ## References
 

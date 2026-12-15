@@ -11,7 +11,7 @@ date modified: Friday, March 15th 2024, 12:47:47 pm
 
 ## Definition
 
-The [[Ceil Function|Ceiling Function]] is a [[Function]] that takes an [[Variable]] [[Function|Argument]] $x$ and returns the [[Ceiling|Ceil]] of $x$ [^1]
+The [Ceiling Function](Ceil%20Function.md) is a [Function](Function.md) that takes an [Variable](Variable.md) [Argument](Function.md) $x$ and returns the [Ceil](Ceiling.md) of $x$ [^1]
 
 $$
 f(x) = \lceil x \rceil 

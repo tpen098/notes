@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:41:32 pm
 
 ## Definition
 
-An [[Abstract Data Type]] is a [[Set]] of Data [[Set Membership|Elements]] with a set of operations defined on the Data [[Set Membership|Elements]]. [^1]
+An [Abstract Data Type](Abstract%20Data%20Type.md) is a [Set](Set.md) of Data [Elements](Set%20Membership.md) with a set of operations defined on the Data [Elements](Set%20Membership.md). [^1]
 
 > [!TLDR] TLDR
 > It is the conceptual model of a [[Data Type]] that allows the discussion of data handling without directly considering the implementation, which is a [[Data Structure]].

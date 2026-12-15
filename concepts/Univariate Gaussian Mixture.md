@@ -17,7 +17,7 @@ $$
 
 ## Mean
 
-The [[Mean]] of the [[Univariate Gaussian Mixture|Mixture Density]] $p(x)$ is the weighted sum of the [[Mean|Means]] of each [[Random Variable]] as derived in the following
+The [Mean](Mean.md) of the [Mixture Density](Univariate%20Gaussian%20Mixture.md) $p(x)$ is the weighted sum of the [Means](Mean.md) of each [Random Variable](Random%20Variable.md) as derived in the following
 
 $$
 \begin{align}
@@ -32,7 +32,7 @@ $$
 
 ## Variance
 
-The [[Variance]] of the [[Univariate Gaussian Mixture|Mixture Density]] $p(x)$ is given as the following (as derivable from the [[Mean]] by the definition of the [[Variance]])
+The [Variance](Variance.md) of the [Mixture Density](Univariate%20Gaussian%20Mixture.md) $p(x)$ is given as the following (as derivable from the [Mean](Mean.md) by the definition of the [Variance](Variance.md))
 
 $$
 \mathbb{V}[x] = 

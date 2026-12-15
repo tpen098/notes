@@ -39,7 +39,7 @@ $$
 y = Ax \Leftrightarrow (A^{\top}A)^{-1}A^{\top}y=x
 $$
 
-This leads to the following [[Probability Density Function]]
+This leads to the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 p(x) = \mathcal{N}

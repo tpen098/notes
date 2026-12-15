@@ -21,7 +21,7 @@ $$
 > In Mathematics for Machine Learning and most textbooks, the "general solution" of $Ax = b$ means the set of **all** solutions $x_p + \sum_i \lambda_i x_i$, which this vault calls the [[Linear System Total Solution]]. The part described here is the solution set of the homogeneous system $Ax = 0$.
 
 > [!tip] Common Shortcut
-> The [[Minus 1 Trick]] is often used to determine the vectors.
+> The [Minus 1 Trick](Minus%201%20Trick.md) is often used to determine the vectors.
 
 ## References
 

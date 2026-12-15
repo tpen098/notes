@@ -12,7 +12,7 @@ date modified: Thursday, August 20th 2026, 6:52:33 pm
 
 ## Definition
 
-Let [[Random Variable]] $X$ have the [[Probability]] $p(x|\theta)$. The statistics $\phi(x)$ are sufficient for $\theta$ if and only if the probability function can be rewritten as the following
+Let [Random Variable](Random%20Variable.md) $X$ have the [Probability](Probability.md) $p(x|\theta)$. The statistics $\phi(x)$ are sufficient for $\theta$ if and only if the probability function can be rewritten as the following
 
 $$
 p(x|\theta) = h(x)g_{\theta}(\phi(x))
@@ -22,11 +22,11 @@ wherein $h(x)$ is a non-negative [[Function]] that does not depend on $\theta$ (
 
 ## Sufficient Statistics
 
-The [[Fisher-Neyman Theorem|Sufficient Statistics]] $\phi(x)$ contains all the available information that can be inferred from data corresponding to a distribution. They sufficiently represent the distribution.
+The [Sufficient Statistics](Fisher-Neyman%20Theorem.md) $\phi(x)$ contains all the available information that can be inferred from data corresponding to a distribution. They sufficiently represent the distribution.
 
 ## Dependency
 
-If $p(x|\theta)$ does not depend on $\theta$, then the [[Fisher-Neyman Theorem|Sufficient Statistics]] $\phi(x)$ is trivially a [[Fisher-Neyman Theorem|Sufficient Statistic]] for any [[Function]] $\phi$. If $p(x|\theta)$ is dependent only on $\phi(x)$ and not $x$ itself, then $\phi(x)$ is a [[Fisher-Neyman Theorem|Sufficient Statistic]] for $\theta$
+If $p(x|\theta)$ does not depend on $\theta$, then the [Sufficient Statistics](Fisher-Neyman%20Theorem.md) $\phi(x)$ is trivially a [Sufficient Statistic](Fisher-Neyman%20Theorem.md) for any [Function](Function.md) $\phi$. If $p(x|\theta)$ is dependent only on $\phi(x)$ and not $x$ itself, then $\phi(x)$ is a [Sufficient Statistic](Fisher-Neyman%20Theorem.md) for $\theta$
 
 ## References
 

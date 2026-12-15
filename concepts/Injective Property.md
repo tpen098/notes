@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:46:26 am
 
 ## Requirement
 
-A [[Linear Mapping]] has the [[Injective Property]] if it satisfies the following requirement
+A [Linear Mapping](Linear%20Mapping.md) has the [Injective Property](Injective%20Property.md) if it satisfies the following requirement
 
 $$
 \forall x, y \in \mathcal{V}: \Phi(x) = \Phi(y) \rightarrow x = y

@@ -17,7 +17,7 @@ $$
 
 ### Theorem
 
-Finite-dimensional [[Vector Space|vector spaces]] $V, W$ are isomorphic if and only if their [[Dimension]] is the same [^1]
+Finite-dimensional [vector spaces](Vector%20Space.md) $V, W$ are isomorphic if and only if their [Dimension](Dimension.md) is the same [^1]
 
 $$ dim(V) = dim(W) $$
 

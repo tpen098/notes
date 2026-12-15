@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 11:19:57 pm
 
 ## Definition
 
-The $\cos(x)$ [[Function]] can be represented using the following [[Power Series]] representation
+The $\cos(x)$ [Function](Function.md) can be represented using the following [Power Series](Power%20Series.md) representation
 
 $$
 \cos(x) = \sum_{k=0}^\infty(-1)^k \frac{1}{(2k)!}x^{2k}

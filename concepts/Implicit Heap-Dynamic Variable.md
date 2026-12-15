@@ -12,7 +12,7 @@ date modified: Saturday, October 3rd 2026, 11:44:14 am
 An [[Implicit Heap-Dynamic Variable]] is bound to heap storage only when it is assigned values, without any explicit allocation. [^1]
 
 > [!Example] Example
-> An example of an [[Implicit Heap-Dynamic Variable]] is the array assignment `high = [1, 2, 3, 4]` that [[Allocation|Allocates]] memory without explicit instructions.
+> An example of an [Implicit Heap-Dynamic Variable](Implicit%20Heap-Dynamic%20Variable.md) is the array assignment `high = [1, 2, 3, 4]` that [Allocates](Allocation.md) memory without explicit instructions.
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 5.4.3.4, p. 234

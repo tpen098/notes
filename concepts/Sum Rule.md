@@ -36,7 +36,7 @@ $$
 
 ## Marginal Probability Density Function via Joint Probability Density Distribution
 
-For [[Random Variable|Random Variables]] $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Continuous [[Target Space]], the [[Marginal Probability Density Function]] $p(x_{i})$ can be defined as sequential integrations of the [[Joint Probability Density Function]] $p(x_{1}, \dots, x_{n})$ with respect to every [[Target Space]] except $\mathcal{T}_{i}$
+For [Random Variables](Random%20Variable.md) $X = \{ X_{1}, \dots, X_{D}\} \in \mathbb{R}^D$ in a Continuous [Target Space](Target%20Space.md), the [Marginal Probability Density Function](Marginal%20Probability%20Density%20Function.md) $p(x_{i})$ can be defined as sequential integrations of the [Joint Probability Density Function](Joint%20Probability%20Density%20Function.md) $p(x_{1}, \dots, x_{n})$ with respect to every [Target Space](Target%20Space.md) except $\mathcal{T}_{i}$
 
 $$ p(x_{i}) =
 \int

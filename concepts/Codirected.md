@@ -9,7 +9,7 @@ date modified: Tuesday, August 18th 2026, 9:30:10 pm
 
 ## Definition
 
-Two [[Vector Space|Vectors]] $x_1, x_2$ are codirected if they are [Collinear](Collinear.md) and have the same direction or sign as the other.
+Two [Vectors](Vector%20Space.md) $x_1, x_2$ are codirected if they are [Collinear](Collinear.md) and have the same direction or sign as the other.
 
 $$
 x_1 = \lambda x_2, \lambda > 0

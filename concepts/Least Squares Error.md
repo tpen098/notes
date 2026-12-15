@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:00:34 am
 
 ## Definition
 
-The [[Loss Function]] can be defined using the [[Dot Product]] [^1]
+The [Loss Function](unrefined/Loss%20Function.md) can be defined using the [Dot Product](Dot%20Product.md) [^1]
 
 $$
 \begin{align}

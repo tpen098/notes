@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:17:56 pm
 
 ## Definition
 
-Consider a [[Basis]] $\{ b_1, \ldots, b_n \}$ of an $n$-dimensional [[Vector Space]] $V$. If the order of the [[Basis]] is important then it can be written as an $n$-tuple called the [[Ordered Basis|Ordered Bases]] of $V$
+Consider a [Basis](Basis.md) $\{ b_1, \ldots, b_n \}$ of an $n$-dimensional [Vector Space](Vector%20Space.md) $V$. If the order of the [Basis](Basis.md) is important then it can be written as an $n$-tuple called the [Ordered Bases](Ordered%20Basis.md) of $V$
 
 $$
 B = ( b_1, \ldots, b_n )
@@ -17,7 +17,7 @@ $$
 
 ## Coordinate Representation
 
-Consider a [[Vector Space]] $V$ and an [[Ordered Basis]] $B = (b_1, \ldots, b_n)$ of $V$. For any $x \in V$ there is a unique representation or [[Linear Combination]].
+Consider a [Vector Space](Vector%20Space.md) $V$ and an [Ordered Basis](Ordered%20Basis.md) $B = (b_1, \ldots, b_n)$ of $V$. For any $x \in V$ there is a unique representation or [Linear Combination](Linear%20Combination.md).
 
 $$
 x = \alpha_1 b_1 + \ldots + \alpha_n b_n

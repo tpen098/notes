@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:41:26 pm
 
 ## Intuition Using Substitution Rule
 
-The idea _change of variables_ comes from the idea of changing the variable of integration when faced with a difficult [[Integral]]. For univariate functions, the [[Substitution Rule]] is used
+The idea _change of variables_ comes from the idea of changing the variable of integration when faced with a difficult [Integral](unrefined/Integral.md). For univariate functions, the [Substitution Rule](unrefined/Substitution%20Rule.md) is used
 
 $$
 \begin{align}
@@ -21,19 +21,19 @@ $$
 
 ## Cumulative Distribution Function
 
-Consider a univariate [[Random Variable]] $X$ and an [[Inverse|Invertible]] [[Function]] $U$ which gives another [[Random Variable]] $Y=U(X)$. Assuming $x \in [a, b]$, the [[Cumulative Distribution Function]] is defined as the following
+Consider a univariate [Random Variable](Random%20Variable.md) $X$ and an [Invertible](Inverse.md) [Function](Function.md) $U$ which gives another [Random Variable](Random%20Variable.md) $Y=U(X)$. Assuming $x \in [a, b]$, the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) is defined as the following
 
 $$
 F_{Y}(y) = P(Y \leq y)
 $$
 
-In an interest for a [[Function]] $U$ of the [[Random Variable]] $X$
+In an interest for a [Function](Function.md) $U$ of the [Random Variable](Random%20Variable.md) $X$
 
 $$
 P(Y \leq y) = P(U(X) \leq y)
 $$
 
-Assuming $U$ is strictly increasing, applying the inverse $U^{-1}$ to the arguments of the [[Cumulative Distribution Function]] results to
+Assuming $U$ is strictly increasing, applying the inverse $U^{-1}$ to the arguments of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) results to
 
 $$
 P(U(X) \leq y)
@@ -41,7 +41,7 @@ P(U(X) \leq y)
 = P(X \leq U^{-1}(y))
 $$
 
-This can then be expressed formally using the [[Integral]] definition of the [[Cumulative Distribution Function]] as shown
+This can then be expressed formally using the [Integral](unrefined/Integral.md) definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) as shown
 
 $$
 P(X \leq U^{-1}(y)) = \int _{a}^{U^{-1}(y)} f(x) \, dx
@@ -49,7 +49,7 @@ $$
 
 ## Probability Density Function
 
-The [[Probability Density Function]] can be obtained by [[Derivative|Differentiation]] of the [[Cumulative Distribution Function]] from earlier, with respect to $y$
+The [Probability Density Function](Probability%20Density%20Function.md) can be obtained by [Differentiation](Derivative.md) of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) from earlier, with respect to $y$
 
 $$
 f(y)
@@ -82,7 +82,7 @@ f_{x}(U^{-1}(y))
 $$
 
 > [!note] Change in Unit Volume
-> The [[Partial Derivative|Jacobian]] term measures the change in unit volume when applying [[Function]] $U$
+> The [Jacobian](Partial%20Derivative.md) term measures the change in unit volume when applying [Function](Function.md) $U$
 
 ## References
 

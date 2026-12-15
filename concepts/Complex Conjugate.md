@@ -16,7 +16,7 @@ z = a \pm bi \atop
 \bar{z} = a \mp bi
 $$
 
-Note that multiplying the [[Complex Number]] $z$ with its [[Complex Conjugate]] $\bar{z}$ results in the following [[concepts/Expression]] [^1]
+Note that multiplying the [Complex Number](Complex%20Number.md) $z$ with its [Complex Conjugate](Complex%20Conjugate.md) $\bar{z}$ results in the following [Expression](Expression.md) [^1]
 
 $$
 z \cdot \bar{z} = a^{2} + b^{2} 

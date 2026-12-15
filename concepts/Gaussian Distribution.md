@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:55:24 pm
 
 ## Univariate Probability Density Function
 
-A continuous, univariate [[Random Variable]] with a [[Gaussian Distribution]] has the following [[Probability Density Function]]
+A continuous, univariate [Random Variable](Random%20Variable.md) with a [Gaussian Distribution](Gaussian%20Distribution.md) has the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 p(x|\mu, \sigma^2)
@@ -21,7 +21,7 @@ Where $\mu \in \mathbb{R}$ is the [[Mean]], and $\sigma^2 > 0$ is the [[Standard
 
 ## Multivariate Probability Density Function
 
-A continuous, multivariate [[Random Variable]] with a [[Gaussian Distribution]] has the following [[Probability Density Function]]
+A continuous, multivariate [Random Variable](Random%20Variable.md) with a [Gaussian Distribution](Gaussian%20Distribution.md) has the following [Probability Density Function](Probability%20Density%20Function.md)
 
 $$
 p(x|\mu, \Sigma) =
@@ -44,7 +44,7 @@ $$
 
 ## Exponential Family Representation
 
-Consider a univariate [[Gaussian Distribution]] $\mathcal{N}(x|\mu, \sigma^2)$ and a [[Fisher-Neyman Theorem|Sufficient Statistic]] as shown
+Consider a univariate [Gaussian Distribution](Gaussian%20Distribution.md) $\mathcal{N}(x|\mu, \sigma^2)$ and a [Sufficient Statistic](Fisher-Neyman%20Theorem.md) as shown
 
 $$
 \phi(x) =
@@ -53,7 +53,7 @@ x \\ x^2 \\
 \end{bmatrix}
 $$
 
-Then the [[Gaussian Distribution]] can be defined as member of the [[Exponential Family]] as shown in the following
+Then the [Gaussian Distribution](Gaussian%20Distribution.md) can be defined as member of the [Exponential Family](Exponential%20Family.md) as shown in the following
 
 $$
 \begin{align}

@@ -13,7 +13,7 @@ A [[Linked List]] is a [[Linked Data Structure]] that has a starting [[Node]], c
 
 ### Singly Linked Definition
 
-A [[Linked List|Singly Linked List]] has nodes that can only have a single [[concepts/Pointer]], often called the [[Linked List|Next Pointer]], to another, distinct node that has not been pointed to in the [[Linked List]] so far. The [[Linked List|Tail]] has a [[concepts/Pointer|Null Pointer]] as its [[Linked List|Next Pointer]] [^1]
+A [Singly Linked List](Linked%20List.md) has nodes that can only have a single [Pointer](Pointer.md), often called the [Next Pointer](Linked%20List.md), to another, distinct node that has not been pointed to in the [Linked List](Linked%20List.md) so far. The [Tail](Linked%20List.md) has a [Null Pointer](Pointer.md) as its [Next Pointer](Linked%20List.md) [^1]
 
 ```mermaid
 stateDiagram-v2

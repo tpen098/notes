@@ -9,14 +9,14 @@ date modified: Sunday, August 16th 2026, 4:12:33 pm
 
 ## Definition
 
-The [[Exponential Function]] is a [[Function]] that takes a [[Variable]] [[Function|Argument]] $x$ and returns the [[Exponent]] of [[Exponent|Base]] $a$ raised to $x$ as shown [^1]
+The [Exponential Function](Exponential%20Function.md) is a [Function](Function.md) that takes a [Variable](Variable.md) [Argument](Function.md) $x$ and returns the [Exponent](Exponent.md) of [Base](Exponent.md) $a$ raised to $x$ as shown [^1]
 
 $$
 f(x) = a^{x}, a \gt 0, a \neq 1
 $$
 
 > [!note] Natural Exponential Function
-> A common definition of the [[Exponential Function]] usually uses the [[Euler's Number|Euler Number]] $e$ as the [[Exponent|Base]] to define the [[Exponential Function|Natural Exponential Function]] (which is often just referred to as the [[Exponential Function]])[^1]
+> A common definition of the [Exponential Function](Exponential%20Function.md) usually uses the [Euler Number](Euler%27s%20Number.md) $e$ as the [Base](Exponent.md) to define the [Natural Exponential Function](Exponential%20Function.md) (which is often just referred to as the [Exponential Function](Exponential%20Function.md))[^1]
 >
 > $$
 > f(x) = e^{x}

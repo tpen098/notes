@@ -13,7 +13,7 @@ Unsophisticated users who interact with the system using predefined user interfa
 
 ## Application Programmer
 
-Computer professionals who write application [[Program|Programs]]. [^1]
+Computer professionals who write application [Programs](Program.md). [^1]
 
 ## Sophisticated User
 

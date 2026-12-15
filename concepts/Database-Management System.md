@@ -9,11 +9,11 @@ date modified: Friday, August 21st 2026, 9:39:00 pm
 
 ## Definition
 
-A [[Database-Management System]] is a collection of interrelated data and a set of [[Program|Programs]] to access those data. [^1]
+A [Database-Management System](Database-Management%20System.md) is a collection of interrelated data and a set of [Programs](Program.md) to access those data. [^1]
 
 ## Purpose
 
-A [[Database-Management System]] offers solutions to the following problems: [^2]
+A [Database-Management System](Database-Management%20System.md) offers solutions to the following problems: [^2]
 
 1. Data [[Database Redundancy|redundancy]] and inconsistency
 2. Difficulty in accessing data
@@ -25,7 +25,7 @@ A [[Database-Management System]] offers solutions to the following problems: [^2
 
 ## Abstractions
 
-To simplify user interaction, [[Database-Management System|Database-Management Systems]] offer data abstractions in three levels: [^3]
+To simplify user interaction, [Database-Management Systems](Database-Management%20System.md) offer data abstractions in three levels: [^3]
 
 ```mermaid
 flowchart TB
@@ -53,7 +53,7 @@ The highest level of abstraction, which describes only part of the entire [[Data
 
 ## History
 
-Here are the summarized notes for the history of [[Database-Management System]], as enumerated in [^4]
+Here are the summarized notes for the history of [Database-Management System](Database-Management%20System.md), as enumerated in [^4]
 
 - **1950s and early 1960s:** Data was stored on **magnetic tapes and punched cards**, forcing strict sequential processing and manual sorting (e.g., matching master tapes with transaction cards).
 - **Late 1960s–Early 1970s:** The introduction of **hard disks** allowed direct, non-sequential data access. This era saw the rise of network and hierarchical data models, followed by Edgar Codd's landmark 1970 paper introducing the **[[Relational Data Model|relational model]]**.

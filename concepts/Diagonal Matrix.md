@@ -9,7 +9,7 @@ date modified: Tuesday, August 18th 2026, 9:47:10 pm
 
 ## Definition
 
-A [[Diagonal Matrix]] is a [[Square Matrix]] wherein all non-diagonal elements in the [[Matrix]] are zero-valued.
+A [Diagonal Matrix](Diagonal%20Matrix.md) is a [Square Matrix](unrefined/Square%20Matrix.md) wherein all non-diagonal elements in the [Matrix](Matrix.md) are zero-valued.
 
 $$D_n =
 \begin{bmatrix}

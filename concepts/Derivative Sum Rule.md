@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:17:30 pm
 
 ## Definition
 
-The [[Derivative]] or [[Partial Derivative]] of the sum of differentiable [[Function|Functions]] $f_i(x)$ is defined as the following.
+The [Derivative](Derivative.md) or [Partial Derivative](Partial%20Derivative.md) of the sum of differentiable [Functions](Function.md) $f_i(x)$ is defined as the following.
 
 $$
 \frac{ \partial \left(\sum f_{i}(x) \right) }{ \partial x }

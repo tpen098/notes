@@ -13,7 +13,7 @@ date modified: Sunday, August 23rd 2026, 11:54:05 am
 2. Each column that contains a leading entry has zeros in all its other entries
 
 > [!tip]
-> The [[Identity Matrix]] is a perfect example of a [[Matrix]] in [[Matrix Row Reduced Row Echelon Form|RREF]]. However, an [[Matrix Row Reduced Row Echelon Form|RREF Matrix]] can have fully zero rows or have zero diagonals if the diagonals aren't leading
+> The [Identity Matrix](Identity%20Matrix.md) is a perfect example of a [Matrix](Matrix.md) in [RREF](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md). However, an [RREF Matrix](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md) can have fully zero rows or have zero diagonals if the diagonals aren't leading
 
 ## References
 

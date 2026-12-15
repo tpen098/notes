@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:42:05 pm
 
 ## Definition
 
-A [[Square Matrix]] $A$ is [[Diagonalizable]] if it is [[Similar]] to a [[Diagonal Matrix]]. In other words, if there exists an invertible [[Square Matrix]] $P$ such that the following holds then [[Matrix]] $A$ is [[Diagonalizable]].
+A [Square Matrix](unrefined/Square%20Matrix.md) $A$ is [Diagonalizable](Diagonalizable.md) if it is [Similar](Similar.md) to a [Diagonal Matrix](Diagonal%20Matrix.md). In other words, if there exists an invertible [Square Matrix](unrefined/Square%20Matrix.md) $P$ such that the following holds then [Matrix](Matrix.md) $A$ is [Diagonalizable](Diagonalizable.md).
 
 $$
 D = P^{-1}AP
@@ -17,7 +17,7 @@ $$
 
 ## Diagonalizability of Symmetric Matrices
 
-All [[Symmetric Matrix|Symmetric Matrices]] are [[Diagonalizable]]
+All [Symmetric Matrices](unrefined/Symmetric%20Matrix.md) are [Diagonalizable](Diagonalizable.md)
 
 ## Diagonalizability of Defective Matrices
 

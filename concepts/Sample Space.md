@@ -13,7 +13,7 @@ The [[Sample Space]], $\Omega$ is the [[Set]] of all possible outcomes [^1][^2]
 
 ## Example
 
-For two successive coin tosses, the [[Sample Space]] is the following
+For two successive coin tosses, the [Sample Space](Sample%20Space.md) is the following
 
 $$
 \Omega = \{ hh, tt, ht, th \}

@@ -19,7 +19,7 @@ date modified: Friday, August 21st 2026, 9:59:33 am
 
 ## Definition
 
-The [[Loss Function]] can be defined using the [[Manhattan Norm]]
+The [Loss Function](Loss%20Function.md) can be defined using the [Manhattan Norm](../Manhattan%20Norm.md)
 
 $$
 \begin{align}

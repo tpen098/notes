@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:40:40 pm
 
 ## Definition
 
-The [[Norm|Length]] of a [[Random Variable]] $X$, using the [[Covariance]] as the [[Inner Product]], is simply its [[Standard Deviation]]
+The [Length](unrefined/Norm.md) of a [Random Variable](Random%20Variable.md) $X$, using the [Covariance](Covariance.md) as the [Inner Product](Inner%20Product.md), is simply its [Standard Deviation](Standard%20Deviation.md)
 
 $$
 \lVert X \rVert
@@ -19,7 +19,7 @@ $$
 $$
 
 > [!NOTE] Intuition for Length
-> The longer a [[Random Variable]] is, the greater the uncertainty. With that assessment, a [[Norm|Length]] of $0$ means the [[Random Variable]] is deterministic (not actually random).
+> The longer a [Random Variable](Random%20Variable.md) is, the greater the uncertainty. With that assessment, a [Length](unrefined/Norm.md) of $0$ means the [Random Variable](Random%20Variable.md) is deterministic (not actually random).
 
 ## References
 

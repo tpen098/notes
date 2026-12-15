@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 1:24:12 pm
 
 ## Recursive Definition Using Cofactor or Laplace Expansion
 
-Let $A$ be a [[Square Matrix]]. The [[Matrix Determinant]] of $A$ is recursively defined as the following
+Let $A$ be a [Square Matrix](unrefined/Square%20Matrix.md). The [Matrix Determinant](Matrix%20Determinant.md) of $A$ is recursively defined as the following
 
 $$
 		det(A) = |A| = \sum_{j=1}^n (-1)^{(1+j)} a_{1j} M_{1j}
@@ -91,25 +91,25 @@ Let $B$ be the matrix obtained from $A$ by one row operation.
 
 #### Interchange Any Rows
 
-With the row operation: [[Elementary Row Operations#Interchange Any Rows|Interchanging of rows]]
+With the row operation: [Interchanging of rows](Elementary%20Row%20Operations.md#Interchange%20Any%20Rows)
 
 $$det(B) = -det(A)$$
 
 #### Multiply a Row by a Nonzero Constant
 
-With the row operation: [[Elementary Row Operations#Multiply a Row by a Nonzero Constant|Multiplying a Row by a Nonzero Constant]]
+With the row operation: [Multiplying a Row by a Nonzero Constant](Elementary%20Row%20Operations.md#Multiply%20a%20Row%20by%20a%20Nonzero%20Constant)
 
 $$det(B) = kdet(A)$$
 
 #### Add a Multiple of a Row to Another Row
 
-With the row operation: [[Elementary Row Operations#Add a Multiple of a Row to another Row|Adding a multiple of a row to another row]]
+With the row operation: [Adding a multiple of a row to another row](Elementary%20Row%20Operations.md#Add%20a%20Multiple%20of%20a%20Row%20to%20another%20Row)
 
 $$ det(B) = det(A) $$
 
 ## Laplace Expansion Theorem
 
-The [[Matrix Determinant|Determinant]] can be computed using any row or column (as opposed to just using the first row in the previous examples)
+The [Determinant](Matrix%20Determinant.md) can be computed using any row or column (as opposed to just using the first row in the previous examples)
 
 $$
 \begin{align}
@@ -124,7 +124,7 @@ $$
 
 ### Matrix Determinant by Row
 
-Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [[Matrix|matrix]] $A$ is recursively defined with row $x$ as the following
+Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [matrix](Matrix.md) $A$ is recursively defined with row $x$ as the following
 
 $$
 		det(A) = |A| = \sum_{j=1}^n (-1)^{x+j} a_{xj} M_{xj}
@@ -132,7 +132,7 @@ $$
 
 ### Matrix Determinant by Column
 
-Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [[Matrix|matrix]] $A$ is recursively defined with column $y$ as the following
+Let $A = [a_{ij}] \in M_{n \times n} (\mathbb{R})$. The determinant of [matrix](Matrix.md) $A$ is recursively defined with column $y$ as the following
 
 $$
 		det(A) = |A| = \sum_{i=1}^n (-1)^{i+y} a_{iy} M_{iy}

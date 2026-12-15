@@ -9,10 +9,10 @@ date modified: Wednesday, March 13th 2024, 10:51:32 am
 
 ## Definition
 
-A [[Binary Relation]] is a [[Partial Order]] if it is [[Reflexive Relation|Reflexive]], [[Antisymmetric Relation|Antisymmetric]], and [[Transitive Relation|Transitive]] [^1]
+A [Binary Relation](Binary%20Relation.md) is a [Partial Order](Partial%20Order.md) if it is [Reflexive](Reflexive%20Relation.md), [Antisymmetric](Antisymmetric%20Relation.md), and [Transitive](Transitive%20Relation.md) [^1]
 
 > [!example]
-> An example of a [[Partial Order]] is the operation "is a descendant of" assuming an [[Set Membership|Element]] can be a descendant of itself.
+> An example of a [Partial Order](Partial%20Order.md) is the operation "is a descendant of" assuming an [Element](Set%20Membership.md) can be a descendant of itself.
 
 ## References
 

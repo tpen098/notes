@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:57:26 pm
 
 ## Definition
 
-The sum of two, [[Statistical Independence|Independent]], [[Gaussian Distribution|Gaussian]] [[Random Variable|Random Variables]] $X, Y$ is also a [[Gaussian Distribution]] given by the following
+The sum of two, [Independent](Statistical%20Independence.md), [Gaussian](Gaussian%20Distribution.md) [Random Variables](Random%20Variable.md) $X, Y$ is also a [Gaussian Distribution](Gaussian%20Distribution.md) given by the following
 
 $$
 p(x+y) =
@@ -18,7 +18,7 @@ $$
 
 ## Weighted Sum
 
-The weighted sum of two, [[Statistical Independence|Independent]], [[Gaussian Distribution|Gaussian]] [[Random Variable|Random Variables]] $X, Y$ is also a [[Gaussian Distribution]] by $a, b\in \mathbb{R}$ respectively is shown
+The weighted sum of two, [Independent](Statistical%20Independence.md), [Gaussian](Gaussian%20Distribution.md) [Random Variables](Random%20Variable.md) $X, Y$ is also a [Gaussian Distribution](Gaussian%20Distribution.md) by $a, b\in \mathbb{R}$ respectively is shown
 
 $$
 p(ax+by) =

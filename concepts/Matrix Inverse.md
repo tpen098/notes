@@ -136,7 +136,7 @@ $$
 
 ## Using Adjoint and Determinant
 
-Assuming $A$ is an invertible square matrix, the inverse can be solved by taking the [[Matrix Adjoint]] and scaling it with the inverse of the matrix's [[Matrix Determinant|determinant]]
+Assuming $A$ is an invertible square matrix, the inverse can be solved by taking the [Matrix Adjoint](Matrix%20Adjoint.md) and scaling it with the inverse of the matrix's [determinant](Matrix%20Determinant.md)
 
 $$A^{-1} = \dfrac{1}{det(A)} Adj(A)$$
 

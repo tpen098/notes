@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:19:35 pm
 
 ## Statement
 
-Consider a $D$-dimensional [[Vector Space]] $V$ and an $M$-dimensional [[Vector Subspace]] $U \subseteq V$.
+Consider a $D$-dimensional [Vector Space](Vector%20Space.md) $V$ and an $M$-dimensional [Vector Subspace](Vector%20Subspace.md) $U \subseteq V$.
 
 The [[Orthogonal Complement]] of $U$, denoted as $U^{\perp}$ is a $(D-M)$-dimensional subspace of $V$ that contains all vectors in $V$ that are [[Orthogonal]] to every vector in $U$.
 
