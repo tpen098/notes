@@ -36,19 +36,17 @@ $$
 > [!info]
 > By definition, the [[Asymptotic Upper Bound]] also covers for excessively larger $g(n)$. For example, if a running time $r(n) \in O(n^{2})$ then it is also $r(n) \in O(n^{3}), O(n^{4}), \dots$
 
-For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = cn^{2}$
+For a formal example, consider a running time $r(n) = 4 n^{2} + 100 n + 400$ with $g(n) = n^{2}$
 
 $$
 \begin{align}
 r(n) & \leq c n^{2} \\
 4 n^{2} + 100 n + 400 &\leq c n^2 \\
-4 + \frac{100}{n} + \frac{400}{n^{2}} &\leq c \\
-\lim_{ n \to \infty } 4 + \frac{100}{n} + \frac{400}{n^{2}} &\leq \lim_{ n \to \infty } c \\
-4  \leq c
+4 + \frac{100}{n} + \frac{400}{n^{2}} &\leq c
 \end{align}
 $$
 
-Given that the required constant $c$ is viable for the definition, $r(n) \in O(g(n))$
+The left side decreases towards $4$ but is always greater than $4$, so $c = 4$ does not work; any $c > 4$ works for large enough $n$. For example, $c = 504$ with $n_{0} = 1$, or $c = 5$ with $n_{0} = 104$. Given that such constants exist, $r(n) \in O(g(n))$ [^1]
 
 ## Assumptions
 
