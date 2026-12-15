@@ -4,7 +4,7 @@ aliases:
   - Best-Case
   - Best-Case Complexity
 tags:
-  - optimization
+  - computational-thinking
 date created: Thursday, March 14th 2024, 1:41:14 pm
 date modified: Sunday, August 16th 2026, 3:55:08 pm
 ---
