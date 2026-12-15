@@ -20,7 +20,8 @@ The [[Mean|Average]] for all possible values $x \in X$, the [[Conditional Entrop
 
 $$
 H(Y|X)
-	= - \sum_{x \in X} P(x) \log{P(Y|X = x)}
+	= \sum_{x \in X} P(x) H(Y|X = x)
+	= - \sum_{x \in X} \sum_{y \in Y} P(x, y) \log{P(y|x)}
 $$
 
 ## General Bounds
