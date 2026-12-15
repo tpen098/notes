@@ -47,4 +47,4 @@ $$
 ## References
 
 1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. Information Theory, Inference, and Learning Algorithms, p. 45
+2. Information Theory, Inference, and Learning Algorithms, Ch. 2.5, p. 33
