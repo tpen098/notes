@@ -29,7 +29,7 @@ $$
 f: m \geq n \implies f(m) \geq f(n)
 $$
 
-If using a larger [[Function|Input]] results in a strictly smaller [[Function|Value]], then the [[Function]] is [[Monotonicity|Strictly Decreasing]][^1]
+If using a larger [[Function|Input]] results in a strictly smaller [[Function|Value]], then the [[Function]] is [[Monotonicity|Strictly Decreasing]] [^1]
 
 $$
 f: m \gt n \implies f(m) \gt f(n)
@@ -37,4 +37,4 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, p. 63
+[^1]: Introduction to Algorithms, p. 63

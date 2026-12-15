@@ -13,8 +13,7 @@ The [[Regularization|Regularizer]] prevents the overfitting of a [[Machine Learn
 
 ## Examples
 
-Examples of [[Regularization]] included weight penalty, adding noise, inductive bias on the [[Dataset]], sudden dropout of weights mid-training, etc. [^1]
+Examples of [[Regularization]] include weight penalty, adding noise, inductive bias on the [[Dataset]], sudden dropout of weights mid-training, etc. [^1]
 
-## Reference
-
-[1]: Mathematics for Machine Learning, pp. 262-263
+## References
+[^1]: Mathematics for Machine Learning, pp. 262-263

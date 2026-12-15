@@ -15,4 +15,4 @@ A [[Multiset]] $\mathcal{M}$ is a variation of the [[Set]] wherein [[Set Members
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, p. 1153

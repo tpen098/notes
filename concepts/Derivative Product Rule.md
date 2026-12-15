@@ -19,6 +19,4 @@ $$
 
 ## References
 
----
-
-1. [[@Mathematics for Machine Learning]] (ch. 5, 145)
+1. Mathematics for Machine Learning, Ch. 5, p. 145

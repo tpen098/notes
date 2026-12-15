@@ -11,11 +11,9 @@ date modified: Friday, August 21st 2026, 2:00:11 pm
 
 # Matrix Scaling
 
-# Matrix Scaling
-
 ## Statement
 
-Let $A = [b_{ij}] \in M_{m \times n} (\mathbb{R}), r \in \mathbb{R}$. The [[Matrix Scaling|Scalar Multiple]] of $A$ and $r$ is the [[Matrix|]] $rA = [r a_{ij}]$
+Let $A = [b_{ij}] \in M_{m \times n} (\mathbb{R}), r \in \mathbb{R}$. The [[Matrix Scaling|Scalar Multiple]] of $A$ and $r$ is the [[Matrix]] $rA = [r a_{ij}]$
 
 $$
 A = \begin{bmatrix}

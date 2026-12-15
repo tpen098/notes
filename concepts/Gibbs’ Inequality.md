@@ -17,4 +17,4 @@ $$
 
 ## References
 
-1. Information theory, inference, and learning algorithms, p. 46
+1. Information Theory, Inference, and Learning Algorithms, p. 46

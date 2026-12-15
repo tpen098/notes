@@ -20,6 +20,6 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, p. 1153
 
-[2]: Precalculus - Mathematics for Calculus, p. 2
+[^2]: Precalculus - Mathematics for Calculus, p. 2

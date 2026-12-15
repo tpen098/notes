@@ -13,6 +13,6 @@ date modified: Wednesday, March 13th 2024, 9:27:25 am
 
 The [[Real Number|Set of Real Numbers]] $\mathbb{R}$ is the [[Set]] that includes the [[Rational Number|Set of Rational Numbers]], [[Irrational Number|Set of Irrational Numbers]], [[Integer|Set of Integers]], [[Whole Number|Set of Whole Numbers]], and [[Natural Number|Set of Natural Numbers]] [^1]
 
-## ## References
+## References
 
-[1]: Precalculus - Mathematics for Calculus, p. 2
+[^1]: Precalculus - Mathematics for Calculus, p. 2

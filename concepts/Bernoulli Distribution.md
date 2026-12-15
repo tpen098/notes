@@ -72,6 +72,5 @@ $$
 \mu = \frac{1}{1+\exp(-\theta)}
 $$
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, pp. 205-206, 212-213

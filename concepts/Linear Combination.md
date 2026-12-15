@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 10:07:09 am
 
 ---
 
-Consider a [[Vector Space]] $V$ and a finite number of [[Vector Space|Vectors]] $x_1, \ldots, x_k \in V$. Then for every $v \in V$ with the following form is a [[Linear Combination]] of the aforementioned [[Vector Space|Vectors]].
+Consider a [[Vector Space]] $V$ and a finite number of [[Vector Space|Vectors]] $x_1, \ldots, x_k \in V$. Then every $v \in V$ of the following form is a [[Linear Combination]] of the aforementioned [[Vector Space|Vectors]].
 
 $$
 v = \sum_{i=1}^k

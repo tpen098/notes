@@ -12,4 +12,4 @@ An [[Infinite Series]] is the summation of an [[Infinite Sequence]] [^1]
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1140
+[^1]: Introduction to Algorithms, p. 1140

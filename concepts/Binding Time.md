@@ -11,6 +11,5 @@ date modified: Wednesday, August 26th 2026, 8:25:12 pm
 
 The [[Binding Time]] is the time at which a [[Binding]] takes place. [^1]
 
-## Reference
-
-[1]:: Concepts of Programming Language, Ch. 5, p. 227
+## References
+[^1]: Concepts of Programming Languages, Ch. 5, p. 227

@@ -9,6 +9,5 @@ date modified: Wednesday, August 26th 2026, 7:41:47 pm
 
 A [[Tuple Data Type|Tuple]] is an [[Abstract Data Type]] similar to a [[Record]] except its elements are not named. [^1]
 
-## Reference
-
+## References
 [^1]: Concepts of Programming Languages, Ch. 6, pp. 292-293

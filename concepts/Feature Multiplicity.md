@@ -21,6 +21,5 @@ count++
 ++count
 ```
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 1, p. 32
+## References
+[^1]: Concepts of Programming Languages, Ch. 1, p. 32

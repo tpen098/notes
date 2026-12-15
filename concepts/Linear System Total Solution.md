@@ -29,6 +29,6 @@ x=
 \ldots
 $$
 
-References
+## References
 
-1. Mathematics for Machine Learning, Ch.2, pp. 27-33)
+1. Mathematics for Machine Learning, Ch.2, pp. 27-33

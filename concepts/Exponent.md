@@ -49,7 +49,7 @@ $$
 
 ### Exponent Distribution
 
-Given an [[Exponent|Exponential]] $(ab)^n$m, this can be reinterpreted as the product or quotient of two [[Exponent|Exponential]] wherein the [[Exponent]] is distributed to the two components [^1]
+Given an [[Exponent|Exponential]] $(ab)^n$, this can be reinterpreted as the product or quotient of two [[Exponent|Exponential]] wherein the [[Exponent]] is distributed to the two components [^1]
 
 $$
 \begin{align}
@@ -68,4 +68,4 @@ $$
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, pp. 13-14
+[^1]: Precalculus - Mathematics for Calculus, pp. 13-14

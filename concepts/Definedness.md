@@ -11,6 +11,5 @@ date modified: Wednesday, September 30th 2026, 9:02:32 pm
 
 [[Definedness]] is the completeness and precision of the [[Language|Programming Language]]'s official defining documentation. [^1]
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch.1 , p. 41
+## References
+[^1]: Concepts of Programming Languages, Ch.1 , p. 41

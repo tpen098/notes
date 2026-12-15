@@ -9,8 +9,7 @@ date modified: Saturday, October 3rd 2026, 2:14:44 pm
 
 ## Definition
 
-A [[Subprogram Call]] is the explicit request that a specific [[Subprogram]] be executed.
+A [[Subprogram Call]] is the explicit request that a specific [[Subprogram]] be executed. [^1]
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 9, p. 391
+## References
+[^1]: Concepts of Programming Languages, Ch. 9, p. 391

@@ -23,4 +23,4 @@ $$
 
 ## References
 
-[^1] Concepts of Programming Languages, p. 135
+[^1]: Concepts of Programming Languages, Ch. 3, p. 135

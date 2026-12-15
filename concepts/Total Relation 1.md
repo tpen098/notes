@@ -9,6 +9,5 @@ date modified: Wednesday, September 2nd 2026, 2:55:23 pm
 
 A [[Relationship Set]] is [[Total Relation 1|Total]] if every [[Entity]] $e$ in the [[Entity Set]] $E$ must participate in at least one [[Relationship]] in $R$ [^1]
 
-## Reference
-
-[1]: Database System Concepts, p. 255
+## References
+[^1]: Database System Concepts, p. 255

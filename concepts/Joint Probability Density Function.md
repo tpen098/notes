@@ -23,5 +23,5 @@ $$
 
 ## References
 
-[1]: Mathematics for Machine Learning, pp. 181-182
-[2]: Applied Statistics and Probability for Engineers, p. 98
+[^1]: Mathematics for Machine Learning, pp. 181-182
+[^2]: Applied Statistics and Probability for Engineers, p. 98

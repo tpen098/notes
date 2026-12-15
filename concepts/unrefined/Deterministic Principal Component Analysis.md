@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 3:46:33 pm
 
 ## Motivation
 
-The [[Principal Component Analysis]] is an [[Algorithm]] for determining a [[Low-Dimensional Encoding]] and [[Low-Dimensional Decoding]] of a given a [[Dataset]] mainly focusing on the [[Model Input]] $\mathcal{X} = \{ x_{1}, \dots, x_{N} \}, x_{n} \in \mathbb{R}^{D}$, with zero [[Mean]] $\mu = 0$ and a [[Covariance|Covariance Matrix]] as shown
+The [[Principal Component Analysis]] is an [[Algorithm]] for determining a [[Low-Dimensional Encoding]] and [[Low-Dimensional Decoding]] of a given [[Dataset]] mainly focusing on the [[Model Input]] $\mathcal{X} = \{ x_{1}, \dots, x_{N} \}, x_{n} \in \mathbb{R}^{D}$, with zero [[Mean]] $\mu = 0$ and a [[Covariance|Covariance Matrix]] as shown
 
 $$
 S

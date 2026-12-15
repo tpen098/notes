@@ -16,6 +16,5 @@ A [[Character Type]] is a [[Primitive Data Type]] that represent the building bl
 
 Historically, [[ASCII]] was used for [[Character Type|Characters]]. Because of globalization, the [[Unicode]] system was established by the Unicode consortium. Afterwards, the consortium, in cooperation with the International Standards Organization (ISO), developed an extended 4-byte character code system named UCS-4 or UTF-32. [^1]
 
-## Reference
-
-[1]: Concepts of Programming Language, Ch. 6, , pp. 265 - 266
+## References
+[^1]: Concepts of Programming Languages, Ch. 6, pp. 265 - 266

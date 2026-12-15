@@ -9,7 +9,6 @@ date modified: Saturday, October 3rd 2026, 1:36:12 pm
 
 ## Definition
 
-A [[Subprogram]] is a labeled [[Block]] that typically perform instructions towards a common objective or task. It is characterized by having a single entry point, it suspends the calling program unit while running, and it always returns to the caller when it terminates. [^1]
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 9
+A [[Subprogram]] is a labeled [[Block]] that typically performs instructions towards a common objective or task. It is characterized by having a single entry point, it suspends the calling program unit while running, and it always returns to the caller when it terminates. [^1]
+## References
+[^1]: Concepts of Programming Languages, Ch. 9

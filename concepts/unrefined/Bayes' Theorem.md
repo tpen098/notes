@@ -38,6 +38,5 @@ $$
 
 With a subjective, prior knowledge of $\omega$ via $p(\omega)$, a likelihood $p(\theta | \omega)$ that relates $\theta$ and $\omega$, under the _evidence_ $p(\theta)$, a conclusion can be made for $\omega$ given knowledge on $\theta$.
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, p. 185

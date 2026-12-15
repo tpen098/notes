@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:22:18 am
 
 ## Definition
 
-The [[Manhattan Norm]] is a [[Norm]] on $\mathbb{R}^n$ is defined for $x \in \mathbb{R}^n$ as the following
+The [[Manhattan Norm]] is a [[Norm]] on $\mathbb{R}^n$ defined for $x \in \mathbb{R}^n$ as the following
 
 $$
 \lVert x \rVert_1 = \sum_{i=1}^n \lvert x_i \rvert

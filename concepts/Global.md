@@ -11,4 +11,6 @@ date modified: Saturday, October 3rd 2026, 12:18:23 pm
 
 A [[Global]] [[Variable]] is a special type of [[Nonlocal]] [[Variable]] that are visible to most [[Block|Blocks]]. [^1]
 
-[1]: Concepts in Programming Languages, Ch. 5, p. 235
+## References
+
+[^1]: Concepts of Programming Languages, Ch. 5, p. 235

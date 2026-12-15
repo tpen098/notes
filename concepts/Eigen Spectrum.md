@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 9:02:40 pm
 
 ## Definition
 
-For a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, the set of all [Eigenvalues](Eigenvalue%20Equation.md) of $A$ is the called [[Eigen Spectrum]] or just [[Eigen Spectrum|Spectrum]].
+For a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$, the set of all [Eigenvalues](Eigenvalue%20Equation.md) of $A$ is called the [[Eigen Spectrum]] or just [[Eigen Spectrum|Spectrum]].
 
 ## References
 

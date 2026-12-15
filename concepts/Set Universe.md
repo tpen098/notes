@@ -13,4 +13,4 @@ The [[Set Universe]] $U$ is the larger [[Set]] such that all of the other [[Set|
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1155
+[^1]: Introduction to Algorithms, p. 1155

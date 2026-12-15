@@ -25,5 +25,5 @@ A [[Tuple]] is similar to a [[Record]] except the elements are not named. [^2]
 
 ## References
 
-[1]: Introduction to Algorithms, pp. 1156-1157
-[2]: Concepts in Programming Languages, Ch. 6
+[^1]: Introduction to Algorithms, pp. 1156-1157
+[^2]: Concepts of Programming Languages, Ch. 6

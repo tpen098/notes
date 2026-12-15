@@ -53,4 +53,4 @@ $$
 
 ## References
 
-1. [[@Mathematics for Machine Learning]] (pp. 241-242)
+1. Mathematics for Machine Learning, pp. 241-242

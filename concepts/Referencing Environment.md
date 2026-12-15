@@ -12,6 +12,5 @@ date modified: Saturday, October 3rd 2026, 12:13:03 pm
 
 The [[Referencing Environment]] of a [[Statement|Statement]] is the collection of all visible [[Variable|Variables]] in the [[Sentence|Statement]]. [^1]
 
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 5, p. 247
+## References
+[^1]: Concepts of Programming Languages, Ch. 5, p. 247

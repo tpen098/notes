@@ -65,7 +65,7 @@ $$
 
 ## Gauss-Jordan Reduction
 
-1. Perform gaussian , except make sure that the leading entries are 1 via [[Elementary Row Operations#Multiply a Row by a Nonzero Constant|scaling]] to turn the matrix into [[Matrix Row Reduced Row Echelon Form]]
+1. Perform [[Elementary Transformations#Gaussian Elimination|Gaussian Elimination]], except make sure that the leading entries are 1 via [[Elementary Row Operations#Multiply a Row by a Nonzero Constant|scaling]] to turn the matrix into [[Matrix Row Reduced Row Echelon Form]]
 2. For each row from the bottom, add a multiple of the bottom row to the upper rows to turn non-leading entries to zero
 
 ### Example
@@ -102,6 +102,6 @@ $$
 
 ## References
 
-1. Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24)
-2. Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84)
-3. Mathematics for Machine Learning, Ch.2, pp. 22-23)
+1. Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
+2. Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
+3. Mathematics for Machine Learning, Ch.2, pp. 22-23

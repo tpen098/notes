@@ -69,4 +69,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 187-189. 194
+1. Mathematics for Machine Learning, pp. 187-189, 194

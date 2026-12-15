@@ -15,4 +15,4 @@ The [[Null Set|Empty Set]] $\emptyset$ is a [[Set]] with no [[Set Membership|Ele
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, p. 1153

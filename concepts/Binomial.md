@@ -17,4 +17,4 @@ $$
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, p. 25
+[^1]: Precalculus - Mathematics for Calculus, p. 25

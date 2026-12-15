@@ -42,7 +42,7 @@ $$
 p(x|\theta) \propto \exp(\theta ^{\top} \phi(x))
 $$
 
-In this form, the $\theta$ parameters is called the _natural parameters_
+In this form, the $\theta$ parameters are called the _natural parameters_
 
 ## Conjugacy
 
@@ -77,4 +77,4 @@ $$
 
 ---
 
-1. [[@Mathematics for Machine Learning]] (pp. 211-214)
+1. Mathematics for Machine Learning, pp. 211-214

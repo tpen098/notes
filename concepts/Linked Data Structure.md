@@ -9,10 +9,10 @@ date modified: Sunday, August 23rd 2026, 12:55:11 pm
 
 ## Definition
 
-A [[Linked Data Structure]] is a [[Data Structure]] that implements an [[Abstract Data Type]], composed of distinct chunks of [[Memory]] called [[Node|Nodes]] that contain one or more [[Record]], and [[concepts/Pointer|Pointers]] to other [[Node|Nodes]] [^1][^1]
+A [[Linked Data Structure]] is a [[Data Structure]] that implements an [[Abstract Data Type]], composed of distinct chunks of [[Memory]] called [[Node|Nodes]] that contain one or more [[Record]], and [[concepts/Pointer|Pointers]] to other [[Node|Nodes]] [^1][^2]
 
 ## References
 
-[1]: The Algorithm Design Manual, pp. 69, 74
+[^1]: The Algorithm Design Manual, pp. 69, 74
 
-[^1]: Data Structures, pp. 8-9
+[^2]: Data Structures, pp. 8-9

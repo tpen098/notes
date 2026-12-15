@@ -22,7 +22,7 @@ $$
 	=
 	\begin{bmatrix}
 	0 \\ 1 \\ 0 \\
-	\end{bmatrix}
+	\end{bmatrix},
 	e_3
 	=
 	\begin{bmatrix}

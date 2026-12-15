@@ -15,4 +15,4 @@ Given a [[Set]] $\mathcal{S}$, its [[Power Set]] $2^{\mathcal{S}}$ is the [[Set 
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1156
+[^1]: Introduction to Algorithms, p. 1156

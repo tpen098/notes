@@ -15,4 +15,4 @@ The [[Standard Deviation]] $\sigma(x)$ is defined as the [[Root|Square Root]] of
 
 ## References
 
-[1]: Mathematics for Machine Learning, pp. 190
+[^1]: Mathematics for Machine Learning, p. 190

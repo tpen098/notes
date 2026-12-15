@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:04:07 pm
 
 ## Statement
 
-Using [[Bayes' Theorem]], prior knowledge on the distribution of parameters $\theta$ and a given likelihood function leads to a term proportional to the posterior $p(\theta|\mathcal{D})$ Since the [[Probability]] $p(\mathcal{D})$ is not a [[Function]] that's dependent on $\theta$, it does not affect the optimization.
+Using [[Bayes' Theorem]], prior knowledge on the distribution of parameters $\theta$ and a given likelihood function leads to a term proportional to the posterior $p(\theta|\mathcal{D})$. Since the [[Probability]] $p(\mathcal{D})$ is not a [[Function]] that's dependent on $\theta$, it does not affect the optimization.
 
 $$
 p(\theta|\mathcal{D})

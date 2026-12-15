@@ -9,8 +9,8 @@ date modified: Sunday, August 23rd 2026, 12:07:06 pm
 
 ## Definition
 
-A [[Query Operation]] is an operation that returns information from a [[Data Structure]] without modifying it or perform [[Query|Queries]] [^1]
+A [[Query Operation]] is an operation that returns information from a [[Data Structure]] without modifying it, i.e. performs [[Query|Queries]] [^1]
 
 ## References
 
-[1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, p. 250

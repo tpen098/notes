@@ -13,7 +13,7 @@ date modified: Wednesday, September 30th 2026, 11:10:46 pm
 
 ## Definition
 
-The [[Array]] is a fixed-size, homogenous (single [[Data Type]]) [[Contiguous Data Structure]] of [[Set Membership|Elements]] with the same type, defined as a [[Finite Sequence]] of [[Record|Records]] wherein the [[Record|Keys]] are sequential [[concepts/Pointer|Indices]], represented using the [[Whole Number|Set of Whole Numbers]] $\mathbb{W}$ ,[^1] [^3]
+The [[Array]] is a fixed-size, homogeneous (single [[Data Type]]) [[Contiguous Data Structure]] of [[Set Membership|Elements]] with the same type, defined as a [[Finite Sequence]] of [[Record|Records]] wherein the [[Record|Keys]] are sequential [[concepts/Pointer|Indices]], represented using the [[Whole Number|Set of Whole Numbers]] $\mathbb{W}$ [^1] [^3]
 
 ```mermaid
 
@@ -52,6 +52,6 @@ Rather than [[Memory Address|Memory Addresses]], other [[Data Type|Data Types]] 
 
 ## References
 
-[1]: The Algorithm Design Manual, p. 70a
-[2]: Introduction to Algorithms, p. 252
-[3]: Concepts of programming Language, Ch. 6, pp. 274 - 289
+[^1]: The Algorithm Design Manual, p. 70
+[^2]: Introduction to Algorithms, p. 252
+[^3]: Concepts of Programming Languages, Ch. 6, pp. 274 - 289
