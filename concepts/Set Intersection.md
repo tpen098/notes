@@ -69,10 +69,10 @@ $$
 
 ### De Morgan's Law
 
-Given three [[Set|Sets]] $A, B, C$, the [[Set Difference]] of $A$ with the [[Set Intersection]] $B \cup C$ can be distributed to $B, C$ individually by inverting the [[Set Intersection]] to [[Set Union]] [^1]
+Given three [[Set|Sets]] $A, B, C$, the [[Set Difference]] of $A$ with the [[Set Intersection]] $B \cap C$ can be distributed to $B, C$ individually by inverting the [[Set Intersection]] to [[Set Union]] [^1]
 
 $$
-A - (B \cap C) = (A - B) \cup (B - C)
+A - (B \cap C) = (A - B) \cup (A - C)
 $$
 
 Using the [[Set Complement]] definition, the [[#De Morgan's Law]] can be redefined as the distribution of the [[Set Complement]] to the individual [[Set|Sets]] of a [[Set Intersection]] by converting it into a [[Set Union]] [^1]
