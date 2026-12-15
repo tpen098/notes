@@ -1,5 +1,5 @@
 ---
-tags: [mathematics]
+tags: [mathematics, linear-algebra]
 aliases: [Bijective]
 date created: Thursday, September 15th 2022, 10:46:31 pm
 date modified: Sunday, August 16th 2026, 3:44:17 pm
