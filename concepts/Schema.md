@@ -12,4 +12,4 @@ date modified: Friday, August 21st 2026, 8:21:34 pm
 The overall design of the [[Database]] is called the [[Schema|Database Schema]]. It corresponds to the variable declarations and type definitions in a [[Program]]. [^1]
 
 ## References
-[^1]: Database System Concepts, pp. 12-13
+[^1]: Database System Concepts, p. 12

@@ -13,4 +13,4 @@ An [[Attribute]] of an [[Entity]] is a descriptive property possessed by each me
 
 ## References
 [^1]: Database System Concepts, p. 245
-[^2]: Database System Concepts, p. 250
+[^2]: Database System Concepts, p. 249
