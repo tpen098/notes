@@ -4,8 +4,8 @@ aliases:
 tags:
   - computer-organization
 status: refined
-date created: Saturday, August 15th 2026, 10:41:47 pm
-date modified: Sunday, August 23rd 2026, 11:44:06 am
+date created: 2026-08-15T22:41:47
+date modified: 2026-08-23T11:44:06
 ---
 
 # Address Space

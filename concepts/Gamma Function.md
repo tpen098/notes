@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Tuesday, August 18th 2026, 9:18:54 pm
-date modified: Sunday, August 23rd 2026, 11:51:34 am
+date created: 2026-08-18T21:18:54
+date modified: 2026-08-23T11:51:34
 ---
 
 # Gamma Function

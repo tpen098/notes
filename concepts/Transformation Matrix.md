@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Transformation Matrices]
-date created: Friday, September 16th 2022, 9:51:50 am
-date modified: Sunday, August 23rd 2026, 11:56:55 am
+date created: 2022-09-16T09:51:50
+date modified: 2026-08-23T11:56:55
 ---
 
 # Transformation Matrix

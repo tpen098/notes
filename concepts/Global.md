@@ -2,8 +2,8 @@
 aliases: []
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 12:16:48 pm
-date modified: Saturday, October 3rd 2026, 12:18:23 pm
+date created: 2026-10-03T12:16:48
+date modified: 2026-10-03T12:18:23
 ---
 
 # Global

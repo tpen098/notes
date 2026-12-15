@@ -9,8 +9,8 @@ tags:
 status: refined
 Aliases:
   - Domains
-date created: Thursday, October 20th 2022, 4:19:02 pm
-date modified: Thursday, August 20th 2026, 6:20:31 pm
+date created: 2022-10-20T16:19:02
+date modified: 2026-08-20T18:20:31
 ---
 
 # Domain

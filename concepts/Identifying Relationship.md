@@ -2,8 +2,8 @@
 aliases: [Identifying Relationships]
 tags: [database]
 status: refined
-date created: Thursday, September 3rd 2026, 9:00:07 pm
-date modified: Thursday, September 3rd 2026, 9:00:59 pm
+date created: 2026-09-03T21:00:07
+date modified: 2026-09-03T21:00:59
 ---
 
 # Identifying Relationship

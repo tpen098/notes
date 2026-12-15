@@ -4,8 +4,8 @@ aliases:
 tags:
   - computational-thinking
 status: refined
-date created: Thursday, March 14th 2024, 12:34:29 pm
-date modified: Thursday, March 14th 2024, 1:04:32 pm
+date created: 2024-03-14T12:34:29
+date modified: 2024-03-14T13:04:32
 ---
 
 ## Definition

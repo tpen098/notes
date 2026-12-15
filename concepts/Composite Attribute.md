@@ -5,8 +5,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Wednesday, September 2nd 2026, 1:49:17 pm
-date modified: Wednesday, September 2nd 2026, 1:52:33 pm
+date created: 2026-09-02T13:49:17
+date modified: 2026-09-02T13:52:33
 ---
 
 # Composite Attribute

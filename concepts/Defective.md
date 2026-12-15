@@ -2,8 +2,8 @@
 aliases: []
 tags: [linear-algebra]
 status: refined
-date created: Monday, October 17th 2022, 10:17:17 pm
-date modified: Sunday, August 16th 2026, 11:29:59 pm
+date created: 2022-10-17T22:17:17
+date modified: 2026-08-16T23:29:59
 ---
 
 # Defective

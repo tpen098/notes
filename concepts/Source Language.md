@@ -2,8 +2,8 @@
 aliases: [Source Languages]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 9:14:20 pm
-date modified: Wednesday, September 30th 2026, 9:14:29 pm
+date created: 2026-09-30T21:14:20
+date modified: 2026-09-30T21:14:29
 ---
 
 # Source Language

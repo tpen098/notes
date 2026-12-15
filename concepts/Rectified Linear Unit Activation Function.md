@@ -6,8 +6,8 @@ tags:
   - optimization
   - machine-learning
 status: refined
-date created: Monday, October 24th 2022, 1:53:14 pm
-date modified: Friday, August 21st 2026, 2:42:08 pm
+date created: 2022-10-24T13:53:14
+date modified: 2026-08-21T14:42:08
 ---
 
 # Rectified Linear Unit Activation Function

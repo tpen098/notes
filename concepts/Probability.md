@@ -2,8 +2,8 @@
 aliases: [Probabilities, Probability Distribution, Probability Distributions]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 10:09:47 am
-date modified: Friday, August 21st 2026, 2:30:32 pm
+date created: 2022-11-01T10:09:47
+date modified: 2026-08-21T14:30:32
 ---
 
 # Probability

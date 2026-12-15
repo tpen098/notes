@@ -2,8 +2,8 @@
 aliases: []
 tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:35:43 pm
-date modified: Friday, August 21st 2026, 2:29:05 pm
+date created: 2022-10-20T17:35:43
+date modified: 2026-08-21T14:29:05
 ---
 
 # Power Series

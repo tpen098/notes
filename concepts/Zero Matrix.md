@@ -2,8 +2,8 @@
 aliases: [Zero Matrices]
 tags: [linear-algebra]
 status: refined
-date created: Wednesday, October 19th 2022, 12:27:10 pm
-date modified: Sunday, August 23rd 2026, 12:05:43 pm
+date created: 2022-10-19T12:27:10
+date modified: 2026-08-23T12:05:43
 ---
 
 # Zero Matrix

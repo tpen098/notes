@@ -2,8 +2,8 @@
 aliases: [Dynamic Scopes, Dynamic Scoping]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 12:35:22 pm
-date modified: Saturday, October 3rd 2026, 12:39:00 pm
+date created: 2026-10-03T12:35:22
+date modified: 2026-10-03T12:39:00
 ---
 
 # Dynamic Scope

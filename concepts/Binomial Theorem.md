@@ -7,8 +7,8 @@ aliases:
 tags:
   - mathematics/algebra
 status: refined
-date created: Wednesday, March 13th 2024, 12:09:17 pm
-date modified: Tuesday, August 18th 2026, 9:24:31 pm
+date created: 2024-03-13T12:09:17
+date modified: 2026-08-18T21:24:31
 ---
 
 # Binomial Theorem

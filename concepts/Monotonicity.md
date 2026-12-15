@@ -2,8 +2,8 @@
 aliases: [Monotone, Monotonic, Monotonic Function, Monotonically Decreasing, Monotonically Increasing, Strictly Decreasing, Strictly Increasing]
 tags: [mathematics/functions]
 status: refined
-date created: Thursday, March 14th 2024, 2:58:26 pm
-date modified: Thursday, August 13th 2026, 9:22:24 pm
+date created: 2024-03-14T14:58:26
+date modified: 2026-08-13T21:22:24
 ---
 
 # Monotonicity

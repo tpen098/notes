@@ -2,8 +2,8 @@
 aliases: [Negative-Log, Negative-Log Likelihood, Negative-Log Likelihood Function, Negative-Log Likelihood Functions, Negative-Log Function, Negative-Log Functions]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 13th 2022, 12:26:14 pm
-date modified: Friday, August 21st 2026, 2:06:01 pm
+date created: 2022-11-13T12:26:14
+date modified: 2026-08-21T14:06:01
 ---
 
 # Maximum Likelihood Estimation

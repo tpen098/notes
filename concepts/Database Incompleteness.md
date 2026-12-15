@@ -2,8 +2,8 @@
 aliases: [Database Incompleteness, Incompleteness]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 9:34:24 pm
-date modified: Monday, August 31st 2026, 9:38:17 pm
+date created: 2026-08-31T21:34:24
+date modified: 2026-08-31T21:38:17
 ---
 
 # Database Incompleteness

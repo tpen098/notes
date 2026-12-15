@@ -2,8 +2,8 @@
 aliases: [Smooth Function, Smooth Functions, Smoothness]
 tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:17:52 pm
-date modified: Friday, August 21st 2026, 2:57:41 pm
+date created: 2022-10-20T17:17:52
+date modified: 2026-08-21T14:57:41
 ---
 
 # Smooth

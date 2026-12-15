@@ -2,8 +2,8 @@
 aliases: [Database Durability]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 9:46:54 pm
-date modified: Friday, August 21st 2026, 9:48:49 pm
+date created: 2026-08-21T21:46:54
+date modified: 2026-08-21T21:48:49
 ---
 
 # Durability

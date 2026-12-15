@@ -2,8 +2,8 @@
 aliases: [Identifying Entity Sets, Identifying Entity, Identifying Entities, Identifying Set, Identifying Sets]
 tags: [database]
 status: refined
-date created: Thursday, September 3rd 2026, 8:40:48 pm
-date modified: Thursday, September 3rd 2026, 8:59:30 pm
+date created: 2026-09-03T20:40:48
+date modified: 2026-09-03T20:59:30
 ---
 
 # Identifying Entity Set

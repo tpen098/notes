@@ -2,8 +2,8 @@
 aliases: [Gaussian Distributions, Normal Distribution, Gaussian, Normal, Gaussians]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 7:31:45 pm
-date modified: Thursday, August 20th 2026, 6:55:24 pm
+date created: 2022-11-06T19:31:45
+date modified: 2026-08-20T18:55:24
 ---
 
 # Gaussian Distribution

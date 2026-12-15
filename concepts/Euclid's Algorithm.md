@@ -2,8 +2,8 @@
 aliases: []
 tags: [computational-thinking]
 status: refined
-date created: Thursday, August 13th 2026, 8:29:27 pm
-date modified: Sunday, August 23rd 2026, 11:51:03 am
+date created: 2026-08-13T20:29:27
+date modified: 2026-08-23T11:51:03
 ---
 
 # Euclid's Algorithm

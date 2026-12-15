@@ -2,8 +2,8 @@
 aliases: [Random Variable Angles]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 7:26:26 pm
-date modified: Sunday, August 23rd 2026, 11:55:13 am
+date created: 2022-11-06T19:26:26
+date modified: 2026-08-23T11:55:13
 ---
 
 # Random Variable Angle

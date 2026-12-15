@@ -2,8 +2,8 @@
 aliases: []
 tags: [optimization, machine-learning]
 status: refined
-date created: Tuesday, November 15th 2022, 1:44:05 pm
-date modified: Friday, August 21st 2026, 3:47:38 pm
+date created: 2022-11-15T13:44:05
+date modified: 2026-08-21T15:47:38
 ---
 
 # Gradient Descent Momentum

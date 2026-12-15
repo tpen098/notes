@@ -2,8 +2,8 @@
 aliases: []
 tags: [optimization, machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 12:20:47 pm
-date modified: Sunday, August 23rd 2026, 12:05:40 pm
+date created: 2022-11-13T12:20:47
+date modified: 2026-08-23T12:05:40
 ---
 
 # Weight Penalty Regularization

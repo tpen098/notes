@@ -2,8 +2,8 @@
 aliases: [Gaussian Sum]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 9:21:39 pm
-date modified: Thursday, August 20th 2026, 6:57:26 pm
+date created: 2022-11-06T21:21:39
+date modified: 2026-08-20T18:57:26
 ---
 
 # Gaussian Sums

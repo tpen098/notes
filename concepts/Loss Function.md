@@ -7,8 +7,8 @@ tags:
   - optimization
   - machine-learning
 status: refined
-date created: Monday, October 24th 2022, 4:03:26 pm
-date modified: Friday, August 21st 2026, 10:17:59 am
+date created: 2022-10-24T16:03:26
+date modified: 2026-08-21T10:17:59
 ---
 
 # Loss Function

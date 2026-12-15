@@ -2,8 +2,8 @@
 aliases: [Total Participations]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 2:53:30 pm
-date modified: Wednesday, September 2nd 2026, 2:55:23 pm
+date created: 2026-09-02T14:53:30
+date modified: 2026-09-02T14:55:23
 ---
 
 # Total Participation

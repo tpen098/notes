@@ -4,8 +4,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Wednesday, November 2nd 2022, 9:26:28 am
-date modified: Friday, August 21st 2026, 9:56:31 am
+date created: 2022-11-02T09:26:28
+date modified: 2026-08-21T09:56:31
 ---
 
 # Joint Probability Density Function

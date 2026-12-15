@@ -2,8 +2,8 @@
 aliases: [Eigendecompositions]
 tags: [linear-algebra]
 status: refined
-date created: Wednesday, October 19th 2022, 4:09:35 pm
-date modified: Thursday, August 20th 2026, 6:22:34 pm
+date created: 2022-10-19T16:09:35
+date modified: 2026-08-20T18:22:34
 ---
 
 # Eigendecomposition

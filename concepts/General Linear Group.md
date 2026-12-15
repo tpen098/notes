@@ -2,8 +2,8 @@
 aliases: [General Linear Groups]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, August 20th 2026, 7:04:48 pm
-date modified: Thursday, August 20th 2026, 7:06:19 pm
+date created: 2026-08-20T19:04:48
+date modified: 2026-08-20T19:06:19
 ---
 
 # General Linear Group

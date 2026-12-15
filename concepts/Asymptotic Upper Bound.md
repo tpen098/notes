@@ -5,8 +5,8 @@ aliases:
 tags:
   - computational-thinking
 status: refined
-date created: Thursday, March 14th 2024, 1:20:43 pm
-date modified: Sunday, August 16th 2026, 3:55:16 pm
+date created: 2024-03-14T13:20:43
+date modified: 2026-08-16T15:55:16
 ---
 
 # Asymptotic Upper Bound

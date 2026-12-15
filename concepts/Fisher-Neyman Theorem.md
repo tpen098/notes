@@ -5,8 +5,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Wednesday, November 9th 2022, 10:11:14 am
-date modified: Thursday, August 20th 2026, 6:52:33 pm
+date created: 2022-11-09T10:11:14
+date modified: 2026-08-20T18:52:33
 ---
 
 # Fisher-Neyman Theorem

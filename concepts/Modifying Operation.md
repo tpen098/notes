@@ -2,8 +2,8 @@
 aliases: [Modifying Operations]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, March 14th 2024, 11:35:42 am
-date modified: Sunday, August 23rd 2026, 11:54:15 am
+date created: 2024-03-14T11:35:42
+date modified: 2026-08-23T11:54:15
 ---
 
 # Modifying Operation

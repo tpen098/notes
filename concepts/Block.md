@@ -2,8 +2,8 @@
 aliases: [Blocks, Code Block, Code Blocks]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 12:00:20 pm
-date modified: Saturday, October 3rd 2026, 12:02:29 pm
+date created: 2026-10-03T12:00:20
+date modified: 2026-10-03T12:02:29
 ---
 
 # Block

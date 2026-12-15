@@ -2,8 +2,8 @@
 aliases: [Unconstrained Optimizations]
 tags: [optimization]
 status: refined
-date created: Tuesday, November 15th 2022, 2:05:22 pm
-date modified: Friday, August 21st 2026, 3:39:32 pm
+date created: 2022-11-15T14:05:22
+date modified: 2026-08-21T15:39:32
 ---
 
 # Unconstrained Optimization

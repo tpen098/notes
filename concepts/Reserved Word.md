@@ -4,8 +4,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Wednesday, August 26th 2026, 8:05:35 pm
-date modified: Wednesday, August 26th 2026, 8:06:54 pm
+date created: 2026-08-26T20:05:35
+date modified: 2026-08-26T20:06:54
 ---
 
 # Reserved Word

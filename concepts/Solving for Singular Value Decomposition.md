@@ -2,8 +2,8 @@
 aliases: [Solving for Singular Value Decompositions]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, October 20th 2022, 10:21:15 am
-date modified: Friday, August 21st 2026, 2:58:41 pm
+date created: 2022-10-20T10:21:15
+date modified: 2026-08-21T14:58:41
 ---
 
 # Solving for Singular Value Decomposition

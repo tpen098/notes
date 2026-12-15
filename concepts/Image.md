@@ -4,8 +4,8 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Wednesday, March 13th 2024, 11:23:49 am
-date modified: Sunday, August 16th 2026, 4:24:01 pm
+date created: 2024-03-13T11:23:49
+date modified: 2026-08-16T16:24:01
 ---
 
 # Image

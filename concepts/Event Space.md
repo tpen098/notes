@@ -2,8 +2,8 @@
 aliases: [Event Spaces, Event, Events]
 tags: [statistics-probability]
 status: refined
-date created: Tuesday, November 1st 2022, 10:03:31 am
-date modified: Friday, August 21st 2026, 3:01:41 pm
+date created: 2022-11-01T10:03:31
+date modified: 2026-08-21T15:01:41
 ---
 
 # Event Space

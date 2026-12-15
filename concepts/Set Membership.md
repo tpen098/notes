@@ -12,8 +12,8 @@ aliases:
 tags:
   - mathematics/sets
 status: refined
-date created: Tuesday, March 12th 2024, 4:24:02 am
-date modified: Tuesday, March 12th 2024, 4:27:44 am
+date created: 2024-03-12T04:24:02
+date modified: 2024-03-12T04:27:44
 ---
 
 ## Notation

@@ -3,8 +3,8 @@ aliases: []
 tags:
   - mathematics/logic
 status: refined
-date created: Sunday, August 16th 2026, 4:23:34 pm
-date modified: Tuesday, August 18th 2026, 9:40:22 pm
+date created: 2026-08-16T16:23:34
+date modified: 2026-08-18T21:40:22
 ---
 
 # Proof by Contradiction

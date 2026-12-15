@@ -7,8 +7,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Friday, August 21st 2026, 5:45:33 pm
-date modified: Friday, August 21st 2026, 5:49:47 pm
+date created: 2026-08-21T17:45:33
+date modified: 2026-08-21T17:49:47
 ---
 
 # Object-Based Data Model

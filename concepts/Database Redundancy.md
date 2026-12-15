@@ -2,8 +2,8 @@
 aliases: [Database Redundancies, Redundancy]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 9:34:24 pm
-date modified: Monday, August 31st 2026, 9:37:36 pm
+date created: 2026-08-31T21:34:24
+date modified: 2026-08-31T21:37:36
 ---
 
 # Database Redundancy

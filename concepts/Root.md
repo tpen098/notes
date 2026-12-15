@@ -2,8 +2,8 @@
 aliases: [Cube Root, Cube Roots, Roots, Square Root, Square Roots]
 tags: [mathematics/algebra]
 status: refined
-date created: Wednesday, March 13th 2024, 12:54:28 pm
-date modified: Sunday, August 16th 2026, 5:29:51 pm
+date created: 2024-03-13T12:54:28
+date modified: 2026-08-16T17:29:51
 ---
 
 # Root

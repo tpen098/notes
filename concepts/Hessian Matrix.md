@@ -2,8 +2,8 @@
 aliases: [Hessian Matrices]
 tags: [linear-algebra, calculus]
 status: refined
-date created: Sunday, August 16th 2026, 1:18:43 pm
-date modified: Thursday, August 20th 2026, 7:13:27 pm
+date created: 2026-08-16T13:18:43
+date modified: 2026-08-20T19:13:27
 ---
 
 # Hessian Matrix

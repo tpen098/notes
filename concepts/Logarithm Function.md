@@ -13,8 +13,8 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Friday, March 15th 2024, 12:59:21 pm
-date modified: Friday, March 15th 2024, 1:20:03 pm
+date created: 2024-03-15T12:59:21
+date modified: 2024-03-15T13:20:03
 ---
 
 ## Definition

@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Inner Products]
-date created: Tuesday, September 20th 2022, 1:11:56 pm
-date modified: Sunday, August 23rd 2026, 11:53:02 am
+date created: 2022-09-20T13:11:56
+date modified: 2026-08-23T11:53:02
 ---
 
 # Inner Product

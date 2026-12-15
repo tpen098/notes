@@ -2,8 +2,8 @@
 aliases: [Binomial Distributions]
 tags: [statistics-probability]
 status: refined
-date created: Monday, November 7th 2022, 5:44:35 pm
-date modified: Sunday, August 16th 2026, 9:16:44 pm
+date created: 2022-11-07T17:44:35
+date modified: 2026-08-16T21:16:44
 ---
 
 # Binomial Distribution

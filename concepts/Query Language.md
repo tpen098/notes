@@ -2,8 +2,8 @@
 aliases: [Query Languages, Database Query Language, Database Query Languages]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 8:47:28 pm
-date modified: Friday, August 21st 2026, 8:48:30 pm
+date created: 2026-08-21T20:47:28
+date modified: 2026-08-21T20:48:30
 ---
 
 # Query Language

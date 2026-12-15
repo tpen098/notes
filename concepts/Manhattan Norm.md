@@ -2,8 +2,8 @@
 tags: [optimization]
 status: refined
 aliases: [Manhattan Distance]
-date created: Tuesday, September 20th 2022, 1:05:32 pm
-date modified: Friday, August 21st 2026, 10:22:18 am
+date created: 2022-09-20T13:05:32
+date modified: 2026-08-21T10:22:18
 ---
 
 # Manhattan Norm

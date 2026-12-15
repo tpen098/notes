@@ -2,8 +2,8 @@
 aliases: [Foreign Keys, Referencing Relation, Referencing Relations, Referenced Relation, Referenced Relations]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 2:39:02 pm
-date modified: Wednesday, September 2nd 2026, 2:46:49 pm
+date created: 2026-09-02T14:39:02
+date modified: 2026-09-02T14:46:49
 ---
 
 # Foreign Key

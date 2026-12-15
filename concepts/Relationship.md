@@ -2,8 +2,8 @@
 aliases: [Relationships, Association, Associations]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 9:48:32 pm
-date modified: Wednesday, September 2nd 2026, 1:42:27 pm
+date created: 2026-08-31T21:48:32
+date modified: 2026-09-02T13:42:27
 ---
 
 # Relationship

@@ -3,8 +3,8 @@ aliases: []
 tags:
   - machine-learning
 status: refined
-date created: Friday, August 21st 2026, 3:46:04 pm
-date modified: Friday, August 21st 2026, 3:46:23 pm
+date created: 2026-08-21T15:46:04
+date modified: 2026-08-21T15:46:23
 ---
 
 # Low-Dimensional Encoding

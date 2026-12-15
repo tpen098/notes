@@ -6,8 +6,8 @@ aliases:
 tags:
   - computational-thinking
 status: refined
-date created: Thursday, March 14th 2024, 12:58:08 pm
-date modified: Wednesday, September 30th 2026, 11:10:46 pm
+date created: 2024-03-14T12:58:08
+date modified: 2026-09-30T23:10:46
 ---
 
 # Array

@@ -11,8 +11,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Friday, August 21st 2026, 5:41:08 pm
-date modified: Monday, August 31st 2026, 9:49:27 pm
+date created: 2026-08-21T17:41:08
+date modified: 2026-08-31T21:49:27
 ---
 
 # Entity-Relationship Data Model

@@ -2,8 +2,8 @@
 aliases: [Conditional Entropies]
 tags: [statistics-probability, information-theory]
 status: refined
-date created: Monday, September 19th 2022, 7:22:00 pm
-date modified: Sunday, August 16th 2026, 10:59:28 pm
+date created: 2022-09-19T19:22:00
+date modified: 2026-08-16T22:59:28
 ---
 
 # Conditional Entropy
