@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:32:59 pm
 
 ## Definition
 
-The [[Probability Space]] is a model use to describe real-world phenomena, characterized by its [[Sample Space]], [[Event Space]], and [[Probability|Probabilities]]
+The [[Probability Space]] is a model used to describe real-world phenomena, characterized by its [[Sample Space]], [[Event Space]], and [[Probability|Probabilities]]
 
 $$
 (\Omega, \mathcal{A}, P)
