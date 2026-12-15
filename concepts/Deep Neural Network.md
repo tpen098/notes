@@ -9,12 +9,12 @@ date modified: Sunday, August 16th 2026, 11:28:42 pm
 
 ## Mathematical Model
 
-A [[Deep Neural Network]] can be modelled as a series of convolutions as shown
+A [[Deep Neural Network]] can be modelled as a composition of [[Function|Functions]] as shown
 
 $$
 \begin{align}
-y &= (f_k \circ f_{K-1} \circ \dots \circ f_{1})(x) \\
-{}&= f_{K}(f_{K-1}(\dots(f(k))\dots))
+y &= (f_K \circ f_{K-1} \circ \dots \circ f_{1})(x) \\
+{}&= f_{K}(f_{K-1}(\dots(f_{1}(x))\dots))
 \end{align}
 $$
 
