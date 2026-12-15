@@ -13,7 +13,7 @@ date modified: Thursday, August 20th 2026, 6:16:08 pm
 
 ## Derivation from Product Rule
 
-Using [[concepts/Sum Rule|Marginalization]], [[Bayes' Theorem]] can be derived as follows
+Using the [[concepts/Product Rule|Product Rule]], [[Bayes' Theorem]] can be derived as follows
 
 $$
 \begin{align}
