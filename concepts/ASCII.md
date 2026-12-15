@@ -9,7 +9,8 @@ date modified: Wednesday, September 30th 2026, 10:57:27 pm
 
 ## Definition
 
-[[ASCII|American Standard Code for Information Interchange]] ([[ASCII]]) is a seven-bit [[Character Type|Character]] Code system wherein each individual bit represents a unique [[Character Type|Character]]. [^1] However, eight-bits or a byte is often used for convenience.
+[[ASCII|American Standard Code for Information Interchange]] ([[ASCII]]) is a seven-bit [[Character Type|Character]] Code system wherein each of the $2^7 = 128$ code values $0$ to $127$ represents a unique [[Character Type|Character]]. [^1] [^2] However, eight bits or a byte is often used to store each code for convenience. [^2]
 
 ## References
 [^1]: [ASCII](https://www.ascii-code.com/)
+[^2]: Concepts of Programming Languages, Ch. 6.2.3, p. 265
