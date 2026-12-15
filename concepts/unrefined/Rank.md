@@ -19,13 +19,13 @@ $$
 rk(A)
 $$
 
-## Invariance on Matrix Trace
+## Invariance under Matrix Transpose
 
 $$rk(A) = rk(A^{\top})$$
 
 ## Matrix Inversion
 
-[[Matrix Inverse|Matrix inversion]] can only be done ($A$ is invertible) if and only if $rk(A) = n$
+[[Matrix Inverse|Matrix inversion]] can only be done ($A$ is invertible) if and only if $rk(A) = n$ for a [[Square Matrix]] $A \in \mathbb{R}^{n \times n}$
 
 ## References
 
