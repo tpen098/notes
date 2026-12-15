@@ -79,8 +79,8 @@ $$
 
 ## References
 
-[^1]: Introduction to Algorithms, pp. 51, 55-56
+[^1]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 51, 55-56
 
-[^2]: Introduction to Algorithms, pp. 61-62
+[^2]: Introduction to Algorithms, Ch. 3.2, pp. 61-62
 
 [^3]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 52, 56-57
