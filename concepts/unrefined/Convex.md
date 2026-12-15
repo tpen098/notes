@@ -11,20 +11,20 @@ date modified: Friday, August 21st 2026, 3:45:32 pm
 
 ## Definition
 
-Given a real-valued [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$ whose [[Domain]] is in a [[Convex Set]], the [[Function]] is [[Convex]] if $\forall x, y$ in the [[Domain]] of $f$, and for any scalar $0 \leq \theta \leq 1$, the following condition holds
+Given a real-valued [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$ whose [[Domain]] is a [[Convex Set]], the [[Function]] is [[Convex]] if $\forall x, y$ in the [[Domain]] of $f$, and for any scalar $0 \leq \theta \leq 1$, the following condition holds
 
 $$
 f(\theta x + (1 - \theta)y) \leq
 \theta f(x) + (1-\theta)f(y)
 $$
 
-Alternatively, the [[Function]] $f$ is [[Convex]] if and only if for two points $x,y$ the following condition holds
+Alternatively, if $f$ is differentiable, the [[Function]] $f$ is [[Convex]] if and only if for all points $x,y$ in its [[Domain]] the following condition holds
 
 $$
 f(y) \geq f(x) + \nabla_{x}f(x)^{\top} (y-x)
 $$
 
 > [!NOTE] Positive-Semidefiniteness
-> If the [[Hessian Matrix]] $A = \nabla_{x}^2 f$ exists, then $f$ is [[Convex]] if and only if $A$ is positive semidefinite
+> If $f$ is twice differentiable (on an open convex [[Domain]]), then $f$ is [[Convex]] if and only if its [[Hessian Matrix]] $A = \nabla_{x}^2 f(x)$ is [[Symmetric, Positive Semidefinite|positive semidefinite]] at every point $x$ of the [[Domain]]
 >
-> $$\forall x \in V: x^{\top}Ax \geq 0$$
+> $$\forall z \in \mathbb{R}^D: z^{\top}Az \geq 0$$
