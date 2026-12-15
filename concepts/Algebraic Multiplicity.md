@@ -1,8 +1,6 @@
 ---
 aliases: []
 tags:
-  - mathematics
-  - machine-learning
   - linear-algebra
 status: refined
 date created: Monday, October 17th 2022, 8:59:58 pm
