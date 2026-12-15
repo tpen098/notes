@@ -18,4 +18,4 @@ A [[Binary Relation]] $R$ on two [[Set|Sets]] $A, B$ is a [[Subset]] of the [[Ca
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1158
+[^1]: Introduction to Algorithms, p. 1158
