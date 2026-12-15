@@ -9,18 +9,18 @@ date modified: Friday, August 21st 2026, 9:24:39 pm
 
 ## Definition
 
-The [[Database Administrator]] is a [[Database User]] that has central control over a [[Database-Management System]]. [^1]
+The [[Database Administrator]] is the person who has central control over both the data and the [[Program|Programs]] that access those data in a [[Database-Management System]]. The text distinguishes [[Database Administrator|Database Administrators]] from [[Database User|Database Users]]. [^1]
 
 ## Functions
 
 1. [[Schema]] definition
 2. Storage structure and access-method definition
-3. [[Schema]] and physical-organization definition
+3. [[Schema]] and physical-organization modification
 4. Granting of authorization for data access
-5. Routine maintenance
-6. Periodically backing up the database
-7. Ensuring enough storage
-8. Monitoring jobs and performance
+5. Routine maintenance, e.g.
+	- Periodically backing up the database
+	- Ensuring enough free disk space
+	- Monitoring jobs and performance
 
 ## References
 [^1]: Database System Concepts, pp. 24-25.
