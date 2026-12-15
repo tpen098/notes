@@ -13,4 +13,4 @@ A [[Variable]] is a symbol that can represent any [[Function|Value]] from a give
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, p. 25
+[^1]: Precalculus - Mathematics for Calculus, p. 25
