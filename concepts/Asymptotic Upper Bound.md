@@ -1,7 +1,6 @@
 ---
 aliases:
   - Asymptotic Upper Bounds
-  - Worst-Case
   - Worst-Case Complexity
 tags:
   - computational-thinking
