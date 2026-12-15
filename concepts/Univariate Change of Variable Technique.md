@@ -21,7 +21,7 @@ $$
 
 ## Cumulative Distribution Function
 
-Consider a univariate [[Random Variable]] $X$ and an [[System Invertibility|Invertible]] [[Function]] $U$ which gives another [[Random Variable]] $Y=U(X)$. Assuming $x \in [a, b]$, the [[Cumulative Distribution Function]] is defined as the following
+Consider a univariate [[Random Variable]] $X$ and an [[Inverse|Invertible]] [[Function]] $U$ which gives another [[Random Variable]] $Y=U(X)$. Assuming $x \in [a, b]$, the [[Cumulative Distribution Function]] is defined as the following
 
 $$
 F_{Y}(y) = P(Y \leq y)
@@ -73,7 +73,7 @@ f(y) = f_{x}(U^{-1}(y)) \cdot
 \left( \frac{d}{dy} U^{-1}(y) \right)
 $$
 
-If $U$ is strictly decreasing instead, then the derivate term is taken by its absolute value to retain the same expression
+If $U$ is strictly decreasing instead, then the derivative term is taken by its absolute value to retain the same expression
 
 $$
 f(y) =
