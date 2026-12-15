@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:24:26 pm
 
 ## Definition
 
-An [[Entity Set]] is a [[Set]] of [[Entity|Entities]] of the same [[Data Type]] that share the same properties or attributes. [^1]
+An [[Entity Set]] is a [[Set]] of [[Entity|Entities]] of the same type that share the same properties or attributes. [^1]
 
 ## References
 [^1]: Database System Concepts, p. 245
