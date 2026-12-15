@@ -11,12 +11,12 @@ date modified: Friday, March 15th 2024, 1:24:17 pm
 
 ## Definition
 
-If the [[Limit]] of the [[Partial Sum]] as $n$ approaches infinity is the finite [[Function|Value]] $c$, then the [[Infinite Series]] is [[Convergent]] [^1]
+If the [[Limit]] of the [[Partial Sum]] $S_{n} = \sum_{k=1}^{n} a_{k}$ as $n$ approaches infinity is the finite [[Function|Value]] $c$, then the [[Infinite Series]] is [[Convergent]] [^1]
 
 $$
-\lim_{ n \to \infty } S = c
+\lim_{ n \to \infty } S_{n} = c
 $$
 
 ## References
 
-[^1]: Introduction to Algorithms, p. 1140
+[^1]: Introduction to Algorithms, App. A.1, p. 1140
