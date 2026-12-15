@@ -19,30 +19,28 @@ p(x_{i_{1}}, \dots, x_{i_{n}})
 \end{align}
 $$
 
-Where $n_{(i_{1}\dots i_{n})}$ is the number of events with states with $x_{i_{1}}, \dots, _{i_{n}}$ simultaneously, and $N$ is the total number of events.
-
 ## Two-Dimensional Example
 
-Given [[Random Variable|Random Variables]] $X, Y$, the [[Joint Probability Mass Function|Joint Probability]] $P(X=x_{i}, Y=y_{j})$ is given as the cell that intersects $x_i$ and $y_j$.
+Given [[Random Variable|Random Variables]] $X, Y$, the [[Joint Probability Mass Function|Joint Probability]] $P(X=x_{i}, Y=y_{j})$ is given by the cell that intersects $x_i$ and $y_j$. If the array below holds counts, where $n_{ij}$ is the number of events with $X=x_{i}$ and $Y=y_{j}$ simultaneously and $N = \sum_{i, j} n_{ij}$ is the total number of events, then
 
 $$
 P(X=x_{i}, Y=y_{j}) 
-= \frac{\sum p_{(i, j)}}{\sum p}
+= \frac{n_{ij}}{N}
 $$
 
 $$
 \begin{matrix}
 x_{1} \\ x_{2} \\ \vdots \\ x_{m} \\
 \end{matrix}
-\begin{array}{| c | c | c | }
+\begin{array}{| c | c | c | c |}
 \hline
-p_{11} & p_{12} & \dots & p_{1n}\\
+n_{11} & n_{12} & \dots & n_{1n}\\
 \hline
-p_{21} & p_{22} & \dots & p_{2n} \\
+n_{21} & n_{22} & \dots & n_{2n} \\
 \hline
 \vdots & \vdots & \ddots & \vdots \\
 \hline
-p_{m_{1}} & p_{m_{2}} & \dots & p_{mn} \\
+n_{m1} & n_{m2} & \dots & n_{mn} \\
 \hline
 \end{array}
 \atop
