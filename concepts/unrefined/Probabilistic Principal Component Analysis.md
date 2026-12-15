@@ -13,7 +13,7 @@ Given a [[Model Input]] [[Independent and Identically Distributed|IID Dataset]] 
 
 $$
 S
-= \frac{1}{N} \sum_{n=1}^N x_{n} x^{\top},
+= \frac{1}{N} \sum_{n=1}^N x_{n} x_{n}^{\top}
 = \frac{1}{N} X X^{\top}
 , X \in \mathbb{R}^{D \times N}
 $$
