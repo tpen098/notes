@@ -11,6 +11,5 @@ date modified: Thursday, September 3rd 2026, 8:56:49 pm
 
 [[Discriminator Attribute|Discriminator Attributes]] are [[Primary Key|Primary Keys]] of an [[Identifying Entity Set|Identifying Set]] and additional [[Attribute|Attributes]], used to uniquely identify a [[Weak Entity Set]]. [^1]
 
-## Reference
-
-[1]: Database System Concepts, p. 259
+## References
+[^1]: Database System Concepts, p. 259
