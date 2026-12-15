@@ -17,6 +17,5 @@ The [[Numeric Type]] is a [[Primitive Data Type]] to represent numbers, often va
 > [!NOTE]
 > The most common [[Primitive Data Type]] is the [[Integer]] [[Data Type]]
 
-## Reference
-
-[1]: Concepts of Programming Language, Ch. 6, pp. 262 - 264
+## References
+[^1]: Concepts of Programming Languages, Ch. 6, pp. 262 - 264
