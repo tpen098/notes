@@ -20,4 +20,4 @@ $$
 > An example of a [[Symmetric Relation|Symmetric]] [[Binary Relation]] is the equality operator $=$ but not the other operators $\geq, \leq, \gt, \lt$.
 ## References
 
-[1]: Introduction to Algorithms, p. 1159
+[^1]: Introduction to Algorithms, p. 1159
