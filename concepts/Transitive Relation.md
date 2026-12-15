@@ -3,7 +3,7 @@ aliases:
   - Transitive
   - Transitive Relations
 tags:
-  - mathematics
+  - mathematics/relations
 date created: Wednesday, March 13th 2024, 10:17:29 am
 date modified: Wednesday, March 13th 2024, 10:33:07 am
 ---

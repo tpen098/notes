@@ -3,7 +3,7 @@ aliases:
   - Reflexive
   - Reflexive Relations
 tags:
-  - mathematics
+  - mathematics/relations
 date created: Wednesday, March 13th 2024, 10:06:12 am
 date modified: Wednesday, March 13th 2024, 10:20:04 am
 ---
