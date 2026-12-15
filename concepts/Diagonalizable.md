@@ -15,7 +15,7 @@ $$
 D = P^{-1}AP
 $$
 
-## Diagonalizability of Similar Matrices
+## Diagonalizability of Symmetric Matrices
 
 All [[Symmetric Matrix|Symmetric Matrices]] are [[Diagonalizable]]
 
