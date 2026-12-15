@@ -27,8 +27,8 @@ A _prior_ is a [[Conjugate Prior|Conjugate]] for the _likelihood_ if it has the 
 
 | Likelihood                 | Conjugate Prior           | Posterior                 |
 | -------------------------- | ------------------------- | ------------------------- |
-| [[Bernoulli Distribution]] | [[Beta Distribution]]     | [[Beta Distribution]]     |
-| [[Binomial Distribution]]  | [[Beta Distribution]]     | [[Beta Distribution]]     |
+| [[Bernoulli Distribution]] | [[Beta Distribution]]     | [[Beta Distribution]] ([[Beta-Bernoulli Conjugacy\|derivation]])     |
+| [[Binomial Distribution]]  | [[Beta Distribution]]     | [[Beta Distribution]] ([[Beta-Binomial Conjugacy\|derivation]])     |
 | [[Gaussian Distribution]] (known variance)  | [[Gaussian Distribution]] (on the mean) | [[Gaussian Distribution]] |
 
 ## References
