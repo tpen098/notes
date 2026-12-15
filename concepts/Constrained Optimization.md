@@ -1,5 +1,5 @@
 ---
-aliases: [Primal Problem, Lagrangian]
+aliases: [Primal Problem]
 tags: [optimization]
 status: refined
 date created: Tuesday, November 15th 2022, 2:04:13 pm
