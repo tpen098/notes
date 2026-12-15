@@ -29,7 +29,7 @@ A _prior_ is a [[Conjugate Prior|Conjugate]] for the _likelihood_ if it has the 
 | -------------------------- | ------------------------- | ------------------------- |
 | [[Bernoulli Distribution]] | [[Beta Distribution]]     | [[Beta Distribution]]     |
 | [[Binomial Distribution]]  | [[Beta Distribution]]     | [[Beta Distribution]]     |
-| [[Gaussian Distribution]]  | [[Gaussian Distribution]] | [[Gaussian Distribution]] |
+| [[Gaussian Distribution]] (known variance)  | [[Gaussian Distribution]] (on the mean) | [[Gaussian Distribution]] |
 
 ## References
 
