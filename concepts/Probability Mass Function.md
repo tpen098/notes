@@ -18,8 +18,7 @@ All outputs of the [[Probability Mass Function]] is within the range $[0, 1]$ an
 $$
 \begin{align}
 \forall x_{i} \in \mathcal{T}&: 0 \leq f(x_i) \leq 1 \\
-\forall x_{i} \in \mathcal{T}&: \sum_{i=1}^{n} f(x_{i}) = 1 \\
-
+&\sum_{x_{i} \in \mathcal{T}} f(x_{i}) = 1
 \end{align}
 $$
 
