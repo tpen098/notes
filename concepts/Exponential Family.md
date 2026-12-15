@@ -1,5 +1,5 @@
 ---
-aliases: [Exponential Distribution, Exponental Distributions]
+aliases: [Exponental Distributions]
 tags: [statistics-probability]
 status: refined
 date created: Wednesday, November 9th 2022, 11:08:21 am
