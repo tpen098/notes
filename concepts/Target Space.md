@@ -1,5 +1,5 @@
 ---
-aliases: [Target Spaces, Targets, Outcome, Outcomes, State, States]
+aliases: [Target Spaces, Targets, State, States]
 tags: [statistics-probability]
 status: refined
 date created: Tuesday, November 1st 2022, 10:18:15 am
