@@ -21,7 +21,7 @@ $$
 The following [[Matrix|matrix]] defined below is the [[Transformation Matrix]] of $\Phi$ (with respect to the [[Ordered Basis]] $B$ of $V$ and $C$ of $W$).
 
 $$
-A_{\Phi}(i, j) = \alpha_{ij}
+A_{\Phi}(i, j) = a_{ij}
 $$
 
 If $\hat{x}$ is the coordinate [[Vector Space|Vector]] of $x \in V$ with respect to $B$ and $\hat{y}$ is the coordinate vector of $y = \Phi(x) \in W$ with respect to $C$, then the following can be used to map coordinates with respect to the [[Ordered Basis]] in $V$ to coordinates with respect to an ordered basis in $W$
@@ -32,16 +32,16 @@ $$
 
 ### Example
 
-Consider a [[Homomorphism#Homomorphism|homomorphism]] $a\Phi: V \rightarrow W$ with [[Ordered Basis]] $B = (b_1, \ldots, b_3)$ of $V$ and $C = (c_1, \ldots, c_4)$ of $W$ with the following:
+Consider a [[Homomorphism#Homomorphism|homomorphism]] $\Phi: V \rightarrow W$ with [[Ordered Basis]] $B = (b_1, \ldots, b_3)$ of $V$ and $C = (c_1, \ldots, c_4)$ of $W$ with the following:
 
 $$
 \begin{align}
 \Phi(b_1) &=
-	c_1 - c_2 + 3c_3 - c4 \\
+	c_1 - c_2 + 3c_3 - c_4 \\
 \Phi(b_2) &=
-	2c_1 + c_2 + 7c_3 + 2c4 \\
+	2c_1 + c_2 + 7c_3 + 2c_4 \\
 \Phi(b_3) &=
-	3c_2 + c_3 +4 c4 \\
+	3c_2 + c_3 +4 c_4 \\
 \end{align}
 $$
 
@@ -51,7 +51,7 @@ $$
 A_{\Phi}
 =
 \begin{bmatrix}
-	\alpha_1, \alpha_2, \alpha_3, \alpha_4
+	\alpha_1 & \alpha_2 & \alpha_3
 \end{bmatrix}
 =
 \begin{bmatrix}
