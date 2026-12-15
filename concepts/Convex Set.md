@@ -3,7 +3,6 @@ aliases:
   - Convex Sets
 tags:
   - optimization
-  - mathematics
 status: refined
 date created: Tuesday, November 15th 2022, 3:12:06 pm
 date modified: Friday, August 21st 2026, 3:47:58 pm

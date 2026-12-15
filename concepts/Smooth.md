@@ -1,6 +1,6 @@
 ---
 aliases: [Smooth Function, Smooth Functions, Smoothness]
-tags: [mathematics, calculus]
+tags: [calculus]
 status: refined
 date created: Thursday, October 20th 2022, 5:17:52 pm
 date modified: Friday, August 21st 2026, 2:57:41 pm

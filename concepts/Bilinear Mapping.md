@@ -3,7 +3,6 @@ aliases:
   - Bilinear
   - Bilinear Mappings
 tags:
-  - mathematics
   - linear-algebra
 status: refined
 date created: Tuesday, September 20th 2022, 1:14:00 pm

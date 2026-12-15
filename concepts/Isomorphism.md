@@ -1,6 +1,6 @@
 ---
 aliases: [Isomorphisms]
-tags: [mathematics, linear-algebra]
+tags: [linear-algebra]
 status: refined
 date created: Friday, September 16th 2022, 9:19:37 am
 date modified: Friday, August 21st 2026, 9:54:15 am

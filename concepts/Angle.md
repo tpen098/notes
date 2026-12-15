@@ -1,6 +1,5 @@
 ---
 tags:
-  - mathematics
   - linear-algebra
 status: refined
 aliases:
