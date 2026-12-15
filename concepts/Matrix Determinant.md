@@ -44,7 +44,7 @@ $$
 $$
 \begin{align}
 det(A)
-&= a_{11}A_{11} - a_{12}A_{12} \\
+&= a_{11}M_{11} - a_{12}M_{12} \\
 &= a_{11}a_{22} - a_{12}a_{21}
 \end{align}
 $$
@@ -62,7 +62,7 @@ $$
 $$
 \begin{align}
 	det(A)
-	&= a_{11}A_{11} - a_{11}A_{11} + a_{11}A_{11} \\
+	&= a_{11}M_{11} - a_{12}M_{12} + a_{13}M_{13} \\
 	&= a_{11}
 		\begin{vmatrix} a_{22} & a_{23} \\ a_{32} & a_{33} \end{vmatrix}
 		-a_{12}
@@ -112,8 +112,8 @@ The [[Matrix Determinant|Determinant]] can be computed using any row or column (
 $$
 \begin{align}
 det(A)
-	&= a_{i1} A_{i1} - a_{i2} A_{i2} + \ldots \\
-	&= a_{1j} A_{1j} - a_{2j} A_{2j} + \ldots
+	&= a_{i1} C_{i1} + a_{i2} C_{i2} + \ldots + a_{in} C_{in} \\
+	&= a_{1j} C_{1j} + a_{2j} C_{2j} + \ldots + a_{nj} C_{nj}
 \end{align}
 $$
 
