@@ -17,4 +17,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, p. 239
+[^1]: Mathematics for Machine Learning, p. 239
