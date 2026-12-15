@@ -25,7 +25,7 @@ $$
 $$
 
 > [!NOTE]+
-> Setting the prior formula with $m=1$ reverts the problem back to the initial form.
+> Setting the prior formula with $m=0$ reverts the problem back to the initial form.
 
 ## Common Ratio is One
 
