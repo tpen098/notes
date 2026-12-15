@@ -12,7 +12,7 @@ date modified: Sunday, August 16th 2026, 4:29:55 pm
 
 ## Definition
 
-The [[Natural Exponent]] is an [[Exponent|Exponential]] [[concepts/Expression]] with the [[Exponent|Base]] being [[Euler's Number]] $e$ and a constant [[Exponent]] $x$ [^1]
+The [Natural Exponent](Natural%20Exponent.md) is an [Exponential](Exponent.md) [Expression](Expression.md) with the [Base](Exponent.md) being [Euler's Number](Euler%27s%20Number.md) $e$ and a constant [Exponent](Exponent.md) $x$ [^1]
 
 $$
 e^{x}

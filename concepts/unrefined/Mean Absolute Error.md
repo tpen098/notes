@@ -13,7 +13,7 @@ date modified: Friday, August 21st 2026, 2:06:53 pm
 
 ## Definition
 
-The [[Loss Function]] can be defined as the [[Mean]] of the [[Least Absolute Error|L1 Loss]] by batch size $b_n$
+The [Loss Function](Loss%20Function.md) can be defined as the [Mean](../Mean.md) of the [L1 Loss](Least%20Absolute%20Error.md) by batch size $b_n$
 
 $$
 

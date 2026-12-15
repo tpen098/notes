@@ -11,13 +11,13 @@ date modified: Thursday, August 20th 2026, 6:16:30 pm
 
 ## Definition
 
-Consider a [[Binomial Distribution]] $x \sim Bin(N, \mu)$, defined as follows
+Consider a [Binomial Distribution](../Binomial%20Distribution.md) $x \sim Bin(N, \mu)$, defined as follows
 
 $$
 p(x|N, \mu) = {N \choose x} \mu^{x} (1-\mu)^{N-x}
 $$
 
-If a [[Beta Distribution]] was set as the _prior_ on parameter $\mu \sim Beta(\alpha, \beta)$, defined with the [[Gamma Function]] as the following:
+If a [Beta Distribution](../Beta%20Distribution.md) was set as the _prior_ on parameter $\mu \sim Beta(\alpha, \beta)$, defined with the [Gamma Function](../Gamma%20Function.md) as the following:
 
 $$
 p(\mu|\alpha, \beta) =
@@ -26,7 +26,7 @@ p(\mu|\alpha, \beta) =
 \mu^{\alpha-1}(1-\mu)^{\beta-1}
 $$
 
-The _posterior_ by [[Conjugate Prior|Conjugacy]] can be computed as the following
+The _posterior_ by [Conjugacy](Conjugate%20Prior.md) can be computed as the following
 
 $$
 \begin{align}

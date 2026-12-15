@@ -11,13 +11,13 @@ date modified: Friday, March 15th 2024, 12:27:36 pm
 
 ## Definition
 
-For any [[Real Number]] $x$, the [[Ceiling]] is an [[concepts/Expression]] $\lceil x \rceil$ defined as the smallest [[Integer]] greater than or equal to $x$ [^1]
+For any [Real Number](Real%20Number.md) $x$, the [Ceiling](Ceiling.md) is an [Expression](Expression.md) $\lceil x \rceil$ defined as the smallest [Integer](Integer.md) greater than or equal to $x$ [^1]
 
 ## Properties
 
 ### Inversion to Floor
 
-Given a [[Real Number]] $x$, the negative of a [[Ceiling]] is the [[Floor]] of the negative of $x$ [^1]
+Given a [Real Number](Real%20Number.md) $x$, the negative of a [Ceiling](Ceiling.md) is the [Floor](Floor.md) of the negative of $x$ [^1]
 
 $$
 - \lceil x \rceil = \lfloor - x \rfloor 
@@ -25,7 +25,7 @@ $$
 
 ### Exclusion
 
-Given [[Real Number|Real Numbers]] $x, n$, the [[Ceiling]] $\lceil n + x \rceil$ can be simplified to $n$ plus the [[Ceiling]] of $x$ [^1]
+Given [Real Numbers](Real%20Number.md) $x, n$, the [Ceiling](Ceiling.md) $\lceil n + x \rceil$ can be simplified to $n$ plus the [Ceiling](Ceiling.md) of $x$ [^1]
 
 $$
 \lceil n+x \rceil = n + \lceil x \rceil  

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 8:46:57 pm
 
 ## Definition
 
-The [[Nonprocedural Data-Manipulation Language]] is a [[Data-Manipulation Language]] that requires the user to specify what data is needed without specifying how to get those data. [^1]
+The [Nonprocedural Data-Manipulation Language](Nonprocedural%20Data-Manipulation%20Language.md) is a [Data-Manipulation Language](Data-Manipulation%20Language.md) that requires the user to specify what data is needed without specifying how to get those data. [^1]
 
 ## References
 [^1]: Database System Concepts, p. 15

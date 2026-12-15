@@ -9,11 +9,11 @@ date modified: Thursday, October 1st 2026, 6:19:12 pm
 
 ## Definition
 
-An [[Explicit Heap-Dynamic Variable]] are nameless or abstract [[Memory]] that are [[Allocation|Allocated]] and [[Deallocation|Deallocated]] by explicit, run-time instructions written by the programmer. These can only be [[Allocation|Allocated]] and [[Deallocation|Deallocated]] through [[Pointer|Pointers]] or [[Reference Data Type|References]] [^1]
+An [Explicit Heap-Dynamic Variable](Explicit%20Heap-Dynamic%20Variable.md) are nameless or abstract [Memory](unrefined/Memory.md) that are [Allocated](Allocation.md) and [Deallocated](Deallocation.md) by explicit, run-time instructions written by the programmer. These can only be [Allocated](Allocation.md) and [Deallocated](Deallocation.md) through [Pointers](Pointer.md) or [References](Reference%20Data%20Type.md) [^1]
 
 
 > [!Example] Example
-> An example of an [[Explicit Heap-Dynamic Variable]] are variables in C, assigned using `malloc`
+> An example of an [Explicit Heap-Dynamic Variable](Explicit%20Heap-Dynamic%20Variable.md) are variables in C, assigned using `malloc`
 
 
 ## References

@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 12:29:49 pm
 
 # Machine Domain
 
-The [[Machine Domain]] is the domain of the problem-solving process that describes a storage medium consisting of serially arranged bits that are organized into [[Address Space|Address Spaces]], and [[Central Processing Unit|Processors]] that allow basic operations [^1]
+The [Machine Domain](Machine%20Domain.md) is the domain of the problem-solving process that describes a storage medium consisting of serially arranged bits that are organized into [Address Spaces](Address%20Space.md), and [Processors](Central%20Processing%20Unit.md) that allow basic operations [^1]
 
 ```mermaid
 flowchart TD

@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:58:51 pm
 
 ## Definition
 
-Consider a [[Vector Space]] $V = (\mathcal{V}, +, \cdot)$ and a [[Set]] of [[Vector Space|Vectors]] $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. If every [[Vector Space|Vector]] $v \in \mathcal{V}$ can be expressed as a [[Linear Combination]] of $x_1, \ldots, x_k$, then $\mathcal{A}$ is a [[Generating Set]] of $V$.
+Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a [Set](Set.md) of [Vectors](Vector%20Space.md) $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. If every [Vector](Vector%20Space.md) $v \in \mathcal{V}$ can be expressed as a [Linear Combination](Linear%20Combination.md) of $x_1, \ldots, x_k$, then $\mathcal{A}$ is a [Generating Set](Generating%20Set.md) of $V$.
 
 ## References
 

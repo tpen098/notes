@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:30:04 pm
 
 ## Definition
 
-The [[Lifetime]] of a [[Program Variable]] is the time during which the [[Program Variable]] is [[Binding|Bound]] to a specific [[Memory]]. [^1]
+The [Lifetime](Lifetime.md) of a [Program Variable](Program%20Variable.md) is the time during which the [Program Variable](Program%20Variable.md) is [Bound](Binding.md) to a specific [Memory](unrefined/Memory.md). [^1]
 
 
 ## References

@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 11:25:03 pm
 
 ## Definition
 
-Given a [[Random Variable]] $X$ of a continuous [[Target Space]], the [[Cumulative Distribution Function]] of $X \in \mathbb{R}$ with state $x \in \mathcal{T}$ is defined as the following
+Given a [Random Variable](Random%20Variable.md) $X$ of a continuous [Target Space](Target%20Space.md), the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) of $X \in \mathbb{R}$ with state $x \in \mathcal{T}$ is defined as the following
 
 $$
 \begin{align}
@@ -22,7 +22,7 @@ $$
 
 ## Definition Using the Probability Density Function
 
-Alternatively, the [[Cumulative Distribution Function]] can be thought of as a [[Probability Density Function]] with ranges $(-\infty, x]$.
+Alternatively, the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) can be thought of as a [Probability Density Function](Probability%20Density%20Function.md) with ranges $(-\infty, x]$.
 
 $$
 \begin{align}

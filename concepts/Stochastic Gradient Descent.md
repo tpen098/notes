@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:16:51 pm
 
 ## Definition
 
-In standard [[Gradient Descent]], the entire [[Dataset]] is used to estimate the [[Partial Derivative|Gradient]] of a [[Function]] to determine its minimum. If the [[Dataset]] is too large, the [[Gradient Descent]] can opt to use random samples of the [[Dataset]], _mini-batch_, for an approximation of the [[Partial Derivative|Gradient]] instead. [^1]
+In standard [Gradient Descent](Gradient%20Descent.md), the entire [Dataset](Dataset.md) is used to estimate the [Gradient](Partial%20Derivative.md) of a [Function](Function.md) to determine its minimum. If the [Dataset](Dataset.md) is too large, the [Gradient Descent](Gradient%20Descent.md) can opt to use random samples of the [Dataset](Dataset.md), _mini-batch_, for an approximation of the [Gradient](Partial%20Derivative.md) instead. [^1]
 
 $$
 \begin{align}

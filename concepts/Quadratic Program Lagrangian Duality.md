@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:37:51 pm
 
 ## Derivation
 
-The [[Constrained Optimization|Lagrangian]] of a [[Quadratic Program]] is given as the following
+The [Lagrangian](Constrained%20Optimization.md) of a [Quadratic Program](Quadratic%20Program.md) is given as the following
 
 $$
 \begin{align}
@@ -24,13 +24,13 @@ $$
 \end{align}
 $$
 
-If the [[Derivative]] of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
+If the [Derivative](Derivative.md) of both sides were taken with respect to $\theta$ for minimization, then the equation takes the following form
 
 $$
 Q\theta + (c+A^{\top}\lambda) = 0
 $$
 
-Assuming $Q$ is [[Matrix Inverse|Invertible]], the form changes to the following
+Assuming $Q$ is [Invertible](Matrix%20Inverse.md), the form changes to the following
 
 $$
 \theta = 0Q^{-1}(c+A^{\top}\lambda)
@@ -38,7 +38,7 @@ $$
 
 ## Definition
 
-Substituting the value of $\theta$ into the [[Constrained Optimization|Lagrangian]], the [[Lagrangian Duality]] takes the following form
+Substituting the value of $\theta$ into the [Lagrangian](Constrained%20Optimization.md), the [Lagrangian Duality](Lagrangian%20Duality.md) takes the following form
 
 $$
 \begin{align}

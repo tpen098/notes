@@ -15,7 +15,7 @@ date modified: Saturday, October 3rd 2026, 2:30:36 pm
 
 ## Definition
 
-[[Subprogram Parameter|Subprogram Parameters]] are [[Variable|Variables]] provided to a [[Subprogram]] in the [[Subprogram Definition]]. The placeholder variables are called [[Subprogram Parameter|Formal Parameters]] while the actual values and [[Programming Expression|Programming Expressions]] provided are the [[Subprogram Parameter|Actual Parameters]].  [^1]
+[Subprogram Parameters](Subprogram%20Parameter.md) are [Variables](Variable.md) provided to a [Subprogram](Subprogram.md) in the [Subprogram Definition](Subprogram%20Definition.md). The placeholder variables are called [Formal Parameters](Subprogram%20Parameter.md) while the actual values and [Programming Expressions](Programming%20Expression.md) provided are the [Actual Parameters](Subprogram%20Parameter.md).  [^1]
 
 ## References
 [^1]: Concepts of Programming Languages, Ch. 9, pp. 393 - 397

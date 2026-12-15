@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:58:02 am
 
 ## Definition
 
-For the [[Linear Mapping]] $\Phi: V \rightarrow W$, the [[Kernel]] or [[Kernel|null space]] is the [[Set]] of [[Vector Space|Vectors]] $v \in V$ that $\Phi$ maps onto the neutral element $\bf{0}_W \in W$
+For the [Linear Mapping](Linear%20Mapping.md) $\Phi: V \rightarrow W$, the [Kernel](Kernel.md) or [null space](Kernel.md) is the [Set](Set.md) of [Vectors](Vector%20Space.md) $v \in V$ that $\Phi$ maps onto the neutral element $\bf{0}_W \in W$
 
 $$
 ker(\Phi) := \Phi^{-1}(0_W)
@@ -18,12 +18,12 @@ ker(\Phi) := \Phi^{-1}(0_W)
 $$
 
 > [!note]
-> The [[Kernel]] is the general solution to the [[Linear System General Solution|homogeneous system of linear equations]] $Ax = 0$
+> The [Kernel](Kernel.md) is the general solution to the [homogeneous system of linear equations](Linear%20System%20General%20Solution.md) $Ax = 0$
 
 ## Properties
 
-- It's always true that $\Phi(0_V) = 0_W$ so $0_V \in ker(\Phi)$. The [[Kernel|Null Space]] is never empty
-- $ker(\Phi) \subseteq V$ is a [[Vector Subspace]] of $V$
+- It's always true that $\Phi(0_V) = 0_W$ so $0_V \in ker(\Phi)$. The [Null Space](Kernel.md) is never empty
+- $ker(\Phi) \subseteq V$ is a [Vector Subspace](Vector%20Subspace.md) of $V$
 
 ## References
 

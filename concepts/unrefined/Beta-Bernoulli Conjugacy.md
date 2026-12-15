@@ -11,21 +11,21 @@ date modified: Tuesday, August 18th 2026, 9:20:43 pm
 
 ## Definition
 
-Let $x \in \{ 0, 1 \}$ be distributed according to the [[Bernoulli Distribution]]
+Let $x \in \{ 0, 1 \}$ be distributed according to the [Bernoulli Distribution](../Bernoulli%20Distribution.md)
 
 $$
 p(x| \theta) = \theta^x(1-\theta)^{1-x},
 \theta \in [0, 1]
 $$
 
-If the parameter $\theta$ is distributed according to a [[Beta Distribution]] with parameters $\alpha, \beta$ as shown
+If the parameter $\theta$ is distributed according to a [Beta Distribution](../Beta%20Distribution.md) with parameters $\alpha, \beta$ as shown
 
 $$
 p(\theta| \alpha, \beta)
 \propto \theta^x(1-\theta)^{1-x}
 $$
 
-Then the _posterior_ by [[Conjugate Prior|Conjugacy]] can be computed as the following
+Then the _posterior_ by [Conjugacy](Conjugate%20Prior.md) can be computed as the following
 
 $$
 \begin{align}

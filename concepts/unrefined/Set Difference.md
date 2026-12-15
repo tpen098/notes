@@ -13,7 +13,7 @@ date modified: Tuesday, August 18th 2026, 9:41:55 pm
 
 ## Definition
 
-The [[Set Difference]] between two [[Set|Sets]] $A, B$ is defined as the [[Set]] wherein the [[Set Membership|Elements]] are [[Set Membership|included]] in [[Set]] $A$ but not in [[Set]] $B$ [^1]
+The [Set Difference](Set%20Difference.md) between two [Sets](../Set.md) $A, B$ is defined as the [Set](../Set.md) wherein the [Elements](../Set%20Membership.md) are [included](../Set%20Membership.md) in [Set](../Set.md) $A$ but not in [Set](../Set.md) $B$ [^1]
 
 $$
 A - B = \{ x: x \in A, x \not\in B\}
@@ -21,7 +21,7 @@ $$
 
 ## Associativity Law
 
-Given two [[Set|Sets]] m
+Given two [Sets](../Set.md) m
 
 ## References
 

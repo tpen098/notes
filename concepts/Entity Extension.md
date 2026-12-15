@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:24:28 pm
 
 ## Definition
 
-An [[Entity Extension]] is the [[Set Membership]] between [[Entity Set|Entity Sets]] [^1]
+An [Entity Extension](Entity%20Extension.md) is the [Set Membership](Set%20Membership.md) between [Entity Sets](Entity%20Set.md) [^1]
 
 ## References
 [^1]: Database System Concepts, p. 245

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:53:59 pm
 
 ## Definition
 
-The $\sin(x)$ [[Function]] can be represented using the following [[Power Series]] representation [^1]
+The $\sin(x)$ [Function](Function.md) can be represented using the following [Power Series](Power%20Series.md) representation [^1]
 
 $$
 \sin(x) = \sum_{k=0}^\infty(-1)^k \frac{1}{(2k+1)!}x^{2k+1}

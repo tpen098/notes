@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 12:18:23 pm
 
 ## Definition
 
-A [[Global]] [[Variable]] is a special type of [[Nonlocal]] [[Variable]] that are visible to most [[Block|Blocks]]. [^1]
+A [Global](Global.md) [Variable](Variable.md) is a special type of [Nonlocal](Nonlocal.md) [Variable](Variable.md) that are visible to most [Blocks](Block.md). [^1]
 
 ## References
 

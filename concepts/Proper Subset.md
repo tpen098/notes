@@ -9,7 +9,7 @@ date modified: Tuesday, March 12th 2024, 4:47:16 am
 
 ## Definition
 
-Given two [[Set|Sets]] $A, \mathcal{S}$, the [[Set]] $A$ is a [[Proper Subset]] of $\mathcal{S}$ if $A$ is a [[Subset]] but not [[Set Equality|equal]] to $\mathcal{S}$ [^1] 
+Given two [Sets](Set.md) $A, \mathcal{S}$, the [Set](Set.md) $A$ is a [Proper Subset](Proper%20Subset.md) of $\mathcal{S}$ if $A$ is a [Subset](Subset.md) but not [equal](Set%20Equality.md) to $\mathcal{S}$ [^1] 
 $$
 A \subset \mathcal{S}: A \subseteq \mathcal{S} \text{ and } A \neq \mathcal{S} 
 $$

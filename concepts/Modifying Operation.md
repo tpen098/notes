@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:54:15 am
 
 ## Definition
 
-A [[Modifying Operation]] is an operation that changes a given [[Data Structure]] [^1]
+A [Modifying Operation](Modifying%20Operation.md) is an operation that changes a given [Data Structure](Data%20Structure.md) [^1]
 
 ## References
 

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:45:39 pm
 
 ## Definition
 
-Given a real-valued [[Function]] $f: \mathbb{R}^D \to \mathbb{R}$, [[Constrained Optimization]] is defined as the minimization of the [[Function]] $f$ with respect to its arguments $\theta$ while satisfying the condition $g_{i}(\theta) \leq 0, \forall i$.
+Given a real-valued [Function](Function.md) $f: \mathbb{R}^D \to \mathbb{R}$, [Constrained Optimization](Constrained%20Optimization.md) is defined as the minimization of the [Function](Function.md) $f$ with respect to its arguments $\theta$ while satisfying the condition $g_{i}(\theta) \leq 0, \forall i$.
 
 $$
 \min_{\theta} f(\theta), g_{i}(\theta) \leq 0,\forall i

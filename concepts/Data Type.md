@@ -9,11 +9,11 @@ date modified: Wednesday, September 30th 2026, 5:14:23 pm
 
 ## Definition
 
-A [[Data Type]] is a kind of data that [[Variable|Variables]] in a [[Language|Programming Language]] may take, for which operations are automatically provided. [^1] [^2] The presence of [[Data Type|Data Types]] in a [[Language|Programming Language]] leads to better [[Readability]] overall. [^3]
+A [Data Type](Data%20Type.md) is a kind of data that [Variables](Variable.md) in a [Programming Language](Language.md) may take, for which operations are automatically provided. [^1] [^2] The presence of [Data Types](Data%20Type.md) in a [Programming Language](Language.md) leads to better [Readability](Readability.md) overall. [^3]
 
 ## Example
 
-In the C [[Language|Programming Language]], examples of [[Data Type|Data Types]] include `character`, `integer`, `floating point`, and `double floating point`. [^1]
+In the C [Programming Language](Language.md), examples of [Data Types](Data%20Type.md) include `character`, `integer`, `floating point`, and `double floating point`. [^1]
 
 ## References
 

@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 3:44:17 pm
 
 ## Bijective Property
 
-A [[Linear Mapping]] has the [[Bijective Property]] if it also has both the [[Injective Property]] and [[Surjective Property]], and it must be reversible
+A [Linear Mapping](Linear%20Mapping.md) has the [Bijective Property](Bijective%20Property.md) if it also has both the [Injective Property](Injective%20Property.md) and [Surjective Property](Surjective%20Property.md), and it must be reversible
 
 $$\Phi = \Psi^{-1}$$
 

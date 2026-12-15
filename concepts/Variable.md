@@ -9,7 +9,7 @@ date modified: Friday, March 15th 2024, 12:31:42 pm
 
 ## Definition
 
-A [[Variable]] is a symbol that can represent any [[Function|Value]] from a given [[Set]] [^1]
+A [Variable](Variable.md) is a symbol that can represent any [Value](Function.md) from a given [Set](Set.md) [^1]
 
 ## References
 

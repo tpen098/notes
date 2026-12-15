@@ -9,7 +9,7 @@ date modified: Wednesday, September 2nd 2026, 2:25:25 pm
 
 ## Definition
 
-A [[One-to-one Mapping Cardinality|One-to-one]] [[Mapping Cardinality]] associates an [[Entity]] in [[Entity Set]] $A$ with at most one other [[Entity]] in [[Entity Set]] $B$, and vice versa [^1]
+A [One-to-one](One-to-one%20Mapping%20Cardinality.md) [Mapping Cardinality](Mapping%20Cardinality.md) associates an [Entity](Entity.md) in [Entity Set](Entity%20Set.md) $A$ with at most one other [Entity](Entity.md) in [Entity Set](Entity%20Set.md) $B$, and vice versa [^1]
 
 ## References
 

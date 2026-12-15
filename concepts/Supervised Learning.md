@@ -9,13 +9,13 @@ date modified: Friday, August 21st 2026, 3:32:05 pm
 
 ## Conditional Probability
 
-Given a [[Dataset]] $\mathcal{D} = {(x_{n}, y_{n})}$, the target [[Machine Learning Model|Model]] with a conditional [[Probability]] $p(\mathcal{D}|\theta)$, assuming a linear model $x_{n}^{\top} \theta$, can be written as the following
+Given a [Dataset](Dataset.md) $\mathcal{D} = {(x_{n}, y_{n})}$, the target [Model](Machine%20Learning%20Model.md) with a conditional [Probability](Probability.md) $p(\mathcal{D}|\theta)$, assuming a linear model $x_{n}^{\top} \theta$, can be written as the following
 
 $$
 p(\mathcal{D}|\theta) \to (\hat{y}_{n}|x_{n}, \theta)
 $$
 
-Further assuming an [[Independent and Identically Distributed|IID Dataset]], the [[Machine Learning Model|Model]] can be represented as a product of [[Probability|Probabilities]] or a sum of [[Probability|Probabilities]] under [[Maximum Likelihood Estimation]].
+Further assuming an [IID Dataset](Independent%20and%20Identically%20Distributed.md), the [Model](Machine%20Learning%20Model.md) can be represented as a product of [Probabilities](Probability.md) or a sum of [Probabilities](Probability.md) under [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md).
 
 $$
 \begin{align}
@@ -31,14 +31,14 @@ $$
 
 ## Gaussian Distribution
 
-Assuming an [[Statistical Independence|Independent]] [[Gaussian Distribution|Gaussian]] noise with zero [[Mean]] and standard deviation $\sigma^2$ $\epsilon_{n} \sim \mathcal{N}(0, \sigma^2)$, the likelihood of each [[Model Input|Example]]-[[Model Label|Label]] pair $(x_{n}, y_{n})$ can be defined as the following
+Assuming an [Independent](Statistical%20Independence.md) [Gaussian](Gaussian%20Distribution.md) noise with zero [Mean](Mean.md) and standard deviation $\sigma^2$ $\epsilon_{n} \sim \mathcal{N}(0, \sigma^2)$, the likelihood of each [Example](Model%20Input.md)-[Label](Model%20Label.md) pair $(x_{n}, y_{n})$ can be defined as the following
 
 $$
 p(y_{n}|x_{n}, \theta) =
 \mathcal{N}(y_{n}|x_{n}^{\top}\theta, \sigma^2)
 $$
 
-Under an [[Independent and Identically Distributed|IID Dataset]], this is further expressed as the following
+Under an [IID Dataset](Independent%20and%20Identically%20Distributed.md), this is further expressed as the following
 
 $$
 \begin{align}
@@ -52,7 +52,7 @@ p(\mathcal{D}|\theta)
 \end{align}
 $$
 
-In full expression of the [[Gaussian Distribution]], the [[Conditional Cumulative Distribution Function|Conditional CDF]] or [[Conditional Probability Mass Function|Conditional PMF]] can be expressed as an [[Empirical Risk]] with a constant term
+In full expression of the [Gaussian Distribution](Gaussian%20Distribution.md), the [Conditional CDF](Conditional%20Cumulative%20Distribution%20Function.md) or [Conditional PMF](Conditional%20Probability%20Mass%20Function.md) can be expressed as an [Empirical Risk](Empirical%20Risk.md) with a constant term
 
 $$
 \begin{align}

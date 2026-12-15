@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:18:52 pm
 
 ## Definition
 
-The [[Dot Product|Scalar]] or [[Dot Product]] in $\mathbb{R}$ is given by the following
+The [Scalar](Dot%20Product.md) or [Dot Product](Dot%20Product.md) in $\mathbb{R}$ is given by the following
 
 $$
 x^{\top}y = \sum_{i=1}^n x_i y_i = x \cdot y

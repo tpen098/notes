@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:53:23 am
 
 ## Definition
 
-An [[Inner Product]] of two [[Function|Functions]], $u: \mathbb{R} \rightarrow \mathbb{R}$ and $v: \mathbb{R} \rightarrow \mathbb{R}$ can be defined as the following [[Definite Integral]] for finite limits $[a, b]$:
+An [Inner Product](Inner%20Product.md) of two [Functions](Function.md), $u: \mathbb{R} \rightarrow \mathbb{R}$ and $v: \mathbb{R} \rightarrow \mathbb{R}$ can be defined as the following [Definite Integral](unrefined/Definite%20Integral.md) for finite limits $[a, b]$:
 
 $$
 \langle u, v \rangle := \int_a^b u(x) v(x) dx

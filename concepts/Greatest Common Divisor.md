@@ -13,4 +13,4 @@ date modified: Friday, August 21st 2026, 9:42:57 am
 
 ## Definition
 
-The [[Greatest Common Divisor]] of two or more [[Integer|Integers]] is the largest nonzero [[Integer|Positive Integer]] that can evenly divide said [[Integer|Integers]] without leaving a remainder.
+The [Greatest Common Divisor](Greatest%20Common%20Divisor.md) of two or more [Integers](Integer.md) is the largest nonzero [Positive Integer](Integer.md) that can evenly divide said [Integers](Integer.md) without leaving a remainder.

@@ -10,7 +10,7 @@ date modified: Thursday, August 20th 2026, 4:04:56 pm
 
 ## Statement
 
-The _primal values_ in a [[Constrained Optimization]] problem are always greater than or equal to the _duality values_ in a [[Lagrangian Duality]] using the [[MinMax Inequality]]
+The _primal values_ in a [Constrained Optimization](Constrained%20Optimization.md) problem are always greater than or equal to the _duality values_ in a [Lagrangian Duality](Lagrangian%20Duality.md) using the [MinMax Inequality](MinMax%20Inequality.md)
 
 $$
 \min_{\theta \in \mathbb{R}^D}

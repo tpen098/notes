@@ -9,11 +9,11 @@ date modified: Thursday, September 3rd 2026, 8:45:56 pm
 
 ## Definition
 
-A [[Relationship Set]] is a [[Set]] of [[Relationship|Relationships]] for the same type [^1]
+A [Relationship Set](Relationship%20Set.md) is a [Set](Set.md) of [Relationships](Relationship.md) for the same type [^1]
 
 ## Representation
 
-Formally, the [[Relationship Set]] $R$ is a relation on $n \ge 2$ [[Entity Set|Entity Sets]] $E_{1}, E_{2}, \dots$ such that it is a subset of the following [[Tuple]] [^1]
+Formally, the [Relationship Set](Relationship%20Set.md) $R$ is a relation on $n \ge 2$ [Entity Sets](Entity%20Set.md) $E_{1}, E_{2}, \dots$ such that it is a subset of the following [Tuple](Tuple.md) [^1]
 
 $$
 	\{ 
@@ -22,16 +22,16 @@ $$
 	\}
 $$
 
-In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [[Relationship Instance]] [^1]
+In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [Relationship Instance](Relationship%20Instance.md) [^1]
 
 > [!INFO] Example
-> Consider an [[Entity Set]] for students $E_{s}$ and instructors $E_{I}$. With the [[Relationship Set]] Advisor $A$, a tuple of a student and instructor $(e_{s}, e_{i})$ is within the [[Relationship Set]] $(e_{s}, e_{i}) \in A$
+> Consider an [Entity Set](Entity%20Set.md) for students $E_{s}$ and instructors $E_{I}$. With the [Relationship Set](Relationship%20Set.md) Advisor $A$, a tuple of a student and instructor $(e_{s}, e_{i})$ is within the [Relationship Set](Relationship%20Set.md) $(e_{s}, e_{i}) \in A$
 
 ## Primary Key
 
-- The [[Primary Key]] of the [[Relationship Set]] is the [[Set Union]] of the [[Primary Key|Primary Keys]] of the [[Entity|Entities]] involved. This applies for [[Many-to-many Mapping Cardinality|Many-to-many]] [[Relationship|Relationships]]. [^2]
-- [[One-to-many Mapping Cardinality|One-to-many]] and [[Many-to-one Mapping Cardinality|Many-to-one]] [[Relationship|Relationships]] use the [[Primary Key]] of the "Many" side. [^2]
-- [[One-to-one Mapping Cardinality|One-to-one]] [[Relationship|Relationships]] can use any of the [[Primary Key|Primary Keys]] of the involved [[Entity|Entities]] as [[Primary Key]]. [^2]
+- The [Primary Key](Primary%20Key.md) of the [Relationship Set](Relationship%20Set.md) is the [Set Union](Set%20Union.md) of the [Primary Keys](Primary%20Key.md) of the [Entities](Entity.md) involved. This applies for [Many-to-many](Many-to-many%20Mapping%20Cardinality.md) [Relationships](Relationship.md). [^2]
+- [One-to-many](One-to-many%20Mapping%20Cardinality.md) and [Many-to-one](Many-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) use the [Primary Key](Primary%20Key.md) of the "Many" side. [^2]
+- [One-to-one](One-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) can use any of the [Primary Keys](Primary%20Key.md) of the involved [Entities](Entity.md) as [Primary Key](Primary%20Key.md). [^2]
 
 ## References
 

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:58:41 pm
 
 ## Conversion to a Symmetric, Positive Definite Matrix
 
-Convert the given [[Matrix]] $A$ to a [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $S$.
+Convert the given [Matrix](Matrix.md) $A$ to a [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) $S$.
 
 $$
 S = A^{\top}A
@@ -17,7 +17,7 @@ $$
 
 ## Auxiliary Eigendecomposition
 
-Perform [[Eigendecomposition]] on $S$
+Perform [Eigendecomposition](Eigendecomposition.md) on $S$
 
 $$
 S = PDP^{\top}
@@ -25,17 +25,17 @@ $$
 
 ## Singular Value Matrix Construction
 
-The [[Singular Value Matrix]] is equal to the [[Diagonal Matrix]] $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$
+The [Singular Value Matrix](Singular%20Value%20Matrix.md) is equal to the [Diagonal Matrix](Diagonal%20Matrix.md) $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$
 
 > [!Note] Singular Value Matrix Dimensions
-> If the [[Singular Value Matrix]] dimension is different from the [[Diagonal Matrix]], pad zero rows or columns accordingly.
+> If the [Singular Value Matrix](Singular%20Value%20Matrix.md) dimension is different from the [Diagonal Matrix](Diagonal%20Matrix.md), pad zero rows or columns accordingly.
 
 ## Right-Side Change of Basis $V$ Construction
 
-The [[Matrix]] $V$ is simply equal to the [[Matrix]] $P$ from the [[Eigendecomposition]].
+The [Matrix](Matrix.md) $V$ is simply equal to the [Matrix](Matrix.md) $P$ from the [Eigendecomposition](Eigendecomposition.md).
 
 > [!warning] Calculate the Matrix Transposition of $V$
-> The [[Matrix]] $V$ will be used to calculate for $U$ but the [[Singular Value Decomposition|SVD]] will use the [[Matrix Transpose]] of $V$ so calculate that as well.
+> The [Matrix](Matrix.md) $V$ will be used to calculate for $U$ but the [SVD](Singular%20Value%20Decomposition.md) will use the [Matrix Transpose](Matrix%20Transpose.md) of $V$ so calculate that as well.
 
 ## Left-Side Change of Basis $U$ Construction
 

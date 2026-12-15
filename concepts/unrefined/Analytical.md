@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:01:08 pm
 
 ## Definition
 
-A [[Function]] is considered [[Analytical]] if the following holds:
+A [Function](../Function.md) is considered [Analytical](Analytical.md) if the following holds:
 
 $$f(x)=T_{\infty}(x)$$
 

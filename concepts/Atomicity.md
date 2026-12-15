@@ -11,7 +11,7 @@ date modified: Friday, August 21st 2026, 9:42:56 pm
 
 ## Definition
 
-[[Atomicity]] is the concept of guaranteeing all operations in a [[Transaction]] succeed; Otherwise, the entire [[Transaction]] will not be executed. [^1]
+[Atomicity](Atomicity.md) is the concept of guaranteeing all operations in a [Transaction](Transaction.md) succeed; Otherwise, the entire [Transaction](Transaction.md) will not be executed. [^1]
 
 ## References
 

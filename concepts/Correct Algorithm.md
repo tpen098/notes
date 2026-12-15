@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:49:55 am
 
 ## Definition
 
-An [[Algorithm]] is considered [[Correct Algorithm|Correct]] if, for every [[Function|Instance]] provided, the [[Algorithm]] halts or finishes its computation after a finite time [^1]
+An [Algorithm](Algorithm.md) is considered [Correct](Correct%20Algorithm.md) if, for every [Instance](Function.md) provided, the [Algorithm](Algorithm.md) halts or finishes its computation after a finite time [^1]
 
 ## References
 
