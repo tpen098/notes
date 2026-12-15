@@ -13,7 +13,7 @@ For any [[Real Number]] $x$, the [[Floor]] $\lfloor x \rfloor$ is an [[concepts/
 
 ## Properties
 
-### Inversion to Floor
+### Inversion to Ceiling
 
 Given a [[Real Number]] $x$, the negative of a [[Floor]] is the [[Ceiling|Ceil]] of the negative of $x$ [^1]
 
