@@ -7,7 +7,7 @@ date modified: Sunday, August 23rd 2026, 12:03:58 pm
 
 # Tree
 
-A non-linear, abstract data type that represents a hierarchal tree structure.
+A non-linear, abstract data type that represents a hierarchical tree structure.
 
 ## Formal Notes
 
