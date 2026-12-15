@@ -66,7 +66,7 @@ Here are the summarized notes for the history of [[Database-Management System]],
 
 [^1]: Database System Concepts, p. 1
 
-[^2]: Database System Concepts, pp. 7-8
+[^2]: Database System Concepts, pp. 6-7
 
 [^3]: Database System Concepts, pp. 9-10
 

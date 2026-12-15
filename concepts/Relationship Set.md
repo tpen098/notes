@@ -36,4 +36,4 @@ In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [[Relationship Instance]] [^1]
 ## References
 
 [^1]: Database System Concepts, pp. 246-247
-[^2]: Database System Concepts, pp. 257-259
+[^2]: Database System Concepts, pp. 257-258
