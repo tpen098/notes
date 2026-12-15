@@ -22,5 +22,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 184-185
-2. Introduction to Mathematical Statistics, pp. 94-95
+1. Introduction to Mathematical Statistics, pp. 94-95
