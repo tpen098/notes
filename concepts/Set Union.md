@@ -21,7 +21,7 @@ $$
 
 ### Empty Set Law
 
-Given a [[Set]] $\mathcal{S}$ and an [[Null Set|Empty Set]] $\emptyset$, the[[Set Union]] of the two [[Set|Sets]] is the given [[Set]] $\mathcal{S}$[^1]
+Given a [[Set]] $\mathcal{S}$ and an [[Null Set|Empty Set]] $\emptyset$, the [[Set Union]] of the two [[Set|Sets]] is the given [[Set]] $\mathcal{S}$[^1]
 
 $$
 \mathcal{S} \cup \emptyset = \mathcal{S}
@@ -83,4 +83,4 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1154-1156
+[^1]: Introduction to Algorithms, p. 1154-1156
