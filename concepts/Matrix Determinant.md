@@ -81,11 +81,13 @@ $$
 1. $det(A^{\top}) = det(A)$
 2. $det(A) = 0$ if it has a zero column or zero row
 3. $det(A) = 0$ if it has two identical columns or rows
-4. $det(AB) = det(A)det(B)$ if both are square matrices or A is an [[Elementary Matrix]]
+4. $det(AB) = det(A)det(B)$ for square matrices $A, B$ of the same size (e.g. when $A$ is an [[Elementary Matrix]])
 5. $det(A^{-1}) = \dfrac{1}{det(A)}$ if A is invertible
 6. The determinant is invariant to the choice of a [Basis](Basis.md) of a [Linear Mapping](Linear%20Mapping.md)
 
 ### Row Operation
+
+Let $B$ be the matrix obtained from $A$ by one row operation.
 
 #### Interchange Any Rows
 
@@ -138,9 +140,10 @@ $$
 
 ## Row Echelon Form Shortcut
 
-If the matrix is in [[Matrix Row Echelon Form]], then the determinant is the product of all the leading entries, with some additional rules
-1. Multiply the determinant by $(-1)^n$ where $n$ is the number of row swaps done
-2. Divide the determinant by all row scaling done
+The determinant of a triangular matrix (e.g. a square matrix in row echelon form) is the product of its diagonal entries. So reduce $A$ to an [[Upper Triangular Matrix]] with row operations, take the product of the diagonal entries, and correct for the operations used
+1. Multiply the determinant by $(-1)^s$ where $s$ is the number of row swaps done
+2. Divide the determinant by every factor $k$ a row was scaled with (equivalently, factor $k$ out of the row as in the example below)
+3. Adding a multiple of a row to another row needs no correction
 
 ### Example
 
