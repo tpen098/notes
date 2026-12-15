@@ -1,6 +1,6 @@
 ---
 aliases: [Cube Root, Cube Roots, Roots, Square Root, Square Roots]
-tags: [mathematics]
+tags: [mathematics/algebra]
 date created: Wednesday, March 13th 2024, 12:54:28 pm
 date modified: Sunday, August 16th 2026, 5:29:51 pm
 ---

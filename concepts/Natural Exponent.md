@@ -3,7 +3,7 @@ aliases:
   - Natural Exponential
   - Natural Exponents
 tags:
-  - mathematics
+  - mathematics/algebra
 date created: Friday, March 15th 2024, 12:25:33 pm
 date modified: Sunday, August 16th 2026, 4:29:55 pm
 ---

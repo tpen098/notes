@@ -2,7 +2,7 @@
 aliases:
   - Trinomials
 tags:
-  - mathematics
+  - mathematics/algebra
 date created: Wednesday, March 13th 2024, 1:05:46 pm
 date modified: Wednesday, March 13th 2024, 2:01:00 pm
 ---

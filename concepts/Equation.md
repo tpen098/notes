@@ -6,7 +6,7 @@ aliases:
   - Solution
   - Solutions
 tags:
-  - mathematics
+  - mathematics/algebra
 date created: Friday, March 15th 2024, 9:39:05 am
 date modified: Friday, March 15th 2024, 9:41:52 am
 ---

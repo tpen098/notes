@@ -2,7 +2,7 @@
 aliases:
   - Variables
 tags:
-  - mathematics
+  - mathematics/algebra
 date created: Wednesday, March 13th 2024, 12:59:57 pm
 date modified: Friday, March 15th 2024, 12:31:42 pm
 ---
