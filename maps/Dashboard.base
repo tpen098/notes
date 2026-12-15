@@ -1,0 +1,23 @@
+filters:
+  and:
+    - file.inFolder("concepts")
+
+views:
+  - type: table
+    name: "Drafts"
+    filters:
+      and:
+        - 'status == "draft"'
+    order:
+      - file.name
+      - note.tags
+      - file.mtime
+  - type: table
+    name: "All notes by tag"
+    order:
+      - file.name
+      - note.status
+      - note.tags
+    groupBy:
+      property: note.tags
+      direction: ASC
