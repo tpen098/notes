@@ -11,7 +11,7 @@ date modified: Thursday, August 20th 2026, 7:01:24 pm
 
 The [[Gram-Schmidt Orthogonalization]] transforms any [[Basis]] $B = (b_1, \ldots, b_n)$ of an $n$-dimensional [[Vector Space]] $V$ into an [[Orthogonal Basis]] $U = (u_1, \ldots, u_n)$, which can be normalized into an [[Orthonormal Basis]], that [[Span|spans]] the same [[Vector Space]] $V$.
 
-Each [[Basis]] $u$ is derived iteratively using the [[Projection]] of $b_k$ onto all previously established $u_k$.
+Each [[Basis]] vector $u_k$ is derived iteratively by subtracting from $b_k$ its [[Projection|Projections]] onto all previously established $u_1, \ldots, u_{k-1}$ (the sum of these projections equals the projection onto $span[u_1, \ldots, u_{k-1}]$ because the $u_i$ are [[Orthogonal]]).
 
 $$
 \begin{align}
