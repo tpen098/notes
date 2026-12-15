@@ -18,5 +18,5 @@ In the C [[Language|Programming Language]], examples of [[Data Type|Data Types]]
 ## References
 
 [^1]: Data Structures, p. 19
-[2]: Concepts of Programming Language, Ch. 6
-[3]: Concept of Programming Languages, Ch. 1, p. 35
+[^2]: Concepts of Programming Languages, Ch. 6
+[^3]: Concepts of Programming Languages, Ch. 1, p. 35
