@@ -13,7 +13,7 @@ With each [[Event Space|Event]] in the [[Event Space]] $A \in \mathcal{A}$, a [[
 
 ### Output Ranges
 
-The [[Codomain]] of the [[Probability]] is the decimal range $[0, 1]$
+The [[Codomain]] of the [[Probability]] is the real interval $[0, 1]$
 
 > [!Note] Probability of the Sample Space
 > The [[Probability]] of the [[Sample Space]] is $P(\Omega)=1$
