@@ -12,7 +12,7 @@ date modified: Sunday, August 16th 2026, 4:30:13 pm
 An [[Open Interval]] $(a, b)$ is the [[Set]] of [[Real Number|Real Numbers]] between [[Real Number|Real Numbers]] $a, b$, not including these bounds [^1]
 
 $$
-[a, b] = \{ x \in \mathbb{R}: a \lt x \lt b \}
+(a, b) = \{ x \in \mathbb{R}: a \lt x \lt b \}
 $$
 
 ## References
