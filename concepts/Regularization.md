@@ -2,8 +2,8 @@
 aliases: [Regularizer, Penalty Term]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 12:01:05 pm
-date modified: Friday, August 21st 2026, 2:43:01 pm
+date created: 2022-11-13T12:01:05
+date modified: 2026-08-21T14:43:01
 ---
 
 # Regularization

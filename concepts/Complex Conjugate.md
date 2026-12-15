@@ -2,8 +2,8 @@
 aliases: [Complex Conjugates]
 tags: [mathematics/numbers]
 status: refined
-date created: Friday, March 15th 2024, 10:30:04 am
-date modified: Sunday, August 16th 2026, 4:04:48 pm
+date created: 2024-03-15T10:30:04
+date modified: 2026-08-16T16:04:48
 ---
 
 # Complex Conjugate

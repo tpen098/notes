@@ -2,8 +2,8 @@
 aliases: [Algorithms]
 tags: [computational-thinking]
 status: refined
-date created: Tuesday, March 12th 2024, 3:53:56 am
-date modified: Sunday, August 23rd 2026, 12:48:00 pm
+date created: 2024-03-12T03:53:56
+date modified: 2026-08-23T12:48:00
 ---
 
 # Algorithm

@@ -6,8 +6,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Wednesday, September 30th 2026, 11:24:54 pm
-date modified: Wednesday, September 30th 2026, 11:28:37 pm
+date created: 2026-09-30T23:24:54
+date modified: 2026-09-30T23:28:37
 ---
 
 # Deallocation

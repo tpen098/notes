@@ -2,8 +2,8 @@
 aliases: [Joint Entropies]
 tags: [statistics-probability, information-theory]
 status: refined
-date created: Monday, September 19th 2022, 7:14:10 pm
-date modified: Sunday, August 23rd 2026, 11:53:32 am
+date created: 2022-09-19T19:14:10
+date modified: 2026-08-23T11:53:32
 ---
 
 # Joint Entropy

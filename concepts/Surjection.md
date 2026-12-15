@@ -6,13 +6,13 @@ aliases:
 tags:
   - mathematics/functions
 status: refined
-date created: Wednesday, March 13th 2024, 11:23:01 am
-date modified: Wednesday, March 13th 2024, 11:35:41 am
+date created: 2024-03-13T11:23:01
+date modified: 2024-03-13T11:35:41
 ---
 
 ## Definition
 
-A [Function](Function.md) is a [Surjection](Surjection.md) if its [Range](Range.md) is its [Codomain](Function.md) [^1]
+A [Function](Function.md) is a [Surjection](Surjection.md) if its [Range](Range.md) is its [Codomain](Codomain.md) [^1]
 
 $$
 B = f(A)

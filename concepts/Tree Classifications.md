@@ -3,8 +3,8 @@ aliases: []
 tags:
   - computational-thinking
 status: refined
-date created: Sunday, August 16th 2026, 1:16:34 pm
-date modified: Tuesday, August 18th 2026, 9:51:30 pm
+date created: 2026-08-16T13:16:34
+date modified: 2026-08-18T21:51:30
 ---
 
 # Binary Tree Classifications

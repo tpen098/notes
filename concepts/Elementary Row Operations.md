@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Elementary Row Operation]
-date created: Monday, September 12th 2022, 3:27:48 pm
-date modified: Thursday, August 20th 2026, 6:25:05 pm
+date created: 2022-09-12T15:27:48
+date modified: 2026-08-20T18:25:05
 ---
 
 # Elementary Row Operations

@@ -1,9 +1,9 @@
 ---
-aliases: [Model Inputs, Feature, Features, Attribute, Attributes, Covariate, Covariates, Example, Examples]
+aliases: [Model Inputs, Feature, Features, Covariate, Covariates, Example, Examples]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 10:58:54 am
-date modified: Friday, August 21st 2026, 2:11:33 pm
+date created: 2022-11-13T10:58:54
+date modified: 2026-08-21T14:11:33
 ---
 
 # Model Input

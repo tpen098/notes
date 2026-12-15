@@ -5,8 +5,8 @@ status: refined
 aliases:
   - Conjugate
   - Conjugacy
-date created: Tuesday, November 8th 2022, 3:11:16 pm
-date modified: Sunday, August 16th 2026, 11:02:43 pm
+date created: 2022-11-08T15:11:16
+date modified: 2026-08-16T23:02:43
 ---
 
 # Conjugate Prior

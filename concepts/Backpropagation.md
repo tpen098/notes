@@ -2,8 +2,8 @@
 aliases: []
 tags: [machine-learning, optimization]
 status: refined
-date created: Monday, October 24th 2022, 2:23:40 pm
-date modified: Friday, August 21st 2026, 3:45:08 pm
+date created: 2022-10-24T14:23:40
+date modified: 2026-08-21T15:45:08
 ---
 
 # Backpropagation

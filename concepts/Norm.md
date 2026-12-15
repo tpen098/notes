@@ -5,8 +5,8 @@ status: refined
 aliases:
   - Norms
   - Length
-date created: Tuesday, September 20th 2022, 12:42:29 pm
-date modified: Friday, August 21st 2026, 2:16:50 pm
+date created: 2022-09-20T12:42:29
+date modified: 2026-08-21T14:16:50
 ---
 
 # Norm

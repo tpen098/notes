@@ -2,8 +2,8 @@
 aliases: [Low-Rank Matrix Approximations]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, October 20th 2022, 11:41:33 am
-date modified: Friday, August 21st 2026, 10:18:25 am
+date created: 2022-10-20T11:41:33
+date modified: 2026-08-21T10:18:25
 ---
 
 # Low-Rank Matrix Approximation

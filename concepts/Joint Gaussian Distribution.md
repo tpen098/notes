@@ -2,8 +2,8 @@
 aliases: [Joint Gaussian, Joint Gaussian Distributions]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 6th 2022, 9:02:49 pm
-date modified: Sunday, August 23rd 2026, 11:53:38 am
+date created: 2022-11-06T21:02:49
+date modified: 2026-08-23T11:53:38
 ---
 
 # Joint Gaussian Distribution

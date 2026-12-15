@@ -9,15 +9,15 @@ tags:
 status: refined
 Aliases:
   - Domains
-date created: Thursday, October 20th 2022, 4:19:02 pm
-date modified: Thursday, August 20th 2026, 6:20:31 pm
+date created: 2022-10-20T16:19:02
+date modified: 2026-08-20T18:20:31
 ---
 
 # Domain
 
 ## Definition
 
-The [Domain](Function.md) $\mathbb{R}^D$ is the set of all possible [Function](Function.md) Inputs $x \in \mathbb{R}^D$
+The [Domain](Domain.md) $\mathbb{R}^D$ is the set of all possible [Function](Function.md) Inputs $x \in \mathbb{R}^D$
 
 ## References
 

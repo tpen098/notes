@@ -1,9 +1,9 @@
 ---
 tags: [optimization]
 status: refined
-aliases: [Euclidean Distance, Euclidean Norms, Euclidean Distances]
-date created: Tuesday, September 20th 2022, 1:08:56 pm
-date modified: Thursday, August 20th 2026, 6:31:09 pm
+aliases: [Euclidean Norms]
+date created: 2022-09-20T13:08:56
+date modified: 2026-08-20T18:31:09
 ---
 
 # Euclidean Norm

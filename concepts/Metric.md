@@ -4,8 +4,8 @@ aliases:
 tags:
   - linear-algebra
 status: refined
-date created: Tuesday, September 20th 2022, 3:43:07 pm
-date modified: Friday, August 21st 2026, 2:08:09 pm
+date created: 2022-09-20T15:43:07
+date modified: 2026-08-21T14:08:09
 ---
 
 # Metric

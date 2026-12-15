@@ -2,8 +2,8 @@
 aliases: [Boolean Types, Boolean, Booleans, Bool, Bools]
 tags: [language, data-type]
 status: refined
-date created: Wednesday, August 26th 2026, 6:49:18 pm
-date modified: Wednesday, August 26th 2026, 7:17:15 pm
+date created: 2026-08-26T18:49:18
+date modified: 2026-08-26T19:17:15
 ---
 
 # Boolean Type

@@ -4,8 +4,8 @@ aliases:
 tags:
   - linear-algebra
 status: refined
-date created: Thursday, September 15th 2022, 10:12:28 pm
-date modified: Tuesday, August 18th 2026, 9:16:03 pm
+date created: 2022-09-15T22:12:28
+date modified: 2026-08-18T21:16:03
 ---
 
 # Basis

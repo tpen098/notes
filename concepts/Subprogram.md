@@ -2,8 +2,8 @@
 aliases: [Subprograms]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 1:27:58 pm
-date modified: Saturday, October 3rd 2026, 1:36:12 pm
+date created: 2026-10-03T13:27:58
+date modified: 2026-10-03T13:36:12
 ---
 
 # Subprogram

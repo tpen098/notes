@@ -2,8 +2,8 @@
 aliases: [Weak Entity Sets, Weak Entity, Weak Entities]
 tags: [database]
 status: refined
-date created: Thursday, September 3rd 2026, 8:40:48 pm
-date modified: Thursday, September 3rd 2026, 9:06:26 pm
+date created: 2026-09-03T20:40:48
+date modified: 2026-09-03T21:06:26
 ---
 
 # Weak Entity Set

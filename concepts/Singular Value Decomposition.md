@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [SVD, Reduced SVD, Reduced Singular Value Decomposition, Singular Value Decompositions, Reduced Singular Value Decompositions]
-date created: Wednesday, October 19th 2022, 7:04:18 pm
-date modified: Friday, August 21st 2026, 2:54:56 pm
+date created: 2022-10-19T19:04:18
+date modified: 2026-08-21T14:54:56
 ---
 
 # Singular Value Decomposition
@@ -26,7 +26,7 @@ $$
 - $U$ performs another [Basis Change](Basis%20Change.md) from the basis of left-singular vectors $(u_1, \ldots, u_m)$ to the canonical basis of $\mathbb{R}^m$
 
 
-![Singular Value Decomposition|700](Singular%20Value%20Decomposition.png)
+![Singular Value Decomposition|700](../attachments/Singular%20Value%20Decomposition.png)
 
 ## Reduced Form
 

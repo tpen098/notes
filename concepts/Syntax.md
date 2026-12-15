@@ -2,8 +2,8 @@
 aliases: [Syntax]
 tags: [language]
 status: refined
-date created: Thursday, August 13th 2026, 9:52:24 pm
-date modified: Sunday, August 16th 2026, 5:38:05 pm
+date created: 2026-08-13T21:52:24
+date modified: 2026-08-16T17:38:05
 ---
 
 # Syntax

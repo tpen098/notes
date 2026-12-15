@@ -23,8 +23,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Wednesday, August 26th 2026, 8:12:47 pm
-date modified: Wednesday, September 30th 2026, 11:24:24 pm
+date created: 2026-08-26T20:12:47
+date modified: 2026-09-30T23:24:24
 ---
 
 # Binding

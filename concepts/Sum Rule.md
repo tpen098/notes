@@ -4,8 +4,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Sunday, August 16th 2026, 3:58:49 pm
-date modified: Friday, August 21st 2026, 3:31:09 pm
+date created: 2026-08-16T15:58:49
+date modified: 2026-08-21T15:31:09
 ---
 
 # Sum Rule

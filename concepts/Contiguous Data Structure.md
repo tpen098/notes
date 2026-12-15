@@ -2,8 +2,8 @@
 aliases: [Contiguous, Contiguous Data Structures, Contiguously Allocated Structure, Contiguously Allocated Structures, Contiguous Design, Contiguous Designs]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, March 14th 2024, 12:53:46 pm
-date modified: Sunday, August 23rd 2026, 12:53:33 pm
+date created: 2024-03-14T12:53:46
+date modified: 2026-08-23T12:53:33
 ---
 
 # Contiguous Data Structure

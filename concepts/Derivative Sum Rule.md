@@ -1,9 +1,9 @@
 ---
-aliases: [Sum Rule]
+aliases: []
 tags: [calculus]
 status: refined
-date created: Thursday, October 20th 2022, 5:51:04 pm
-date modified: Friday, August 21st 2026, 3:17:30 pm
+date created: 2022-10-20T17:51:04
+date modified: 2026-08-21T15:17:30
 ---
 
 # Derivative Sum Rule

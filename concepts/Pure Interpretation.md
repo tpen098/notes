@@ -2,8 +2,8 @@
 aliases: [Interpretation, Interpretations, Pure Interpretations, Interpreter, Interpreters]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 9:16:41 pm
-date modified: Wednesday, September 30th 2026, 9:19:00 pm
+date created: 2026-09-30T21:16:41
+date modified: 2026-09-30T21:19:00
 ---
 
 # Pure Interpretation

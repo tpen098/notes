@@ -2,8 +2,8 @@
 aliases: [Gram-Schmidt Processes]
 tags: [linear-algebra]
 status: refined
-date created: Tuesday, September 20th 2022, 8:58:58 pm
-date modified: Thursday, August 20th 2026, 7:01:45 pm
+date created: 2022-09-20T20:58:58
+date modified: 2026-08-20T19:01:45
 ---
 
 # Gram-Schmidt Process

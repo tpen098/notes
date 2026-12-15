@@ -2,8 +2,8 @@
 aliases: [Eigendecompositions]
 tags: [linear-algebra]
 status: refined
-date created: Wednesday, October 19th 2022, 4:09:35 pm
-date modified: Thursday, August 20th 2026, 6:22:34 pm
+date created: 2022-10-19T16:09:35
+date modified: 2026-08-20T18:22:34
 ---
 
 # Eigendecomposition
@@ -27,7 +27,7 @@ Where $P = [p_1 \ldots p_n]$ are [Linearly Independent](Linear%20Independence.md
 - $D$ scales the vectors in the Eigen basis
 - $P$ undoes the [Basis Change](Basis%20Change.md) done by $P^{-1}$
 
-![Eigendecomposition|700](Eigendecomposition.png)
+![Eigendecomposition|700](../attachments/Eigendecomposition.png)
 
 ## Derivation
 

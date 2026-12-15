@@ -3,8 +3,8 @@ aliases: []
 tags:
   - mathematics/sequences-series
 status: refined
-date created: Thursday, September 15th 2022, 2:07:32 pm
-date modified: Friday, August 21st 2026, 9:41:54 am
+date created: 2022-09-15T14:07:32
+date modified: 2026-08-21T09:41:54
 ---
 
 # Geometric Series

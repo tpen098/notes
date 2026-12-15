@@ -2,8 +2,8 @@
 aliases: []
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 1:04:00 pm
-date modified: Friday, August 21st 2026, 3:32:05 pm
+date created: 2022-11-13T13:04:00
+date modified: 2026-08-21T15:32:05
 ---
 
 # Supervised Learning

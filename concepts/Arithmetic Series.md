@@ -3,8 +3,8 @@ aliases: []
 tags:
   - mathematics/sequences-series
 status: refined
-date created: Friday, March 15th 2024, 11:23:16 am
-date modified: Friday, March 15th 2024, 11:31:13 am
+date created: 2024-03-15T11:23:16
+date modified: 2024-03-15T11:31:13
 ---
 
 ## Definition

@@ -2,8 +2,8 @@
 aliases: [IID, IID Dataset]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 11:41:31 am
-date modified: Friday, August 21st 2026, 9:44:16 am
+date created: 2022-11-13T11:41:31
+date modified: 2026-08-21T09:44:16
 ---
 
 # Independent and Identically Distributed

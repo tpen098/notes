@@ -2,8 +2,8 @@
 aliases: [Subprogram Headers]
 tags: [language]
 status: refined
-date created: Saturday, October 3rd 2026, 2:25:33 pm
-date modified: Saturday, October 3rd 2026, 2:27:53 pm
+date created: 2026-10-03T14:25:33
+date modified: 2026-10-03T14:27:53
 ---
 
 # Subprogram Header

@@ -2,8 +2,8 @@
 aliases: [Insert, Insert Operations, Inserts]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, March 14th 2024, 11:40:04 am
-date modified: Sunday, August 23rd 2026, 11:53:15 am
+date created: 2024-03-14T11:40:04
+date modified: 2026-08-23T11:53:15
 ---
 
 # Insert Operation

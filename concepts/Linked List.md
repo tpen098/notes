@@ -2,8 +2,8 @@
 aliases: [Doubly Linked List, Doubly Linked Lists, Head, Heads, Linked Lists, List, Lists, Next Pointer, Next Pointers, Prev Pointer, Prev Pointers, Previous Pointer, Previous Pointers, Singly Linked List, Singly Linked Lists, Tail, Tails]
 tags: [computational-thinking]
 status: refined
-date created: Friday, March 15th 2024, 3:55:41 pm
-date modified: Sunday, August 23rd 2026, 1:19:30 pm
+date created: 2024-03-15T15:55:41
+date modified: 2026-08-23T13:19:30
 ---
 
 # Linked List

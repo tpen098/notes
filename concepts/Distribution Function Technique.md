@@ -2,8 +2,8 @@
 aliases: []
 tags: [statistics-probability]
 status: refined
-date created: Wednesday, November 9th 2022, 6:09:43 pm
-date modified: Thursday, August 20th 2026, 6:45:49 pm
+date created: 2022-11-09T18:09:43
+date modified: 2026-08-20T18:45:49
 ---
 
 # Distribution Function Technique

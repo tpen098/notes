@@ -2,8 +2,8 @@
 aliases: [Dequeue, Dequeue Operations, Dequeues]
 tags: [computational-thinking]
 status: refined
-date created: Friday, March 15th 2024, 4:20:35 pm
-date modified: Sunday, August 23rd 2026, 12:06:26 pm
+date created: 2024-03-15T16:20:35
+date modified: 2026-08-23T12:06:26
 ---
 
 # Dequeue Operation

@@ -2,8 +2,8 @@
 aliases: [Algebraic Expression, Algebraic Expressions, Expressions]
 tags: [mathematics/algebra]
 status: refined
-date created: Wednesday, March 13th 2024, 1:00:48 pm
-date modified: Thursday, August 20th 2026, 6:51:38 pm
+date created: 2024-03-13T13:00:48
+date modified: 2026-08-20T18:51:38
 ---
 
 # Expression

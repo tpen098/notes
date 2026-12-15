@@ -8,8 +8,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Friday, August 21st 2026, 5:43:45 pm
-date modified: Friday, August 21st 2026, 5:46:29 pm
+date created: 2026-08-21T17:43:45
+date modified: 2026-08-21T17:46:29
 ---
 
 # Semi-Structured Data Model

@@ -2,8 +2,8 @@
 aliases: [Linear Program Lagrangian]
 tags: [optimization]
 status: refined
-date created: Tuesday, November 15th 2022, 3:36:39 pm
-date modified: Friday, August 21st 2026, 10:09:06 am
+date created: 2022-11-15T15:36:39
+date modified: 2026-08-21T10:09:06
 ---
 
 # Linear Program Lagrangian Duality

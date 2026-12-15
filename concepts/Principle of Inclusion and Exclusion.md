@@ -3,8 +3,8 @@ aliases: []
 tags:
   - mathematics/combinatorics
 status: refined
-date created: Wednesday, March 13th 2024, 9:01:29 am
-date modified: Sunday, August 16th 2026, 4:32:18 pm
+date created: 2024-03-13T09:01:29
+date modified: 2026-08-16T16:32:18
 ---
 
 # Principle of Inclusion and Exclusion

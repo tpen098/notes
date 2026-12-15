@@ -8,8 +8,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Thursday, September 3rd 2026, 8:56:50 pm
-date modified: Thursday, September 3rd 2026, 8:58:08 pm
+date created: 2026-09-03T20:56:50
+date modified: 2026-09-03T20:58:08
 ---
 
 # Strong Entity Set

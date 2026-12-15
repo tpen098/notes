@@ -2,8 +2,8 @@
 aliases: []
 tags: [linear-algebra]
 status: refined
-date created: Wednesday, October 19th 2022, 12:11:35 pm
-date modified: Friday, August 21st 2026, 3:14:03 pm
+date created: 2022-10-19T12:11:35
+date modified: 2026-08-21T15:14:03
 ---
 
 # Spectral Theorem

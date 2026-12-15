@@ -4,8 +4,8 @@ aliases:
 tags:
   - statistics-probability
 status: refined
-date created: Tuesday, December 6th 2022, 4:03:09 pm
-date modified: Friday, August 21st 2026, 3:46:53 pm
+date created: 2022-12-06T16:03:09
+date modified: 2026-08-21T15:46:53
 ---
 
 # Mixture Model

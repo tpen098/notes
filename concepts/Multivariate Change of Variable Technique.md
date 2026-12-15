@@ -2,8 +2,8 @@
 aliases: []
 tags: [statistics-probability]
 status: refined
-date created: Wednesday, November 9th 2022, 10:33:26 pm
-date modified: Friday, August 21st 2026, 2:13:57 pm
+date created: 2022-11-09T22:33:26
+date modified: 2026-08-21T14:13:57
 ---
 
 # Multivariate Change of Variable Technique

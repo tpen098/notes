@@ -2,8 +2,8 @@
 aliases: [Asymptotically Tight Bounds, Average-Case, Average-Case Complexity]
 tags: [computational-thinking]
 status: refined
-date created: Thursday, March 14th 2024, 2:21:12 pm
-date modified: Tuesday, August 18th 2026, 9:06:23 pm
+date created: 2024-03-14T14:21:12
+date modified: 2026-08-18T21:06:23
 ---
 
 # Asymptotically Tight Bound

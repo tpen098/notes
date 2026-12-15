@@ -1,9 +1,9 @@
 ---
-tags: [mathematics, linear-algebra]
+tags: [linear-algebra]
 status: refined
 aliases: [Bijective]
-date created: Thursday, September 15th 2022, 10:46:31 pm
-date modified: Sunday, August 16th 2026, 3:44:17 pm
+date created: 2022-09-15T22:46:31
+date modified: 2026-08-16T15:44:17
 ---
 
 # Bijective Property

@@ -7,8 +7,8 @@ tags:
   - optimization
   - machine-learning
 status: refined
-date created: Monday, October 24th 2022, 1:53:17 pm
-date modified: Friday, August 21st 2026, 2:52:58 pm
+date created: 2022-10-24T13:53:17
+date modified: 2026-08-21T14:52:58
 ---
 
 # Sigmoid Activation Function

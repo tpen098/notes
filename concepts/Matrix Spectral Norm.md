@@ -2,8 +2,8 @@
 aliases: [Matrix Spectral Norm, Matrix Spectral Norms, Spectral Norm, Spectral Norms]
 tags: [linear-algebra]
 status: refined
-date created: Thursday, October 20th 2022, 11:49:35 am
-date modified: Friday, August 21st 2026, 2:01:02 pm
+date created: 2022-10-20T11:49:35
+date modified: 2026-08-21T14:01:02
 ---
 
 # Matrix Spectral Norm

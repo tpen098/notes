@@ -5,8 +5,8 @@ aliases:
 tags:
   - mathematics/relations
 status: refined
-date created: Wednesday, March 13th 2024, 10:13:31 am
-date modified: Wednesday, March 13th 2024, 10:17:07 am
+date created: 2024-03-13T10:13:31
+date modified: 2024-03-13T10:17:07
 ---
 
 ## Definition

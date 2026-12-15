@@ -1,12 +1,11 @@
 ---
 tags:
-  - mathematics
   - linear-algebra
 status: refined
 aliases:
   - Angles
-date created: Tuesday, September 20th 2022, 6:34:30 pm
-date modified: Thursday, August 20th 2026, 8:42:24 pm
+date created: 2022-09-20T18:34:30
+date modified: 2026-08-20T20:42:24
 ---
 
 # Angle

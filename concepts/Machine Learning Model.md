@@ -2,8 +2,8 @@
 aliases: [Model, Predictor, Machine Learning Models, Models, Predictors]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 10:57:45 am
-date modified: Friday, August 21st 2026, 10:20:49 am
+date created: 2022-11-13T10:57:45
+date modified: 2026-08-21T10:20:49
 ---
 
 # Machine Learning Model

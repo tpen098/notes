@@ -2,8 +2,8 @@
 aliases: [Transaction Management, Transaction Manager, Transaction Managers, Transaction Management Module, Transaction Management Modules]
 tags: [database]
 status: refined
-date created: Friday, August 21st 2026, 8:55:55 pm
-date modified: Sunday, August 23rd 2026, 11:56:40 am
+date created: 2026-08-21T20:55:55
+date modified: 2026-08-23T11:56:40
 ---
 
 # Transaction Management

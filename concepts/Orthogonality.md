@@ -3,8 +3,8 @@ aliases: []
 tags:
   - language
 status: refined
-date created: Wednesday, September 30th 2026, 5:06:46 pm
-date modified: Wednesday, September 30th 2026, 5:11:47 pm
+date created: 2026-09-30T17:06:46
+date modified: 2026-09-30T17:11:47
 ---
 
 # Orthogonality

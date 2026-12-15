@@ -11,8 +11,8 @@ tags:
   - language
   - data-type
 status: refined
-date created: Wednesday, August 26th 2026, 7:13:30 pm
-date modified: Wednesday, August 26th 2026, 7:19:15 pm
+date created: 2026-08-26T19:13:30
+date modified: 2026-08-26T19:19:15
 ---
 
 # User-Defined Ordinal Type

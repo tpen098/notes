@@ -2,8 +2,8 @@
 aliases: [American Standard Code for Information Interchange]
 tags: [language]
 status: refined
-date created: Wednesday, September 30th 2026, 10:55:12 pm
-date modified: Wednesday, September 30th 2026, 10:57:27 pm
+date created: 2026-09-30T22:55:12
+date modified: 2026-09-30T22:57:27
 ---
 
 # ASCII

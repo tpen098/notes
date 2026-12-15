@@ -2,8 +2,8 @@
 aliases: [Negative-Log, Negative-Log Likelihood, Negative-Log Likelihood Function, Negative-Log Likelihood Functions, Negative-Log Function, Negative-Log Functions]
 tags: [statistics-probability]
 status: refined
-date created: Sunday, November 13th 2022, 12:26:14 pm
-date modified: Friday, August 21st 2026, 2:06:01 pm
+date created: 2022-11-13T12:26:14
+date modified: 2026-08-21T14:06:01
 ---
 
 # Maximum Likelihood Estimation
@@ -23,9 +23,9 @@ The [Negative-Log Likelihood Function](Maximum%20Likelihood%20Estimation.md) tel
 
 ## Intuition for the Use of the Log Function
 
-The [Logarithm](Logarithm.md) function is used as it is strictly increasing, so it doesn't change the location of the optima, and it represents very small numbers (e.g. products of many probabilities for an [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md), which become sums $-\sum_{n} \log p(x_{n}|\theta)$) as more representable values.
+The [Logarithm](Logarithm%20Function.md) function is used as it is strictly increasing, so it doesn't change the location of the optima, and it represents very small numbers (e.g. products of many probabilities for an [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md), which become sums $-\sum_{n} \log p(x_{n}|\theta)$) as more representable values.
 
-The negative sign turns the maximization of the likelihood into a minimization. For a discrete [Probability Distribution](Probability.md) with values in $[0, 1]$, the [Logarithm](Logarithm.md) is non-positive, so the negative-log is non-negative. For a [Probability Density Function](Probability%20Density%20Function.md), densities can exceed $1$, so the negative-log likelihood can also be negative.
+The negative sign turns the maximization of the likelihood into a minimization. For a discrete [Probability Distribution](Probability.md) with values in $[0, 1]$, the [Logarithm](Logarithm%20Function.md) is non-positive, so the negative-log is non-negative. For a [Probability Density Function](Probability%20Density%20Function.md), densities can exceed $1$, so the negative-log likelihood can also be negative.
 
 ## Intuition for Maximum Likelihood
 

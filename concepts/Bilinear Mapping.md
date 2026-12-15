@@ -3,11 +3,10 @@ aliases:
   - Bilinear
   - Bilinear Mappings
 tags:
-  - mathematics
   - linear-algebra
 status: refined
-date created: Tuesday, September 20th 2022, 1:14:00 pm
-date modified: Tuesday, August 18th 2026, 9:22:16 pm
+date created: 2022-09-20T13:14:00
+date modified: 2026-08-18T21:22:16
 ---
 
 # Bilinear Mapping

@@ -2,8 +2,8 @@
 aliases: [Lagrangian Dual Problem]
 tags: [optimization]
 status: refined
-date created: Tuesday, November 15th 2022, 2:24:00 pm
-date modified: Friday, August 21st 2026, 9:59:07 am
+date created: 2022-11-15T14:24:00
+date modified: 2026-08-21T09:59:07
 ---
 
 # Lagrangian Duality

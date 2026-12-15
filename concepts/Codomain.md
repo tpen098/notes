@@ -1,15 +1,11 @@
 ---
 aliases:
   - Codomains
-  - Images
-  - Image
-  - Output
-  - Outputs
 tags:
   - mathematics/functions
 status: refined
-date created: Thursday, October 20th 2022, 4:19:13 pm
-date modified: Tuesday, August 18th 2026, 9:30:41 pm
+date created: 2022-10-20T16:19:13
+date modified: 2026-08-18T21:30:41
 ---
 
 # Codomain

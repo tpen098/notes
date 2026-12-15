@@ -6,15 +6,15 @@ tags:
   - statistics-probability
   - machine-learning
 status: refined
-date created: Sunday, November 13th 2022, 9:42:15 pm
-date modified: Friday, August 21st 2026, 3:45:48 pm
+date created: 2022-11-13T21:42:15
+date modified: 2026-08-21T15:45:48
 ---
 
 # Cross Entropy
 
 ## Definition
 
-The [Cross Entropy](Cross%20Entropy.md) from a true distribution $p$ (the [Ground Truth](Model%20Label.md) $y$) to a model distribution $q$ (the prediction $\hat{y}$) of a [Random Variable](Random%20Variable.md) $X$ is the average surprisal $-\log q(x)$ of a believer in $q$ on outcomes drawn from $p$, i.e. the [Expected Value](Expected%20Value.md) under $p$ of the negative [Logarithm](Logarithm.md) of $q$. [^1] Here $p$ and $q$ are [Probability Mass Functions](Probability%20Mass%20Function.md) or [Probability Density Functions](Probability%20Density%20Function.md). [^2]
+The [Cross Entropy](Cross%20Entropy.md) from a true distribution $p$ (the [Ground Truth](Model%20Label.md) $y$) to a model distribution $q$ (the prediction $\hat{y}$) of a [Random Variable](Random%20Variable.md) $X$ is the average surprisal $-\log q(x)$ of a believer in $q$ on outcomes drawn from $p$, i.e. the [Expected Value](Expected%20Value.md) under $p$ of the negative [Logarithm](Logarithm%20Function.md) of $q$. [^1] Here $p$ and $q$ are [Probability Mass Functions](Probability%20Mass%20Function.md) or [Probability Density Functions](Probability%20Density%20Function.md). [^2]
 
 $$
 H(p, q) = -\mathbb{E}_{x \sim p}\left[ \log q(x) \right]

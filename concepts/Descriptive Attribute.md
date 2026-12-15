@@ -2,8 +2,8 @@
 aliases: [Descriptive Attributes]
 tags: [database]
 status: refined
-date created: Monday, August 31st 2026, 10:28:31 pm
-date modified: Wednesday, September 2nd 2026, 1:42:09 pm
+date created: 2026-08-31T22:28:31
+date modified: 2026-09-02T13:42:09
 ---
 
 # Descriptive Attribute
@@ -16,7 +16,7 @@ A [Descriptive Attribute](Descriptive%20Attribute.md) is an [Attribute](Attribut
 
 Visually, a [Descriptive Attribute](Descriptive%20Attribute.md) is represented by an undivided rectangle, linked with a dashed line to the diamond of its [Relationship Set](Relationship%20Set.md). [^2]
 
-![Descriptive Attribute](Descriptive%20Attribute.png)
+![Descriptive Attribute](../attachments/Descriptive%20Attribute.png)
 
 Crow's-foot notation (Mermaid's `erDiagram`) has no diamonds, so a relationship with descriptive attributes is drawn as an associative [Entity](Entity.md) holding them, as shown below
 

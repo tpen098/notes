@@ -8,8 +8,8 @@ aliases:
 tags:
   - language
 status: refined
-date created: Saturday, October 3rd 2026, 2:27:54 pm
-date modified: Saturday, October 3rd 2026, 2:30:36 pm
+date created: 2026-10-03T14:27:54
+date modified: 2026-10-03T14:30:36
 ---
 
 # Subprogram Parameter

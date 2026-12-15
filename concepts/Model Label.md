@@ -2,8 +2,8 @@
 aliases: [Model Labels, Ground Truth, Ground Truths, Target, Targets, Response Variable, Response Variables, Annotation, Annotations, Label, Labels]
 tags: [machine-learning]
 status: refined
-date created: Sunday, November 13th 2022, 11:07:35 am
-date modified: Wednesday, August 26th 2026, 7:25:28 pm
+date created: 2022-11-13T11:07:35
+date modified: 2026-08-26T19:25:28
 ---
 
 # Model Label

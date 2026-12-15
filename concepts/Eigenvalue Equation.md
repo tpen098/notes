@@ -2,8 +2,8 @@
 tags: [linear-algebra]
 status: refined
 aliases: [Eigenvalue, Eigenvector, Eigenvectors, Eigenvalues]
-date created: Monday, October 17th 2022, 6:56:10 pm
-date modified: Thursday, August 20th 2026, 6:23:37 pm
+date created: 2022-10-17T18:56:10
+date modified: 2026-08-20T18:23:37
 ---
 
 # Eigenvalue Equation

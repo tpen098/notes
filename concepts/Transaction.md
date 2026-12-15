@@ -6,8 +6,8 @@ aliases:
 tags:
   - database
 status: refined
-date created: Friday, August 21st 2026, 9:43:01 pm
-date modified: Friday, August 21st 2026, 9:44:08 pm
+date created: 2026-08-21T21:43:01
+date modified: 2026-08-21T21:44:08
 ---
 
 # Transaction

@@ -2,8 +2,8 @@
 aliases: [Hyperbolic Tangent Functions, Hyperbolic Tangent, Hyperbolic Tangents]
 tags: [mathematics/functions]
 status: refined
-date created: Thursday, August 20th 2026, 7:40:59 pm
-date modified: Sunday, August 23rd 2026, 12:16:38 pm
+date created: 2026-08-20T19:40:59
+date modified: 2026-08-23T12:16:38
 ---
 
 # Hyperbolic Tangent Function

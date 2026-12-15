@@ -2,8 +2,8 @@
 aliases: [Matrix Traces, Trace, Traces]
 tags: [linear-algebra]
 status: refined
-date created: Monday, October 17th 2022, 6:14:38 pm
-date modified: Friday, August 21st 2026, 2:02:30 pm
+date created: 2022-10-17T18:14:38
+date modified: 2026-08-21T14:02:30
 ---
 
 # Matrix Trace

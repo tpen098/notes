@@ -2,8 +2,8 @@
 aliases: [Primary Keys]
 tags: [database]
 status: refined
-date created: Wednesday, September 2nd 2026, 2:36:19 pm
-date modified: Wednesday, September 2nd 2026, 2:38:27 pm
+date created: 2026-09-02T14:36:19
+date modified: 2026-09-02T14:38:27
 ---
 
 # Primary Key
