@@ -9,7 +9,7 @@ date modified: Saturday, October 3rd 2026, 12:02:29 pm
 
 ## Definition
 
-A [[Block]] is a code section that has its own [[Local]] [[Variable|Variables]]. These [[Variable|Variables]] are [[Allocation|Allocated]] when the section is entered and [[Deallocation|Deallocated]] when the section is exited. [^1]
+A [[Block]] is a section of code, defining a new static [[Scope]] in the midst of executable code, that has its own [[Local]] [[Variable|Variables]]. These [[Variable|Variables]] are typically [[Stack-Dynamic Variable|Stack-Dynamic]], so they are [[Allocation|Allocated]] when the section is entered and [[Deallocation|Deallocated]] when the section is exited. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 5, p. 237
+[^1]: Concepts of Programming Languages, Ch. 5.5.2, p. 237
