@@ -31,4 +31,4 @@ This [Regularization](../Regularization.md) is called $\ell_2$ regularization or
 
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 4.5.3, p. 123
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 11.3, p. 381
-[^3]: Dive into Deep Learning, Ch. 2.7.1.1, pp. 127-128
+[^3]: Dive into Deep Learning, Ch. 2.7, pp. 127-128
