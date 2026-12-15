@@ -15,11 +15,11 @@ $$
 I(X;Y) = H(X) - H(X|Y) = H(Y) - H(Y|X) = I(Y;X)
 $$
 
-It also follows from [[Bayes' Theorem]]
+The symmetry $I(X;Y) = I(Y;X)$ follows from the chain rule of [[Joint Entropy]], $H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)$
 
 ## General Bounds
 
-$$0 \leq I(X, Y) \leq \min \{H(X), H(Y)\}$$
+$$0 \leq I(X;Y) \leq \min \{H(X), H(Y)\}$$
 
 ## Independent Events
 
