@@ -2,7 +2,7 @@
 aliases:
   - Monomials
 tags:
-  - mathematics
+  - mathematics/algebra
 date created: Wednesday, March 13th 2024, 1:02:37 pm
 date modified: Wednesday, March 13th 2024, 1:03:35 pm
 ---

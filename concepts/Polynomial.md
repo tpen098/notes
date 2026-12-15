@@ -4,7 +4,7 @@ aliases:
   - Degrees
   - Polynomials
 tags:
-  - mathematics
+  - mathematics/algebra
 date created: Wednesday, March 13th 2024, 1:06:31 pm
 date modified: Wednesday, March 13th 2024, 2:05:44 pm
 ---
