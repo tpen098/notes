@@ -39,7 +39,6 @@ $$
 x \otimes y = e \text{ and } y \otimes x = e
 $$
 
-[[Abelian Group]]
 ### Examples
 
 1. $(\mathbb{Z}, +)$ is an [[Abelian Group]]
@@ -47,7 +46,7 @@ $$
 3. $(\mathbb{Z}, \cdot)$ is not a [[Group]] since inverse elements for any $z \in \mathbb{Z}, z \neq \pm 1$ are missing
 4. $(\mathbb{R}, \cdot)$ is not a [[Group]] since $0$ does not have an inverse element
 5. $(\mathbb{R} \text{ except } 0, \cdot)$ is an [[Abelian Group]]
-6. $(\mathbb{R}^n, +), (\mathbb{Z}^n,+), n \in \mathbb{N}$ are [[Abelian Group|Abelian Groupness]] if $+$ is defined component wise (similar to [[Matrix Addition]])
+6. $(\mathbb{R}^n, +), (\mathbb{Z}^n,+), n \in \mathbb{N}$ are [[Abelian Group|Abelian Groups]] if $+$ is defined component wise (similar to [[Matrix Addition]])
 7. $(R^{(m \times n)}, +)$ is an [[Abelian Group]] with component wise addition
 8. $(R^{(n \times n)}, \cdot)$ is a [[Group]], specifically a [[General Linear Group]]
 
