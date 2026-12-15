@@ -12,7 +12,7 @@ date modified: Sunday, August 23rd 2026, 12:48:00 pm
 
 ## Definition
 
-An [[Algorithm]] is a sequence of unambiguous instructions or [[Function|Functions]] for solving a problem (as specified in the [[Problem Domain]] [^1]
+An [[Algorithm]] is a sequence of unambiguous instructions or [[Function|Functions]] for solving a problem (as specified in the [[Problem Domain]]) [^1]
 
 ```mermaid
 flowchart TD
@@ -22,7 +22,7 @@ flowchart TD
 
 ## Properties
 
-An [[Algorithm]] has five important properties to consider [^1]
+An [[Algorithm]] has five important properties to consider [^2]
 
 - **Input:** An [[Algorithm]] takes [[Domain|Inputs]]
 - **Output:** An [[Algorithm]] produces [[Codomain|Outputs]]
@@ -32,6 +32,6 @@ An [[Algorithm]] has five important properties to consider [^1]
 
 ## References
 
-[1]: Introduction to the Design and Analysis of Algorithms, p. 3
+[^1]: Introduction to the Design and Analysis of Algorithms, p. 3
 
-[^1]: Data Structures, p. 5
+[^2]: Data Structures, p. 5
