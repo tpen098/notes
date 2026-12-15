@@ -8,7 +8,7 @@ date modified: Tuesday, August 18th 2026, 9:49:51 pm
 
 # Tree Terminologies
 
-## Components
+## Components [^1]
 
 ### Root
 
@@ -50,10 +50,14 @@ Each step from top to bottom (root is level 0, its children is 1, and so on)
 
 ### Height
 
-Edges needed to traverse to go from the subtree's leaf node to the node (root node is zero height, root is max height)
+Edges needed to traverse to go from the subtree's leaf node to the node (leaf node is zero height, root has the max height)
 
 ## Miscellaneous
 
 ### Forest
 
 Set of unconnected or disjoint trees
+
+## References
+
+[^1]: Data Structures (Quiwa), Session 6, p. 144
