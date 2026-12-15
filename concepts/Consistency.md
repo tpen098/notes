@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:49:39 am
 
 ## Definition
 
-[[Consistency]] refers to the preservation of correctness in the values of a [[Transaction]]. [^1]
+[[Consistency]] is the correctness requirement that the execution of a [[Transaction]] preserves the consistency constraints of the [[Database]]: if the [[Database]] was consistent when the [[Transaction]] started, it must be consistent when the [[Transaction]] successfully terminates. [^1]
 
 ## References
 
