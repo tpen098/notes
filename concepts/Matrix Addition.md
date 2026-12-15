@@ -50,7 +50,7 @@ $$A + (B + C) = (A + B) + C$$
 
 ## Additive Identity
 
-$$A + 0 = 0 + A$$
+$$A + 0 = 0 + A = A$$
 
 ## Additive Inverse Property
 
