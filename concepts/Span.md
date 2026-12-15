@@ -1,6 +1,7 @@
 ---
 tags:
   - linear-algebra
+status: refined
 aliases:
   - Spans
   - Spanning

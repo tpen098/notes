@@ -1,6 +1,7 @@
 ---
 aliases: [Problem Domains]
 tags: [computational-thinking]
+status: refined
 date created: Sunday, August 23rd 2026, 12:20:18 pm
 date modified: Sunday, August 23rd 2026, 12:27:06 pm
 ---

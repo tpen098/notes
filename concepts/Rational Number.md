@@ -5,6 +5,7 @@ aliases:
   - Set of Rational Numbers
 tags:
   - mathematics/numbers
+status: refined
 date created: Tuesday, March 12th 2024, 4:40:06 am
 date modified: Wednesday, March 13th 2024, 9:19:55 am
 ---

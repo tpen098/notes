@@ -1,6 +1,7 @@
 ---
 aliases: [Gaussian Linear Transformations]
 tags: [statistics-probability]
+status: refined
 date created: Wednesday, November 9th 2022, 5:24:16 pm
 date modified: Thursday, August 20th 2026, 6:55:52 pm
 ---

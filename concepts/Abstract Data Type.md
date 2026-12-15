@@ -1,6 +1,7 @@
 ---
 aliases: [Abstract Data Types, ADT]
 tags: [computational-thinking]
+status: refined
 date created: Thursday, August 13th 2026, 8:39:24 pm
 date modified: Sunday, August 23rd 2026, 12:41:32 pm
 ---

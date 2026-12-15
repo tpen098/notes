@@ -1,6 +1,7 @@
 ---
 aliases: [Basis Changes]
 tags: [linear-algebra]
+status: refined
 date created: Wednesday, October 19th 2022, 3:00:33 pm
 date modified: Thursday, August 20th 2026, 6:15:58 pm
 ---

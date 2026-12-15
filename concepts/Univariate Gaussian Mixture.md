@@ -1,6 +1,7 @@
 ---
 aliases: [Mixture Density]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 9:30:06 pm
 date modified: Friday, August 21st 2026, 3:41:52 pm
 ---

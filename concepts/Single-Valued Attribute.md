@@ -1,6 +1,7 @@
 ---
 aliases: [Single-Valued Attributes, Single-Valued]
 tags: [database]
+status: refined
 date created: Wednesday, September 2nd 2026, 1:53:10 pm
 date modified: Wednesday, September 2nd 2026, 1:54:48 pm
 ---

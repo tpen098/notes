@@ -1,6 +1,7 @@
 ---
 aliases: [Queries]
 tags: [database]
+status: refined
 date created: Friday, August 21st 2026, 8:37:18 pm
 date modified: Friday, August 21st 2026, 8:39:45 pm
 ---

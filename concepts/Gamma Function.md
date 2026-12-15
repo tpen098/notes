@@ -3,6 +3,7 @@ aliases:
   - Gamma Functions
 tags:
   - mathematics/functions
+status: refined
 date created: Tuesday, August 18th 2026, 9:18:54 pm
 date modified: Sunday, August 23rd 2026, 11:51:34 am
 ---

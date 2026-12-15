@@ -1,6 +1,7 @@
 ---
 aliases: []
 tags: [mathematics/algebra]
+status: refined
 date created: Friday, March 15th 2024, 9:44:46 am
 date modified: Friday, August 21st 2026, 3:44:04 pm
 ---

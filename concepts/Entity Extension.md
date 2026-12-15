@@ -1,6 +1,7 @@
 ---
 aliases: [Entity Extensions, Extension, Extensions]
 tags: [database]
+status: refined
 date created: Monday, August 31st 2026, 9:43:43 pm
 date modified: Wednesday, September 2nd 2026, 2:24:28 pm
 ---

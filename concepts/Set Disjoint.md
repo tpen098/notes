@@ -5,6 +5,7 @@ aliases:
   - Set Disjoints
 tags:
   - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 6:27:09 pm
 date modified: Tuesday, March 12th 2024, 6:29:03 pm
 ---

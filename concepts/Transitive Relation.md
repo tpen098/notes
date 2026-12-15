@@ -4,6 +4,7 @@ aliases:
   - Transitive Relations
 tags:
   - mathematics/relations
+status: refined
 date created: Wednesday, March 13th 2024, 10:17:29 am
 date modified: Wednesday, March 13th 2024, 10:33:07 am
 ---

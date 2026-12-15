@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Orthogonal Matrices]
 date created: Tuesday, September 20th 2022, 7:04:25 pm
 date modified: Friday, August 21st 2026, 2:20:19 pm

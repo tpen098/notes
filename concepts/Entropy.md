@@ -1,6 +1,7 @@
 ---
 aliases: [Shannon Entropy, Uncertainty, Entropies, Uncertainties, Shannon Information Content, Shannon Information Contents, Measure of Uncertainty]
 tags: [statistics-probability, information-theory]
+status: refined
 date created: Monday, September 19th 2022, 7:00:54 pm
 date modified: Thursday, August 20th 2026, 10:15:58 pm
 ---

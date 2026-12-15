@@ -1,6 +1,7 @@
 ---
 aliases: [Conditional PDF]
 tags: [statistics-probability]
+status: refined
 date created: Wednesday, November 2nd 2022, 1:12:54 pm
 date modified: Sunday, August 16th 2026, 11:01:00 pm
 ---

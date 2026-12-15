@@ -1,6 +1,7 @@
 ---
 aliases: [Set Complements]
 tags: [mathematics/sets]
+status: refined
 date created: Tuesday, March 12th 2024, 5:17:09 am
 date modified: Sunday, August 16th 2026, 5:34:13 pm
 ---

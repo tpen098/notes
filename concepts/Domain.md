@@ -6,6 +6,7 @@ aliases:
   - Inputs
 tags:
   - mathematics/functions
+status: refined
 Aliases:
   - Domains
 date created: Thursday, October 20th 2022, 4:19:02 pm

@@ -1,6 +1,7 @@
 ---
 aliases: [Interpretation, Interpretations, Pure Interpretations, Interpreter, Interpreters]
 tags: [language]
+status: refined
 date created: Wednesday, September 30th 2026, 9:16:41 pm
 date modified: Wednesday, September 30th 2026, 9:19:00 pm
 ---

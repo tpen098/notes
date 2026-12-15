@@ -1,6 +1,7 @@
 ---
 tags:
   - linear-algebra
+status: refined
 aliases:
   - Upper Triangular Matrices
 date created: Wednesday, October 19th 2022, 12:27:37 pm

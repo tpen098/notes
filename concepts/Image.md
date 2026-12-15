@@ -3,6 +3,7 @@ aliases:
   - Images
 tags:
   - mathematics/functions
+status: refined
 date created: Wednesday, March 13th 2024, 11:23:49 am
 date modified: Sunday, August 16th 2026, 4:24:01 pm
 ---

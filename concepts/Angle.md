@@ -2,6 +2,7 @@
 tags:
   - mathematics
   - linear-algebra
+status: refined
 aliases:
   - Angles
 date created: Tuesday, September 20th 2022, 6:34:30 pm

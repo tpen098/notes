@@ -5,6 +5,7 @@ aliases:
   - Bayesian Mechanics
 tags:
   - statistics-probability
+status: refined
 date created: Wednesday, November 2nd 2022, 1:29:14 pm
 date modified: Thursday, August 20th 2026, 6:16:08 pm
 ---

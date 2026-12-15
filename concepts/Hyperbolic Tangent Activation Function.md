@@ -5,6 +5,7 @@ aliases:
   - Tanh Activation Functions
 tags:
   - machine-learning
+status: refined
 date created: Monday, October 24th 2022, 1:53:18 pm
 date modified: Friday, August 21st 2026, 3:47:24 pm
 ---

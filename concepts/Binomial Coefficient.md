@@ -3,6 +3,7 @@ aliases:
   - Binomial Coefficients
 tags:
   - mathematics/combinatorics
+status: refined
 date created: Wednesday, March 13th 2024, 12:10:52 pm
 date modified: Tuesday, August 18th 2026, 9:23:27 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Type Coercions, Data Type Coercion, Data Type Coercions]
 tags: [language]
+status: refined
 date created: Wednesday, August 26th 2026, 7:55:16 pm
 date modified: Wednesday, August 26th 2026, 8:03:33 pm
 ---

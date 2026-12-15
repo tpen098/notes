@@ -3,6 +3,7 @@ aliases:
   - Combinations
 tags:
   - mathematics/combinatorics
+status: refined
 date created: Wednesday, March 13th 2024, 12:03:18 pm
 date modified: Wednesday, March 13th 2024, 12:12:16 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Empirical Risk Minimizations]
 tags: [machine-learning]
+status: refined
 date created: Sunday, November 13th 2022, 10:00:24 am
 date modified: Thursday, August 20th 2026, 6:28:15 pm
 ---

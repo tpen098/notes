@@ -1,6 +1,7 @@
 ---
 aliases: [Program Counters, Instruction Pointer, Instruction Pointers, PC, IP]
 tags: [computer-organization]
+status: refined
 date created: Saturday, August 15th 2026, 10:45:32 pm
 date modified: Sunday, August 23rd 2026, 12:06:58 pm
 ---

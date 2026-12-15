@@ -3,6 +3,7 @@ aliases:
   - Homomorphisms
 tags:
   - mathematics/abstract-algebra
+status: refined
 date created: Friday, September 16th 2022, 9:19:37 am
 date modified: Thursday, August 20th 2026, 7:40:07 pm
 ---

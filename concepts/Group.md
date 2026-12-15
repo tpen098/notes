@@ -1,6 +1,7 @@
 ---
 aliases: [Groups]
 tags: [mathematics/abstract-algebra]
+status: refined
 date created: Thursday, September 15th 2022, 8:10:07 pm
 date modified: Thursday, August 20th 2026, 7:04:57 pm
 ---

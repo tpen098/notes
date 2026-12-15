@@ -1,6 +1,7 @@
 ---
 aliases: [Reference Data Types, Reference Type, Reference Types, Reference, References]
 tags: [language, data-type]
+status: refined
 date created: Wednesday, August 26th 2026, 7:42:38 pm
 date modified: Wednesday, September 30th 2026, 11:18:15 pm
 ---

@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Linearly Independent]
 date created: Thursday, September 15th 2022, 9:29:31 pm
 date modified: Friday, August 21st 2026, 10:08:08 am

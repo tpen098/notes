@@ -5,6 +5,7 @@ aliases:
   - Set of Irrational Numbers
 tags:
   - mathematics/numbers
+status: refined
 date created: Tuesday, March 12th 2024, 4:41:46 am
 date modified: Wednesday, March 13th 2024, 9:22:38 am
 ---

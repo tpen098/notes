@@ -5,6 +5,7 @@ aliases:
   - Variable Scopes
 tags:
   - language
+status: refined
 date created: Saturday, October 3rd 2026, 11:58:03 am
 date modified: Saturday, October 3rd 2026, 11:59:29 am
 ---

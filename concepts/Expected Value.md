@@ -1,6 +1,7 @@
 ---
 aliases: [Expected Values, Expectation, Expectations]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 2:08:24 pm
 date modified: Thursday, August 20th 2026, 6:46:21 pm
 ---

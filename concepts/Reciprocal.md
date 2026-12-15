@@ -3,6 +3,7 @@ aliases:
   - Reciprocals
 tags:
   - mathematics/algebra
+status: refined
 date created: Wednesday, March 13th 2024, 12:47:50 pm
 date modified: Friday, March 15th 2024, 12:31:12 pm
 ---

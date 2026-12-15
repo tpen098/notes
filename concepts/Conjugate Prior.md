@@ -1,6 +1,7 @@
 ---
 tags:
   - statistics-probability
+status: refined
 aliases:
   - Conjugate
   - Conjugacy

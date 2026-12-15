@@ -3,6 +3,7 @@ aliases:
   - Set Universes
 tags:
   - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 6:15:38 pm
 date modified: Tuesday, March 12th 2024, 6:23:08 pm
 ---

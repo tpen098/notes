@@ -3,6 +3,7 @@ aliases:
   - Deterministic PCA
 tags:
   - machine-learning
+status: refined
 date created: Tuesday, November 29th 2022, 6:59:24 pm
 date modified: Friday, August 21st 2026, 3:46:33 pm
 ---

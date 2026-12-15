@@ -5,6 +5,7 @@ aliases:
   - Matrix Ranks
 tags:
   - linear-algebra
+status: refined
 date created: Thursday, September 15th 2022, 10:37:07 pm
 date modified: Friday, August 21st 2026, 2:41:31 pm
 ---

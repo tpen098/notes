@@ -3,6 +3,7 @@ aliases:
   - Proper Subsets
 tags:
   - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 4:46:38 am
 date modified: Tuesday, March 12th 2024, 4:47:16 am
 ---

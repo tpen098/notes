@@ -6,6 +6,7 @@ aliases:
   - Data and Storage Definitions
 tags:
   - database
+status: refined
 date created: Friday, August 21st 2026, 8:39:49 pm
 date modified: Friday, August 21st 2026, 8:40:10 pm
 ---

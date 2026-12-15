@@ -1,6 +1,7 @@
 ---
 aliases: [Frame Pointers]
 tags: [computer-organization]
+status: refined
 date created: Saturday, August 15th 2026, 10:53:28 pm
 date modified: Friday, August 21st 2026, 9:37:07 am
 ---

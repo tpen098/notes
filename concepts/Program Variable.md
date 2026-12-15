@@ -1,6 +1,7 @@
 ---
 aliases: [Program Variables]
 tags: [language, computational-thinking]
+status: refined
 date created: Wednesday, September 30th 2026, 11:21:48 pm
 date modified: Saturday, October 3rd 2026, 12:11:00 pm
 ---

@@ -9,6 +9,7 @@ aliases:
   - Sizes
 tags:
   - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 6:33:30 pm
 date modified: Tuesday, March 12th 2024, 6:39:05 pm
 ---

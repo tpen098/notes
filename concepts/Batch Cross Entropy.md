@@ -6,6 +6,7 @@ tags:
   - optimization
   - statistics-probability
   - machine-learning
+status: refined
 date created: Tuesday, November 15th 2022, 1:14:08 pm
 date modified: Friday, August 21st 2026, 3:47:52 pm
 ---

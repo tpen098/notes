@@ -1,6 +1,7 @@
 ---
 aliases: [Eigen Spaces]
 tags: [linear-algebra]
+status: refined
 date created: Monday, October 17th 2022, 9:06:35 pm
 date modified: Thursday, August 20th 2026, 6:21:28 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Regularizer, Penalty Term]
 tags: [machine-learning]
+status: refined
 date created: Sunday, November 13th 2022, 12:01:05 pm
 date modified: Friday, August 21st 2026, 2:43:01 pm
 ---

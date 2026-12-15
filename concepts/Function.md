@@ -11,6 +11,7 @@ aliases:
   - Values
 tags:
   - mathematics/functions
+status: refined
 date created: Wednesday, March 13th 2024, 10:59:32 am
 date modified: Wednesday, March 13th 2024, 11:12:42 am
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Sample Spaces, Samples, Outcome, Outcomes]
 tags: [statistics-probability]
+status: refined
 date created: Tuesday, November 1st 2022, 9:58:39 am
 date modified: Friday, August 21st 2026, 2:51:04 pm
 ---

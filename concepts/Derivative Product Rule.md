@@ -1,6 +1,7 @@
 ---
 aliases: [Product Rule]
 tags: [calculus]
+status: refined
 date created: Thursday, October 20th 2022, 5:47:52 pm
 date modified: Friday, August 21st 2026, 2:33:41 pm
 ---
