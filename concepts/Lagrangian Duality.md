@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 9:59:07 am
 
 ## Definition
 
-Given a [[Constrained Optimization]] or [[Constrained Optimization|Primal Problem]], with _primal variables_ $\theta$. the [[Lagrangian Duality|Lagrangian Dual Problem]] is given as the following
+Given a [[Constrained Optimization]] or [[Constrained Optimization|Primal Problem]], with _primal variables_ $\theta$, the [[Lagrangian Duality|Lagrangian Dual Problem]] is given as the following
 
 $$
 \max_{\lambda\in \mathbb{R}^m} \mathfrak{D}(\lambda),
