@@ -24,6 +24,5 @@ flowchart TD
 
 ```
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 1, p. 50
+## References
+[^1]: Concepts of Programming Languages, Ch. 1, p. 50
