@@ -29,7 +29,7 @@ $$
 
 ## Statistical Independence
 
-The standard [[Statistical Independence]] is a special case of [[Conditional Independence]] wherein $\mathcal{Z} = \emptyset$
+The standard [[Statistical Independence]] is a special case of [[Conditional Independence]] wherein nothing is conditioned on (equivalently, $Z$ is a constant with a single state). In general, neither form of independence implies the other.
 
 ## References
 
