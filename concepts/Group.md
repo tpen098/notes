@@ -35,7 +35,7 @@ $$
 ### Inverse Element
 
 $$
-\forall x \in \mathscr{G}, \exists y \in G:
+\forall x \in \mathscr{G}, \exists y \in \mathscr{G}:
 x \otimes y = e \text{ and } y \otimes x = e
 $$
 
@@ -47,8 +47,8 @@ $$
 4. $(\mathbb{R}, \cdot)$ is not a [[Group]] since $0$ does not have an inverse element
 5. $(\mathbb{R} \text{ except } 0, \cdot)$ is an [[Abelian Group]]
 6. $(\mathbb{R}^n, +), (\mathbb{Z}^n,+), n \in \mathbb{N}$ are [[Abelian Group|Abelian Groups]] if $+$ is defined component wise (similar to [[Matrix Addition]])
-7. $(R^{(m \times n)}, +)$ is an [[Abelian Group]] with component wise addition
-8. $(R^{(n \times n)}, \cdot)$ is a [[Group]], specifically a [[General Linear Group]]
+7. $(\mathbb{R}^{(m \times n)}, +)$ is an [[Abelian Group]] with component wise addition
+8. $(\mathbb{R}^{(n \times n)}, \cdot)$ is not a [[Group]] since not every matrix has an inverse. Restricting it to the invertible (regular) matrices gives a [[Group]], specifically the [[General Linear Group]] $GL(n, \mathbb{R})$
 
 ## References
 
