@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:25:05 pm
 
 ## Matrix Invariance
 
-Any pair of rows in the [[Matrix|matrix]] can be applied an [[Elementary Row Operations|Elementary Row Operation]] without changing the original system of equations
+Applying an [[Elementary Row Operations|Elementary Row Operation]] to the augmented [[Matrix|matrix]] of a [[Linear System]] produces an equivalent system, i.e. one with the same solution set as the original system of equations
 
 ## Interchange Any Rows
 
