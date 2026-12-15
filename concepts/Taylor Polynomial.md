@@ -18,7 +18,7 @@ $$
 Where $f^{(k)}(x_{0})$ is the $k$th [[Derivative]] of $f$ at $x_0$ (assuming it exists)
 
 > [!NOTE] Function Representation
-> The [[Taylor Polynomial]] of degree $n$ is an approximation of a [[Function]] which does not need to be a polynomial.
+> The [[Taylor Polynomial]] of degree $n$ is an approximation of a [[Function]] which does not need to be a [[Polynomial]].
 
 ## References
 
