@@ -1,5 +1,5 @@
 ---
-aliases: [Queries, Query, Query Operations]
+aliases: [Query Operations]
 tags: [computational-thinking]
 status: refined
 date created: Thursday, March 14th 2024, 11:33:51 am
