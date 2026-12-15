@@ -16,4 +16,4 @@ A [[Binary Relation]] is an [[Equivalence Relation]] if it is [[Reflexive Relati
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1159
+[^1]: Introduction to Algorithms, p. 1159
