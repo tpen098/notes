@@ -67,4 +67,4 @@ $$
 
 1. Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
 2. Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
-3. Mathematics for Machine Learning, Ch.2, pp. 22-27
+3. Mathematics for Machine Learning, Ch. 2.1-2.2, pp. 20, 22, 26-27
