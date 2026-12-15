@@ -22,5 +22,5 @@ $$
 f(y_{n}, \hat{y}_{n}) =
 \frac{1}{b_{n}}
 \sum_{b=1}^{b_{n}}
-\lVert y_{n} - \hat{y}_{n} \rVert_{2}^{2}
+\lVert y_{b} - \hat{y}_{b} \rVert_{2}^{2}
 $$
