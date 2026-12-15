@@ -16,7 +16,7 @@ date modified: Sunday, August 16th 2026, 3:55:08 pm
 The [[Asymptotic Lower Bound]] $\Omega$-notation is the [[Function]] $\Omega(\cdot)$ that takes a [[Function]] $g(n)$ to produce the [[Set]] of [[Function|Functions]] $\Omega(g(n))$ containing [[Function|Functions]] $f(n)$ such that $c g(n) \leq f(n)$ for sufficiently large $n$ [^1]
 
 $$
-\forall n \geq n_{0}, \Omega(g(n)) = \{ 0 \leq c g(n) \leq f(n) \}
+\Omega(g(n)) = \{ f(n) : \exists c > 0, n_{0} > 0 \text{ such that } 0 \leq c g(n) \leq f(n), \forall n \geq n_{0} \}
 $$
 
 ## Intuition
