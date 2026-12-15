@@ -13,10 +13,10 @@ Given a [[Random Variable]] $X$ of a continuous [[Target Space]], the [[Cumulati
 
 $$
 \begin{align}
-F_{X}(x_i)
+F_{X}(x)
 &= P(X \leq x) \\
 &= \int_{-\infty}^{x}
-f(x) \; dx
+f(t) \; dt
 \end{align}
 $$
 
@@ -26,7 +26,7 @@ Alternatively, the [[Cumulative Distribution Function]] can be thought of as a [
 
 $$
 \begin{align}
-F_{X}(x_i)
+F_{X}(x)
 &= P(X \leq x) \\
 &= P(-\infty \leq X \leq x) \\
 \end{align}
