@@ -10,4 +10,4 @@ date modified: Wednesday, August 26th 2026, 7:42:19 pm
 A [[Union Data Type]] is a [[Data Type]] whose [[Variable|Variables]] can store different [[Data Type|Data Types]] at different times during a [[Program]] execution [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 6, pp. 296 - 299
+[^1]: Concepts of Programming Languages, Ch. 6.10, p. 296

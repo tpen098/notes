@@ -15,4 +15,4 @@ A [[Coroutine]] is a special kind of [[Subprogram]] wherein the caller and the [
 > The invocation of a [[Coroutine]] is called **Resume** rather than call due to it often starting at points other than its beginning
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 9, pp. 432 - 433
+[^1]: Concepts of Programming Languages, Ch. 9.13, p. 432
