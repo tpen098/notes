@@ -3,6 +3,7 @@ aliases:
   - Gaussian Mixture Models
 tags:
   - statistics-probability
+  - machine-learning
 date created: Tuesday, December 6th 2022, 4:06:24 pm
 date modified: Friday, August 21st 2026, 3:47:44 pm
 ---
