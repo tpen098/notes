@@ -24,7 +24,7 @@ $$
 
 ## Properties
 
-### Always Positive
+### Always Nonnegative
 
 The [[Absolute Value]] of a [[Real Number]] is always positive or zero [^1]
 
@@ -42,7 +42,7 @@ $$
 
 ### Product and Quotient Application
 
-The [[Absolute Value]] of a product is the product or quotient of the [[Absolute Value|Absolute Values]] [^1]
+The [[Absolute Value]] of a product (or quotient, with $b \neq 0$) is the product (or quotient) of the [[Absolute Value|Absolute Values]] [^1]
 
 $$
 \lvert ab \rvert = \lvert a \rvert \lvert b \rvert \atop
