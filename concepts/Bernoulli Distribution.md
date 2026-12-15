@@ -11,7 +11,7 @@ date modified: Sunday, August 16th 2026, 4:00:23 pm
 
 ## Definition
 
-The [[Bernoulli Distribution]] is a [[Probability Mass Function]] for a single binary [[Random Variable]] $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents the [[Probability]] $p(X=1)$
+The [[Bernoulli Distribution]] is a [[Probability Mass Function]] for a single binary [[Random Variable]] $X$ with state $x \in \{ 0, 1 \}$. It is mainly described by a single, continuous parameter $\mu \in [0, 1]$ that represents the [[Probability]] $p(X=1)$ [^1][^2]
 
 $$
 p(x|\mu) = \mu^x (1-\mu)^{1-x}
@@ -73,4 +73,6 @@ $$
 $$
 
 ## References
-1. Mathematics for Machine Learning, pp. 205-206, 212-213
+
+[^1]: Mathematics for Machine Learning, pp. 205-206, 212-213
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.4, pp. 1196, 1199-1200
