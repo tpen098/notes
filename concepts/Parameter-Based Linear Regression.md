@@ -22,7 +22,7 @@ p(y|x) = \mathcal{N}(y|f(x), \sigma^{2})
 \atop
 y =
 x^{\top}\theta + \epsilon,
-\epsilon = \mathcal{N}(0, \sigma^2)
+\epsilon \sim \mathcal{N}(0, \sigma^2)
 $$
 
 The collection of all [[Model Input|Model Inputs]] $x$ can be defined using the Design [[Transformation Matrix]] $X$
@@ -77,9 +77,9 @@ $$
 \end{bmatrix}
 =
 \begin{bmatrix}
-\phi_{0}(x_{1}) & \dots & \phi_{k-1}(x_{1}) \\
+\phi_{0}(x_{1}) & \dots & \phi_{K-1}(x_{1}) \\
 \vdots & \ddots & \vdots \\
-\phi_{0}(x_{N}) & \dots & \phi_{k-1}(x_{N}) \\
+\phi_{0}(x_{N}) & \dots & \phi_{K-1}(x_{N}) \\
 \end{bmatrix}
 \in \mathbb{R}^{N \times K}
 $$
