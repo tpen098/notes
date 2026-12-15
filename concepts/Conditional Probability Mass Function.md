@@ -46,4 +46,4 @@ $$
 ## References
 
 1. Mathematics for Machine Learning, pp. 179-180, 184-185
-2. Introduction to mathematical statistics, p. 94
+2. Introduction to Mathematical Statistics, p. 94
