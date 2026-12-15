@@ -22,7 +22,7 @@ If the parameter $\theta$ is distributed according to a [[Beta Distribution]] wi
 
 $$
 p(\theta| \alpha, \beta)
-\propto \theta^x(1-\theta)^{1-x}
+\propto \theta^{\alpha-1}(1-\theta)^{\beta-1}
 $$
 
 Then the _posterior_ by [[Conjugate Prior|Conjugacy]] can be computed as the following
@@ -30,7 +30,7 @@ Then the _posterior_ by [[Conjugate Prior|Conjugacy]] can be computed as the fol
 $$
 \begin{align}
 p(\theta|x, \alpha, \beta)
-&= p(x|\theta)p(\theta|\alpha, \beta) \\
+&\propto p(x|\theta)p(\theta|\alpha, \beta) \\
 &\propto
 \theta^x(1-\theta)^{1-x}
 \theta^{\alpha-1}(1-\theta)^{\beta-1} \\
