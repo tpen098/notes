@@ -29,7 +29,7 @@ $$
 
 ### Transitivity Property
 
-The [[Function|Argument]] of an [[Asymptotically Tight Bound]] that is an [[Function|Argument]] of another [[Asymptotic Upper Bound]] can be simplified to just the an [[Asymptotically Tight Bound]] with the innermost [[Function|Argument]] as shown [^2]
+The [[Function|Argument]] of an [[Asymptotically Tight Bound]] that is an [[Function|Argument]] of another [[Asymptotic Upper Bound]] can be simplified to just an [[Asymptotically Tight Bound]] with the innermost [[Function|Argument]] as shown [^2]
 
 $$
 f(n) = \Theta(g(n)), g(n) = \Theta(h(n)) \implies f(n) = \Theta(h(n))
@@ -53,5 +53,5 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, pp. 51, 55-56
-[2]: Introduction to Algorithms, pp. 61-62
+[^1]: Introduction to Algorithms, pp. 51, 55-56
+[^2]: Introduction to Algorithms, pp. 61-62
