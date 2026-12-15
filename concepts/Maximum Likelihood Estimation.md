@@ -22,13 +22,13 @@ The [[Maximum Likelihood Estimation|Negative-Log Likelihood Function]] tells how
 
 ## Intuition for the Use of the Log Function
 
-The [[Logarithm]] function is used as it doesn't change the location of the minima and represents very small numbers to more representable values.
+The [[Logarithm]] function is used as it is strictly increasing, so it doesn't change the location of the optima, and it represents very small numbers (e.g. products of many probabilities for an [[Independent and Identically Distributed|IID]] [[Dataset]], which become sums $-\sum_{n} \log p(x_{n}|\theta)$) as more representable values.
 
-Given the range of a [[Probability|Probability Distribution]] $[0, 1]$, very small values under the [[Logarithm]] will be negative so a corrective negative scaling is necessary for positive representation. This isn't a concern for the highest possible value of $1$.
+The negative sign turns the maximization of the likelihood into a minimization. For a discrete [[Probability|Probability Distribution]] with values in $[0, 1]$, the [[Logarithm]] is non-positive, so the negative-log is non-negative. For a [[Probability Density Function]], densities can exceed $1$, so the negative-log likelihood can also be negative.
 
 ## Intuition for Maximum Likelihood
 
-The likelihood of parameters $\theta$ fitting data $x$ is at its peak when the [[Maximum Likelihood Estimation|Negative-Log Likelihood]] is at its minimum $\mathcal{L} = -\log(p(x|\theta) = 1)= 0$
+The likelihood of parameters $\theta$ fitting data $x$ is at its peak when the [[Maximum Likelihood Estimation|Negative-Log Likelihood]] is at its minimum, $\theta_{ML} = \arg\min_{\theta} \mathcal{L}(\theta)$. For discrete data the ideal lower bound is $\mathcal{L} = -\log(1) = 0$, although the attained minimum is generally larger.
 
 Conversely, the likelihood is at its worst when the negative-log is at its maximum $\mathcal{L} = -\log(p(x|\theta) = 0) \to \infty$.
 
