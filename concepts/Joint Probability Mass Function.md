@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:53:44 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [[Target Space]], the Joint [[Probability Mass Function]] is defined as the following:
+Given [[Random Variable|Random Variables]] $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [[Target Space]], the Joint [[Probability Mass Function]] is defined as the following: [^1][^2]
 
 $$
 \begin{align}
@@ -51,4 +51,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 177-178
+[^1]: Mathematics for Machine Learning, pp. 177-178
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1191
