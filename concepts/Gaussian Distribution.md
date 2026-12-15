@@ -27,7 +27,7 @@ $$
 p(x|\mu, \Sigma) =
 (2\pi)^{-D/2}
 \lvert \Sigma \rvert^{-1/2}
-\exp\left( -\frac{1}{2}(x-\mu)^{\top}\Sigma^{-1})(x-\mu) \right)
+\exp\left( -\frac{1}{2}(x-\mu)^{\top}\Sigma^{-1}(x-\mu) \right)
 $$
 
 Where $\mu \in \mathbb{R}^D$ is the [[Mean]] vector, and $\Sigma$ is the [[Covariance|Covariance Matrix]] of the [[Random Variable]] with itself.
@@ -58,7 +58,7 @@ Then the [[Gaussian Distribution]] can be defined as member of the [[Exponential
 $$
 \begin{align}
 p(x|\theta)
-&\propto \exp(\theta_{1}x+\theta_{2}x)
+&\propto \exp(\theta_{1}x+\theta_{2}x^{2})
 \\
 \theta
 &= \begin{bmatrix}
