@@ -15,7 +15,7 @@ date modified: Friday, August 21st 2026, 1:27:58 pm
 
 ## Statement
 
-Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The [[Matrix]] Product AB is $C = [c_{ij}]$ defined as the following
+Let $A = [a_{ij}] \in M_{m \times p} (\mathbb{R}), B = [b_{ij}] \in M_{p \times n} (\mathbb{R})$. The [[Matrix]] Product $AB$ is $C = [c_{ij}] \in M_{m \times n} (\mathbb{R})$ defined as the following
 
 $$ c_{ij} = \sum_{k=1}^p a_{ik} b_{kj}$$
 
@@ -58,7 +58,7 @@ C =
 	(a_{11}b_{11} + a_{12}b_{21} + \ldots + a_{1n}b_{m1}) &
 	(a_{11}b_{12} + a_{12}b_{22} + \ldots + a_{1n}b_{m2}) &
 	\ldots &
-	(a_{11}b_{1n} + a_{22}b_{2n} + \ldots + a_{2n}b_{mn}) \\
+	(a_{11}b_{1n} + a_{12}b_{2n} + \ldots + a_{1n}b_{mn}) \\
 
 	(a_{21}b_{11} + a_{22}b_{21} + \ldots + a_{2n}b_{m1}) &
 	(a_{21}b_{12} + a_{22}b_{22} + \ldots + a_{2n}b_{m2}) &
@@ -75,7 +75,7 @@ C =
 $$
 
 > [!warning]
-> The column $n$ of $A$ must be equal to row $m$ of $B$.
+> The number of columns of $A$ must be equal to the number of rows of $B$.
 
 ## Associative Property
 
