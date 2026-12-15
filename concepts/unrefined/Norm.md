@@ -24,7 +24,7 @@ $$
 > [!TLDR] TLDR
 > [[Norm]] is a measure of Length
 
-## Absolutely Homogenous Property
+## Absolutely Homogeneous Property
 
 $$
 \lVert \lambda x \rVert =
