@@ -11,10 +11,9 @@ date modified: Saturday, October 3rd 2026, 12:45:54 pm
 
 # Operator
 
-[[Operator|Operators]] are shorthand invocation of value-returning procedures from a set of parameters or operands. [^1]
-
 ## Definition
 
-## Reference
+[[Operator|Operators]] are shorthand invocation of value-returning procedures from a set of parameters or operands. [^1]
 
-[1]: Concepts in Programming Languages, Ch. 7
+## References
+[^1]: Concepts of Programming Languages, Ch. 7

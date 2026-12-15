@@ -69,7 +69,7 @@ J = \nabla_{x}f=
 $$
 
 > [!caution] Function with multiple inputs but singular output
-> For the special case wherein there is only one $f_i$, the [[Jacobian]] simplifies to the following row vector.
+> For the special case wherein there is only one $f_i$, the [[Partial Derivative|Jacobian]] simplifies to the following row vector.
 >
 >$$
 > 

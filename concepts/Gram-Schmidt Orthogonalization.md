@@ -35,4 +35,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, Ch, 3, pp. 89-90
+1. Mathematics for Machine Learning, Ch. 3, pp. 89-90

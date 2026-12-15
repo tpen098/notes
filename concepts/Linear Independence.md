@@ -20,4 +20,4 @@ If only the trivial solution exists $\lambda_1 = \ldots = \lambda_k = 0$, then t
 
 ## References
 
-1. Mathematics for Machine Learning, Ch.2, pp. 40-44)
+1. Mathematics for Machine Learning, Ch.2, pp. 40-44

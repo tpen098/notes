@@ -12,6 +12,5 @@ date modified: Wednesday, September 30th 2026, 5:06:27 pm
 
 [[Operator Overloading]] is a [[Language|Programming Language]] characteristic wherein a single operator symbol can have more than one meaning. [^1] For example, the `+` operator can mean numeric addition or string concatenation.
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 1, p. 32
+## References
+[^1]: Concepts of Programming Languages, Ch. 1, p. 32

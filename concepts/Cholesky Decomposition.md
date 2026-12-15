@@ -9,7 +9,7 @@ date modified: Sunday, August 16th 2026, 9:39:52 pm
 
 ## Definition
 
-A [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $A$ can be factorized into a [[Matrix Multiplication]] of [[Lower Triangular Matrix]] $L$ (that have positive diagonal elements( with the [[Matrix Transpose]] of itself $L^{\top}$.
+A [[Symmetric Positive Definite|Symmetric Positive Definite Matrix]] $A$ can be factorized into a [[Matrix Multiplication]] of [[Lower Triangular Matrix]] $L$ (that has positive diagonal elements) with the [[Matrix Transpose]] of itself $L^{\top}$.
 
 $$
 A = \begin{bmatrix}

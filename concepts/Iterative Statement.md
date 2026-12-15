@@ -15,6 +15,5 @@ date modified: Saturday, October 3rd 2026, 1:23:51 pm
 
 An [[Iterative Statement]] is a [[Statement]] that provides the means to execute zero, one or more collection of [[Statement|Statements]]. [^1]
 
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 8, pp. 367 - 368 
+## References
+[^1]: Concepts of Programming Languages, Ch. 8, pp. 367 - 368 

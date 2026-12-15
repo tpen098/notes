@@ -13,4 +13,4 @@ A [[Subrange]] is a contiguous subsequence of an [[User-Defined Ordinal Type|Ord
 
 ## References
 
-[1]: Concepts of Programming Languages, Ch. 6
+[^1]: Concepts of Programming Languages, Ch. 6

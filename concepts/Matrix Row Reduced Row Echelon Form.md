@@ -17,4 +17,4 @@ date modified: Sunday, August 23rd 2026, 11:54:05 am
 
 ## References
 
-1. Elementary Linear Algebra, Ch. 1, pp. 18
+1. Elementary Linear Algebra, Ch. 1, p. 18

@@ -9,8 +9,8 @@ date modified: Sunday, August 16th 2026, 5:38:31 pm
 
 ## Definition
 
-The [[Stack Pointer]] is a special [[Central Processing Unit|CPU]] [[Register]] that stores the [[Memory Address]] of the first item in the [[Call Stack]].
+The [[Stack Pointer]] is a special [[Central Processing Unit|CPU]] [[Register]] that stores the [[Memory Address]] of the first item in the [[Call Stack]]. [^1]
 
 ## References
 
-Operating Systems, - Three Easy Pieces, p. 37.
+[^1]: Operating Systems - Three Easy Pieces, p. 37

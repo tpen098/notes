@@ -11,6 +11,5 @@ date modified: Wednesday, September 30th 2026, 10:57:27 pm
 
 [[ASCII|American Standard Code for Information Interchange]] ([[ASCII]]) is a seven-bit [[Character Type|Character]] Code system wherein each individual bit represents a unique [[Character Type|Character]]. [^1] However, eight-bits or a byte is often used for convenience.
 
-## Reference
-
-[1]: [ASCII](https://www.ascii-code.com/)
+## References
+[^1]: [ASCII](https://www.ascii-code.com/)

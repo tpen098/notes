@@ -16,6 +16,5 @@ date modified: Sunday, August 23rd 2026, 12:18:09 pm
 > [!tip]
 > An [[Upper Triangular Matrix]] is in [[Matrix Row Echelon Form]]. However, a [[Matrix]] in [[Matrix Row Echelon Form|REF]] can have fully zero rows or have zero diagonals.
 
-## Reference
-
-1. Elementary Linear Algebra, Ch. 1, pp. 18
+## References
+1. Elementary Linear Algebra, Ch. 1, p. 18

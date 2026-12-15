@@ -13,7 +13,7 @@ A [[Descriptive Attribute]] is an [[Attribute]] of a [[Relationship]]. [^1]
 
 ## Representation
 
-Visually, a [[Descriptive Attribute]] can be represented as its own square, but connected to the [[Relationship Instance]] via a dotted line.
+Visually, a [[Descriptive Attribute]] can be represented as its own square, but connected to the [[Relationship Instance]] via a dotted line. [^2]
 
 ![[Descriptive Attribute.png]]
 

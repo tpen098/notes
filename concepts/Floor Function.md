@@ -17,4 +17,4 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, pp. 63-64
+[^1]: Introduction to Algorithms, pp. 63-64

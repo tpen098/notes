@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:10:11 am
 
 ## Definition
 
-A system of $m$ [[Linear Equation|Linear Equations]] in $n$ variables is defines as the following:
+A system of $m$ [[Linear Equation|Linear Equations]] in $n$ variables is defined as the following:
 
 $$
 \begin{cases}

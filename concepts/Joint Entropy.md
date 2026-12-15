@@ -22,7 +22,7 @@ log P(x_1, \ldots, x_n)
 $$
 
 > [!tip]
-> [[Joint Entropy]] is determining the [[Entropy]] of the entire system by determing the value of all the [[Random Variable|Random Variables]] simultaneously
+> [[Joint Entropy]] is determining the [[Entropy]] of the entire system by determining the value of all the [[Random Variable|Random Variables]] simultaneously
 
 ## General Bounds
 
@@ -47,4 +47,4 @@ $$
 ## References
 
 1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. Information theory, inference, and learning algorithms, p. 45
+2. Information Theory, Inference, and Learning Algorithms, p. 45

@@ -7,8 +7,6 @@ date modified: Sunday, August 16th 2026, 5:34:13 pm
 
 # Set Complement
 
-i
-
 ## Definition
 
 Given a [[Set Universe]] $U$ and [[Set]] $A$, the [[Set Complement]] $\bar{A}$ is the [[Set Difference]] of the [[Set Universe]] $U$ and the [[Set]] $A$ [^1]
@@ -32,4 +30,4 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1154
+[^1]: Introduction to Algorithms, p. 1154

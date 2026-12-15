@@ -11,6 +11,5 @@ date modified: Friday, August 21st 2026, 8:29:51 pm
 
 The [[Physical Schema]] describes the [[Schema]] at the [[Database-Management System#Physical Level|Physical Level]]. This is usually hidden beneath the [[Logical Schema]] and can be changed without affecting application [[Program|Programs]]. [^1]
 
-## Reference
-
+## References
 [^1]: Database System Concepts, pp. 12-13

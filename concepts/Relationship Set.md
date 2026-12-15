@@ -5,7 +5,7 @@ date created: Monday, August 31st 2026, 9:48:32 pm
 date modified: Thursday, September 3rd 2026, 8:45:56 pm
 ---
 
-# Relationship
+# Relationship Set
 
 ## Definition
 
@@ -29,11 +29,11 @@ In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [[Relationship Instance]] [^1]
 
 ## Primary Key
 
-- The [[Primary Key]] of the [[Relationship Set]] is the [[Set Union]] of the [[Primary Key|Primary Keys]] of the [[Entity|Entities]] involved. This is applies for [[Many-to-many Mapping Cardinality|Many-to-many]] [[Relationship|Relationships]]. [^2]
+- The [[Primary Key]] of the [[Relationship Set]] is the [[Set Union]] of the [[Primary Key|Primary Keys]] of the [[Entity|Entities]] involved. This applies for [[Many-to-many Mapping Cardinality|Many-to-many]] [[Relationship|Relationships]]. [^2]
 - [[One-to-many Mapping Cardinality|One-to-many]] and [[Many-to-one Mapping Cardinality|Many-to-one]] [[Relationship|Relationships]] use the [[Primary Key]] of the "Many" side. [^2]
 - [[One-to-one Mapping Cardinality|One-to-one]] [[Relationship|Relationships]] can use any of the [[Primary Key|Primary Keys]] of the involved [[Entity|Entities]] as [[Primary Key]]. [^2]
 
 ## References
 
 [^1]: Database System Concepts, pp. 246-247
-[1]: Database System Concepts, pp. 257-259
+[^2]: Database System Concepts, pp. 257-259

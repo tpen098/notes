@@ -14,6 +14,5 @@ The [[Relationship Set Degree]] is the number of [[Entity Set|Entity Sets]] in [
 > [!INFO] Common Degrees
 > An example would be [[Binary Relationship Set|Binary Relationship Sets]] that have a degree of 2 and [[Ternary Relationship Set|Ternary Relationship Sets]] that have a degree of 3.
 
-## Reference
-
+## References
 [^1]: Database System Concepts, p. 249

@@ -11,9 +11,8 @@ date modified: Wednesday, September 30th 2026, 10:58:06 pm
 
 ## Definition
 
-The [[Unicode]] or UCS-2 Standard is a sixteen-bit [[Character Type|Character]] Code System 
+The [[Unicode]] or UCS-2 Standard is a sixteen-bit [[Character Type|Character]] Code System [^1]
 
 
-## Reference
-
-[1]: [Unicode System](https://unicode.org/about.html)
+## References
+[^1]: [Unicode System](https://unicode.org/about.html)

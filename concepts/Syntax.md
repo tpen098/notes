@@ -13,4 +13,4 @@ The [[Syntax]] defines which [[String|Strings]] from a [[Language]]'s [[Language
 
 ## References
 
-[^1] Concepts of Programming Languages, p. 135
+[^1]: Concepts of Programming Languages, Ch. 3, p. 135

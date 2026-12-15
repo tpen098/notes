@@ -9,6 +9,5 @@ date modified: Sunday, August 23rd 2026, 11:55:30 am
 
 The [[Subschema]] is one of several [[Schema|Schemas]] in the [[Database-Management System#View Level|View Level]] [^1]
 
-## Reference
-
+## References
 [^1]: Database System Concepts, pp. 12-13

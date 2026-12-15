@@ -43,4 +43,4 @@ $$
 
 ## References
 
-1. Elementary Linear Algebra. Ch.3, pp. 158-160
+1. Elementary Linear Algebra, Ch.3, pp. 158-160

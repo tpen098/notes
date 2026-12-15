@@ -17,6 +17,6 @@ A [[Contiguous Data Structure]] is a [[Data Structure]] that implements an [[Abs
 
 ## References
 
-[1]: The Algorithm Design Manual, p. 69
+[^1]: The Algorithm Design Manual, p. 69
 
-[^1]: Data Structures, p. 8
+[^2]: Data Structures, p. 8

@@ -17,4 +17,4 @@ Initially, [[Operating System|Operating Systems]] did not do much and were basic
 
 ## References
 
-[^1]: Operating System - Three Easy Pieces, pp. 13-14
+[^1]: Operating Systems - Three Easy Pieces, pp. 13-14

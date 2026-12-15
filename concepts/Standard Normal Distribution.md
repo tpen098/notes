@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:15:20 pm
 
 ## Definition
 
-A [[Standard Normal Distribution]] is a [[Gaussian Distribution|Normal Distribution]] with a zero [[Mean]] vector $\mu=0$ and a [[Covariance|Covariance Matrix]] to itself equal to the [[Identity Matrix]] $\Sigma = I$ ([[Standard Deviation]] is one for univariate case $\sigma=1$)
+A [[Standard Normal Distribution]] is a [[Gaussian Distribution|Normal Distribution]] with a zero [[Mean]] vector $\mu=0$ and a [[Covariance|Covariance Matrix]] to itself equal to the [[Identity Matrix]] $\Sigma = I$ ([[Standard Deviation]] is one for univariate case $\sigma=1$) [^1]
 
 ## References
 

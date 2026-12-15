@@ -11,6 +11,5 @@ date modified: Saturday, October 3rd 2026, 1:04:48 pm
 
 A [[Statement]] is a syntactically executable unit in a [[Language|Programming Language]], similar to a [[Sentence]] in a [[Language]] [^1]
 
-## Reference
-
-[1]: Concepts in Programming Languages, Ch. 7
+## References
+[^1]: Concepts of Programming Languages, Ch. 7

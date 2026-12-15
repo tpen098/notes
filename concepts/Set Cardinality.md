@@ -19,4 +19,4 @@ The [[Set Cardinality]] of a [[Set]] $\lvert S \rvert$ is the number of [[Set Me
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1156
+[^1]: Introduction to Algorithms, p. 1156

@@ -12,6 +12,5 @@ date modified: Monday, August 31st 2026, 10:34:11 pm
 
 A [[Binary Relationship Set]] is a [[Relationship Set]] involving only two [[Entity Set|Entity Sets]] [^1]
 
-## Reference
-
+## References
 [^1]: Database System Concepts, p. 249

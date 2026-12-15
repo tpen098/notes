@@ -11,6 +11,5 @@ date modified: Wednesday, September 2nd 2026, 1:54:48 pm
 
 A [[Single-Valued Attribute]] is an [[Attribute]] that only has a single [[Function|Value]] for a given [[Entity]]. [^1]
 
-## Reference
-
-[1]: Database System Concepts, p. 251
+## References
+[^1]: Database System Concepts, p. 251

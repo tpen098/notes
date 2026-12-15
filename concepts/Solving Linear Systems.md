@@ -117,7 +117,7 @@ $$
 $$
 
 > [!tip]
-> This method is more intensive that prior methods due to needing the [[Matrix Inverse]] but it is best for multiple systems with the same coefficient matrix but different $b$ column vector.
+> This method is more intensive than prior methods due to needing the [[Matrix Inverse]] but it is best for multiple systems with the same coefficient matrix but different $b$ column vector.
 
 ## References
 

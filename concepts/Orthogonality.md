@@ -15,6 +15,5 @@ date modified: Wednesday, September 30th 2026, 5:11:47 pm
 
 A lack of [[Orthogonal|Orthogonality]] means having many rules or exceptions to applying data types and operators. [^1]
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 1, pp. 32 - 33
+## References
+[^1]: Concepts of Programming Languages, Ch. 1, pp. 32 - 33

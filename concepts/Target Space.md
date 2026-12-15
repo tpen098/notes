@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:25 am
 
 ## Definition
 
-The [[Target Space]] $\mathcal{T}$ is the set of all possible outcomes of a quantity of interest. The components of the [[Target Space]] are often called [[Target Space|State]].
+The [[Target Space]] $\mathcal{T}$ is the set of all possible outcomes of a quantity of interest. The components of the [[Target Space]] are often called [[Target Space|States]].
 
 ## Example
 

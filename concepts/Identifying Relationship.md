@@ -9,6 +9,5 @@ date modified: Thursday, September 3rd 2026, 9:00:59 pm
 
 An [[Identifying Relationship]] is a [[Relationship]] associating the [[Weak Entity Set]] with an [[Identifying Entity Set]]. [^1]
 
-## Reference
-
-[1]: Database System Concepts, p. 259
+## References
+[^1]: Database System Concepts, p. 259

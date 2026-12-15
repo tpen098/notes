@@ -16,7 +16,7 @@ Using [[Proof by Contradiction]]:
 1. Assume a program $A$ that takes a program $P_{a}$ and input $x_{a}$.
 	- Returns True if the code eventually halts
 	- Returns False if the code never halts
-2. With program $B$ that takes a program $P_{b}$. This will be designed to naturally contradict $A$ later on. It's definition is defined as:
+2. With program $B$ that takes a program $P_{b}$. This will be designed to naturally contradict $A$ later on. Its definition is as follows:
 	- Does not halt if $A(P_{b}, P_{b})$ returns True
 	- Halts if $A(P_{b}, P_{b})$ returns False
 3. Running $B(B)$ leads to a contradiction:

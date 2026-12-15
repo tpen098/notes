@@ -11,8 +11,7 @@ date modified: Wednesday, August 26th 2026, 8:06:54 pm
 
 ## Definition
 
-A [[Reserved Word]] is a special word in a [[Language|Programming Language]] that cannot be used as a [[Name]].
+A [[Reserved Word]] is a special word in a [[Language|Programming Language]] that cannot be used as a [[Name]]. [^1]
 
-## Reference
-
+## References
 [^1]: Concepts of Programming Languages, Ch. 5, p. 224

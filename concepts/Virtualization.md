@@ -9,8 +9,8 @@ date modified: Sunday, August 23rd 2026, 12:07:30 pm
 
 ## Definition
 
-[[Virtualization]] is a technique wherein a physical resource is transformed into a more general, powerful, and easy-to-use virtual form.
+[[Virtualization]] is a technique wherein a physical resource is transformed into a more general, powerful, and easy-to-use virtual form. [^1]
 
 ## References
 
-[1]: Operating Systems - Three Easy Steps, p. 14
+[^1]: Operating Systems - Three Easy Pieces, p. 14

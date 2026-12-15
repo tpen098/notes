@@ -25,4 +25,4 @@ The values of the [[Variable|Variables]] in the [[Equation|Equations]] that make
 
 ## References
 
-[1]: Precalculus - Mathematics for Calculus, p. 45
+[^1]: Precalculus - Mathematics for Calculus, p. 45

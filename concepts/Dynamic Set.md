@@ -13,4 +13,4 @@ A [[Dynamic Set]] is a [[Set]] [[Data Structure]] of [[Set Membership|Elements]]
 
 ## References
 
-[1]: Introduction to Algorithms, p. 249
+[^1]: Introduction to Algorithms, p. 249

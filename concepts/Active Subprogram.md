@@ -11,6 +11,5 @@ date modified: Saturday, October 3rd 2026, 2:16:12 pm
 
 A [[Subprogram]] is considered [[Active Subprogram|Active]] if, after its [[Subprogram Call]], it has begun execution but has not yet completed said execution [^1]
 
-## Reference
-
-[1]: Concepts of Programming Languages, Ch. 9, p. 391
+## References
+[^1]: Concepts of Programming Languages, Ch. 9, p. 391

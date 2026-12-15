@@ -14,7 +14,7 @@ date modified: Friday, August 21st 2026, 5:40:31 pm
 
 ## Definition
 
-A [[Record-Based Model]] is a [[Data Model]] that is structured in fixed-format records of several [[Data Type|Data Types]]. Each table contains records of a particular [[Data Type]].
+A [[Record-Based Model]] is a [[Data Model]] that is structured in fixed-format records of several [[Data Type|Data Types]]. Each table contains records of a particular [[Data Type]]. [^1]
 
 ## References
 

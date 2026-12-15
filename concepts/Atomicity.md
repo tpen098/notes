@@ -15,4 +15,4 @@ date modified: Friday, August 21st 2026, 9:42:56 pm
 
 ## References
 
-[1]: Database System Concepts, p. 20
+[^1]: Database System Concepts, p. 20

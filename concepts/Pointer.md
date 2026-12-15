@@ -9,7 +9,7 @@ date modified: Wednesday, September 30th 2026, 11:17:56 pm
 
 ## Definition
 
-A [[Pointer]] is a [[Data Type]] that represents a [[Memory Address]] [^1] [^1]
+A [[Pointer]] is a [[Data Type]] that represents a [[Memory Address]] [^1] [^2]
 
 ## Null Definition
 
@@ -17,5 +17,5 @@ A [[concepts/Pointer|Null Pointer]] $NIL$ is a [[Pointer]] that does not point t
 
 ## References
 
-[1]: The Algorithm Design Manual, p. 71
-[^1]: Concepts of Programming Languages, Ch. 6, pp. 299 - 304
+[^1]: The Algorithm Design Manual, p. 71
+[^2]: Concepts of Programming Languages, Ch. 6, pp. 299 - 304
