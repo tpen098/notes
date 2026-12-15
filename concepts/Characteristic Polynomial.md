@@ -16,7 +16,7 @@ $$
 p_A(\lambda)
 &:= det(A - \lambda I)
 \\
-&:= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda^{n-1}+(-1)^n\lambda^n
+&= c_0 + c_1 \lambda + c_2 \lambda^2 + \ldots + c_{n-1}\lambda^{n-1}+(-1)^n\lambda^n
 \\
 \end{align}
 $$
