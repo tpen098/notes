@@ -13,6 +13,5 @@ A [[Function]] is considered [[Analytical]] if the following holds:
 
 $$f(x)=T_{\infty}(x)$$
 
-## Reference
-
+## References
 1. Mathematics for Machine Learning, Ch. 5, p. 143
