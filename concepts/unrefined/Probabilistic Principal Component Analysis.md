@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:29:53 pm
 
 # Probabilistic Principal Component Analysis
 
-Given a [[Model Input]] [[Independent and Identically Distributed|IID Dataset]] $\mathcal{X} = \{ x_{1}, \dots, x_{N} \}, x_{n} \in \mathbb{R}^{D}$ with [[Transfer Function Roots|Zero]] [[Mean]] $\mu = 0$ and a [[Covariance|Covariance Matrix]] $S$ as shown
+Given a [[Model Input]] [[Independent and Identically Distributed|IID Dataset]] $\mathcal{X} = \{ x_{1}, \dots, x_{N} \}, x_{n} \in \mathbb{R}^{D}$ with zero [[Mean]] $\mu = 0$ and a [[Covariance|Covariance Matrix]] $S$ as shown
 
 $$
 S
