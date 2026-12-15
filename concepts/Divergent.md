@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:50:42 am
 
 ## Definition
 
-If the [[Limit]] of the [[Partial Sum]] as $n$ approaches infinity is the finite [[Function|Value]] $c$, then the [[Infinite Series]] is [[Divergent]][^1]
+If the [[Limit]] of the [[Partial Sum]] as $n$ approaches infinity does not exist or is not finite, then the [[Infinite Series]] is [[Divergent]] [^1]
 
 $$
 \lim_{ n \to \infty } S \to \infty
