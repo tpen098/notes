@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:22:18 am
 
 ## Definition
 
-The [Manhattan Norm](Manhattan%20Norm.md) is a [Norm](unrefined/Norm.md) on $\mathbb{R}^n$ defined for $x \in \mathbb{R}^n$ as the following
+The [Manhattan Norm](Manhattan%20Norm.md) is a [Norm](Norm.md) on $\mathbb{R}^n$ defined for $x \in \mathbb{R}^n$ as the following
 
 $$
 \lVert x \rVert_1 = \sum_{i=1}^n \lvert x_i \rvert

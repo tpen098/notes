@@ -56,7 +56,7 @@ p(x|\theta)
 \exp(\langle \theta, \phi(x) \rangle - A(\theta))
 $$
 
-Every member of the [Exponential Family](Exponential%20Family.md) has a [Conjugate Prior](unrefined/Conjugate%20Prior.md) with the following form
+Every member of the [Exponential Family](Exponential%20Family.md) has a [Conjugate Prior](Conjugate%20Prior.md) with the following form
 
 $$
 p(\theta|\gamma) =

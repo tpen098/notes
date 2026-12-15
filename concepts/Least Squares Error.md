@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:00:34 am
 
 ## Definition
 
-The [Loss Function](unrefined/Loss%20Function.md) can be defined using the [Dot Product](Dot%20Product.md) [^1]
+The [Loss Function](Loss%20Function.md) can be defined using the [Dot Product](Dot%20Product.md) [^1]
 
 $$
 \begin{align}
@@ -22,7 +22,7 @@ $$
 
 ## Normalization
 
-The [L2 Loss](Least%20Squares%20Error.md) can sometimes be factored by $\frac{1}{M}$ to normalize the [Loss Function](unrefined/Loss%20Function.md) by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [Mean Squared Error](unrefined/Mean%20Squared%20Error.md).
+The [L2 Loss](Least%20Squares%20Error.md) can sometimes be factored by $\frac{1}{M}$ to normalize the [Loss Function](Loss%20Function.md) by the number of components $M$ of $y_{n} \in \mathbb{R}^{M}$. Averaging the loss over the samples instead gives the [Mean Squared Error](Mean%20Squared%20Error.md).
 
 $$
 \begin{align}

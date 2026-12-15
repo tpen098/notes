@@ -15,7 +15,7 @@ $$
 [B^{\top} B|B^{\top}]
 $$
 
-The rows of the resulting right block are the mutually [Orthogonal](Orthogonal.md) vectors $u_1^{\top}, \ldots, u_k^{\top}$ produced by [Gram-Schmidt Orthogonalization](Gram-Schmidt%20Orthogonalization.md); dividing each by its [Norm](unrefined/Norm.md) gives an [Orthonormal Basis](Orthonormal%20Basis.md) of $span[b_1, \ldots, b_k]$.
+The rows of the resulting right block are the mutually [Orthogonal](Orthogonal.md) vectors $u_1^{\top}, \ldots, u_k^{\top}$ produced by [Gram-Schmidt Orthogonalization](Gram-Schmidt%20Orthogonalization.md); dividing each by its [Norm](Norm.md) gives an [Orthonormal Basis](Orthonormal%20Basis.md) of $span[b_1, \ldots, b_k]$.
 
 > [!warning]
 > MML writes this as $[\tilde{B}\tilde{B}^{\top}|\tilde{B}]$, which only works if the basis vectors are the **rows** of $\tilde{B}$. With the basis vectors as columns, the elimination orthogonalises the rows of $B$ instead, which in general do not span the same space. The output is also only orthogonal, not yet orthonormal.

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 2:26:21 pm
 
 ## Loss Function Derivation
 
-Given a [Parameter-Based Linear Regression Problem](Parameter-Based%20Linear%20Regression.md) with [Dataset](Dataset.md) $\mathcal{D}$ and [IID](Independent%20and%20Identically%20Distributed.md) [Normal Distribution](Gaussian%20Distribution.md) noise $\epsilon \sim \mathcal{N}(0, \sigma^2)$, the [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) can be seen as a [Loss Function](unrefined/Loss%20Function.md) $\mathcal{L}(\theta)$ to be minimized. The constant $C$ in the derivation is often ignored.
+Given a [Parameter-Based Linear Regression Problem](Parameter-Based%20Linear%20Regression.md) with [Dataset](Dataset.md) $\mathcal{D}$ and [IID](Independent%20and%20Identically%20Distributed.md) [Normal Distribution](Gaussian%20Distribution.md) noise $\epsilon \sim \mathcal{N}(0, \sigma^2)$, the [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) can be seen as a [Loss Function](Loss%20Function.md) $\mathcal{L}(\theta)$ to be minimized. The constant $C$ in the derivation is often ignored.
 
 $$
 \begin{align}
@@ -27,7 +27,7 @@ $$
 
 ## Loss Function Minimization
 
-If parameter $\theta_{ML}$ optimizes the [Model](Machine%20Learning%20Model.md), the [Gradient](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) must be the zero vector. This can be determined using the [Matrix Gradient Identities](unrefined/Matrix%20Gradient%20Identities.md)
+If parameter $\theta_{ML}$ optimizes the [Model](Machine%20Learning%20Model.md), the [Gradient](Partial%20Derivative.md) of the [Loss Function](Loss%20Function.md) must be the zero vector. This can be determined using the [Matrix Gradient Identities](Matrix%20Gradient%20Identities.md)
 
 $$
 \begin{align}
@@ -43,7 +43,7 @@ $$
 \end{align}
 $$
 
-The condition for optimization to globally optimize the parameter $\theta_{{ML}}$ (the [Loss Function](unrefined/Loss%20Function.md) is convex; the closed form below assumes $\Phi^{\top}\Phi$ is invertible, i.e. $\Phi$ has full column rank)
+The condition for optimization to globally optimize the parameter $\theta_{{ML}}$ (the [Loss Function](Loss%20Function.md) is convex; the closed form below assumes $\Phi^{\top}\Phi$ is invertible, i.e. $\Phi$ has full column rank)
 
 $$
 \begin{align}
@@ -81,7 +81,7 @@ $$
 \end{align}
 $$
 
-For optimization, the [Partial Derivative](Partial%20Derivative.md) of the [Log](Maximum%20Likelihood%20Estimation.md) [Likelihood Function](unrefined/Bayes%27%20Theorem.md) must be zero with respect to the [Variance](Variance.md) $\sigma^2$. This results to the normalized [Least Squares Error](Least%20Squares%20Error.md)
+For optimization, the [Partial Derivative](Partial%20Derivative.md) of the [Log](Maximum%20Likelihood%20Estimation.md) [Likelihood Function](Bayes%27%20Theorem.md) must be zero with respect to the [Variance](Variance.md) $\sigma^2$. This results to the normalized [Least Squares Error](Least%20Squares%20Error.md)
 
 $$
 \begin{align}
@@ -95,7 +95,7 @@ $$
 
 ## Root Mean Squared Loss Function
 
-The [Root Mean Squared Error](Root%20Mean%20Squared%20Error.md) is usually used for [Loss](unrefined/Loss%20Function.md) as it allows for comparison between [Datasets](Dataset.md) with different $N$ and the [Loss](unrefined/Loss%20Function.md) output has the same scale and unit as the output $y$. With the existing [Loss Function](unrefined/Loss%20Function.md), the scaling factor $\sigma^{-2}$ is replaced with $N^{-1}$ and a square root is applied to convert the [L2 Loss](Least%20Squares%20Error.md) to [RMSE](Root%20Mean%20Squared%20Error.md) form.
+The [Root Mean Squared Error](Root%20Mean%20Squared%20Error.md) is usually used for [Loss](Loss%20Function.md) as it allows for comparison between [Datasets](Dataset.md) with different $N$ and the [Loss](Loss%20Function.md) output has the same scale and unit as the output $y$. With the existing [Loss Function](Loss%20Function.md), the scaling factor $\sigma^{-2}$ is replaced with $N^{-1}$ and a square root is applied to convert the [L2 Loss](Least%20Squares%20Error.md) to [RMSE](Root%20Mean%20Squared%20Error.md) form.
 
 $$
 \sqrt{ \frac{1}{N} \lVert y - \Phi\theta \rVert^2 }

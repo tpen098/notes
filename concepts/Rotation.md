@@ -38,7 +38,7 @@ $$
 
 ## Non-commutativity for Higher Dimensions
 
-[Rotation](Rotation.md) in three dimensions or more are generally not [Commutative](unrefined/Commutative.md). The order of application matters
+[Rotation](Rotation.md) in three dimensions or more are generally not [Commutative](Commutative.md). The order of application matters
 
 ## References
 

@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:45:08 pm
 
 ## Motivation
 
-To train a [Deep Neural Network](Deep%20Neural%20Network.md) $f_{i} = \sigma_{i}(A_{i-1}f_{i-1}+b_{i-1})$, $f_{0} = x$, with [Gradient Descent](Gradient%20Descent.md), the [Gradient](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) $L(\theta)$ with respect to every parameter is required, where $\theta = \{ A_{0}, b_{0}, \dots, A_{K-1}, b_{K-1} \}$ and $\theta_{i} = \{ A_{i}, b_{i} \}$ are the scaling weight $A_{i}$ and additive bias $b_{i}$ of layer $i+1$. At a (local) minimum this [Gradient](Partial%20Derivative.md) is zero (a necessary condition). [^1]
+To train a [Deep Neural Network](Deep%20Neural%20Network.md) $f_{i} = \sigma_{i}(A_{i-1}f_{i-1}+b_{i-1})$, $f_{0} = x$, with [Gradient Descent](Gradient%20Descent.md), the [Gradient](Partial%20Derivative.md) of the [Loss Function](Loss%20Function.md) $L(\theta)$ with respect to every parameter is required, where $\theta = \{ A_{0}, b_{0}, \dots, A_{K-1}, b_{K-1} \}$ and $\theta_{i} = \{ A_{i}, b_{i} \}$ are the scaling weight $A_{i}$ and additive bias $b_{i}$ of layer $i+1$. At a (local) minimum this [Gradient](Partial%20Derivative.md) is zero (a necessary condition). [^1]
 
 $$
 \frac{ dL(\theta) }{ d\theta } = 0
@@ -17,7 +17,7 @@ $$
 
 ## Inner and Outer Partial Derivatives
 
-Through the repeated use of the [Chain Rule](Chain%20Rule.md), the [Partial Derivatives](Partial%20Derivative.md) of the layer functions with respect to their inputs $\frac{ \partial f_{i} }{ \partial f_{i-1} }$ and with respect to their parameters $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ are multiplied to obtain the [Partial Derivatives](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) $L$. [^1]
+Through the repeated use of the [Chain Rule](Chain%20Rule.md), the [Partial Derivatives](Partial%20Derivative.md) of the layer functions with respect to their inputs $\frac{ \partial f_{i} }{ \partial f_{i-1} }$ and with respect to their parameters $\frac{ \partial f_{i+1} }{ \partial \theta_{i} }$ are multiplied to obtain the [Partial Derivatives](Partial%20Derivative.md) of the [Loss Function](Loss%20Function.md) $L$. [^1]
 
 $$
 \begin{align}
@@ -83,7 +83,7 @@ $$
 A_{i} \operatorname{diag}(\sigma_{i}'(z_{i}))
 $$
 
-The alternative, general solution to the [Partial Derivative](Partial%20Derivative.md) of the [Loss Function](unrefined/Loss%20Function.md) is defined as the following
+The alternative, general solution to the [Partial Derivative](Partial%20Derivative.md) of the [Loss Function](Loss%20Function.md) is defined as the following
 
 $$
 \frac{ \partial L }{ \partial z_{i} } =

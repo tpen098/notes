@@ -66,7 +66,7 @@ $$
 
 ### Sigmoid Function
 
-The original $\mu$ parameter relates to $\theta$ using the [Sigmoid Activation Function](unrefined/Sigmoid%20Activation%20Function.md) as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}$ into the open interval $\mu \in (0, 1)$ (the endpoints $\mu = 0, 1$ have no finite natural parameter $\theta$)
+The original $\mu$ parameter relates to $\theta$ using the [Sigmoid Activation Function](Sigmoid%20Activation%20Function.md) as shown in the following. This effectively squeezes a real value $\theta \in \mathbb{R}$ into the open interval $\mu \in (0, 1)$ (the endpoints $\mu = 0, 1$ have no finite natural parameter $\theta$)
 
 $$
 \mu = \frac{1}{1+\exp(-\theta)}

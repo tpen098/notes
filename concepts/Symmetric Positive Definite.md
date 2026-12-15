@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 11:56:14 am
 
 ## Statement
 
-A [Symmetric Matrix](unrefined/Symmetric%20Matrix.md) $A$ that satisfies the following condition for positive definiteness is a symmetric, positive definite matrix (where $V$ is a [Vector Space](Vector%20Space.md)).
+A [Symmetric Matrix](Symmetric%20Matrix.md) $A$ that satisfies the following condition for positive definiteness is a symmetric, positive definite matrix (where $V$ is a [Vector Space](Vector%20Space.md)).
 
 $$
 \forall x \in V \setminus \{0\}: x^{\top}Ax > 0
@@ -17,7 +17,7 @@ $$
 
 ## Generation Using Self Matrix Transpose
 
-Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [Rank](unrefined/Rank.md) of $n$, then a [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Square Matrix](unrefined/Square%20Matrix.md) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
+Given a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$, with [Rank](Rank.md) of $n$, then a [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md) [Square Matrix](Square%20Matrix.md) $S \in \mathbb{R}^{n \times n}$ can be obtained through self [Matrix Transpose](Matrix%20Transpose.md).
 
 $$
 S := A^{\top}A
