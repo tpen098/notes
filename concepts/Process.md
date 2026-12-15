@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:06:51 pm
 
 ## Definition
 
-A [[Process]] is a running [[Program]] in an [[Operating System]]. Part of its definition is the parts of the machine that are important for its execution or the [[Process|Machine State]]. It is comprised of the [[Address Space]], registers such as the [[Program Counter]], [[Stack Pointer]], [[Frame Pointer]], and list of files the [[Process]] currently has open. [^1]
+A [[Process]] is a running [[Program]] in an [[Operating System]]. Part of its definition is the parts of the machine that are important for its execution or the [[Process|Machine State]]. It is comprised of the [[Address Space]], [[Register|Registers]] such as the [[Program Counter]], [[Stack Pointer]], [[Frame Pointer]], and list of files the [[Process]] currently has open. [^1]
 
 ## Interface
 
