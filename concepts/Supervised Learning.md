@@ -9,13 +9,13 @@ date modified: Friday, August 21st 2026, 3:32:05 pm
 
 ## Conditional Probability
 
-Given a [[Dataset]] $\mathcal{D} = {(x_{n}, y_{n})}$, the target [[Machine Learning Model|Model]] with a conditional [[Probability]] $p(\mathcal{D}|\theta)$, assuming a linear model $x_{n}^{\top} \theta$, can be written as the following
+Given a [[Dataset]] $\mathcal{D} = \{ (x_{n}, y_{n}) \}$, the target [[Machine Learning Model|Model]], assuming a linear model $x_{n}^{\top} \theta$, is the conditional [[Probability]] of each [[Model Label|Label]] given its [[Model Input|Example]] and the parameters
 
 $$
-p(\mathcal{D}|\theta) \to (y_{n}|x_{n}, \theta)
+p(y_{n}|x_{n}, \theta)
 $$
 
-Further assuming an [[Independent and Identically Distributed|IID Dataset]], the [[Machine Learning Model|Model]] can be represented as a product of [[Probability|Probabilities]] or a sum of log-[[Probability|Probabilities]] under [[Maximum Likelihood Estimation]].
+Further assuming an [[Independent and Identically Distributed|IID Dataset]], the [[Machine Learning Model|Model]] can be represented as a product of [[Probability|Probabilities]] or, taking the negative logarithm, a sum of negative log-[[Probability|Probabilities]] that is minimized under [[Maximum Likelihood Estimation]].
 
 $$
 \begin{align}
@@ -44,15 +44,15 @@ $$
 \begin{align}
 p(\mathcal{D}|\theta)
 &= p(\mathcal{Y}|\mathcal{X}, \theta) \\
-&= \prod_{n=1}^{N} p(y_{n}|x_{n}^{\top}\theta, \sigma^2) \\
+&= \prod_{n=1}^{N} \mathcal{N}(y_{n}|x_{n}^{\top}\theta, \sigma^2) \\
 \\
 \mathcal{L}_{\mathcal{D}}
 &= -\log(p(\mathcal{Y}|\mathcal{X}, \theta)) \\
-&= -\sum_{n=1}^{N} \log(p(y_{n}|x_{n}^{\top}\theta, \sigma^2)) \\
+&= -\sum_{n=1}^{N} \log(\mathcal{N}(y_{n}|x_{n}^{\top}\theta, \sigma^2)) \\
 \end{align}
 $$
 
-In full expression of the [[Gaussian Distribution]], the [[Conditional Probability Density Function|Conditional PDF]] can be expressed as an [[Empirical Risk]] with a constant term
+In full expression of the [[Gaussian Distribution]], the negative log-likelihood of the [[Conditional Probability Density Function|Conditional PDF]] is the squared-loss [[Empirical Risk]] scaled by $\frac{N}{2\sigma^{2}}$ plus the constant $\frac{N}{2}\log(2\pi\sigma^{2})$, so minimizing it is the [[Least-Squares Problem]]
 
 $$
 \begin{align}
