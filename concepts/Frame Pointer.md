@@ -13,4 +13,4 @@ The [[Frame Pointer]] is a special [[Central Processing Unit|CPU]] [[Register]] 
 
 ## References
 
-[^1]: Operating Systems, - Three Easy Pieces, p. 37.
+[^1]: Operating Systems - Three Easy Pieces, p. 37.
