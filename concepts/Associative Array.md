@@ -15,7 +15,7 @@ date modified: Wednesday, September 30th 2026, 11:13:34 pm
 
 ## Definition
 
-An [[Associative Array]] is an unordered collection of data elements that are [[Pointer|Indexed]] by an equal number of values called keys. [^1]
+An [[Associative Array]] is an unordered collection of data elements that are indexed by an equal number of values called keys. Unlike the indices of non-associative [[Array|Arrays]], the keys must be stored in the structure. [^1]
 
 ```mermaid
 
@@ -34,13 +34,13 @@ state "Element 0" as block00 {
 }
 
 state "Element 1" as block01 {
-	state "Value 01" as value01
+	state "Value 1" as value01
 }
 
 state "Element 2" as block02 {
-	state "Value 02" as value02
+	state "Value 2" as value02
 }
 ```
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 6
+[^1]: Concepts of Programming Languages, Ch. 6.6, p. 285
