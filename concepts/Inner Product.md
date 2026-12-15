@@ -91,4 +91,4 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, Ch. 3, pp. 72-73)
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 72-73
