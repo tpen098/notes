@@ -22,6 +22,5 @@ The [[Database Administrator]] is a [[Database User]] that has central control o
 7. Ensuring enough storage
 8. Monitoring jobs and performance
 
-## Reference
-
-[1]: Database System Concepts, pp. 24-25.
+## References
+[^1]: Database System Concepts, pp. 24-25.
