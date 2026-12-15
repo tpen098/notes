@@ -17,7 +17,7 @@ $$
 &= -\log(p(\mathcal{Y}|\mathcal{X},\theta)) \\
 &= -\log\left( \prod_{n=1}^{N} p(y_{n}|\phi ^{\top}(x_{n}), \theta) \right) \\
 &= - \sum_{n=1}^{N} \log(p(y_{n}| \phi ^{\top}(x_{n}), \theta)) \\
-&= - \frac{1}{2\sigma^2} \sum_{n=1}^{N} (y_{n}-\phi ^{\top}(x_{n})\theta)^2 + C_{n} \\
+&= \frac{1}{2\sigma^2} \sum_{n=1}^{N} (y_{n}-\phi ^{\top}(x_{n})\theta)^2 + C \\
 &= \frac{1}{2\sigma^2}
 (y -\Phi \theta)^{\top}(y - \Phi\theta) + C \\
 &= \frac{1}{2\sigma^2}
@@ -77,7 +77,7 @@ $$
 - \frac{1}{2} \log(2\pi) - \frac{1}{2} \log(\sigma^2)
 - \frac{1}{2\sigma^2} (y_{n}-\phi ^{\top}(x_{n})\theta)^2 \right)\\
 &= -\frac{N}{2}\log(\sigma^2)
-- \frac{1}{2\sigma^2} \sum_{n=1}^{N} (y_{n} - \phi ^{\top}(x_{n})\theta) + C
+- \frac{1}{2\sigma^2} \sum_{n=1}^{N} (y_{n} - \phi ^{\top}(x_{n})\theta)^2 + C
 \end{align}
 $$
 
@@ -89,7 +89,7 @@ $$
 \log(p(\mathcal{Y}|\mathcal{X}, \theta, \sigma^2))
 &= -\frac{N}{2\sigma^2}+\frac{1}{2\sigma^4}
 \lVert y - \Phi \theta \rVert^2 = 0 \\
-\sigma^2_{{}} &= \frac{1}{N} \lVert y - \Phi \theta \rVert^2 = 0
+\sigma^2_{ML} &= \frac{1}{N} \lVert y - \Phi \theta \rVert^2
 \end{align}
 $$
 
