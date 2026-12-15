@@ -10,7 +10,7 @@ date modified: Wednesday, March 13th 2024, 11:32:07 am
 
 ## Definition
 
-The [Range](Range.md) of the [Function](Function.md) $f$ is the [Image](Image.md) of its [Domain](Function.md) [^1]
+The [Range](Range.md) of the [Function](Function.md) $f$ is the [Image](Image.md) of its [Domain](Domain.md) [^1]
 
 $$
 \begin{align}
