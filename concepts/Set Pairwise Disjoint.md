@@ -13,4 +13,4 @@ A [[Set Collection]] $\mathfrak{S}$ is considered [[Set Pairwise Disjoint]] if a
 
 ## References
 
-[1]: Introduction to Algorithms, p. 1156
+[^1]: Introduction to Algorithms, p. 1156
