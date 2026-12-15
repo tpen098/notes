@@ -25,7 +25,7 @@ $$
 
 ## Singular Value Matrix Construction
 
-The [[Singular Value Matrix]] is equal to the [[Diagonal Matrix]] $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$
+The [[Singular Value Matrix]] is equal to the [[Diagonal Matrix]] $D$ except each element should be in square root: $\sigma_i = \sqrt{\lambda_i}$ (order the eigenvalues in descending order, and the columns of $P$ accordingly)
 
 > [!Note] Singular Value Matrix Dimensions
 > If the [[Singular Value Matrix]] dimension is different from the [[Diagonal Matrix]], pad zero rows or columns accordingly.
@@ -39,11 +39,13 @@ The [[Matrix]] $V$ is simply equal to the [[Matrix]] $P$ from the [[Eigendecompo
 
 ## Left-Side Change of Basis $U$ Construction
 
-Each column $u_i$ of $U$ is defined as the following
+Each column $u_i$ of $U$ with $\sigma_i \neq 0$ (i.e. $i \leq r = rk(A)$) is defined as the following
 
 $$
 u_i = \dfrac{1}{\sigma_i} Av_i
 $$
+
+If $r < m$, the remaining columns $u_{r+1}, \ldots, u_m$ are chosen to complete an [[Orthonormal Basis]] of $\mathbb{R}^m$ (e.g. with [[Gram-Schmidt Orthogonalization]]).
 
 ## Example
 
