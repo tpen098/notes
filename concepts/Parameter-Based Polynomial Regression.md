@@ -43,12 +43,12 @@ $$
 \Phi
 :=
 \begin{bmatrix}
-\phi_{0} ^{\top}(x_{0}) \\
-\phi_{1} ^{\top}(x_{1}) \\
-\phi_{2} ^{\top}(x_{2}) \\
-\phi_{3} ^{\top}(x_{3}) \\
+\phi ^{\top}(x_{0}) \\
+\phi ^{\top}(x_{1}) \\
+\phi ^{\top}(x_{2}) \\
+\phi ^{\top}(x_{3}) \\
 \vdots \\
-\phi ^{\top}(x_{N})
+\phi ^{\top}(x_{N-1})
 \end{bmatrix}
 =
 \begin{bmatrix}
