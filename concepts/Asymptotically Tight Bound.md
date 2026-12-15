@@ -19,7 +19,7 @@ $$
 
 The [[Asymptotically Tight Bound]] combines the intuition of the [[Asymptotic Lower Bound]] and the [[Asymptotic Upper Bound]] by stating that the running time $r(n)$ is close to the [[Function]] $g(n)$ to within constants $c_{1}, c_{2}$ [^1]
 
-In fact, for any two [[Function|Functions]] $f(n), g(n)$, $f(n) = \Theta(g(n))$ if and only if $f(n) = O(g(n)), \Omega(g(n))$
+In fact, for any two [[Function|Functions]] $f(n), g(n)$, $f(n) = \Theta(g(n))$ if and only if $f(n) = O(g(n)), \Omega(g(n))$ (Theorem 3.1) [^1]
 
 $$
 f(n) = \Theta(g(n)) \iff f(n) = O(g(n)), f(n) = \Omega(g(n))
@@ -56,7 +56,8 @@ $$
 
 ## References
 
-[^1]: Introduction to Algorithms, pp. 51, 55-56
-[^2]: Introduction to Algorithms, pp. 61-62
+[^1]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 51, 56
+
+[^2]: Introduction to Algorithms, Ch. 3.2, pp. 61-62
 
 [^3]: Introduction to Algorithms, Ch. 3.2, pp. 56-57
