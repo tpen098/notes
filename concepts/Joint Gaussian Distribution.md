@@ -18,7 +18,7 @@ p(x, y) = \mathcal{N}
 \left(
 \begin{bmatrix}
 \mu_{x} \\ \mu_{y}
-\end{bmatrix}
+\end{bmatrix},
 \begin{bmatrix}
 \Sigma_{xx} & \Sigma_{xy} \\
 \Sigma_{yx} & \Sigma_{yy}
