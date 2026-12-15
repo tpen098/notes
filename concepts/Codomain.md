@@ -1,10 +1,6 @@
 ---
 aliases:
   - Codomains
-  - Images
-  - Image
-  - Output
-  - Outputs
 tags:
   - mathematics/functions
 status: refined
