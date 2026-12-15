@@ -9,13 +9,14 @@ date modified: Wednesday, August 26th 2026, 7:11:52 pm
 
 ## Definition
 
-The [[Numeric Type]] is a [[Primitive Data Type]] to represent numbers, often varying according to size and being signed or unsigned. There are three commonly implemented [[Numeric Type|Numeric Types]]: [^1]
+The [[Numeric Type]] is a [[Primitive Data Type]] to represent numbers, often varying according to size and being signed or unsigned. Commonly implemented [[Numeric Type|Numeric Types]] are: [^1]
 - [[Integer|Integers]]
-- [[Rational Number]] as Floating-Point Numbers (approximated)
-- [[Complex Number|Complex Numbers]] (pair of Floating-Point Numbers)
+- Floating-Point Numbers, which model [[Real Number|Real Numbers]] (only approximately for many values)
+- [[Complex Number|Complex Numbers]] (ordered pair of Floating-Point Numbers)
+- Decimal (a fixed number of decimal digits, e.g. for business applications)
 
 > [!NOTE]
-> The most common [[Primitive Data Type]] is the [[Integer]] [[Data Type]]
+> The most common primitive numeric [[Data Type]] is the [[Integer]] type
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 6, pp. 262 - 264
+[^1]: Concepts of Programming Languages, Ch. 6.2.1, pp. 262 - 264
