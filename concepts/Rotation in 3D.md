@@ -33,7 +33,7 @@ $$
 $$
 
 > [!NOTE] Intuition
-> There are three [[Rotation]] [[Matrix|matrices]], one for every [[Basis]] such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
+> There are three [[Rotation]] [[Matrix|matrices]], one for each standard [[Basis]] vector (axis), such that the counter-clockwise rotation is performed on the plane encapsulated by the other bases while the considered basis is fixed in place.
 
 ## Rotation About the $e_1$ Axis
 
@@ -73,14 +73,14 @@ $$
 
 ## Generalization
 
-The three rotation matrices can be generalized into one [[Transformation Matrix]] as follows
+The three rotation matrices, each with its own angle, can be composed into one [[Transformation Matrix]] as follows, where $R_1$ is applied first and $R_3$ last
 
 $$
-	R = R_3 R_2 R_1
+	R = R_3(\gamma) R_2(\beta) R_1(\alpha)
 $$
 
 > [!warning]
-> Rotation matrices are not commutative in this case so mind the order of operation.
+> Unlike rotations in $\mathbb{R}^2$, rotations about different axes in $\mathbb{R}^3$ do not commute, so mind the order of operation.
 
 ## References
 
