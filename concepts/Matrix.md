@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:24:56 am
 
 ## Definition
 
-An $m \times n$ [[Matrix]] $A$ over $\mathbb{X}$ is a rectangular array of $\mathbb{x} \in \mathbb{X}$ numbers arranged in $m$ rows (horizontal) and $n$ columns (vertical). Each entry or element in the matrix is denoted by its row and column indices $(i, j)$.
+An $m \times n$ [[Matrix]] $A$ over a number system $\mathbb{X}$ (here the real numbers $\mathbb{R}$) is a rectangular array of numbers from $\mathbb{X}$ arranged in $m$ rows (horizontal) and $n$ columns (vertical). Each entry or element in the matrix is denoted by its row and column indices $(i, j)$.
 
 $$
 A = \begin{bmatrix}
@@ -21,7 +21,7 @@ A = \begin{bmatrix}
 $$
 
 > [!note] Equality
-> Two [[Matrix|Matrices]] are equal if $a_{ij} = b_{ij}$ for all cases
+> Two [[Matrix|Matrices]] $A, B$ are equal if they have the same size and $a_{ij} = b_{ij}$ for all $i, j$
 
 ## Terminologies
 
@@ -31,7 +31,7 @@ Entries with the equal row and column indices ($a_{11}, a_{22}, \ldots$)
 
 ### Pivot
 
-The leading entry of a column or row is called the pivot
+The leading (first nonzero) entry of a row in [[Matrix Row Echelon Form]] is called the pivot; its column is a pivot column
 
 ## References
 
