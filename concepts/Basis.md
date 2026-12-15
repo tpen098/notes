@@ -11,7 +11,9 @@ date modified: Tuesday, August 18th 2026, 9:16:03 pm
 
 ## Definition
 
-Every minimal, [[Linear Independence|Linearly Independent]] [[Generating Set]] of $V$ is called a [[Basis]] of $V$. Every [[Vector Space|Vector]] of $V$ is a [[Linear Combination]] of [[Vector Space|Vectors]] from the [[Generating Set]] and every [[Linear Combination]] is unique.
+A [[Linear Independence|Linearly Independent]] [[Generating Set]] of $V$ is called a [[Basis]] of $V$. Equivalently, a [[Basis]] is a minimal [[Generating Set]] (no proper subset still spans $V$), or a maximal [[Linear Independence|Linearly Independent]] set of [[Vector Space|Vectors]] in $V$.
+
+Every [[Vector Space|Vector]] of $V$ is a [[Linear Combination]] of the [[Basis]] [[Vector Space|Vectors]], and this representation is unique: the coefficients of the [[Linear Combination]] are uniquely determined by the vector.
 
 > [!NOTE] Non-unique Property
 > Every [[Vector Space]] possesses a [[Basis]] and there is no unique [[Basis]]. However, all [[Basis]] have the same number of [[Set Membership|Elements]].
