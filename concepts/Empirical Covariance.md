@@ -9,7 +9,7 @@ date modified: Thursday, August 20th 2026, 6:26:41 pm
 
 ## Definition
 
-The [[Empirical Covariance]] is a [[Symmetric, Positive Semidefinite]] [[Matrix]] representing the [[Covariance]] of the observations in the finite [[Dataset]] $n \in N$ for each [[Variable]] $x_n(n) = [x_{1}(n), \dots, x_{D}(n)]$, defined with the [[Empirical Mean]] as shown in the following
+The [[Empirical Covariance]] is a [[Symmetric, Positive Semidefinite]] $D \times D$ [[Matrix]] estimating the [[Covariance]] from a finite [[Dataset]] of $N$ observations $x_1, \dots, x_N \in \mathbb{R}^D$, where each $x_n = [x_{n1}, \dots, x_{nD}]^{\top}$ holds one value per [[Variable]]. It is defined with the [[Empirical Mean]] $\bar{x}$ as shown in the following
 
 $$
 \Sigma :=
@@ -17,5 +17,8 @@ $$
 \sum_{n=1}^N (x_{n}-\bar{x})(x_{n}-\bar{x})^{\top}
 $$
 
+> [!warning]
+> The $\frac{1}{N}$ factor gives the biased (maximum likelihood) estimate. The unbiased sample covariance uses $\frac{1}{N-1}$ instead, and the population covariance is the true covariance of the distribution, not this estimate.
+
 ## References
-1. Mathematics for Machine Learning, pp. 192-193
+1. Mathematics for Machine Learning, Ch. 6, pp. 192-193
