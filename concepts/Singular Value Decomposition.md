@@ -20,16 +20,16 @@ $$
 
 ## Geometrical Intuition
 
-- $V^{\top}$ performs a [[Basis Change]] from the current basis to the canonical basis of $\mathbb{R}^n$
+- $V^{\top}$ performs a [[Basis Change]] from the canonical basis of $\mathbb{R}^n$ to the basis of right-singular vectors $(v_1, \ldots, v_n)$
 - $\Sigma$ scales the basis vectors and maps from $\mathbb{R}^n$ to $\mathbb{R}^m$
-- $U$ performs another [[Basis Change]] from the current basis to the canonical basis of $\mathbb{R}^m$
+- $U$ performs another [[Basis Change]] from the basis of left-singular vectors $(u_1, \ldots, u_m)$ to the canonical basis of $\mathbb{R}^m$
 
 
 ![[Singular Value Decomposition.png|700]]
 
 ## Reduced Form
 
-A variant to the [[Singular Value Decomposition]] is the [[Singular Value Decomposition|Reduced Singular Value Decomposition]] wherein the [[Singular Value Matrix]] is kept as a [[Square Matrix]] $\Sigma \in \mathbb{R}^{n \times n}$ but $U \in \mathbb{R}^{m \times n}$ is now not a Square Matrix.
+For $m \geq n$, a variant to the [[Singular Value Decomposition]] is the [[Singular Value Decomposition|Reduced Singular Value Decomposition]] wherein the [[Singular Value Matrix]] is kept as a [[Square Matrix]] $\Sigma \in \mathbb{R}^{n \times n}$ but $U \in \mathbb{R}^{m \times n}$ is now not a Square Matrix (its columns are still [[Orthonormal]]).
 
 - This alters [[Solving for Singular Value Decomposition]] but the mathematical structure is the same for the normal form
 - This makes the [[Singular Value Matrix]] a [[Diagonal Matrix]] for convenience.
