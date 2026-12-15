@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:24:12 am
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [[Target Space]], the _Marginal [[Probability Mass Function]]_ of $X_i$ is defined as the [[Probability]] of $X_{i}=x_{i}$ irrespective of the other [[Random Variable|Random Variables]]
+Given [[Random Variable|Random Variables]] $X_{1}, X_{2}, \dots, X_{n}$ of a discrete [[Target Space]], the _Marginal [[Probability Mass Function]]_ of $X_i$ is defined as the [[Probability]] of $X_{i}=x_{i}$ irrespective of the other [[Random Variable|Random Variables]] [^1][^2]
 
 $$
 p(x_{i}) = P(X_{i}=x_{i})
@@ -46,4 +46,5 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 177-178
+[^1]: Mathematics for Machine Learning, pp. 177-178
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192
