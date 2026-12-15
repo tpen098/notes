@@ -30,7 +30,7 @@ $$
 Q\theta + (c+A^{\top}\lambda) = 0
 $$
 
-Assuming $Q$ is [[Matrix Inverse|Invertible]], the form changes to the following
+Assuming $Q$ is [[Symmetric Positive Definite]] (so the [[Constrained Optimization|Lagrangian]] is strictly [[Convex]] in $\theta$, the stationary point is its minimum, and $Q$ is [[Matrix Inverse|Invertible]]), the form changes to the following
 
 $$
 \theta = -Q^{-1}(c+A^{\top}\lambda)
