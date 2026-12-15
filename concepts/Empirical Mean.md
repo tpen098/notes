@@ -1,5 +1,5 @@
 ---
-aliases: [Empirical Means, Population Mean, Population Means, Sample Mean, Sample Means]
+aliases: [Empirical Means, Sample Mean, Sample Means]
 tags: [statistics-probability]
 status: refined
 date created: Sunday, November 6th 2022, 5:39:47 pm
