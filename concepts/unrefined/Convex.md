@@ -3,6 +3,7 @@ aliases:
   - Jensen’s Inequality
 tags:
   - linear-algebra
+  - optimization
 date created: Tuesday, November 15th 2022, 3:11:21 pm
 date modified: Friday, August 21st 2026, 3:45:32 pm
 ---
