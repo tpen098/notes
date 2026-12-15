@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:16:14 pm
 
 ## Definition
 
-Two [[Random Variable|Random Variables]] $X, Y$ are [[Statistical Independence|Statistically Independent]] if the value of $y$ doesn't add any additional information about $x$ or vice versa. Alternatively, the [[Conditional Probability Density Function|Conditional PDF]], [[Conditional Cumulative Distribution Function|Conditional CDF]], or [[Conditional Probability Mass Function|Conditional PMF]] only yields the [[Marginal Probability Density Function|Marginal PDF]], [[Marginal Cumulative Distribution Function|Marginal CDF]], or [[Marginal Probability Mass Function|Marginal PMF]] respectively as shown.
+Two [[Random Variable|Random Variables]] $X, Y$ are [[Statistical Independence|Statistically Independent]] if the value of $y$ doesn't add any additional information about $x$ or vice versa. Alternatively, the [[Conditional Probability Density Function|Conditional PDF]], [[Conditional Cumulative Distribution Function|Conditional CDF]], or [[Conditional Probability Mass Function|Conditional PMF]] only yields the [[Marginal Probability Density Function|Marginal PDF]], [[Marginal Cumulative Distribution Function|Marginal CDF]], or [[Marginal Probability Mass Function|Marginal PMF]] respectively as shown. [^1]
 
 $$
 p(y|x) = p(x)
@@ -46,4 +46,4 @@ $$
 
 ## References
 
-[1]: Mathematics for Machine Learning, pp. 194-195
+[^1]: Mathematics for Machine Learning, pp. 194-195
