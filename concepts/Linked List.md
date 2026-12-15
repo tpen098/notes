@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 1:19:30 pm
 
 ## Definition
 
-A [[Linked List]] is a [[Linked Data Structure]] that has a starting [[Node]], called a [[Linked List|Head]], and a final [[Node]] called [[Linked List|Tail]] [^1]
+A [[Linked List]] is a [[Linked Data Structure]] that has a starting [[Node]], called a [[Linked List|Head]], and a final [[Node]] called [[Linked List|Tail]] [^1] [^2]
 
 ### Singly Linked Definition
 
@@ -54,7 +54,7 @@ next4 --> [*]
 
 ### Doubly Linked Definition
 
-A [[Linked List|Doubly Linked List]] has nodes that can have two [[concepts/Pointer|Pointers]], a [[Linked List|Next Pointer]], which is still restricted to point to another distinct node, and a [[Linked List|Previous Pointer]], which points to the node that has the current node in its [[Linked List|Next Pointer]] [^1] In this case, the [[Linked List|Head]]'s [[Linked List|Previous Pointer]] is a [[concepts/Pointer|Null Pointer]] by definition.
+A [[Linked List|Doubly Linked List]] has nodes that can have two [[concepts/Pointer|Pointers]], a [[Linked List|Next Pointer]], which is still restricted to point to another distinct node, and a [[Linked List|Previous Pointer]], which points to the node that has the current node in its [[Linked List|Next Pointer]] [^1] In this case, the [[Linked List|Head]]'s [[Linked List|Previous Pointer]] is a [[concepts/Pointer|Null Pointer]] by definition. [^2]
 
 ```mermaid
 stateDiagram-v2
@@ -100,3 +100,4 @@ next3 --> [*]
 ## References
 
 [^1]: The Algorithm Design Manual, Ch. 3.1.2, p. 72
+[^2]: Introduction to Algorithms, Ch. 10.2, pp. 258-259
