@@ -16,7 +16,7 @@ $$
 \mathfrak{L}(\theta, \lambda) &
 = \dfrac{1}{2} \theta ^{\top} Q \theta
 + c^{\top}\theta
-+ \lambda(Ax-b) \\
++ \lambda^{\top}(A\theta-b) \\
 &
 = \dfrac{1}{2} \theta ^{\top} Q \theta
 + (c+A^{\top}\lambda)^{\top}\theta
@@ -33,7 +33,7 @@ $$
 Assuming $Q$ is [[Matrix Inverse|Invertible]], the form changes to the following
 
 $$
-\theta = 0Q^{-1}(c+A^{\top}\lambda)
+\theta = -Q^{-1}(c+A^{\top}\lambda)
 $$
 
 ## Definition
