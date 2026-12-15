@@ -54,7 +54,7 @@ Given that the required constant $c$ is viable for the definition, $r(n) \in \Om
 
 ### Transitivity Property
 
-The [[Function|Argument]] of an [[Asymptotic Lower Bound]] that is an [[Function|Argument]] of another [[Asymptotic Lower Bound]] can be simplified to just the an [[Asymptotic Lower Bound]] with the innermost [[Function|Argument]] as shown [^2]
+The [[Function|Argument]] of an [[Asymptotic Lower Bound]] that is an [[Function|Argument]] of another [[Asymptotic Lower Bound]] can be simplified to just an [[Asymptotic Lower Bound]] with the innermost [[Function|Argument]] as shown [^2]
 
 $$
 f(n) = \Omega(g(n)), g(n) = \Omega(h(n)) \implies f(n) = \Omega(h(n))
@@ -78,6 +78,6 @@ $$
 
 ## References
 
-[1]: Introduction to Algorithms, pp. 51, 55-56
+[^1]: Introduction to Algorithms, pp. 51, 55-56
 
-[2]: Introduction to Algorithms, pp. 61-62
+[^2]: Introduction to Algorithms, pp. 61-62
