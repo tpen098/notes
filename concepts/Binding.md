@@ -40,6 +40,5 @@ A [[Binding]] is static if it occurs before run time begins and remains unchange
 
 A [[Binding]] is dynamic or late when it is assigned during run time [^1]
 
-## Reference
-
+## References
 [^1]: Concepts of Programming Languages, Ch. 5, pp. 227 - 334
