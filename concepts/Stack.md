@@ -9,7 +9,7 @@ date modified: Sunday, August 23rd 2026, 12:07:21 pm
 
 ## Dynamic Definition
 
-A [[Stack]] is a [[Linked List|Singly Linked List]] that follows the [[Stack|Last-In First-Out]] retrieval order for its [[Record|Records]] by supporting the [[Push Operation]] to insert [[Record|Records]] at the end or top of the [[Stack]], and the [[Pop Operation]] to remove [[Record|Records]] at the end or top of the [[Stack]] [^1]
+A [[Stack]] is a container [[Abstract Data Type]] that follows the [[Stack|Last-In First-Out]] retrieval order for its [[Record|Records]] by supporting the [[Push Operation]] to insert [[Record|Records]] at the end or top of the [[Stack]], and the [[Pop Operation]] to remove [[Record|Records]] at the end or top of the [[Stack]] [^1]. When its size is not known in advance, it can be implemented dynamically as a [[Linked List|Singly Linked List]]. [^2]
 
 ## Demonstration
 
@@ -108,7 +108,7 @@ state Popped {
 next0 --> [*]
 ```
 
-Similar to the [[#Push Operation]], having constant time access $O(1)$ for a specific node removes the need for iteration that takes linear running time $O(n)$. In this case, a [[concepts/Pointer]] to the [[Predecessor Operation|Predecessor]] of the current top node can facilitate this.
+Similar to the [[#Push Operation]], having constant time access $O(1)$ for a specific node removes the need for iteration that takes linear running time $O(n)$. In this case, a [[concepts/Pointer]] to the [[Predecessor Operation|Predecessor]] of the current top node can facilitate a single pop. However, after that pop the new top's predecessor is again unknown and must be found by iterating from the first node, so this extra [[concepts/Pointer]] alone does not make repeated pops $O(1)$.
 
 ```mermaid
 stateDiagram-v2
@@ -160,9 +160,12 @@ next1 --> [*]
 prev1 --> Node0
 ```
 
+> [!tip] Top at the Head
+> The usual singly linked implementation avoids the problem entirely by making the [[Linked List|Head]] the top of the [[Stack]]: a [[Push Operation|Push]] inserts a new [[Linked List|Head]] whose [[Linked List|Next Pointer]] is the old top, and a [[Pop Operation|Pop]] replaces the [[Linked List|Head]] by its successor. Both take constant time $O(1)$ in the worst case without any predecessor [[concepts/Pointer]]. [^2] [^3]
+
 ## Static Definition
 
-If a [[Stack]] has an upper limit on its [[Record|Records]], then an [[Array]] can also be used to implement a [[Stack]] by keeping the [[concepts/Pointer|Index]] of the top [[Record]].
+If a [[Stack]] has an upper limit on its [[Record|Records]] known in advance, then an [[Array]] can also be used to implement a [[Stack]] by keeping the [[concepts/Pointer|Index]] of the top [[Record]]. [^4] [^5]
 
 ```mermaid
 
@@ -193,4 +196,8 @@ top --> 1
 
 ## References
 
-[^1]: The Algorithm Design Manual, p. 75
+[^1]: The Algorithm Design Manual, Ch. 3.2, p. 75
+[^2]: Data Structures, Session 4.2, p. 83
+[^3]: The Algorithm Design Manual, Ch. 3.1.2, p. 73
+[^4]: The Algorithm Design Manual, Ch. 3.2, p. 76
+[^5]: Introduction to Algorithms, Ch. 10.1.3, pp. 254-255
