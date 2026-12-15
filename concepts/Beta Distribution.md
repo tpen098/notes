@@ -15,7 +15,7 @@ $$
 p(\mu|\alpha, \beta) =
 \dfrac{\Gamma(\alpha + \beta)}
 	 {\Gamma(\alpha) \Gamma(\beta)}
-mu^{\alpha-1}(1-\mu)^{\beta-1}
+\mu^{\alpha-1}(1-\mu)^{\beta-1}
 $$
 
 ## Mean
