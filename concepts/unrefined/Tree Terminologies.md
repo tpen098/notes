@@ -32,7 +32,7 @@ Node that has at least one child
 
 ### Leaf or Terminal Node
 
-Node that doesn't have a children
+Node that doesn't have children
 
 ### Sibling Nodes
 
