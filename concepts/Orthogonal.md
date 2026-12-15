@@ -1,5 +1,5 @@
 ---
-aliases: [Orthogonality]
+aliases: []
 tags: [linear-algebra]
 status: refined
 date created: Tuesday, September 20th 2022, 6:45:28 pm
