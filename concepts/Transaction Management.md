@@ -17,10 +17,10 @@ The [[Transaction Management|Transaction Manager]] is a module of the [[Database
 
 This is responsible for controlling the [[Transaction|Transactions]] among concurrent [[Transaction|Transactions]] to ensure [[Consistency|Database Consistency]]. [^1]
 
-### Recover Manager
+### Recovery Manager
 
 This is responsible for performing failure recovery and ensuring [[Durability|Database Durability]]. [^1]
 
 ## References
 
-[1]: Database System Concepts, pp. 20-21
+[^1]: Database System Concepts, pp. 20-21
