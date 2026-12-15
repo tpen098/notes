@@ -16,4 +16,4 @@ A [[Function]] $f: A \to B$ is a [[Bijection]] if it is both [[Injection|Injecti
 
 ## References
 
-[^1]: Introduction to Algorithms, pp. 1162 - 1163
+[^1]: Introduction to Algorithms, pp. 1162-1163

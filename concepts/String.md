@@ -25,4 +25,4 @@ A [[String]], as a [[Data Type]], consists of a [[Finite Sequence]] of [[Charact
 ## References
 
 [^1]: Introduction to Algorithms, p. 1179
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 266 - 271
+[^2]: Concepts of Programming Languages, Ch. 6, pp. 266-271
