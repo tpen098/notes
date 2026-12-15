@@ -10,7 +10,7 @@ date modified: Sunday, August 16th 2026, 4:32:18 pm
 
 ## Statement
 
-The [[Principle of Inclusion and Exclusion]] states that the [[Set Cardinality]] of a [[Set Union]] of a [[Set Collection]] $\lvert A_{1} \cup A_{2} \cup \dots \cup A_{n} \rvert$ consists of the sum of the [[Set Cardinality]] of every [[Set Intersection]] of every [[Combination]] from the [[Set Collection]], wherein the term is positive if the [[Set Union]] has an odd number of operands, else it is negative as shown below [^1]
+The [[Principle of Inclusion and Exclusion]] states that the [[Set Cardinality]] of a [[Set Union]] of a [[Set Collection]] $\lvert A_{1} \cup A_{2} \cup \dots \cup A_{n} \rvert$ consists of the sum of the [[Set Cardinality]] of every [[Set Intersection]] of every [[Combination]] from the [[Set Collection]], wherein the term is positive if the [[Set Intersection]] has an odd number of operands, else it is negative as shown below [^1]
 
 $$
 \begin{align}
@@ -29,7 +29,7 @@ $$
 
 $$
 \lvert A \cup B \rvert 
-= \lvert A \rvert + \lvert B \rvert - \lvert A \rvert
+= \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert
 $$
 
 ### Application on Three Sets
