@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:16:51 pm
 
 ## Definition
 
-In standard [[Gradient Descent]], the entire [[Dataset]] is used to estimate the [[Partial Derivative|Gradient]] of a [[Function]] to determine its minimum. If the [[Dataset]] is too large, the [[Gradient Descent]] can opt to use random samples of the [[Dataset]], _mini-batch_, for an approximation of the [[Partial Derivative|Gradient]] instead. [^1]
+In standard [[Gradient Descent]], the entire [[Dataset]] is used to estimate the [[Partial Derivative|Gradient]] of a [[Function]] to determine its minimum. If the [[Dataset]] is too large, the [[Gradient Descent]] can opt to use random samples of the [[Dataset]], _mini-batch_ $\mathcal{B}_{i}$ drawn anew at every step, for an approximation of the [[Partial Derivative|Gradient]] instead. [^1]
 
 $$
 \begin{align}
@@ -18,9 +18,9 @@ f(\theta) &
 \theta_{i+1} &
 = \theta_{i}
 - \epsilon_{i}
-  \sum_{n=1}^{n_{s}} ((\nabla f_{n}) (\theta_{i}))
+  \sum_{n \in \mathcal{B}_{i}} ((\nabla f_{n}) (\theta_{i}))
 ^ {\top}
-, n_{s} \leq N \\
+, \mathcal{B}_{i} \subseteq \{ 1, \dots, N \}, \lvert \mathcal{B}_{i} \rvert = n_{s} \leq N \\
 \end{align}
 $$
 
