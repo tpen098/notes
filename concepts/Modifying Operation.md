@@ -13,4 +13,4 @@ A [[Modifying Operation]] is an operation that changes a given [[Data Structure]
 
 ## References
 
-[1]: Introduction to Algorithms, p. 250
+[^1]: Introduction to Algorithms, p. 250
