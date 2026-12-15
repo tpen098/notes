@@ -69,9 +69,8 @@ $$
 The [[Random Variable]] of interest $Y$, with states formed as $y = Ax$ can be obtained using the [[Multivariate Change of Variable Technique]].
 
 $$
-f(x)
-= f(A^{-1}y)
-= \frac{1}{2\pi} \exp\left( -\frac{1}{2} \right)y^{\top} A^{-\top} A^{-1}y
+f_{x}(A^{-1}y)
+= \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 $$
 
 The [[Partial Derivative]] of a [[Matrix]] by a vector with respect to a vector is included in the [[Matrix Gradient Identities]]
@@ -91,7 +90,7 @@ $$
 f(y)
 &= f(x) \left\lvert
 \frac{ \partial }{ \partial y } A^{-1}y \right\rvert \\
-&= \frac{1}{2\pi} \exp\left( -\frac{1}{2} \right)y^{\top} A^{-\top} A^{-1}y
+&= \frac{1}{2\pi} \exp\left( -\frac{1}{2} y^{\top} A^{-\top} A^{-1}y \right)
 \lvert ad - bc \rvert^{-1}
 \end{align}
 $$
