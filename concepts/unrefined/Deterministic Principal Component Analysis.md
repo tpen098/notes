@@ -22,7 +22,7 @@ $$
 
 ## Centering
 
-Subtract the [[Mean]] of the entire [[Model Input]] [[Dataset]] $\mathcal{X}$ to every [[Model Input]] $x_{i}$ to center the data on the origin
+Subtract the [[Mean]] of the entire [[Model Input]] [[Dataset]] $\mathcal{X}$ from every [[Model Input]] $x_{i}$ to center the data on the origin
 
 $$
 x' = x - \mu
@@ -38,11 +38,13 @@ $$
 
 ## Low-Dimensional Encoder and Decoder
 
-The [[Orthonormal]] [[Projection|Projection Matrix]] $B$ required to form the [[Low-Dimensional Decoding|Low-Dimensional Decoder]] $B$ and [[Low-Dimensional Encoding|Low-Dimensional Encoder]] $B^{\top}$ can be derived from the [[Eigendecomposition]] of the [[Model Input]] [[Covariance|Covariance Matrix]] $S$ as follows
+The [[Matrix]] $B$ with [[Orthonormal]] columns (eigenvectors) required to form the [[Low-Dimensional Decoding|Low-Dimensional Decoder]] $B$ and [[Low-Dimensional Encoding|Low-Dimensional Encoder]] $B^{\top}$ can be derived from the [[Eigendecomposition]] of the [[Model Input]] [[Covariance|Covariance Matrix]] $S$ as follows
 
 $$
 S = BDB^{\top}
 $$
+
+The matrix $B_{m}$ keeps only the $m$ columns of $B$ that are the eigenvectors of the $m$ largest eigenvalues of $S$; $B_{m}B_{m}^{\top}$ is then the [[Projection|Projection Matrix]] onto the principal subspace.
 
 ## Low-Dimensional Projection
 
@@ -54,7 +56,7 @@ $$
 
 ## Back Projection
 
-The centering and standardization must be removed to properly present the approximated [[Model Input]]. These processes can be reversed by multiplying the current approximated [[Model Input]] $x_{p}$ with the [[Standard Deviation]] $\sigma$ per dimension and adding back the [[Mean]] $\mu$
+The centering and standardization must be removed to properly present the approximated [[Model Input]]. These processes can be reversed by multiplying the current approximated [[Model Input]] $\tilde{x}_{norm}$ with the [[Standard Deviation]] $\sigma$ per dimension and adding back the [[Mean]] $\mu$
 
 $$
 \tilde{x}_{n} = \tilde{x}_{norm}\sigma + \mu
