@@ -39,4 +39,4 @@ The [[Machine Learning Model|Predictor]] doesn't suffer from either [[Model Fitt
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 270-272)
+1. Mathematics for Machine Learning, pp. 270-272
