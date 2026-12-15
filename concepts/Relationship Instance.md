@@ -13,11 +13,11 @@ A [[Relationship Instance]] in an [[Entity-Relationship Data Model|Entity-Relati
 
 ## Representation
 
-Visually, a [[Relationship Instance]] can be represented using a diamond, linking [[Entity Set|Entity Sets]]. [^1] See the following image for an example:
+Visually, the [[Relationship Set]] that [[Relationship Instance|Relationship Instances]] belong to is represented in an E-R diagram by a diamond, linked to the participating [[Entity Set|Entity Sets]]. [^1] See the following image (Figure 6.3, relationship set *advisor*) for an example:
 
 ![[Relationship Instance.png]]
 
-Alternatively, the [[Relationship Instance]] can be represented using the following wherein the expected count is already illustrated.
+Alternatively, in crow's-foot notation (Mermaid's `erDiagram`), the [[Relationship Set]] is drawn as a labelled line whose ends show the [[Mapping Cardinality]]. The diagram below additionally assumes each student has exactly one advisor and an instructor advises zero or more students; Figure 6.3 itself states no cardinality.
 
 ```mermaid
 erDiagram
