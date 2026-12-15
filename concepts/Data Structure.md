@@ -18,5 +18,5 @@ A [[Data Structure]] is a way to store and organize a [[Set Collection|Collectio
 
 ## References
 
-[^1]: Data Structures, p. 19
+[^1]: Data Structures, Session 1.2, p. 4
 [^2]: Introduction to Algorithms, p. 9
