@@ -1,6 +1,7 @@
 ---
 aliases: [Type Check, Type Checks, Data Type Checking, Static Type Check, Static Type Checks, Static Type Checking, Dynamic Type Check, Dynamic Type Checks, Dynamic Type Checking]
 tags: [language]
+status: refined
 date created: Wednesday, August 26th 2026, 7:56:04 pm
 date modified: Wednesday, August 26th 2026, 8:09:03 pm
 ---

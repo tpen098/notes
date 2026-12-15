@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Identity Matrices]
 date created: Wednesday, October 19th 2022, 12:28:31 pm
 date modified: Sunday, August 23rd 2026, 11:52:51 am

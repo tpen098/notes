@@ -1,6 +1,7 @@
 ---
 aliases: [Joint Probability, Discrete Joint Probability]
 tags: [statistics-probability]
+status: refined
 date created: Tuesday, November 1st 2022, 12:36:56 pm
 date modified: Sunday, August 23rd 2026, 11:53:44 am
 ---

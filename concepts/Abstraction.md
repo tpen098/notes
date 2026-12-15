@@ -1,6 +1,7 @@
 ---
 aliases: []
 tags: [computational-thinking]
+status: refined
 ---
 
 # Abstraction

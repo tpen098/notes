@@ -1,6 +1,7 @@
 ---
 aliases: [Correct, Correct Algorithms, Incorrect, Incorrect Algorithm, Incorrect Algorithms]
 tags: [computational-thinking]
+status: refined
 date created: Thursday, March 14th 2024, 11:07:17 am
 date modified: Sunday, August 23rd 2026, 11:49:55 am
 ---

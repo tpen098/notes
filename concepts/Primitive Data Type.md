@@ -8,6 +8,7 @@ aliases:
 tags:
   - language
   - data-type
+status: refined
 date created: Wednesday, August 26th 2026, 7:05:04 pm
 date modified: Wednesday, August 26th 2026, 7:05:50 pm
 ---

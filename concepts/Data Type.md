@@ -1,6 +1,7 @@
 ---
 aliases: [Data Types]
 tags: [computational-thinking]
+status: refined
 date created: Thursday, August 13th 2026, 8:38:17 pm
 date modified: Wednesday, September 30th 2026, 5:14:23 pm
 ---

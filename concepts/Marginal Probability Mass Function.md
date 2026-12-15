@@ -1,6 +1,7 @@
 ---
 aliases: [Marginal Probability, Discrete Marginal Probability, Marginal PMF]
 tags: [statistics-probability]
+status: refined
 date created: Tuesday, November 1st 2022, 1:00:06 pm
 date modified: Friday, August 21st 2026, 10:24:12 am
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [MinMax Inequalities, MinMax]
 tags: [optimization]
+status: refined
 date created: Tuesday, November 15th 2022, 2:30:48 pm
 date modified: Friday, August 21st 2026, 2:09:24 pm
 ---

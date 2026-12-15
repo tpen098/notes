@@ -1,6 +1,7 @@
 ---
 aliases: [Covariances, Covariance Matrix, Covariance Matrices]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 2:52:29 pm
 date modified: Sunday, August 16th 2026, 11:20:58 pm
 ---

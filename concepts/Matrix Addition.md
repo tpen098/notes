@@ -1,6 +1,7 @@
 ---
 aliases: [Matrix Additions]
 tags: [linear-algebra]
+status: refined
 date created: Monday, September 12th 2022, 3:27:48 pm
 date modified: Friday, August 21st 2026, 10:25:33 am
 ---

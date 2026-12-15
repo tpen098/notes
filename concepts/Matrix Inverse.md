@@ -1,6 +1,7 @@
 ---
 aliases: [Matrix Inverses, Regular, Nonsingular, Inverse, Invertible]
 tags: [linear-algebra]
+status: refined
 date created: Monday, September 12th 2022, 3:27:48 pm
 date modified: Friday, August 21st 2026, 1:26:57 pm
 ---

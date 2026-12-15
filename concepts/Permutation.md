@@ -2,7 +2,8 @@
 aliases:
   - Permutations
 tags:
-  - mathematics
+  - mathematics/combinatorics
+status: refined
 date created: Wednesday, March 13th 2024, 11:52:33 am
 date modified: Wednesday, March 13th 2024, 12:03:10 pm
 ---

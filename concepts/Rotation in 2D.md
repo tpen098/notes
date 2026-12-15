@@ -1,6 +1,7 @@
 ---
 aliases: [Rotations in 2D]
 tags: [linear-algebra]
+status: refined
 date created: Sunday, August 16th 2026, 1:17:07 pm
 date modified: Friday, August 21st 2026, 2:44:47 pm
 ---

@@ -1,6 +1,7 @@
 ---
 tags:
   - calculus
+status: refined
 aliases:
   - Partial Derivatives
   - Gradient

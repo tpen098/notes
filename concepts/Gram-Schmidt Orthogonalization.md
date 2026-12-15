@@ -1,6 +1,7 @@
 ---
 aliases: [Gram-Schmidt Orthogonalizations]
 tags: [linear-algebra]
+status: refined
 date created: Thursday, September 22nd 2022, 6:13:31 pm
 date modified: Thursday, August 20th 2026, 7:01:24 pm
 ---

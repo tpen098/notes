@@ -2,7 +2,8 @@
 aliases:
   - Factorials
 tags:
-  - mathematics
+  - mathematics/combinatorics
+status: refined
 date created: Monday, March 18th 2024, 9:46:38 am
 date modified: Monday, March 18th 2024, 9:50:35 am
 ---

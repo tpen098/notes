@@ -1,6 +1,7 @@
 ---
 aliases: [PDF, Probability Density Functions]
 tags: [statistics-probability]
+status: refined
 date created: Tuesday, November 1st 2022, 1:40:26 pm
 date modified: Friday, August 21st 2026, 2:31:25 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Local Linear Approximations]
 tags: [optimization]
+status: refined
 date created: Monday, October 24th 2022, 7:01:26 pm
 date modified: Friday, August 21st 2026, 10:16:30 am
 ---

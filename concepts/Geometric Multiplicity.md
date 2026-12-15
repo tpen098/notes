@@ -1,6 +1,7 @@
 ---
 aliases: [Geometric Multiplicities]
 tags: [linear-algebra]
+status: refined
 date created: Monday, October 17th 2022, 9:47:51 pm
 date modified: Friday, August 21st 2026, 9:41:18 am
 ---

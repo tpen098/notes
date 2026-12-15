@@ -1,6 +1,7 @@
 ---
 aliases: [Total Solution, Total Solutions]
 tags: [linear-algebra]
+status: refined
 date created: Wednesday, October 19th 2022, 2:24:38 pm
 date modified: Sunday, August 23rd 2026, 11:53:56 am
 ---

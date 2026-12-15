@@ -3,6 +3,7 @@ aliases:
   - Beta-Binomial
 tags:
   - statistics-probability
+status: refined
 date created: Tuesday, November 8th 2022, 3:52:48 pm
 date modified: Thursday, August 20th 2026, 6:16:30 pm
 ---

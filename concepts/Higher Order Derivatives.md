@@ -1,6 +1,7 @@
 ---
 aliases: [Higher Order Derivative]
 tags: [calculus]
+status: refined
 date created: Monday, October 24th 2022, 6:29:24 pm
 date modified: Thursday, August 20th 2026, 7:14:03 pm
 ---

@@ -3,6 +3,7 @@ aliases:
   - Joint PDF
 tags:
   - statistics-probability
+status: refined
 date created: Wednesday, November 2nd 2022, 9:26:28 am
 date modified: Friday, August 21st 2026, 9:56:31 am
 ---

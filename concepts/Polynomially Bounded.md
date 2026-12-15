@@ -2,7 +2,8 @@
 aliases:
   - Polynomially Bound
 tags:
-  - mathematics
+  - mathematics/functions
+status: refined
 date created: Thursday, March 14th 2024, 3:45:10 pm
 date modified: Thursday, March 14th 2024, 3:46:37 pm
 ---

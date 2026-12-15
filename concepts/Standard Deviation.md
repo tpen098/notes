@@ -1,6 +1,7 @@
 ---
 aliases: [Standard Deviations, STD]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 6th 2022, 3:09:22 pm
 date modified: Friday, August 21st 2026, 3:15:05 pm
 ---

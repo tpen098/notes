@@ -1,6 +1,7 @@
 ---
 aliases: [Matrix Traces, Trace, Traces]
 tags: [linear-algebra]
+status: refined
 date created: Monday, October 17th 2022, 6:14:38 pm
 date modified: Friday, August 21st 2026, 2:02:30 pm
 ---

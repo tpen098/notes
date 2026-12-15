@@ -6,6 +6,7 @@ aliases:
   - Object-Based Models
 tags:
   - database
+status: refined
 date created: Friday, August 21st 2026, 5:45:33 pm
 date modified: Friday, August 21st 2026, 5:49:47 pm
 ---

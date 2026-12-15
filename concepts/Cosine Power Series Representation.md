@@ -1,6 +1,7 @@
 ---
 aliases: [Cosine Power Series Representations]
 tags: [mathematics, calculus]
+status: refined
 date created: Thursday, October 20th 2022, 5:40:27 pm
 date modified: Sunday, August 16th 2026, 11:19:57 pm
 ---

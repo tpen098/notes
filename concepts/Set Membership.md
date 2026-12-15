@@ -10,7 +10,8 @@ aliases:
   - Set Members
   - Set Containment
 tags:
-  - mathematics
+  - mathematics/sets
+status: refined
 date created: Tuesday, March 12th 2024, 4:24:02 am
 date modified: Tuesday, March 12th 2024, 4:27:44 am
 ---

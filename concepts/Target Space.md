@@ -1,6 +1,7 @@
 ---
 aliases: [Target Spaces, Targets, Outcome, Outcomes, State, States]
 tags: [statistics-probability]
+status: refined
 date created: Tuesday, November 1st 2022, 10:18:15 am
 date modified: Sunday, August 23rd 2026, 11:56:25 am
 ---

@@ -1,5 +1,6 @@
 ---
 tags: [linear-algebra]
+status: refined
 aliases: [Linear System Special Solution, Particular Solution, Particular Solutions, Special Solution, Special Solutions]
 date created: Wednesday, October 19th 2022, 2:24:25 pm
 date modified: Friday, August 21st 2026, 10:12:07 am

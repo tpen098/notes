@@ -1,6 +1,7 @@
 ---
 aliases: [Strong Typings, Strong Type, Strongly Typed]
 tags: [language]
+status: refined
 date created: Wednesday, August 26th 2026, 7:59:59 pm
 date modified: Wednesday, August 26th 2026, 9:34:14 pm
 ---

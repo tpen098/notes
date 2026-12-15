@@ -1,6 +1,7 @@
 ---
 aliases: [Orthonormal Bases]
 tags: [linear-algebra]
+status: refined
 date created: Tuesday, September 20th 2022, 8:32:59 pm
 date modified: Friday, August 21st 2026, 2:21:36 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Multivalued Attributes, Multivalued]
 tags: [database]
+status: refined
 date created: Wednesday, September 2nd 2026, 1:53:10 pm
 date modified: Wednesday, September 2nd 2026, 1:55:21 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Stack-Dynamic Variables, Static-Dynamic Variable, Static-Dynamic Variables]
 tags: [language]
+status: refined
 date created: Wednesday, September 30th 2026, 11:32:19 pm
 date modified: Wednesday, September 30th 2026, 11:34:01 pm
 ---

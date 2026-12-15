@@ -2,7 +2,8 @@
 aliases:
   - Binary Relations
 tags:
-  - mathematics
+  - mathematics/relations
+status: refined
 date created: Wednesday, March 13th 2024, 10:00:27 am
 date modified: Sunday, August 16th 2026, 4:01:29 pm
 ---

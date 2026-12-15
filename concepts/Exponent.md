@@ -1,6 +1,7 @@
 ---
 aliases: [Base, Bases, Exponential, Exponentiation, Exponentiations, Exponents]
-tags: [mathematics]
+tags: [mathematics/algebra]
+status: refined
 date created: Wednesday, March 13th 2024, 12:15:03 pm
 date modified: Tuesday, August 18th 2026, 9:36:09 pm
 ---

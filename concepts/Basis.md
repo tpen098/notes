@@ -3,6 +3,7 @@ aliases:
   - Bases
 tags:
   - linear-algebra
+status: refined
 date created: Thursday, September 15th 2022, 10:12:28 pm
 date modified: Tuesday, August 18th 2026, 9:16:03 pm
 ---

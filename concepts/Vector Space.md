@@ -1,6 +1,7 @@
 ---
 aliases: [Vector Spaces, Vector, Vectors]
 tags: [linear-algebra]
+status: refined
 date created: Thursday, September 15th 2022, 8:09:04 pm
 date modified: Friday, August 21st 2026, 3:43:07 pm
 ---

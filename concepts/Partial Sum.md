@@ -3,7 +3,8 @@ aliases:
   - Partial Sums
   - Finite Series
 tags:
-  - mathematics
+  - mathematics/sequences-series
+status: refined
 date created: Friday, March 15th 2024, 11:15:52 am
 date modified: Friday, March 15th 2024, 11:21:24 am
 ---

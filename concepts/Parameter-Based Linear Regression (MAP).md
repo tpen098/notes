@@ -1,6 +1,7 @@
 ---
 aliases: [Parameter-Based Linear Regressions, MAP]
 tags: [statistics-probability, machine-learning]
+status: refined
 date created: Saturday, November 26th 2022, 7:39:14 pm
 date modified: Friday, August 21st 2026, 2:23:00 pm
 ---

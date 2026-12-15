@@ -1,6 +1,7 @@
 ---
 aliases: [Orthogonal Complements]
 tags: [linear-algebra]
+status: refined
 date created: Tuesday, September 20th 2022, 9:07:33 pm
 date modified: Friday, August 21st 2026, 2:19:35 pm
 ---

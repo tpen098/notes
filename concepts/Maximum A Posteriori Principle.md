@@ -1,6 +1,7 @@
 ---
 aliases: [Maximum A Posteriori Estimation, MAP Estimation]
 tags: [statistics-probability]
+status: refined
 date created: Sunday, November 13th 2022, 1:29:43 pm
 date modified: Friday, August 21st 2026, 2:04:07 pm
 ---

@@ -1,6 +1,7 @@
 ---
 aliases: [Regularized Least-Squares Problems]
 tags: [optimization, machine-learning]
+status: refined
 date created: Sunday, November 13th 2022, 12:13:14 pm
 date modified: Friday, August 21st 2026, 2:43:23 pm
 ---

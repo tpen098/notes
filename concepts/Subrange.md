@@ -1,6 +1,7 @@
 ---
 aliases: [Subranges, Subrange Type, Subrange Types]
 tags: [data-type, language]
+status: refined
 date created: Wednesday, September 30th 2026, 11:07:08 pm
 date modified: Wednesday, September 30th 2026, 11:08:21 pm
 ---

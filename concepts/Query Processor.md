@@ -1,6 +1,7 @@
 ---
 aliases: [Query Processors, Query Processor Module, Query Processor Modules]
 tags: [database]
+status: refined
 date created: Friday, August 21st 2026, 8:55:54 pm
 date modified: Friday, August 21st 2026, 9:59:30 pm
 ---

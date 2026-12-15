@@ -1,6 +1,7 @@
 ---
 aliases: [Arithmetic Sequences, Common Difference, Common Differences]
-tags: [mathematics]
+tags: [mathematics/sequences-series]
+status: refined
 date created: Friday, March 15th 2024, 11:06:19 am
 date modified: Sunday, August 16th 2026, 3:53:54 pm
 ---
