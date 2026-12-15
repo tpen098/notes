@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 3:45:24 pm
 
 ## Definition
 
-Given [[Random Variable|Random Variables]] $X, Y$, the _Conditional [[Probability Mass Function]]_ $p(x|y)$ is defined as the [[Probability]] of $X=x_i$ given that $Y=y_j$ is guaranteed.
+Given [[Random Variable|Random Variables]] $X, Y$, the _Conditional [[Probability Mass Function]]_ $p(x|y)$ is defined as the [[Probability]] of $X=x_i$ given that $Y=y_j$ is guaranteed. [^1][^2][^3]
 
 From the [[concepts/Product Rule|Product Rule]], the [[Conditional Probability Mass Function]] can be defined using the [[Joint Probability Mass Function]] and [[Marginal Probability Mass Function]] as shown (for $p(y) > 0$)
 
@@ -49,5 +49,6 @@ $$
 
 ## References
 
-1. Mathematics for Machine Learning, pp. 179-180, 184-185
-2. Introduction to Mathematical Statistics, p. 94
+[^1]: Mathematics for Machine Learning, pp. 179-180, 184-185
+[^2]: Introduction to Mathematical Statistics, p. 94
+[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192
