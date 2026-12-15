@@ -18,4 +18,4 @@ A [[Program Variable]] is an [[Abstraction]] of one or more [[Memory|Memory Cell
 - Scope
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 5
+[^1]: Concepts of Programming Languages, Ch. 5, pp. 224-225
