@@ -2,13 +2,7 @@
 aliases:
   - Argument
   - Arguments
-  - Codomain
-  - Codomains
-  - Domain
-  - Domains
   - Functions
-  - Value
-  - Values
 tags:
   - mathematics/functions
 status: refined
