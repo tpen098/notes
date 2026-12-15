@@ -23,7 +23,7 @@ $$
 
 ### Exclusion
 
-Given [[Real Number|Real Numbers]] $x, n$, the [[Floor]] $\lfloor n+x \rfloor$ can be simplified to $n$ plus the [[Floor]] of $x$ [^1]
+Given a [[Real Number]] $x$ and an [[Integer]] $n$, the [[Floor]] $\lfloor n+x \rfloor$ can be simplified to $n$ plus the [[Floor]] of $x$ [^1]
 
 $$
 \lfloor n + x \rfloor  = n + \lfloor x \rfloor 
