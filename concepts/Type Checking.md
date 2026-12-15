@@ -9,7 +9,7 @@ date modified: Wednesday, August 26th 2026, 8:09:03 pm
 
 ## Definition
 
-[[Type Checking]] is the activity of ensuring that the operands of an operator are of compatible [[Data Type|Data Types]]. [^1]
+[[Type Checking]] is the activity of ensuring that the operands of an [[Operator]] are of compatible [[Data Type|Data Types]]. [^1]
 
 ## Static Type Checking
 
