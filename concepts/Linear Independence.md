@@ -9,7 +9,7 @@ date modified: Friday, August 21st 2026, 10:08:08 am
 
 ## Definition of Dependency
 
-Consider a [[Vector Space]] $V$ with $k \in \mathbb{N}$ and $x_1, \ldots, x_k \in V$. If there is a non-trivial [[Linear Combination]] such that $\bf{0} = \sum_{i=1}^k 0 x_i$ is always true with at least one $\lambda_i \neq 0$, the [[Vector Space|Vectors]] are [[Linear Independence|Linearly Independent]]
+Consider a [[Vector Space]] $V$ with $k \in \mathbb{N}$ and $x_1, \ldots, x_k \in V$. If there is a non-trivial [[Linear Combination]] such that $\bf{0} = \sum_{i=1}^k \lambda_i x_i$ with at least one $\lambda_i \neq 0$, the [[Vector Space|Vectors]] are [[Linear Independence|Linearly Dependent]]
 
 ## Definition of Independence
 
