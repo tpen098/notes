@@ -11,10 +11,24 @@
             "id": "2814d40a2cecab54",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "concepts/unrefined/Convex Set.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Convex Set"
             }
           }
         ]
@@ -204,14 +218,18 @@
       "iconic:Open rulebook": false
     }
   },
-  "active": "6d447903c225294f",
+  "active": "2814d40a2cecab54",
   "lastOpenFiles": [
+    "concepts/unrefined/Binary Cross Entropy.md",
+    "concepts/unrefined/Analytical.md",
+    "concepts/unrefined/Abstraction.md",
+    "concepts/unrefined/Abelian Group.md",
+    "concepts/unrefined/Beta-Bernoulli Conjugacy.md",
+    "concepts/Address Space.md",
     "meeting/CS 197 - Software Engineering and Database Systems.md",
     "meeting/Generality.md",
     "meeting/Solution Domain.md",
-    "study/Address Space.md",
-    "unrefined/Activation Function.md",
-    "unrefined/Abelian Group.md",
+    "concepts/unrefined/Activation Function.md",
     "Screenshot 2026-12-09 at 12.30.15 AM.png",
     "Untitled.md",
     "Untitled.canvas",
@@ -233,10 +251,6 @@
     "submissions/CS 197 Algorithms and Automata/CS 197 HZZQ - Assessment 15.md",
     "meeting/CS 197 - Automata Theory and Algorithms.md",
     "meeting/CS 197 - Programming Languages Introduction.md",
-    "submissions/CS 197 Algorithms and Automata/CS 197 HZZQ - Assessment 12/CS 197 HZZQ - Assessment 12.md",
-    "submissions/CS 197 Algorithms and Automata/CS 197 HZZQ - Assessment 14.md",
-    "submissions/CS 197 Algorithms and Automata/CS 197 HZZQ- Assessment 04/CS 197 HZZQ - Assessment 04.md",
-    "submissions/CS 197 Algorithms and Automata/CS 197 HZZQ - Assessment 03/CS 197 HZZQ - Assessment 03.md",
     "Pasted image 20261106232347.png",
     "submissions/CS 197 Algorithms and Automata/CS 197 HZZQ - Assessment 12/Pasted image 20261106201806.png",
     "submissions/CS 197 Algorithms and Automata",
