@@ -1,0 +1,45 @@
+filters:
+  or:
+    - file.inFolder("journal") && file.ext == "md"
+    - file.inFolder("reports") && file.ext == "md"
+    - file.folder == "reports" && (file.ext == "tex" || file.ext == "pdf")
+properties:
+  file.ext:
+    displayName: Format
+  file.mtime:
+    displayName: Last edited
+  file.links:
+    displayName: Links
+views:
+  - type: table
+    name: Journal
+    filters: file.inFolder("journal")
+    order:
+      - file.name
+      - note.date
+      - file.links
+    sort:
+      - property: note.date
+        direction: DESC
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Reports
+    filters: file.inFolder("reports")
+    order:
+      - file.name
+      - file.ext
+      - note.status
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC
+  - type: table
+    name: Linked to current note
+    filters: file.hasLink(this.file)
+    order:
+      - file.name
+      - file.mtime
+    sort:
+      - property: file.mtime
+        direction: DESC

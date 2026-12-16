@@ -1,1 +1,11 @@
 references/
+/journal/
+/reports/
+
+# Obsidian can retain deleted notes, recent paths, and completion text.
+/.trash/
+/.obsidian/workspace.json
+/.obsidian/workspace-mobile.json
+/.obsidian/workspaces.json
+/.obsidian/bookmarks.json
+/.obsidian/plugins/various-complements/histories.json
