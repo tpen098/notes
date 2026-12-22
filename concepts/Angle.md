@@ -33,4 +33,5 @@ $$
 $$
 
 ## References
+
 1. Mathematics for Machine Learning, Ch. 3, p. 76

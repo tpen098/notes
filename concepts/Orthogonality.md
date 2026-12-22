@@ -17,4 +17,5 @@ date modified: 2026-09-30T17:11:47
 A lack of [Orthogonality](Orthogonality.md) means having many rules or exceptions to applying data types and operators. [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 1.3.1.2, p. 33

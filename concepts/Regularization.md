@@ -17,4 +17,5 @@ The [Regularizer](Regularization.md) reduces the [Overfitting](Model%20Fitting.m
 Examples of [Regularization](Regularization.md) include a [weight penalty](Weight%20Penalty%20Regularization.md), adding noise, inductive bias in the choice of [Model](Machine%20Learning%20Model.md), randomly dropping units at each training step (dropout), etc. [^1]
 
 ## References
+
 [^1]: Mathematics for Machine Learning, pp. 262-263

@@ -13,4 +13,5 @@ date modified: 2026-10-03T12:14:10
 A [Variable](Program%20Variable.md) is [Local](Local.md) in a [Block](Block.md) if it is declared there. [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 5, p. 235

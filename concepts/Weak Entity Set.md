@@ -16,4 +16,5 @@ A [Weak Entity Set](Weak%20Entity%20Set.md) is an [Entity Set](Entity%20Set.md) 
 > A section [Entity Set](Entity%20Set.md) is a [Weak Entity Set](Weak%20Entity%20Set.md) because there cannot be a section without the course [Entity Set](Entity%20Set.md)
 
 ## References
+
 [^1]: Database System Concepts, Ch. 6.5.3, pp. 259-260

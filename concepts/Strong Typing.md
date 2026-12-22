@@ -13,4 +13,5 @@ date modified: 2026-08-26T21:34:14
 A [Programming Language](Language.md) is [Strongly Typed](Strong%20Typing.md) if [Type Errors](Type%20Error.md) are always detected, which requires that the [Data Types](Data%20Type.md) of all operands can be determined, either at compile time or at run time. [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 6, p. 312

@@ -13,4 +13,5 @@ date modified: 2026-08-21T20:29:51
 The [Physical Schema](Physical%20Schema.md) describes the [Schema](Schema.md) at the [Physical Level](Database-Management%20System.md#Physical%20Level). This is hidden beneath the [Logical Schema](Logical%20Schema.md) and can usually be changed easily without affecting application [Programs](Program.md) (see [Physical Data Independence](Physical%20Data%20Independence.md)). [^1]
 
 ## References
+
 [^1]: Database System Concepts, Ch. 1.3.4, pp. 12-13
