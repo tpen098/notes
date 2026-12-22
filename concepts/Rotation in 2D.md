@@ -13,15 +13,15 @@ date modified: 2026-08-21T14:44:47
 With respect to the following standard [Basis](Basis.md)
 
 $$
-\left \{ 
-	e_1 
-	= 
-	\begin{bmatrix} 
+\left \{
+	e_1
+	=
+	\begin{bmatrix}
 	1 \\ 0 \\
 	\end{bmatrix},
 	e_2
-	= 
-	\begin{bmatrix} 
+	=
+	\begin{bmatrix}
 	0 \\ 1 \\
 	\end{bmatrix}
 \right\}

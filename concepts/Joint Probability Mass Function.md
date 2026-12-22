@@ -25,7 +25,7 @@ $$
 Given [Random Variables](Random%20Variable.md) $X, Y$, the [Joint Probability](Joint%20Probability%20Mass%20Function.md) $P(X=x_{i}, Y=y_{j})$ is given by the cell that intersects $x_i$ and $y_j$. If the array below holds counts, where $n_{ij}$ is the number of events with $X=x_{i}$ and $Y=y_{j}$ simultaneously and $N = \sum_{i, j} n_{ij}$ is the total number of events, then
 
 $$
-P(X=x_{i}, Y=y_{j}) 
+P(X=x_{i}, Y=y_{j})
 = \frac{n_{ij}}{N}
 $$
 

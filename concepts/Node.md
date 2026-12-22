@@ -22,7 +22,7 @@ graph LR
 Given a [Node](Node.md) at address ([Pointer](Pointer.md)) $\alpha$ whose INFO field holds the information $x$ and whose LINK field holds a [Null Pointer](Pointer.md) $\Lambda$, the [Node](Node.md) and the assignments to its fields can be written with the following notation: [^1]
 
 $$
-	\alpha: 
+	\alpha:
 	\begin{array}{|c|c|}
 	  \hline
 	      \text{INFO} & \text{LINK} \\

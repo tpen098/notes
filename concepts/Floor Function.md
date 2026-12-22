@@ -13,7 +13,7 @@ date modified: 2024-03-15T12:45:58
 The [Floor Function](Floor%20Function.md) is a [Function](Function.md) that takes a [Variable](Variable.md) [Argument](Function.md) $x$ and returns the [Floor](Floor.md) of $x$ [^1]
 
 $$
-f(x) = \lfloor x \rfloor 
+f(x) = \lfloor x \rfloor
 $$
 
 ## References

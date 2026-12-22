@@ -72,8 +72,8 @@ $$
 Given a [Logarithm](Logarithm%20Function.md) with [Base](Exponent.md) $a$, the [Base](Exponent.md) can be changed to $b$ by dividing it with a [Logarithm](Logarithm%20Function.md) with [Base](Exponent.md) $a$ and [Argument](Function.md) $b$ [^4] [^7]
 
 $$
-\log_{a} x 
-\to \dfrac{\log_{a} x}{\log_{a} b} 
+\log_{a} x
+\to \dfrac{\log_{a} x}{\log_{a} b}
 = \log_{b} x
 $$
 
