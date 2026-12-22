@@ -15,18 +15,18 @@ The [Hessian Matrix](Hessian%20Matrix.md) $\nabla^2_{x_{1}, x_{2}, \dots, x_{n}}
 $$
 \begin{bmatrix}
 \frac{ \partial^2 f }{ \partial x_{1} \partial x_{1} }  &
-\frac{ \partial^2 f }{ \partial x_{1} \partial x_{2} }  & 
+\frac{ \partial^2 f }{ \partial x_{1} \partial x_{2} }  &
 \dots &
 \frac{ \partial^2 f }{ \partial x_{1} \partial x_{n} } \\  \\
 \frac{ \partial^2 f }{ \partial x_{2} \partial x_{1} }  &
-\frac{ \partial^2 f }{ \partial x_{2} \partial x_{2} }  & 
+\frac{ \partial^2 f }{ \partial x_{2} \partial x_{2} }  &
 \dots &
-\frac{ \partial^2 f }{ \partial x_{2} \partial x_{n} } \\  
+\frac{ \partial^2 f }{ \partial x_{2} \partial x_{n} } \\
 \vdots & \vdots & \ddots & \vdots \\ \\
 \frac{ \partial^2 f }{ \partial x_{n} \partial x_{1} }  &
-\frac{ \partial^2 f }{ \partial x_{n} \partial x_{2} }  & 
+\frac{ \partial^2 f }{ \partial x_{n} \partial x_{2} }  &
 \dots &
-\frac{ \partial^2 f }{ \partial x_{n} \partial x_{n} } \\ 
+\frac{ \partial^2 f }{ \partial x_{n} \partial x_{n} } \\
 \end{bmatrix}
 $$
 

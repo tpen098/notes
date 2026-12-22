@@ -14,7 +14,7 @@ A [Finite Sequence](Finite%20Sequence.md) of length $n$ is a [Function](Function
 
 $$
 \{ 1, 2, \dots, n \} \to \langle f(1), f(2), \dots, f(n) \rangle \atop
-\{ 0, 1, \dots, n-1 \} \to \langle f(0), f(1), \dots, f(n-1) \rangle 
+\{ 0, 1, \dots, n-1 \} \to \langle f(0), f(1), \dots, f(n-1) \rangle
 $$
 
 ## References

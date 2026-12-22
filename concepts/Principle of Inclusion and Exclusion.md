@@ -29,7 +29,7 @@ $$
 ### Application on Two Sets
 
 $$
-\lvert A \cup B \rvert 
+\lvert A \cup B \rvert
 = \lvert A \rvert + \lvert B \rvert - \lvert A \cap B \rvert
 $$
 
@@ -37,7 +37,7 @@ $$
 
 $$
 \begin{align}
-\lvert A \cup B \cup C \rvert 
+\lvert A \cup B \cup C \rvert
 &= \lvert A \rvert + \lvert B \rvert + \lvert C \rvert \\
 &- \lvert A \cap B \rvert - \lvert A \cap C \rvert - \lvert B \cap C \rvert \\
 &+ \lvert A \cap B \cap C\rvert

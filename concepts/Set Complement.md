@@ -13,8 +13,8 @@ date modified: 2026-08-16T17:34:13
 Given a [Set Universe](Set%20Universe.md) $U$ and [Set](Set.md) $A$, the [Set Complement](Set%20Complement.md) $\bar{A}$ is the [Set Difference](Set%20Difference.md) of the [Set Universe](Set%20Universe.md) $U$ and the [Set](Set.md) $A$ [^1]
 
 $$
-\bar{A} 
-= U - A  
+\bar{A}
+= U - A
 = \{ x: x \in U, x \not\in A \}
 $$
 
