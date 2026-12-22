@@ -12,6 +12,8 @@ date created: 2024-03-14T15:30:03
 date modified: 2024-03-14T15:30:07
 ---
 
+# Modular Arithmetic
+
 ## Definition
 
 For any [Integer](Integer.md) $a$, and any positive [Integer](Integer.md) $n$, the [Modular Arithmetic](Modular%20Arithmetic.md) $a \text{ mod } n$ results in the remainder of the quotient $\dfrac{a}{n}$. It is also defined as $a$ minus the product of $n$ and the [Floor](Floor.md) of $\dfrac{a}{n}$ [^1]
