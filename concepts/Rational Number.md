@@ -10,6 +10,8 @@ date created: 2024-03-12T04:40:06
 date modified: 2024-03-13T09:19:55
 ---
 
+# Rational Number
+
 ## Definition
 
 The [Set of Rational Numbers](Rational%20Number.md) is the [Set](Set.md) consisting of numbers $r$ that can be expressed as a ratio of [Integers](Integer.md) [^1]

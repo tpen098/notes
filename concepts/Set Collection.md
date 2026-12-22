@@ -10,6 +10,8 @@ date created: 2024-03-12T18:29:38
 date modified: 2024-03-12T18:46:11
 ---
 
+# Set Collection
+
 ## Definition
 
 A [Set Collection](Set%20Collection.md) $\mathfrak{S}$ is a [Set](Set.md) of [Sets](Set.md) [^1]

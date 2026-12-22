@@ -12,6 +12,8 @@ date created: 2024-03-15T09:43:53
 date modified: 2024-03-15T10:42:57
 ---
 
+# Quadratic Equation
+
 ## Definition
 
 A [Quadratic Equation](Quadratic%20Equation.md) is a second [Degree](Polynomial.md) [Polynomial](Polynomial.md) [Equation](Equation.md) of [Variable](Variable.md) $x$ with constants $a \neq 0, b, c$ for decreasing [Powers](Exponent.md) of $x$ as shown [^1]

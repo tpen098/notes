@@ -8,6 +8,8 @@ date created: 2024-03-13T10:52:48
 date modified: 2024-03-13T10:55:55
 ---
 
+# Total Relation
+
 ## Definition
 
 A [Binary Relation](Binary%20Relation.md) is a [Total Relation](Total%20Relation.md) if every pair of elements of $A$ is related in at least one direction [^1]

@@ -9,6 +9,8 @@ date created: 2024-03-12T04:40:06
 date modified: 2024-03-13T09:15:31
 ---
 
+# Whole Number
+
 ## Definition
 
 The [Set of Whole Numbers](Whole%20Number.md) is the [Set](Set.md) of [Natural Number](Natural%20Number.md) including the number zero [^1]

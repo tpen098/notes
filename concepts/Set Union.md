@@ -10,6 +10,8 @@ date created: 2024-03-12T05:05:06
 date modified: 2024-03-12T18:23:29
 ---
 
+# Set Union
+
 ## Definition
 
 The [Set Union](Set%20Union.md) between two [Sets](Set.md) $A, B$ is defined as the [Set](Set.md) wherein the [Elements](Set%20Membership.md) are [included](Set%20Membership.md) in either [Sets](Set.md) [^1]
