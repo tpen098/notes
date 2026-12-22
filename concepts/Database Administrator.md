@@ -24,4 +24,5 @@ The [Database Administrator](Database%20Administrator.md) is the person who has 
 	- Monitoring jobs and performance
 
 ## References
+
 [^1]: Database System Concepts, Ch. 1.8.2, pp. 24-25

@@ -45,4 +45,5 @@ This stores metadata about the structure of the [Database](Database.md), in part
 Indices provide fast access to data items; an index provides [pointers](Pointer.md) to the data items that hold a particular value. [^1]
 
 ## References
+
 [^1]: Database System Concepts, Ch. 1.6.1, p. 19

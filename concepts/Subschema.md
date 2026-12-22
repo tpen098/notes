@@ -11,4 +11,5 @@ date modified: 2026-08-23T11:55:30
 The [Subschema](Subschema.md) is one of several [Schemas](Schema.md) in the [View Level](Database-Management%20System.md#View%20Level) [^1]
 
 ## References
+
 [^1]: Database System Concepts, Ch. 1.3.4, p. 12

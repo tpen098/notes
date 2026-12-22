@@ -21,4 +21,5 @@ This is [Data Type Checking](Type%20Checking.md) at compilation or before run ti
 This is [Data Type Checking](Type%20Checking.md) at run time. [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 6.12, pp. 311-312

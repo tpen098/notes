@@ -20,6 +20,7 @@ The UCS-2 Standard, published by the Unicode Consortium in 1991, is a sixteen-bi
 
 
 ## References
+
 [^1]: [Unicode System](https://unicode.org/about.html)
 [^2]: Concepts of Programming Languages, Ch. 6.2.3, p. 265
 [^3]: The Unicode Standard, Core Specification, Ch. 2.4 (Code Points and Characters) and Ch. 2.5 (Encoding Forms), https://www.unicode.org/versions/latest/

@@ -42,4 +42,5 @@ A [Binding](Binding.md) is static if it occurs before run time begins and remain
 A [Binding](Binding.md) is dynamic or late if it first occurs during run time or can change in the course of [Program](Program.md) execution [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 5.4, p. 227

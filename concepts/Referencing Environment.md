@@ -14,4 +14,5 @@ date modified: 2026-10-03T12:13:03
 The [Referencing Environment](Referencing%20Environment.md) of a [Statement](Statement.md) is the collection of all [Variables](Program%20Variable.md) that are visible in the statement. [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 5, p. 247

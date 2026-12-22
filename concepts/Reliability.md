@@ -13,4 +13,5 @@ A [Program](Program.md) is said to be [Reliable](Reliability.md) if it performs 
 This feature is considered when discussing [Simplicity](Simplicity.md), [Orthogonality](Orthogonality.md), [Data Types](Data%20Type.md), [Syntax](Syntax.md) Design, [Abstraction](Abstraction.md), [Expressivity](Expressivity.md), [Type Checking](Type%20Checking.md), [Exception Handling](Exception%20Handling.md), and Restricted [Aliasing](Aliasing.md) [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 1.3, pp. 31, 37-39

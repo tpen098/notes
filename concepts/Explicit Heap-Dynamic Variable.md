@@ -18,4 +18,5 @@ An [Explicit Heap-Dynamic Variable](Explicit%20Heap-Dynamic%20Variable.md) is a 
 
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 5, pp. 233-234
