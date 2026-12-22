@@ -20,4 +20,3 @@ A [Record-Based Model](Record-Based%20Model.md) is a [Data Model](Data%20Model.m
 ## References
 
 [^1]: Database System Concepts, Ch. 1.3.1, p. 8
-
