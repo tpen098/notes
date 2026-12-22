@@ -10,6 +10,8 @@ date created: 2024-03-15T11:32:52
 date modified: 2024-03-15T11:38:05
 ---
 
+# Geometric Sequence
+
 ## Definition
 
 The [Geometric Sequence](Geometric%20Sequence.md) is an [Infinite Sequence](Infinite%20Sequence.md) wherein there is a [Common Ratio](Geometric%20Sequence.md) $r$ between a [Value](Function.md) $a_{i}$ and the previous [Value](Function.md) $a_{i-1}$ [^1]
