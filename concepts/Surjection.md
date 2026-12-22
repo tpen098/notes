@@ -19,7 +19,7 @@ B = f(A)
 $$
 
 > [!example]
-> The [Function](Function.md) $f(n) = \left\lfloor  \frac{n}{2}  \right\rfloor$  is a [Surjective](Surjection.md) [Function](Function.md) from $\mathbb{N} \to \mathbb{N}$ since every element of $\mathbb{N}$ appears as a [Value](Function.md) of $f$
+> The [Function](Function.md) $f(n) = \left\lfloor  \frac{n}{2}  \right\rfloor$ is a [Surjective](Surjection.md) [Function](Function.md) from $\mathbb{N} \to \mathbb{N}$ since every element of $\mathbb{N}$ appears as a [Value](Function.md) of $f$
 
 ## References
 
