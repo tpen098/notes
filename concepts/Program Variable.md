@@ -19,4 +19,5 @@ A [Program Variable](Program%20Variable.md) is an [Abstraction](Abstraction.md) 
 - [Scope](Scope.md)
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 5, pp. 224-225

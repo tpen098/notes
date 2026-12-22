@@ -22,4 +22,5 @@ $$
 > The $\frac{1}{N}$ factor gives the biased (maximum likelihood) estimate. The unbiased sample covariance uses $\frac{1}{N-1}$ instead, and the population covariance is the true covariance of the distribution, not this estimate.
 
 ## References
+
 1. Mathematics for Machine Learning, Ch. 6, pp. 192-193

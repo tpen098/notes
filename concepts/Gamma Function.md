@@ -24,4 +24,5 @@ t > 0 \\
 $$
 
 ## References
+
 1. Mathematics for Machine Learning, pp. 206-207, 213-214

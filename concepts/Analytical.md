@@ -15,4 +15,5 @@ A [Function](Function.md) is considered [Analytical](Analytical.md) if it equals
 $$f(x)=T_{\infty}(x)$$
 
 ## References
+
 1. Mathematics for Machine Learning, Ch. 5, p. 143

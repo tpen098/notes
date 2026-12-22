@@ -13,4 +13,5 @@ date modified: 2026-08-26T21:35:51
 A [Type Error](Type%20Error.md) is the application of an [Operator](Operator.md) to an operand of an inappropriate or incompatible [Data Type](Data%20Type.md) [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 6.12, p. 311
