@@ -36,7 +36,7 @@ $$
 The [Variance](Variance.md) of the [Mixture Density](Univariate%20Gaussian%20Mixture.md) $p(x)$ is given as the following (as derivable from the [Mean](Mean.md) by the definition of the [Variance](Variance.md))
 
 $$
-\mathbb{V}[x] = 
+\mathbb{V}[x] =
 [\alpha \sigma_{1}^2 + (1-\alpha)\sigma_{2}^2] +
 ([\alpha \mu_{1}^2 + (1-\alpha)\mu_{2}^2]
 -[\alpha \mu_{1} + (1 - \alpha)\mu_{2}]^2)

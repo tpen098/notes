@@ -31,7 +31,7 @@ $$
 Multiplying two [Complex Numbers](Complex%20Number.md) is similar to multiplying [Binomials](Binomial.md) [^1]
 
 $$
-(a + bi) \cdot (c + d i) = ac + adi + bci + bd i^{2} 
+(a + bi) \cdot (c + d i) = ac + adi + bci + bd i^{2}
 $$
 
 Given that $i = \sqrt{ -1 } \implies i^{2} = -1$, the [Expression](Expression.md) can be further simplified to the following [^1]

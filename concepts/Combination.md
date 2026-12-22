@@ -14,12 +14,12 @@ A [Combination](Combination.md) of a [Set](Set.md) with length $n$ is a [Subset]
 
 > [!example]
 > Given a [Set](Set.md) $S = \{ a, b, c, d \}$ then $S$ has six possible [Combinations](Combination.md) with length $k=2$
-> 
+>
 > $$
 > ab, ac, ad, bc, bd, cd
-> $$ 
+> $$
 
-> [!note] Difference between [Permutation](Permutation.md) 
+> [!note] Difference between [Permutation](Permutation.md)
 > The main difference between a [Permutation](Permutation.md) and the [Combination](Combination.md) is that the order doesn't matter in the [Combination](Combination.md) since it is a [Set](Set.md) but a [Permutation](Permutation.md) is a [Finite Sequence](Finite%20Sequence.md) so the order does matter.
 
 ## Possible Variations

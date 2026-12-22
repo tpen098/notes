@@ -13,7 +13,7 @@ date modified: 2024-03-15T12:43:17
 The [Absolute Value Function](Absolute%20Value%20Function.md) is a [Function](Function.md) that returns the [Absolute Value](Absolute%20Value.md) of the [Argument](Function.md) [Variable](Variable.md) $x$ [^1]
 
 $$
-f(x) = \lvert x \rvert 
+f(x) = \lvert x \rvert
 $$
 
 ## References

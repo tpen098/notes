@@ -13,7 +13,7 @@ The [Arithmetic Series](Arithmetic%20Series.md) is the [Partial Sum](Partial%20S
 
 $$
 \begin{align}
-S 
+S
 &= \sum_{k=1}^{n} [a_{1} + (k-1)d] \\
 &= \frac{n}{2} (2a_{1} + (n-1)d) \\
 &= n\left( \frac{{a_{1} + a_{n}}}{2} \right) \\

@@ -38,7 +38,7 @@ $$
 Additionally, a [Real Number](Real%20Number.md) and its negation $-a$ have the same [Absolute Value](Absolute%20Value.md) [^1]
 
 $$
-\lvert a \rvert = \lvert -a \rvert 
+\lvert a \rvert = \lvert -a \rvert
 $$
 
 ### Product and Quotient Application
@@ -55,7 +55,7 @@ $$
 The [Absolute Value](Absolute%20Value.md) of the sum of [Real Numbers](Real%20Number.md) $a, b$ is less than or equal to the sum of the [Absolute Values](Absolute%20Value.md) [^1]
 
 $$
-\lvert a + b \rvert \leq \lvert a \rvert + \lvert b \rvert 
+\lvert a + b \rvert \leq \lvert a \rvert + \lvert b \rvert
 $$
 
 ## Modulus

@@ -17,4 +17,4 @@ date modified: 2026-10-03T13:23:51
 An [Iterative Statement](Iterative%20Statement.md) is a [Statement](Statement.md) that causes a [Statement](Statement.md) or collection of [Statements](Statement.md) to be executed zero, one, or more times. [^1]
 
 ## References
-[^1]: Concepts of Programming Languages, Ch. 8.3, p. 367 
+[^1]: Concepts of Programming Languages, Ch. 8.3, p. 367

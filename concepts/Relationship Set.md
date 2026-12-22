@@ -17,8 +17,8 @@ A [Relationship Set](Relationship%20Set.md) is a [Set](Set.md) of [Relationships
 Formally, the [Relationship Set](Relationship%20Set.md) $R$ is a relation on $n \ge 2$ (possibly nondistinct) [Entity Sets](Entity%20Set.md) $E_{1}, E_{2}, \dots, E_{n}$ such that it is a subset of the following [Cartesian Product](Cartesian%20Product.md) [^1]
 
 $$
-	\{ 
-	(e_{1}, e_{2}, \dots, e_{n}) 
+	\{
+	(e_{1}, e_{2}, \dots, e_{n})
 	| e_{1} \in E_{1}, e_{2} \in E_{2}, \dots, e_{n} \in E_{n}
 	\}
 $$

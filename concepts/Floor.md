@@ -27,7 +27,7 @@ $$
 Given a [Real Number](Real%20Number.md) $x$ and an [Integer](Integer.md) $n$, the [Floor](Floor.md) $\lfloor n+x \rfloor$ can be simplified to $n$ plus the [Floor](Floor.md) of $x$ [^1]
 
 $$
-\lfloor n + x \rfloor  = n + \lfloor x \rfloor 
+\lfloor n + x \rfloor  = n + \lfloor x \rfloor
 $$
 
 ## References

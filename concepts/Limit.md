@@ -21,7 +21,7 @@ $$
 The [Limit](Limit.md) of a [Function](Function.md) $f(x)$ is $L$ as $x$ approaches $a$ if and only if the same is true for the [Left-Hand Limit](Left-Hand%20Limit.md) and the [Right-Hand Limit](Right-Hand%20Limit.md) [^1]
 
 $$
-\lim_{ x \to a } f(x) = L \iff 
+\lim_{ x \to a } f(x) = L \iff
 \lim_{ x \to a^{-} } f(x) = L
 \text{ and }
 \lim_{ x \to a^{+} } f(x) = L
@@ -36,7 +36,7 @@ The following laws assume that the [Limits](Limit.md) $\lim_{ x \to a } f(x)$ an
 The [Limit](Limit.md) of a sum of [Functions](Function.md) is the sum of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
-\lim_{ x \to a } f(x) + g(x) 
+\lim_{ x \to a } f(x) + g(x)
 = \lim_{ x \to a } f(x)
 + \lim_{ x \to a } g(x)
 $$
@@ -46,7 +46,7 @@ $$
 The [Limit](Limit.md) of a difference of [Functions](Function.md) is the difference of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
-\lim_{ x \to a } f(x) - g(x) 
+\lim_{ x \to a } f(x) - g(x)
 = \lim_{ x \to a } f(x)
 - \lim_{ x \to a } g(x)
 $$
@@ -64,7 +64,7 @@ $$
 The [Limit](Limit.md) of a product of [Functions](Function.md) is the product of the [Limits](Limit.md) of the [Functions](Function.md) [^2]
 
 $$
-\lim_{ x \to a } f(x) g(x) 
+\lim_{ x \to a } f(x) g(x)
 = \lim_{ x \to a } f(x) \lim_{ x \to a } g(x)
 $$
 
@@ -73,7 +73,7 @@ $$
 The [Limit](Limit.md) of a quotient of [Functions](Function.md) is the quotient of the [Limits](Limit.md) of the [Functions](Function.md), provided the [Limit](Limit.md) of the denominator is not zero [^2]
 
 $$
-\lim_{ x \to a } \dfrac{f(x)}{g(x)} 
+\lim_{ x \to a } \dfrac{f(x)}{g(x)}
 = \dfrac{\lim_{ x \to a } f(x)}{\lim_{ x \to a } g(x) }
 $$
 
@@ -82,7 +82,7 @@ $$
 The [Limit](Limit.md) of a [Power](Exponent.md) of a [Function](Function.md) is the [Power](Exponent.md) of the [Limit](Limit.md) of the [Function](Function.md) [^2]
 
 $$
-\lim_{ x \to a } (f(x))^{n} 
+\lim_{ x \to a } (f(x))^{n}
 = \left( \lim_{ x \to a } f(x) \right)^{n},
 n \in \mathbb{Z}^+
 $$
@@ -92,8 +92,8 @@ $$
 The [Limit](Limit.md) of a [Root](Root.md) of a [Function](Function.md) is the [Root](Root.md) of the [Limit](Limit.md) of the [Function](Function.md) (if $n$ is even, the [Limit](Limit.md) of $f$ must be positive) [^2]
 
 $$
-\lim_{ x \to a } \sqrt[n]{f(x)} 
-= \sqrt[n]{ \lim_{ x \to a } f(x) }, 
+\lim_{ x \to a } \sqrt[n]{f(x)}
+= \sqrt[n]{ \lim_{ x \to a } f(x) },
 n \in \mathbb{Z}^+
 $$
 

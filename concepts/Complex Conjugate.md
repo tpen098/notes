@@ -20,7 +20,7 @@ $$
 Note that multiplying the [Complex Number](Complex%20Number.md) $z$ with its [Complex Conjugate](Complex%20Conjugate.md) $\bar{z}$ results in the following [Expression](Expression.md) [^1]
 
 $$
-z \cdot \bar{z} = a^{2} + b^{2} 
+z \cdot \bar{z} = a^{2} + b^{2}
 $$
 
 ## References

@@ -16,7 +16,7 @@ date modified: 2026-08-13T21:04:38
 The constant [Euler's Number](Euler%27s%20Number.md) $e$ is defined as the [Limit](Limit.md) of $\left(1 + \dfrac{1}{n}\right)^{n}$ as $n$ approaches infinity [^1]
 
 $$
-e 
+e
 = \lim_{ n \to \infty } \left( 1 + \dfrac{1}{n} \right)^{n}
 \approx 2.71828182845904523536
 $$
