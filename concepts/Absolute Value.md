@@ -11,6 +11,8 @@ date created: 2024-03-15T11:53:29
 date modified: 2024-03-15T12:42:13
 ---
 
+# Absolute Value
+
 ## Definition
 
 The [Absolute Value](Absolute%20Value.md) of a [Real Number](Real%20Number.md) $a$ is defined as the following [Expression](Expression.md) [^1]

@@ -8,6 +8,8 @@ date created: 2024-03-13T10:33:48
 date modified: 2024-03-13T10:36:13
 ---
 
+# Equivalence Relation
+
 ## Definition
 
 A [Binary Relation](Binary%20Relation.md) is an [Equivalence Relation](Equivalence%20Relation.md) if it is [Reflexive](Reflexive%20Relation.md), [Symmetric](Symmetric%20Relation.md), and [Transitive](Transitive%20Relation.md) [^1]

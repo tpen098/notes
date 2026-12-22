@@ -8,6 +8,8 @@ date created: 2024-03-13T12:03:18
 date modified: 2024-03-13T12:12:16
 ---
 
+# Combination
+
 ## Definition
 
 A [Combination](Combination.md) of a [Set](Set.md) with length $n$ is a [Subset](Subset.md) of $S$ with length $k$ [^1]

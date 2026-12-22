@@ -10,6 +10,8 @@ date created: 2024-03-15T09:39:05
 date modified: 2024-03-15T09:41:52
 ---
 
+# Equation
+
 ## Definition
 
 An [Equation](Equation.md) is a statement that two [Expressions](Expression.md) are equal [^1]

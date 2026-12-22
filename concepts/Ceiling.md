@@ -10,6 +10,8 @@ date created: 2024-03-14T15:26:11
 date modified: 2024-03-15T12:27:36
 ---
 
+# Ceiling
+
 ## Definition
 
 For any [Real Number](Real%20Number.md) $x$, the [Ceiling](Ceiling.md) is an [Expression](Expression.md) $\lceil x \rceil$ defined as the smallest [Integer](Integer.md) greater than or equal to $x$ [^1]
