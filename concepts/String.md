@@ -16,7 +16,7 @@ A [String](String.md) over a finite [Set](Set.md) $S$ is a [Finite Sequence](Fin
 > For example, given a binary [Set](Set.md) $B = \{ 0, 1 \}$, all the possible [Strings](String.md) of length $3$ are the following:
 >
 > $$
-> 000, 001, 010, 011, 100, 101, 110, 111 
+> 000, 001, 010, 011, 100, 101, 110, 111
 > $$
 
 ## Programming Definition

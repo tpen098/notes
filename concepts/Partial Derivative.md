@@ -73,7 +73,7 @@ $$
 > For the special case wherein there is only one $f_i$, the [Jacobian](Partial%20Derivative.md) simplifies to the following row vector.
 >
 >$$
-> 
+>
 >\nabla_{x}f
 >= \frac{ df }{ dx }
 >= \begin{bmatrix}

@@ -15,15 +15,15 @@ The [Gradient Descent](Gradient%20Descent.md) can add the contribution of the pa
 $$
 \begin{align}
 \theta_{{i+1}} &
-= \theta_{i} 
+= \theta_{i}
 - \epsilon_{i} ((\nabla f)(\theta_{i}))^{\top} + \alpha g \\
 g &
-= \theta_{i} 
+= \theta_{i}
 - \theta_{i-1} \\
 \theta_{{i+1}} &
-= \theta_{i} 
-- \epsilon_{i} ((\nabla f)(\theta_{i}))^{\top} 
-+ \alpha (\theta_{i} 
+= \theta_{i}
+- \epsilon_{i} ((\nabla f)(\theta_{i}))^{\top}
++ \alpha (\theta_{i}
 - \theta_{i-1}) \\
 \end{align}
 $$

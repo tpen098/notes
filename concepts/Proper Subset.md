@@ -10,9 +10,9 @@ date modified: 2024-03-12T04:47:16
 
 ## Definition
 
-Given two [Sets](Set.md) $A, \mathcal{S}$, the [Set](Set.md) $A$ is a [Proper Subset](Proper%20Subset.md) of $\mathcal{S}$ if $A$ is a [Subset](Subset.md) but not [equal](Set%20Equality.md) to $\mathcal{S}$ [^1] 
+Given two [Sets](Set.md) $A, \mathcal{S}$, the [Set](Set.md) $A$ is a [Proper Subset](Proper%20Subset.md) of $\mathcal{S}$ if $A$ is a [Subset](Subset.md) but not [equal](Set%20Equality.md) to $\mathcal{S}$ [^1]
 $$
-A \subset \mathcal{S}: A \subseteq \mathcal{S} \text{ and } A \neq \mathcal{S} 
+A \subset \mathcal{S}: A \subseteq \mathcal{S} \text{ and } A \neq \mathcal{S}
 $$
 ## References
 

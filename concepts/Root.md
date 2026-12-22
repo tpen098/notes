@@ -13,7 +13,7 @@ date modified: 2026-08-16T17:29:51
 Given a [Real Number](Real%20Number.md) $a$, called the [Base](Exponent.md), and a positive [Integer](Integer.md) $n$, called the index, the (principal) $n-th$ [Root](Root.md) of the [Base](Exponent.md) is an [Expression](Expression.md) defined as the [Value](Function.md) $b$ such that raising $b$ to the [Power](Exponent.md) of $n$ results to $a$ [^1]
 
 $$
-b = \sqrt[n]{ a } \iff b^n = a 
+b = \sqrt[n]{ a } \iff b^n = a
 $$
 
 If $n$ is even, then $a \geq 0$ and $b \geq 0$ are required (e.g. $\sqrt{ 4 } = 2$, not $-2$) [^1]
