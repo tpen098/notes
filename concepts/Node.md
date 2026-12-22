@@ -35,6 +35,7 @@ $$
 $$
 	INFO(\alpha) \gets x
 $$
+
 $$
 		LINK(\alpha) \gets \Lambda
 $$

@@ -21,4 +21,5 @@ This means two [Program Variables](Program%20Variable.md) have equivalent [Data 
 This means two [Program Variables](Program%20Variable.md) have equivalent [Data Types](Data%20Type.md) if their [Data Types](Data%20Type.md) have identical structures. [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 6.14, p. 313

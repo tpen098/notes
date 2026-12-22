@@ -13,4 +13,5 @@ date modified: 2026-10-03T14:27:53
 A [Subprogram Header](Subprogram%20Header.md) is a part of the [Subprogram Definition](Subprogram%20Definition.md) that specifies that the following syntactic unit is a [Subprogram Definition](Subprogram%20Definition.md) of some kind, provides a [Name](Name.md) for the [Subprogram](Subprogram.md) (unless it is anonymous), and may specify a list of [Subprogram Parameters](Subprogram%20Parameter.md). [^1]
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 9.2.2, p. 391

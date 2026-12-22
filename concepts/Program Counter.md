@@ -13,4 +13,5 @@ date modified: 2026-08-23T12:06:58
 A special [Register](Register.md) that stores which instruction of a [Program](Program.md) is currently being executed. [^1]
 
 ## References
+
 [^1]: Operating Systems - Three Easy Pieces, Ch. 4.1, pp. 2-3

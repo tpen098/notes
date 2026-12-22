@@ -17,4 +17,5 @@ A [Boolean Type](Boolean%20Type.md) is a [Primitive Data Type](Primitive%20Data%
 > In certain programming languages, a [Boolean Type](Boolean%20Type.md) can be represented as a single bit. However, using single bit memory may not be efficient on certain machines so the smallest efficiently addressable cell of memory is used.
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 6, p. 265

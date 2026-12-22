@@ -18,4 +18,5 @@ A [Stack-Dynamic Variable](Stack-Dynamic%20Variable.md) is a [Program Variable](
 
 
 ## References
+
 [^1]: Concepts of Programming Languages, Ch. 5.4.3.2, pp. 232-233

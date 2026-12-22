@@ -19,4 +19,5 @@ date modified: 2026-08-21T15:38:39
 | Process 4 |     |     |     | x   |     |     |     | x   |
 
 ## References
+
 [^1]: Operating Systems - Three Easy Pieces, Ch. 4, pp. 1-2

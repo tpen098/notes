@@ -21,4 +21,5 @@ f(y, \hat{y})
 $$
 
 ## References
+
 [^1]: Mathematics for Machine Learning, p. 298

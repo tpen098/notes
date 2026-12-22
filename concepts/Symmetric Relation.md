@@ -19,6 +19,7 @@ $$
 
 > [!example]
 > An example of a [Symmetric](Symmetric%20Relation.md) [Binary Relation](Binary%20Relation.md) is the equality operator $=$ but not the other operators $\geq, \leq, \gt, \lt$.
+
 ## References
 
 [^1]: Introduction to Algorithms, p. 1159
