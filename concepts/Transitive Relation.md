@@ -9,6 +9,8 @@ date created: 2024-03-13T10:17:29
 date modified: 2024-03-13T10:33:07
 ---
 
+# Transitive Relation
+
 ## Definition
 
 A [Binary Relation](Binary%20Relation.md) $R \subseteq A \times A$ is [Transitive](Transitive%20Relation.md) if for $a, b, c \in A$, $a \; R \; b$ and $b \; R \; c$ implies $a \; R \; c$ [^1]

@@ -16,6 +16,8 @@ date created: 2024-03-12T04:24:02
 date modified: 2024-03-12T04:27:44
 ---
 
+# Set Membership
+
 ## Notation
 
 An [Element](Set%20Membership.md) $s$ that is a part of a [Set](Set.md) $\mathcal{S}$ is denoted using the following notation [^1]

@@ -8,6 +8,8 @@ date created: 2024-03-13T11:52:33
 date modified: 2024-03-13T12:03:10
 ---
 
+# Permutation
+
 ## Definition
 
 A [Permutation](Permutation.md) of a finite [Set](Set.md) $S$ is a [Finite Sequence](Finite%20Sequence.md) of all of the [Elements](Set%20Membership.md) of $S$, with each [Element](Set%20Membership.md) only appearing once [^1]

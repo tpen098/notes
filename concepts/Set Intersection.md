@@ -10,6 +10,8 @@ date created: 2024-03-12T04:51:10
 date modified: 2024-03-12T18:14:17
 ---
 
+# Set Intersection
+
 ## Definition
 
 The [Set Intersection](Set%20Intersection.md) between two [Sets](Set.md) $A, B$ is defined as the [Set](Set.md) wherein the [Elements](Set%20Membership.md) are [included](Set%20Membership.md) in both [Sets](Set.md) [^1]

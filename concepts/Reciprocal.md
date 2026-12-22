@@ -8,6 +8,8 @@ date created: 2024-03-13T12:47:50
 date modified: 2024-03-15T12:31:12
 ---
 
+# Reciprocal
+
 ## Definition
 
 The [Reciprocal](Reciprocal.md) [Expression](Expression.md) of a nonzero term $r \neq 0$ is one divided by the term [^1]

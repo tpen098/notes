@@ -8,6 +8,8 @@ date created: 2024-03-12T04:21:49
 date modified: 2024-03-12T04:25:17
 ---
 
+# Set
+
 ## Definition
 
 A [Set](Set.md) $\mathcal{S}$ is an unordered, collection of distinct [Elements](Set%20Membership.md) or [Member](Set%20Membership.md) [^1]
