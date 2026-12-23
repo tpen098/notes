@@ -5,6 +5,7 @@ status: refined
 date created: 2022-11-06T14:52:29
 date modified: 2026-08-16T23:20:58
 ---
+
 # Covariance
 
 ## Univariate Definition
