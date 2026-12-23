@@ -1,0 +1,23 @@
+# Quartz site settings for the vault. Only changes from Quartz's defaults are listed.
+# See https://quartz.jzhao.xyz/configuration
+extends: default
+configuration:
+  pageTitle: Notes
+  baseUrl: notes.tpen.dev
+  analytics: null
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    # Repo tooling, not notes
+    - lychee.toml
+    # Obsidian-only writing workflow; journal/ and reports/ are not in the repo
+    - maps/Writing Guide.md
+    - maps/Writing.base
+  links:
+    # Notes link with relative Markdown paths, which also work on GitHub
+    markdownLinkResolution: relative
+plugins:
+  # Cloudflare Pages sets the domain itself
+  - source: "@quartz-community/cname"
+    enabled: false
