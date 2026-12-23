@@ -10,6 +10,8 @@ date created: 2024-03-13T11:23:01
 date modified: 2024-03-13T11:35:41
 ---
 
+# Surjection
+
 ## Definition
 
 A [Function](Function.md) is a [Surjection](Surjection.md) if its [Range](Range.md) is its [Codomain](Codomain.md) [^1]

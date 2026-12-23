@@ -8,6 +8,8 @@ date created: 2024-03-13T11:17:07
 date modified: 2024-03-15T11:26:29
 ---
 
+# Infinite Sequence
+
 ## Definition
 
 An [Infinite Sequence](Infinite%20Sequence.md) is a [Function](Function.md) $f$ whose [Domain](Domain.md) is usually the [Natural Numbers](Natural%20Number.md) (or [Whole Numbers](Whole%20Number.md) for $0$-indexing) [^1]

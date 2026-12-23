@@ -9,6 +9,8 @@ date created: 2024-03-13T10:06:12
 date modified: 2024-03-13T10:20:04
 ---
 
+# Reflexive Relation
+
 ## Definition
 
 A [Binary Relation](Binary%20Relation.md) $R \subseteq A \times A$ is [Reflexive](Reflexive%20Relation.md) if every [Element](Set%20Membership.md) is related to itself [^1]
