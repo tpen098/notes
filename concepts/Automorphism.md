@@ -7,6 +7,7 @@ status: refined
 date created: 2022-09-16T09:19:37
 date modified: 2026-08-16T15:55:47
 ---
+
 # Automorphism
 
 ## Automorphism
