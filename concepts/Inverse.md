@@ -8,6 +8,8 @@ date created: 2024-03-13T11:40:36
 date modified: 2024-03-13T11:42:40
 ---
 
+# Inverse
+
 ## Definition
 
 Given a [Bijective](Bijection.md) [Function](Function.md) $f: A \to B$, the [Inverse](Inverse.md) $f^{-1}$ is defined as the [Function](Function.md) $f^{-1}: B \to A$ [^1]

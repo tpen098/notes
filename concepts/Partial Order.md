@@ -8,6 +8,8 @@ date created: 2024-03-13T10:47:29
 date modified: 2024-03-13T10:51:32
 ---
 
+# Partial Order
+
 ## Definition
 
 A [Binary Relation](Binary%20Relation.md) is a [Partial Order](Partial%20Order.md) if it is [Reflexive](Reflexive%20Relation.md), [Antisymmetric](Antisymmetric%20Relation.md), and [Transitive](Transitive%20Relation.md) [^1]

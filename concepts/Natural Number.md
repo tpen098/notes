@@ -11,6 +11,8 @@ date created: 2024-03-12T04:39:35
 date modified: 2024-03-13T09:15:21
 ---
 
+# Natural Number
+
 ## Definition
 
 The [Set of Natural Numbers](Natural%20Number.md) is the [Set](Set.md) of positive counting numbers [^2]

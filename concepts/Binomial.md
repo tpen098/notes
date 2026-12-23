@@ -8,6 +8,8 @@ date created: 2024-03-13T13:03:41
 date modified: 2024-03-13T14:00:32
 ---
 
+# Binomial
+
 ## Definition
 
 A [Binomial](Binomial.md) is an [Expression](Expression.md) consisting of the addition of two [Monomials](Monomial.md) with the same [Variable](Variable.md) $x$ and two constant [Real Numbers](Real%20Number.md) $a_{1}, a_{0}$ as shown [^1]

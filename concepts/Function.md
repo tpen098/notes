@@ -10,6 +10,8 @@ date created: 2024-03-13T10:59:32
 date modified: 2024-03-13T11:12:42
 ---
 
+# Function
+
 ## Definition
 
 A [Function](Function.md) $f$ is a [Binary Relation](Binary%20Relation.md) on [Sets](Set.md) $A, B$, called [Domain](Domain.md) and [Codomain](Codomain.md) respectively, such that for all $a \in A$ there exists precisely one $b \in B$ such that $(a, b) \in f$ [^1]

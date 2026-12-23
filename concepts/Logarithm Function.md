@@ -17,6 +17,8 @@ date created: 2024-03-15T12:59:21
 date modified: 2024-03-15T13:20:03
 ---
 
+# Logarithm Function
+
 ## Definition
 
 The [Logarithm Function](Logarithm%20Function.md) $\log_{a} x$ (with $a > 0, a \neq 1$) is the [Inverse](Inverse.md) [Function](Function.md) of the [Exponential Function](Exponential%20Function.md) that, given a positive [Variable](Variable.md) [Argument](Function.md) $x$, returns the [Exponent](Exponent.md) $y$ needed for a [Base](Exponent.md) $a$ to equal $x$ [^1]. It has [Domain](Domain.md) $(0, \infty)$ and [Range](Range.md) $(-\infty, \infty)$ [^5]

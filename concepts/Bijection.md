@@ -11,6 +11,8 @@ date created: 2024-03-13T11:39:00
 date modified: 2024-03-13T11:40:32
 ---
 
+# Bijection
+
 ## Definition
 
 A [Function](Function.md) $f: A \to B$ is a [Bijection](Bijection.md) if it is both [Injective](Injection.md) and [Surjective](Surjection.md) [^1]

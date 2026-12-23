@@ -8,6 +8,8 @@ date created: 2024-03-12T04:29:40
 date modified: 2024-03-12T04:50:47
 ---
 
+# Set Equality
+
 ## Definition
 
 The [Sets](Set.md) $\mathcal{S}_1, \mathcal{S}_2, ..., \mathcal{S}_n$ are considered [equal](Set%20Equality.md) if they [contain](Set%20Membership.md) the same [Elements](Set%20Membership.md) [^1]

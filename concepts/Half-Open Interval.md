@@ -8,6 +8,8 @@ date created: 2024-03-13T08:58:17
 date modified: 2024-03-13T09:00:39
 ---
 
+# Half-Open Interval
+
 ## Definition
 
 A [Half-Open Interval](Half-Open%20Interval.md) is an interval of the [Real Numbers](Real%20Number.md) that is open (exclusive) on one endpoint and closed (inclusive) on the other endpoint [^1]

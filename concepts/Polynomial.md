@@ -10,6 +10,8 @@ date created: 2024-03-13T13:06:31
 date modified: 2024-03-13T14:05:44
 ---
 
+# Polynomial
+
 ## Definition
 
 A [Polynomial](Polynomial.md) of [Variable](Variable.md) $x$ is an [Algebraic Expression](Expression.md) that is a sum of [Monomials](Monomial.md) with nonnegative [Integer](Integer.md) [Powers](Exponent.md), the highest [Power](Exponent.md) with a nonzero coefficient being $n$, called the [Degree](Polynomial.md) [^1][^2]
