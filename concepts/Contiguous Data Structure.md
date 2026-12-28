@@ -14,7 +14,7 @@ A [Contiguous Data Structure](Contiguous%20Data%20Structure.md) is a [Data Struc
 
 | `x1`      | `x2`      | `x3`      | `x4`      | `x5`      | ...   |
 | --------- | --------- | --------- | --------- | --------- | ---- |
-| Address 1 | Address 2 | Address 3 | Address 4 | Address 5  ... .. |
+| Address 1 | Address 2 | Address 3 | Address 4 | Address 5 | ...  |
 
 ## References
 
