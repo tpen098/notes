@@ -1,0 +1,62 @@
+name: Auto-merge upkeep
+
+# Merges formatting-only upkeep PRs once the Links check passes on them.
+on:
+  workflow_run:
+    workflows: [Links]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  merge:
+    if: >-
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'maint/')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+      HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+    steps:
+      - name: Find the PR
+        id: pr
+        run: |
+          pr=$(gh api "repos/$GH_REPO/pulls?state=open&head=${GH_REPO%%/*}:$HEAD_BRANCH" \
+            --jq '.[0] | select(.head.sha == env.HEAD_SHA and .draft == false
+              and .head.repo.full_name == env.GH_REPO and .base.ref == "master") | .number')
+          if [ -z "$pr" ]; then
+            echo "No open, non-draft PR on master at $HEAD_SHA; skipping."
+          fi
+          echo "number=$pr" >> "$GITHUB_OUTPUT"
+
+      - name: Check the changed files
+        id: files
+        if: steps.pr.outputs.number != ''
+        env:
+          PR: ${{ steps.pr.outputs.number }}
+        run: |
+          gh api --paginate "repos/$GH_REPO/pulls/$PR/files?per_page=100" \
+            --jq '.[] | "\(.status)\t\(.filename)"' > files.tsv
+          expected=$(gh api "repos/$GH_REPO/pulls/$PR" --jq '.changed_files')
+          if [ "$(wc -l < files.tsv)" -ne "$expected" ]; then
+            echo "File list incomplete; skipping."; exit 0
+          fi
+          bad=$(awk -F'\t' '$1 != "modified" || $2 !~ /\.md$/ ||
+            $2 ~ /^(\.publish|\.obsidian|templates)\//' files.tsv)
+          if [ -n "$bad" ]; then
+            printf 'Not formatting-only, leaving for review:\n%s\n' "$bad"; exit 0
+          fi
+          echo "ok=true" >> "$GITHUB_OUTPUT"
+
+      - name: Merge
+        if: steps.files.outputs.ok == 'true'
+        env:
+          PR: ${{ steps.pr.outputs.number }}
+        run: gh pr merge "$PR" --merge --match-head-commit "$HEAD_SHA"
