@@ -10,11 +10,29 @@ Concept notes on computer science, mathematics and machine learning, written in 
 | `maps/` | Notes grouped by subject, and the Concepts dashboard |
 | `attachments/` | Images used in the notes |
 | `templates/` | Templates for new notes |
+| `scripts/` | Code behind the commands below |
 | `.obsidian/` | Obsidian settings and plugins |
 | `.publish/` | Site build and its settings |
 | `.github/workflows/` | Link check and upkeep |
 
 Start with a map, such as [Mathematics](maps/Mathematics.md) or [Machine Learning](maps/Machine%20Learning.md).
+
+## Commands
+
+Run these from any folder. `notes setup` installs the command, and `scripts/vault` runs the same commands without installing it.
+
+| Command | What it does |
+| --- | --- |
+| `notes status` | Shows changes |
+| `notes save ["message"]` | Commits everything, then pulls and pushes. This updates the live site |
+| `notes sync` | Pulls and pushes without committing |
+| `notes pr "title" ["details"]` | Puts the changes on a branch and opens a pull request |
+| `notes prs` | Lists open pull requests |
+| `notes check` | Checks the remote, privacy and links |
+| `notes links` | Lists broken links between notes |
+| `notes site` | Builds the site locally |
+| `notes backup /Volumes/Drive` | Copies the vault to a drive and verifies it |
+| `notes setup` | Installs the command |
 
 ## Build the site
 

@@ -1,0 +1,120 @@
+#!/usr/bin/env bash
+# Commands for this vault. Run with `help` for the list.
+# Nothing here force-pushes or merges a pull request. Only `save` and `pr` commit.
+set -euo pipefail
+scripts="$(cd -P "$(dirname "$(realpath "${BASH_SOURCE[0]}")")" && pwd)"
+vault="$(dirname "$scripts")"
+cd "$vault"
+repo="$(git remote get-url origin | sed -E 's#^https://github.com/##; s#\.git$##')"
+name="${repo##*/}"
+
+fail() { echo "Stopped: $*" >&2; exit 1; }
+
+base="$(git symbolic-ref --quiet --short refs/remotes/origin/HEAD || true)"; base="${base#origin/}"
+[ -n "$base" ] || base="$(git remote show origin | sed -n 's/.*HEAD branch: //p')"
+
+check_remote() {
+  case "$repo" in tpen098/notes | tpen098/personal) ;; *) fail "unexpected remote: $repo" ;; esac
+  [ "$(git remote get-url --push origin)" = "$(git remote get-url origin)" ] || fail "origin pushes somewhere else"
+  # Only the vault that builds a site is public
+  if [ ! -d .publish ]; then
+    [ "$(gh repo view "$repo" --json visibility --jq .visibility)" = PRIVATE ] || fail "$repo is not private"
+  fi
+}
+
+on_base() { [ "$(git branch --show-current)" = "$base" ] || fail "switch to $base first"; }
+
+commit_all() {
+  git add -A || return 1
+  if git diff --cached --quiet; then echo "Nothing new to commit"; return 0; fi
+  git diff --cached --stat
+  git commit --quiet -m "$1"
+}
+
+sync_all() {
+  if ! git pull --quiet --rebase --autostash origin "$base"; then
+    git rebase --abort 2>/dev/null || true
+    fail "the same lines changed here and on GitHub. Your commits are safe on this Mac, merge them by hand"
+  fi
+  if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
+    fail "unsaved edits clash with GitHub. They are kept in git stash, merge them by hand"
+  fi
+  git push --quiet origin "$base"
+  git status --short --branch
+}
+
+case "${1:-help}" in
+  status) git status --short --branch ;;
+
+  save)
+    on_base; check_remote
+    commit_all "${2:-chore: update $name}"
+    sync_all ;;
+
+  sync) on_base; check_remote; sync_all ;;
+
+  pr)
+    title="${2:-}"; [ -n "$title" ] || fail 'add a title, such as "docs: add gradient clipping"'
+    on_base; check_remote
+    git fetch --quiet origin "$base"
+    git merge-base --is-ancestor "$base" "origin/$base" || fail "there are unpushed commits, run: $name sync"
+    [ -n "$(git status --porcelain)" ] || fail "no changes to propose"
+    branch="$(printf '%s' "$title" | tr '[:upper:]' '[:lower:]' | sed -E 's/^([a-z]+)(\([^)]*\))?!?: */\1\//; s/[^a-z0-9\/]+/-/g; s/-+$//' | cut -c1-60)"
+    git switch --quiet --create "$branch"
+    if ! commit_all "$title"; then
+      git switch --quiet "$base"; git branch --quiet -D "$branch"
+      fail "commit failed, your changes are still here"
+    fi
+    git push --quiet --set-upstream origin "$branch"
+    gh pr create --repo "$repo" --base "$base" --head "$branch" --title "$title" --body "${3:-}"
+    git switch --quiet "$base" ;;
+
+  prs) gh pr list --repo "$repo" ;;
+
+  links) python3 -I "$scripts/check-links.py" "$vault" ;;
+
+  check)
+    check_remote
+    if [ -d .publish ] && git ls-files | grep -E '^(private|context|journals?|academics|projects|reports|references|submissions)/'; then
+      fail "private folders are tracked in a public repository"
+    fi
+    python3 -I "$scripts/check-links.py" "$vault" || fail "fix the broken links above"
+    echo "OK: remote, privacy and links" ;;
+
+  site)
+    [ -f .publish/build.sh ] || fail "$name has no site"
+    bash .publish/build.sh ;;
+
+  backup)
+    target="${2:-}"; [ -d "$target" ] || fail "name an existing folder: $name backup /Volumes/Drive"
+    target="$(cd "$target" && pwd -P)"
+    case "$target/" in "$vault"/*) fail "choose a folder outside the vault" ;; esac
+    copy="$target/$name-$(date +%Y-%m-%d-%H%M%S)"
+    rsync -a "$vault/" "$copy/"
+    [ -z "$(rsync -rcn --delete --out-format='%n' "$vault/" "$copy/")" ] || fail "copy differs from the vault, run it again: $copy"
+    echo "Backed up and verified: $copy" ;;
+
+  setup)
+    link="$HOME/.local/bin/$name"
+    if [ -e "$link" ] && [ ! -L "$link" ]; then fail "$link already exists and is not this command"; fi
+    mkdir -p "$HOME/.local/bin"; ln -sfn "$scripts/vault" "$link"
+    case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) echo "Add ~/.local/bin to your PATH to use: $name" ;; esac
+    echo "Ready, run: $name help" ;;
+
+  help | -h | --help)
+    cat <<HELP
+$name status                  show changes
+$name save ["message"]        commit everything, then pull and push
+$name sync                    pull and push without committing
+$name pr "title" ["details"]  put the changes on a branch and open a pull request
+$name prs                     list open pull requests
+$name check                   check the remote, privacy and links
+$name links                   list broken links between notes
+$name site                    build the site locally (notes only)
+$name backup /Volumes/Drive   copy the vault to a drive and verify it
+$name setup                   install this command
+HELP
+    ;;
+
+  *) fail "unknown command, run: $name help" ;;
+esac

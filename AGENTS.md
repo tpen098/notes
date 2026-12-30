@@ -27,7 +27,7 @@ Start from [Concept](templates/Concept.md), or [Theorem](templates/Theorem.md) f
 
 1. Add the note to the right page in `maps/`, in learning order: `- [Name](../concepts/Name.md): short phrase`.
 2. Link to it from related notes where it helps.
-3. Check that every relative link points to a file. For larger changes, run `bash .publish/build.sh`.
-4. Open a pull request with one topic and one to three notes. Use commits such as `docs: add gradient clipping`, and list the sources in the description.
+3. Run `scripts/vault check`. For larger changes, also run `scripts/vault site`.
+4. Open a pull request with `scripts/vault pr "title" "details"`. Keep it to one topic and one to three notes. Use commits such as `docs: add gradient clipping`, and list the sources in the description.
 
-Do not push to `master` or merge. Do not use a `maint/` branch, because those merge by themselves.
+Do not push to `master`, run `scripts/vault save` or merge. Do not use a `maint/` branch, because those merge by themselves.
