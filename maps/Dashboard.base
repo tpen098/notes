@@ -1,7 +1,6 @@
 filters:
-  or:
+  and:
     - file.inFolder("concepts")
-    - file.inFolder("public/concepts")
 
 views:
   - type: table

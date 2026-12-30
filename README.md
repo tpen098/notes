@@ -9,7 +9,7 @@ Concept notes on computer science, mathematics and machine learning, written in 
 | `concepts/` | One note per concept |
 | `maps/` | Notes grouped by subject, and the Concepts dashboard |
 | `attachments/` | Images used in the notes |
-| `templates/` | Obsidian and LaTeX templates |
+| `templates/` | Templates for new notes |
 | `.obsidian/` | Obsidian settings and plugins |
 | `.publish/` | Site build and its settings |
 | `.github/workflows/` | Link check and upkeep |
@@ -34,6 +34,7 @@ The site lands in `.publish/public`. See [Publishing](.publish/README.md) for se
 
 ## Changes
 
+- Follow the note format in [AGENTS.md](AGENTS.md).
 - Use a branch and a pull request.
 - Link notes with relative Markdown paths, so links work on GitHub and on the site.
 - Keep private information and links to private notes out of this repository.

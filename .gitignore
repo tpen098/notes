@@ -9,3 +9,6 @@ references/
 /.obsidian/workspaces.json
 /.obsidian/bookmarks.json
 /.obsidian/plugins/various-complements/histories.json
+/.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+/.obsidian/plugins/obsidian-spaced-repetition/data.json
+/.obsidian/plugins/omnisearch/data.json

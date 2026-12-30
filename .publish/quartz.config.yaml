@@ -12,6 +12,7 @@ configuration:
     # Repo tooling, not notes
     - lychee.toml
     - README.md
+    - AGENTS.md
   links:
     # Notes link with relative Markdown paths, which also work on GitHub
     markdownLinkResolution: relative
