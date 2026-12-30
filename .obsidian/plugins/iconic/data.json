@@ -292,6 +292,48 @@
       ],
       "enabled": true,
       "icon": "lucide-send"
+    },
+    {
+      "id": "Fld00",
+      "name": "Maps",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "name",
+          "operator": "is",
+          "value": "maps"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-map"
+    },
+    {
+      "id": "Fld01",
+      "name": "Attachments",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "name",
+          "operator": "is",
+          "value": "attachments"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-paperclip"
+    },
+    {
+      "id": "Fld02",
+      "name": "Templates",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "name",
+          "operator": "is",
+          "value": "templates"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-layout-template"
     }
   ]
 }
