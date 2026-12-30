@@ -18,4 +18,4 @@ $$
 
 [^1]: Mathematics for Machine Learning, p. 184
 
-[^2]: Applied Statistics and Probability for Engineers, p. 100
+[^2]: Applied Statistics and Probability for Engineers, 7th ed., p. 100

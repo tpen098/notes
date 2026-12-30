@@ -34,8 +34,8 @@ Entries with the equal row and column indices ($a_{11}, a_{22}, \ldots$)
 
 The leading (first nonzero) entry of a row in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md) is called the pivot; its column is a pivot column
 
-[^1]: Elementary Linear Algebra, Ch. 1, pp. 14-15
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 1, pp. 14-15
 
-[^2]: Elementary Linear Algebra, Ch. 2, pp. 46-47
+[^2]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 46-47
 
 [^3]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1214

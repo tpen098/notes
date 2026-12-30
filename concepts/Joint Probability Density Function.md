@@ -23,4 +23,4 @@ f(x_{1}, \dots, x_{D}) \; dx_1 \dots dx_D
 $$
 
 [^1]: Mathematics for Machine Learning, pp. 181-182
-[^2]: Applied Statistics and Probability for Engineers, p. 98
+[^2]: Applied Statistics and Probability for Engineers, 7th ed., p. 98

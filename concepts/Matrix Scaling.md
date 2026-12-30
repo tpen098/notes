@@ -54,7 +54,7 @@ $$r(A+B) = rA + rB$$
 
 $$1 A = A$$
 
-[^1]: Elementary Linear Algebra, Ch. 2, pp. 48-49, 61
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 48-49, 61
 
 [^2]: Mathematics for Machine Learning, Ch. 2, pp. 25-26
 

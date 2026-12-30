@@ -141,10 +141,10 @@ Assuming $A$ is an invertible square matrix, the inverse can be solved by taking
 
 $$A^{-1} = \dfrac{1}{det(A)} Adj(A)$$
 
-[^1]: Elementary Linear Algebra, Ch. 2, pp. 73-82
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 73-82
 
 [^2]: Mathematics for Machine Learning, Ch. 2.2.2, pp. 24-25, 34
 
 [^3]: Introduction to Algorithms, 4th ed., Appendix D.2, p. 1220
 
-[^4]: Elementary Linear Algebra, Ch. 3, pp. 159-160
+[^4]: Elementary Linear Algebra, 6th ed., Ch. 3, pp. 159-160

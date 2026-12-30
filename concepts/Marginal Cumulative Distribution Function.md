@@ -16,4 +16,4 @@ $$
 F_{X_{i}}(x_{i}) = P(X_{i} \leq x_{i})
 $$
 
-[^1]: Applied Statistics and Probability for Engineers, p. 100
+[^1]: Applied Statistics and Probability for Engineers, 7th ed., p. 100

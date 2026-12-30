@@ -24,5 +24,5 @@ $$
 $$
 
 [^1]: Mathematics for Machine Learning, p. 178
-[^2]: Applied Statistics and Probability for Engineers, p. 46
+[^2]: Applied Statistics and Probability for Engineers, 7th ed., p. 46
 [^3]: Introduction to Algorithms, 4th ed., Appendix C.3, p. 1191

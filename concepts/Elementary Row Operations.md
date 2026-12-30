@@ -69,4 +69,4 @@ $$
 \end{align*}
 $$
 
-[^1]: Elementary Linear Algebra, Ch. 1, pp. 15-18
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 1, pp. 15-18

@@ -210,7 +210,7 @@ $$
 det(A) = \prod_{i=1}^{n}\lambda_i
 $$
 
-[^1]: Elementary Linear Algebra, Ch. 3, pp. 122-148
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 3, pp. 122-148
 
 [^2]: Mathematics for Machine Learning, Ch. 4.1, pp. 99, 102, 112
 

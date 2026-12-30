@@ -47,4 +47,4 @@ adj(A) = C^{\top} =
 	\end{bmatrix}
 $$
 
-[^1]: Elementary Linear Algebra, Ch. 3, pp. 158-160
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 3, pp. 158-160
