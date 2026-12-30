@@ -38,6 +38,6 @@ $$
 
 [^1]: Mathematics for Machine Learning, pp. 181-182
 
-[^2]: Applied Statistics and Probability for Engineers, p. 98
+[^2]: Applied Statistics and Probability for Engineers, 7th ed., p. 98
 
 [^3]: Introduction to Mathematical Statistics, p. 74

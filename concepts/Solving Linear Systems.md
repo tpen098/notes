@@ -120,8 +120,8 @@ $$
 > [!tip]
 > This method is more intensive than prior methods due to needing the [Matrix Inverse](Matrix%20Inverse.md) but it is best for multiple systems with the same coefficient matrix but different $b$ column vector.
 
-[^1]: Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 1, pp. 1-10, 14-15, 19-24
 
 [^2]: Mathematics for Machine Learning, Ch. 2.3, pp. 31, 34
 
-[^3]: Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
+[^3]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 53-56, 83-84

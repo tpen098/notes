@@ -16,4 +16,4 @@ date modified: 2026-08-23T11:54:05
 > [!tip]
 > The [Identity Matrix](Identity%20Matrix.md) is a perfect example of a [Matrix](Matrix.md) in [RREF](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md). However, an [RREF Matrix](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md) can have fully zero rows or have zero diagonals if the diagonals aren't leading
 
-[^1]: Elementary Linear Algebra, Ch. 1, p. 18
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 1, p. 18

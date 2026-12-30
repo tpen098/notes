@@ -56,4 +56,4 @@ Let $A \in \mathbb{R}^{m \times n}$ and let $E$ be the $m \times m$ [Elementary 
 
 $$B = EA$$
 
-[^1]: Elementary Linear Algebra, Ch. 2, pp. 87-88
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 87-88

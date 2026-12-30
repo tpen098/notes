@@ -20,4 +20,4 @@ date modified: 2026-08-23T12:18:09
 > [!tip]
 > A [Square Matrix](Square%20Matrix.md) in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md) is an [Upper Triangular Matrix](Upper%20Triangular%20Matrix.md). The converse does not hold, e.g. $\begin{bmatrix} 0 & 1 \\ 0 & 1 \end{bmatrix}$ is upper triangular but not in [REF](Matrix%20Row%20Echelon%20Form.md). A [Matrix](Matrix.md) in [REF](Matrix%20Row%20Echelon%20Form.md) can have fully zero rows or have zero diagonals.
 
-[^1]: Elementary Linear Algebra, Ch. 1, p. 18
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 1, p. 18

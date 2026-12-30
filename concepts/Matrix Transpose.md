@@ -50,7 +50,7 @@ $$(AB)^{\top} = B^{\top}A^{\top}$$
 
 A [Matrix](Matrix.md) and its [Transpose](Matrix%20Transpose.md) have the same [Eigenvalues](Eigenvalue%20Equation.md), but not necessarily the same [Eigenvectors](Eigenvalue%20Equation.md) [^4]
 
-[^1]: Elementary Linear Algebra, Ch. 2, pp. 67-70
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 67-70
 
 [^2]: Mathematics for Machine Learning, Ch. 2, p. 25
 

@@ -100,7 +100,7 @@ $$(A + B)C = AC + BC$$
 
 $$C(A + B) = CA + CB$$
 
-[^1]: Elementary Linear Algebra, Ch. 2, pp. 49-53, 63-67
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 49-53, 63-67
 
 [^2]: Mathematics for Machine Learning, Ch. 2, pp. 22-23
 

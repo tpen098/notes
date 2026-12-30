@@ -101,8 +101,8 @@ $$
 \end{align*}
 $$
 
-[^1]: Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 1, pp. 1-10, 14-15, 19-24
 
-[^2]: Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
+[^2]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 53-56, 83-84
 
 [^3]: Mathematics for Machine Learning, Ch. 2.3.2, pp. 28-31

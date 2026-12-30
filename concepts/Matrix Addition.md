@@ -57,7 +57,7 @@ $$A + 0 = 0 + A = A$$
 
 $$ A + (-A) = 0$$
 
-[^1]: Elementary Linear Algebra, Ch. 2, pp. 48-49, 61-63
+[^1]: Elementary Linear Algebra, 6th ed., Ch. 2, pp. 48-49, 61-63
 
 [^2]: Mathematics for Machine Learning, Ch. 2, p. 22
 
