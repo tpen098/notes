@@ -22,4 +22,4 @@ S
 \end{align}
 $$
 
-[^1]: Precalculus - Mathematics for Calculus, p. 855
+[^1]: Precalculus: Mathematics for Calculus, p. 855

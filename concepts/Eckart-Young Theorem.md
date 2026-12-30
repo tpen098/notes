@@ -22,4 +22,4 @@ $$
 
 This theorem shows that $\hat{A}(k)$ is an optimal, [Low-Rank Matrix Approximation](Low-Rank%20Matrix%20Approximation.md) of $A$ using a $k$-rank.
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 131-132
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 131-132

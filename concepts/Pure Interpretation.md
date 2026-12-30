@@ -25,4 +25,4 @@ flowchart TD
 
 ```
 
-[^1]: Concepts of Programming Languages, Ch. 1, p. 50
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 1, p. 50

@@ -40,4 +40,4 @@ $$tr(I_n)=n$$
 
 [^1]: Mathematics for Machine Learning, Ch. 2.2.1, p. 23
 
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1215
+[^2]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1215

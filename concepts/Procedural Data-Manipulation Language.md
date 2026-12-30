@@ -15,4 +15,4 @@ date modified: 2026-08-21T20:45:13
 
 The [Procedural Data-Manipulation Language](Procedural%20Data-Manipulation%20Language.md) is a [Data-Manipulation Language](Data-Manipulation%20Language.md) that requires users to specify what data are needed and how to get those data. [^1]
 
-[^1]: Database System Concepts, Ch. 1.4.3, p. 15
+[^1]: Database System Concepts, 7th ed., Ch. 1.4.3, p. 15

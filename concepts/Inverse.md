@@ -18,4 +18,4 @@ $$
 f^{-1}(b) = a \iff f(a) = b
 $$
 
-[^1]: Introduction to Algorithms, p. 1163
+[^1]: Introduction to Algorithms, 4th ed., p. 1163

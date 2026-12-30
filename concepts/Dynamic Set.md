@@ -12,4 +12,4 @@ date modified: 2026-08-23T11:50:52
 
 A [Dynamic Set](Dynamic%20Set.md) is a [Set](Set.md) of [Elements](Set%20Membership.md), manipulated by an [Algorithm](Algorithm.md), that can grow, shrink, or otherwise change over time, e.g. by adding or removing [Elements](Set%20Membership.md). It is represented on a computer by a [Data Structure](Data%20Structure.md). [^1]
 
-[^1]: Introduction to Algorithms, Part III Introduction, p. 249
+[^1]: Introduction to Algorithms, 4th ed., Part III Introduction, p. 249

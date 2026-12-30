@@ -16,4 +16,4 @@ $$
 x_1 = \lambda x_2, \lambda \in \mathbb{R} \setminus \{ 0 \}
 $$
 
-[^1]: Mathematics for Machine Learning, ch.4, p. 105
+[^1]: Mathematics for Machine Learning, Ch. 4, p. 105

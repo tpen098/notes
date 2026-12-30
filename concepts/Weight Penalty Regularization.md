@@ -28,6 +28,6 @@ This [Regularization](Regularization.md) is called $\ell_2$ regularization or we
 - It is the [Maximum A Posteriori Principle](Maximum%20A%20Posteriori%20Principle.md) estimate under a zero-mean [Gaussian](Gaussian%20Distribution.md) prior on the weights [^1] [^2]
 - Some texts scale the penalty as $\frac{\lambda}{2} \lVert w \rVert_{2}^{2}$ so the factor cancels on differentiation [^3]
 
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 4.5.3, p. 123
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 11.3, p. 381
-[^3]: Dive into Deep Learning, Ch. 2.7, pp. 127-128
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 4.5.3, p. 123
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 11.3, p. 381
+[^3]: Dive into Deep Learning, 2nd ed., Ch. 2.7, pp. 127-128

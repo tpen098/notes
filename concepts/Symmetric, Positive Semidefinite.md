@@ -26,8 +26,8 @@ $$
 S := A^{\top}A
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.3, pp. 72 - 74
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 72-74
 
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1222
+[^2]: Introduction to Algorithms, 4th ed., Appendix D.2, p. 1222
 
 [^3]: Mathematics for Machine Learning, Ch. 4.2, p. 111

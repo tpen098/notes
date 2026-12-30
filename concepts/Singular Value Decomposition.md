@@ -35,4 +35,4 @@ For $m \geq n$, a variant to the [Singular Value Decomposition](Singular%20Value
 - This alters [Solving for Singular Value Decomposition](Solving%20for%20Singular%20Value%20Decomposition.md) but the mathematical structure is the same for the normal form
 - This makes the [Singular Value Matrix](Singular%20Value%20Matrix.md) a [Diagonal Matrix](Diagonal%20Matrix.md) for convenience.
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 119-129
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 119-129

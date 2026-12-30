@@ -16,4 +16,4 @@ $$
 ab = 0 \iff a = 0 \text{ or } b = 0
 $$
 
-[^1]: Precalculus - Mathematics for Calculus, p. 48
+[^1]: Precalculus: Mathematics for Calculus, p. 48

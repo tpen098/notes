@@ -45,4 +45,4 @@ $$
 > [!tip] Free Variables
 > Set the free variables (those of the non-pivot columns, here $x_3, x_4$) to zero; the pivot variables can then be read off the right-hand side
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 27-33

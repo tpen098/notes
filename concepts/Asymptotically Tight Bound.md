@@ -55,8 +55,8 @@ $$
 f(n) = \Theta(g(n)) \iff g(n) = \Theta(f(n))
 $$
 
-[^1]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 51, 56
+[^1]: Introduction to Algorithms, 4th ed., Ch. 3.1-3.2, pp. 51, 56
 
-[^2]: Introduction to Algorithms, Ch. 3.2, pp. 61-62
+[^2]: Introduction to Algorithms, 4th ed., Ch. 3.2, pp. 61-62
 
-[^3]: Introduction to Algorithms, Ch. 3.2, pp. 56-57
+[^3]: Introduction to Algorithms, 4th ed., Ch. 3.2, pp. 56-57

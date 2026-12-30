@@ -59,4 +59,4 @@ $$
 > [!note] Independent from Basis
 > Matrix representations of [Linear Mappings](Linear%20Mapping.md) are [Basis](Basis.md) dependent but the [Trace](Matrix%20Trace.md) of a [Linear Mapping](Linear%20Mapping.md) is independent of the [Basis](Basis.md).
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 103-104, 113
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 103-104, 113

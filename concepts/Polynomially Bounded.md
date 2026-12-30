@@ -18,4 +18,4 @@ $$
 f(n) = O(n^{k})
 $$
 
-[^1]: Introduction to Algorithms, p. 65
+[^1]: Introduction to Algorithms, 4th ed., p. 65

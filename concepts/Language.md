@@ -22,4 +22,4 @@ $$
 L \subseteq \Sigma^{*}
 $$
 
-[^1]: Concepts of Programming Languages, Ch. 3, p. 135
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 3, p. 135

@@ -25,4 +25,4 @@ $$ dim(V) = dim(W) $$
 > [!Note]
 > Any $n$-dimensional vector space is isomorphic to $\mathbb{R}^n$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

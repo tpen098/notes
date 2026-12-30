@@ -12,4 +12,4 @@ date modified: 2026-09-30T23:19:29
 
 A [Name](Name.md) or [Identifier](Name.md) is a [String](String.md) of [Characters](Character%20Type.md) used to identify some entity in the [Program](Program.md). [^1]
 
-[^1]: Concepts of Programming Languages, Ch. 5.2.2, p. 223
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 5.2.2, p. 223

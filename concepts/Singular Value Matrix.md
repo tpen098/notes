@@ -44,4 +44,4 @@ $$
 
 For a given [Matrix](Matrix.md) $A$, the [Singular Value Matrix](Singular%20Value%20Matrix.md) of its [Singular Value Decomposition](Singular%20Value%20Decomposition.md) is unique (with the singular values in descending order), whereas $U$ and $V$ are in general not unique.
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 119-120
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 119-120

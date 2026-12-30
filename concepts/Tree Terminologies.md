@@ -60,4 +60,4 @@ Height of a node: the number of edges on the longest downward path from the node
 Set of unconnected or disjoint trees
 
 [^1]: Data Structures (Quiwa), Session 6.1, pp. 144-146
-[^2]: Introduction to Algorithms, Appendix B.5.2, pp. 1172-1173
+[^2]: Introduction to Algorithms, 4th ed., Appendix B.5.2, pp. 1172-1173

@@ -29,4 +29,4 @@ $$
 \bar{\bar{A}} = A
 $$
 
-[^1]: Introduction to Algorithms, App. B.1, p. 1155
+[^1]: Introduction to Algorithms, 4th ed., App. B.1, p. 1155

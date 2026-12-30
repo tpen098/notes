@@ -18,4 +18,4 @@ A [Program Variable](Program%20Variable.md) is an [Abstraction](Abstraction.md) 
 - [Lifetime](Lifetime.md)
 - [Scope](Scope.md)
 
-[^1]: Concepts of Programming Languages, Ch. 5, pp. 224-225
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 5, pp. 224-225

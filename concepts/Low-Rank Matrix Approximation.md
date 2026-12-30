@@ -26,4 +26,4 @@ $$
 m \times n > k(m+n+1)
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 129-131
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 129-131

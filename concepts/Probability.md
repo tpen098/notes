@@ -20,4 +20,4 @@ The [Codomain](Codomain.md) of the [Probability](Probability.md) is the real int
 > The [Probability](Probability.md) of the [Sample Space](Sample%20Space.md) is $P(\Omega)=1$
 
 [^1]: Mathematics for Machine Learning, p. 175
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1185
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.2, p. 1185

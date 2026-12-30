@@ -77,8 +77,8 @@ $$
 f(n) = \Omega(g(n)) \iff g(n) = O(f(n))
 $$
 
-[^1]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 51, 55-56
+[^1]: Introduction to Algorithms, 4th ed., Ch. 3.1-3.2, pp. 51, 55-56
 
-[^2]: Introduction to Algorithms, Ch. 3.2, pp. 61-62
+[^2]: Introduction to Algorithms, 4th ed., Ch. 3.2, pp. 61-62
 
-[^3]: Introduction to Algorithms, Ch. 3.1-3.2, pp. 52, 56-57
+[^3]: Introduction to Algorithms, 4th ed., Ch. 3.1-3.2, pp. 52, 56-57

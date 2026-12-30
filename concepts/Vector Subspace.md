@@ -42,4 +42,4 @@ The vector subspace naturally inherits many properties directly from the vector 
 - Associativity
 - Neutral Element
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 39-40
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 39-40

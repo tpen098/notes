@@ -18,4 +18,4 @@ $$
 f(x) = \lvert x \rvert
 $$
 
-[^1]: Precalculus - Mathematics for Calculus, pp. 8-9
+[^1]: Precalculus: Mathematics for Calculus, pp. 8-9

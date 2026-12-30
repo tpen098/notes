@@ -20,4 +20,4 @@ $$
 \mathbb{Q} = \left\{  r: r = \frac{m}{n}, m, n \in \mathbb{Z}, n \neq 0 \right\}
 $$
 
-[^1]: Precalculus - Mathematics for Calculus, p. 2
+[^1]: Precalculus: Mathematics for Calculus, p. 2

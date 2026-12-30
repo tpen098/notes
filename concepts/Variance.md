@@ -76,4 +76,4 @@ $$
 > The Bias of the Affine Transformation doesn't affect the final [Variance](Variance.md)
 
 [^1]: Mathematics for Machine Learning, pp. 190, 193-194
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, pp. 1194-1195
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.3, pp. 1194-1195

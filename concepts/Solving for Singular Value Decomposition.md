@@ -162,4 +162,4 @@ U &=
 \end{align}
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 122-127
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 122-127

@@ -22,6 +22,6 @@ A [Database](Database.md) is a collection of data that contains large bodies of 
 
 A [Database](Database.md) mode for processing data to draw conclusions and infer rules or decision procedures used to drive business decisions. [^2]
 
-[^1]: Database System Concepts, Ch. 1, p. 1
+[^1]: Database System Concepts, 7th ed., Ch. 1, p. 1
 
-[^2]: Database System Concepts, Ch. 1.1, pp. 4-5
+[^2]: Database System Concepts, 7th ed., Ch. 1.1, pp. 4-5

@@ -13,4 +13,4 @@ date modified: 2026-08-18T21:01:41
 
 Let a [Square Matrix](Square%20Matrix.md) $A$ have an [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$, then the [Algebraic Multiplicity](Algebraic%20Multiplicity.md) of the [Eigenvalue](Eigenvalue%20Equation.md) is the number of times the [Root](Root.md) appears in the [Characteristic Polynomial](Characteristic%20Polynomial.md). [^1]
 
-[^1]: Mathematics for Machine Learning, ch.4, p. 106
+[^1]: Mathematics for Machine Learning, Ch. 4, p. 106

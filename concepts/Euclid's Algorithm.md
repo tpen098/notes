@@ -53,5 +53,5 @@ Let $m=48, n=18$. The [Greatest Common Divisor](Greatest%20Common%20Divisor.md) 
   The remainder is $r = 0$.
 * **Step 2:** $r = 0$. Return $\textbf{GCD} = 6$.
 
-[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 1.1, p. 4
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed., Ch. 1.1, p. 4
 [^2]: Data Structures (Quiwa), Session 1.3, p. 6

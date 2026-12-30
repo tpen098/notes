@@ -30,4 +30,4 @@ For the continuous case in a [Probability Density Function](Probability%20Densit
 > $$F_{X, Y}(x, y) = \int_{-\infty}^{x} F_{Y|X}(y|t) \, p(t) \, dt$$
 
 [^1]: Mathematics for Machine Learning, pp. 184-185
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1189
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.2, p. 1189

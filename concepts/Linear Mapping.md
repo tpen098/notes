@@ -17,4 +17,4 @@ $$
 \Phi(\lambda x + \psi y) = \lambda \Phi(x) + \psi \Phi(y)
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

@@ -46,4 +46,4 @@ $$
 \Omega(x, x) > 0, \Omega(0, 0) = 0
 $$
 
-[^1]: Mathematics for Machine Learning, ch.3, pp. 72-73
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 72-73

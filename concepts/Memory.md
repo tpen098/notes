@@ -30,7 +30,7 @@ The [Memory Address](Memory%20Address.md) of a [Program Variable](Program%20Vari
 > [!NOTE] Virtualized Memory
 > The [Operating System](Operating%20System.md) virtualizes [Memory](Memory.md): each [Process](Process.md) accesses its own private [Address Space](Address%20Space.md), which the OS maps onto the shared physical [Memory](Memory.md) of the machine [^4]
 
-[^1]: Operating Systems - Three Easy Pieces, Ch. 2.2, p. 5
-[^2]: Concepts of Programming Languages, Ch. 5.3.4, p. 226
-[^3]: Concepts of Programming Languages, Ch. 5.3.2, p. 225
-[^4]: Operating Systems - Three Easy Pieces, Ch. 2.2, p. 6
+[^1]: Operating Systems: Three Easy Pieces, Ch. 2.2, p. 5
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 5.3.4, p. 226
+[^3]: Concepts of Programming Languages, 11th ed., Ch. 5.3.2, p. 225
+[^4]: Operating Systems: Three Easy Pieces, Ch. 2.2, p. 6

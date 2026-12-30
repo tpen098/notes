@@ -51,4 +51,4 @@ $$
 7. $(\mathbb{R}^{(m \times n)}, +)$ is an [Abelian Group](Abelian%20Group.md) with component wise addition
 8. $(\mathbb{R}^{(n \times n)}, \cdot)$ is not a [Group](Group.md) since not every matrix has an inverse. Restricting it to the invertible (regular) matrices gives a [Group](Group.md), specifically the [General Linear Group](General%20Linear%20Group.md) $GL(n, \mathbb{R})$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 36-37
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 36-37

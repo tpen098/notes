@@ -63,4 +63,4 @@ $$
 \end{align}
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.3, p. 78
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 78

@@ -26,4 +26,4 @@ $$
 - It's always true that $\Phi(0_V) = 0_W$ so $0_V \in ker(\Phi)$. The [Null Space](Kernel.md) is never empty
 - $ker(\Phi) \subseteq V$ is a [Vector Subspace](Vector%20Subspace.md) of $V$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 58-59
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 58-59

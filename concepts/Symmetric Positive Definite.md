@@ -66,8 +66,8 @@ The diagonal elements of a [Symmetric Positive Definite Matrix](Symmetric%20Posi
 
 A [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) always has positive, real [Eigenvalues](Eigenvalue%20Equation.md) [^3]
 
-[^1]: Mathematics for Machine Learning, Ch.3, pp. 72 - 74
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 72-74
 
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1222
+[^2]: Introduction to Algorithms, 4th ed., Appendix D.2, p. 1222
 
-[^3]: Mathematics for Machine Learning, Ch.4, p. 106
+[^3]: Mathematics for Machine Learning, Ch. 4, p. 106

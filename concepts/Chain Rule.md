@@ -28,4 +28,4 @@ $$
 > = g'(f(x)) f'(x)
 > $$
 
-[^1]: Mathematics for Machine Learning, ch. 5, pp. 143-145
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 143-145

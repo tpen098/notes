@@ -12,4 +12,4 @@ date modified: 2026-10-01T18:17:19
 
 [Allocation](Allocation.md) is the process of taking [Memory](Memory.md), [Bound](Binding.md) for a given [Program Variable](Program%20Variable.md), from the pool of available [Memory](Memory.md) [^1]
 
-[^1]: Concepts of Programming Languages, Ch. 5, p. 231
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 5, p. 231

@@ -22,4 +22,4 @@ An [Operating System](Operating%20System.md) must support the following in its [
 4. **Miscellaneous Control:** Other controls, e.g. suspending a [Process](Process.md) and later resuming it.
 5. **Status:** An [Operating System](Operating%20System.md) usually provides an interface to get status information on a [Process](Process.md), such as how long it has run or what state it is in.
 
-[^1]: Operating Systems - Three Easy Pieces, Ch. 4.1-4.2, pp. 1-3
+[^1]: Operating Systems: Three Easy Pieces, Ch. 4.1-4.2, pp. 1-3

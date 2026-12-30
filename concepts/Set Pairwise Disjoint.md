@@ -12,4 +12,4 @@ date modified: 2026-08-16T17:36:27
 
 A [Set Collection](Set%20Collection.md) $\mathfrak{S}$ is considered [Set Pairwise Disjoint](Set%20Pairwise%20Disjoint.md) if all possible [Set](Set.md) Pairs $S_{i}, S_{j}$ are [Disjoint](Set%20Disjoint.md) [^1]
 
-[^1]: Introduction to Algorithms, p. 1156
+[^1]: Introduction to Algorithms, 4th ed., p. 1156

@@ -16,5 +16,5 @@ The layer or body of software responsible for programs to run conveniently, shar
 
 Initially, [Operating Systems](Operating%20System.md) did not do much and were basically a set of libraries of commonly used [Functions](Subprogram.md). [^2]
 
-[^1]: Operating Systems - Three Easy Pieces, Ch. 2, pp. 1-2
-[^2]: Operating Systems - Three Easy Pieces, Ch. 2.6, p. 12
+[^1]: Operating Systems: Three Easy Pieces, Ch. 2, pp. 1-2
+[^2]: Operating Systems: Three Easy Pieces, Ch. 2.6, p. 12

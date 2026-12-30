@@ -14,4 +14,4 @@ date modified: 2024-03-13T10:58:38
 
 A [Total Relation](Total%20Relation.md) that is [Transitive](Transitive%20Relation.md) but not necessarily either [Symmetric](Symmetric%20Relation.md) or [Antisymmetric](Antisymmetric%20Relation.md) [^1]
 
-[^1]: Introduction to Algorithms, p. 1160
+[^1]: Introduction to Algorithms, 4th ed., p. 1160

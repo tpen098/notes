@@ -22,4 +22,4 @@ p(x) =
 \end{cases}
 $$
 
-[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, pp. 1186-1187
+[^1]: Introduction to Algorithms, 4th ed., Appendix C.2, pp. 1186-1187

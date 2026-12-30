@@ -22,4 +22,4 @@ $$
 a \text{ mod } n = a - n \left\lfloor  \frac{a}{n}  \right\rfloor
 $$
 
-[^1]: Introduction to Algorithms, p. 64
+[^1]: Introduction to Algorithms, 4th ed., p. 64

@@ -50,4 +50,4 @@ $$
 
 [^1]: Mathematics for Machine Learning, pp. 179-180, 184-185
 [^2]: Introduction to Mathematical Statistics, p. 94
-[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192
+[^3]: Introduction to Algorithms, 4th ed., Appendix C.3, p. 1192

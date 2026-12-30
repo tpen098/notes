@@ -12,4 +12,4 @@ date modified: 2026-08-23T12:07:02
 
 The [Push Operation](Push%20Operation.md) $PUSH(S, x)$ or [Enqueue Operation](Push%20Operation.md) $ENQUEUE(S, x)$ is a specific [Insert Operation](Insert%20Operation.md) wherein an [Element](Set%20Membership.md) $x$ is inserted at the relative edge or end of a [Data Structure](Data%20Structure.md) [^1]
 
-[^1]: The Algorithm Design Manual, Ch. 3.2, pp. 75-76
+[^1]: The Algorithm Design Manual, 3rd ed., Ch. 3.2, pp. 75-76

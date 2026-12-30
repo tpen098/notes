@@ -19,4 +19,4 @@ v = \sum_{i=1}^k
 	\lambda_i x_i \in V, \lambda_i \in \mathbb{R}
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.2, p. 40
+[^1]: Mathematics for Machine Learning, Ch. 2, p. 40

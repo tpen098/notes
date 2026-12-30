@@ -51,6 +51,6 @@ The [Eigenvectors](Eigenvalue%20Equation.md) $x_1, x_2, \ldots, x_n$ of a [Squar
 > [!NOTE]
 > [Eigenvectors](Eigenvalue%20Equation.md) of a [Matrix](Matrix.md) with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) form a [Basis](Basis.md) for $\mathbb{R}^n$
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 105-107
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 105-107
 
-[^2]: [Eigenvectors & Eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3blue1brown
+[^2]: [Eigenvectors and Eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3Blue1Brown

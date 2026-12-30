@@ -28,5 +28,5 @@ $$
 
 Different kinds of mixture models are obtained by varying the component distributions $p_{k}$, e.g. the [Gaussian Mixture Model](Gaussian%20Mixture%20Model.md) or a mixture of Bernoullis. [^1] [^2]
 
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 3.5, p. 96
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 3.5.2, p. 98
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 3.5, p. 96
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 3.5.2, p. 98

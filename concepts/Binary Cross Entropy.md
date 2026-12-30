@@ -28,4 +28,4 @@ Only one of the two terms is nonzero: the loss is $-\log \hat{y}$ if $y = 1$ and
 > \text{NLL}(w) = -\frac{1}{N} \sum_{n=1}^{N} \left[ y_{n}\log(\hat{y}_{n}) + (1-y_{n})\log(1-\hat{y}_{n}) \right]
 > $$
 
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 10.2.3.1, p. 342
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 10.2.3.1, p. 342

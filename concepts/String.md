@@ -23,5 +23,5 @@ A [String](String.md) over a finite [Set](Set.md) $S$ is a [Finite Sequence](Fin
 
 A [String](String.md), as a [Data Type](Data%20Type.md), consists of a [Finite Sequence](Finite%20Sequence.md) of [Character Types](Character%20Type.md). Depending on the [Programming Language](Language.md), it can be a special kind of [Character](Character%20Type.md) [Array](Array.md) or a [Primitive Data Type](Primitive%20Data%20Type.md). Another design consideration is whether the length of the [String](String.md) is static or dynamic. [^2]
 
-[^1]: Introduction to Algorithms, p. 1179
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 266-271
+[^1]: Introduction to Algorithms, 4th ed., p. 1179
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 6, pp. 266-271

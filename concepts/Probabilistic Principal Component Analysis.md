@@ -54,6 +54,6 @@ The encoder is the posterior $p(z \mid x) = \mathcal{N}\left(z \mid M_{w}^{-1} W
 > [!NOTE] Relation to PCA
 > In the noise-free limit $\sigma^{2} \to 0$, $W$ becomes proportional to the [Principal Component Analysis](Principal%20Component%20Analysis.md) solution and the posterior mean $\mathbb{E}[z \mid x] = (W^{\top}W)^{-1}W^{\top}(x - \mu)$ is the orthogonal projection of the data onto the latent space, as in standard PCA. [^3]
 
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 20.2.1, p. 667
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 20.2.2, p. 668
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 20.2.2, p. 669
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 20.2.1, p. 667
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 20.2.2, p. 668
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 20.2.2, p. 669

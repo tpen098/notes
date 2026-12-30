@@ -18,4 +18,4 @@ A [Subset](Subset.md) $A$ of the [Sample Space](Sample%20Space.md) called an [Ev
 > For Discrete Probability Distributions, the [Event Space](Event%20Space.md) $\mathcal{A}$ is often the [Power Set](Power%20Set.md) of the [Sample Space](Sample%20Space.md) $\Omega$.
 
 [^1]: Mathematics for Machine Learning, p. 175
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1185
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.2, p. 1185

@@ -89,4 +89,4 @@ $$
 > [!warning]
 > Again, only take the column vectors that have a $-1$ leading entry because of step 2.
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 27-33

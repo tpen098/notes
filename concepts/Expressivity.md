@@ -13,4 +13,4 @@ date modified: 2026-09-30T20:39:09
 
 [Expressivity](Expressivity.md) in a [Programming Language](Language.md) refers to the inclusion of features that make writing convenient rather than cumbersome. [^1]
 
-[^1]: Concepts of Programming Languages, Ch. 1, p. 37
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 1, p. 37

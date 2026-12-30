@@ -12,4 +12,4 @@ date modified: 2026-08-20T18:51:38
 
 The combination of [Variables](Variable.md) using operations or [Functions](Function.md) results in an [Algebraic Expression](Expression.md) [^1]
 
-[^1]: Precalculus - Mathematics for Calculus, p. 25
+[^1]: Precalculus: Mathematics for Calculus, p. 25

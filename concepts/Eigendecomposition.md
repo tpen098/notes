@@ -80,4 +80,4 @@ $$
 > [!note] Inverse Powers
 > This also works for finding the Inverse of the Eigendecomposition, $A^{-1} = PD^{-1}P^{-1}$, provided all [Eigenvalues](Eigenvalue%20Equation.md) are nonzero (see [Diagonal Matrix > Inverse of a Diagonal Matrix](Diagonal%20Matrix.md#Inverse%20of%20a%20Diagonal%20Matrix))
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 116-119
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 116-119

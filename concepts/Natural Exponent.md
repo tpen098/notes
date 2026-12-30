@@ -19,5 +19,5 @@ $$
 e^{x}
 $$
 
-[^1]: Precalculus - Mathematics for Calculus
-[^2]: Introduction to Algorithms, Ch. 3.3, p. 65
+[^1]: Precalculus: Mathematics for Calculus
+[^2]: Introduction to Algorithms, 4th ed., Ch. 3.3, p. 65

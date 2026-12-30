@@ -63,10 +63,10 @@ Here are the summarized notes for the history of [Database-Management System](Da
 - **2000s:** Data types rapidly diversified to include [semi-structured](Semi-Structured%20Data%20Model.md) formats (**XML and JSON**), spatial data, and graph data for social networks. This decade saw the rise of open-source databases (MySQL, PostgreSQL), column-stores for analytics, MapReduce frameworks, and **NoSQL** systems prioritizing flexibility and scalability over strict relational schemas.
 - **2010s:** NoSQL systems evolved to incorporate better consistency features, while enterprises increasingly shifted toward **cloud computing** and Software as a Service (SaaS). This period also brought heightened focus on cybersecurity, data ownership, and government privacy regulations.
 
-[^1]: Database System Concepts, Ch. 1, p. 1
+[^1]: Database System Concepts, 7th ed., Ch. 1, p. 1
 
-[^2]: Database System Concepts, Ch. 1.2, pp. 6-7
+[^2]: Database System Concepts, 7th ed., Ch. 1.2, pp. 6-7
 
-[^3]: Database System Concepts, Ch. 1.3.3, pp. 9-12
+[^3]: Database System Concepts, 7th ed., Ch. 1.3.3, pp. 9-12
 
-[^4]: Database System Concepts, Ch. 1.9, pp. 25-28
+[^4]: Database System Concepts, 7th ed., Ch. 1.9, pp. 25-28

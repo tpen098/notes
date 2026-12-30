@@ -23,4 +23,4 @@ A [Defective](Defective.md) [Square Matrix](Square%20Matrix.md) has at least one
 
 For such an eigenvalue $\lambda_i$, the [Geometric Multiplicity](Geometric%20Multiplicity.md) of $\lambda_i$ is less than its algebraic multiplicity $m$, so the dimensions of the eigenspaces sum to less than $n$.
 
-[^1]: Mathematics for Machine Learning, Ch.4, p. 111
+[^1]: Mathematics for Machine Learning, Ch. 4, p. 111

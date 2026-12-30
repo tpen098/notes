@@ -42,4 +42,4 @@ $$
  - If the [Discriminant](Quadratic%20Equation.md) is exactly zero, then it has one repeated [Real](Real%20Number.md) [Solution](Equation.md)
  - If the [Discriminant](Quadratic%20Equation.md) is less than zero, then it has two [Complex Conjugate](Complex%20Conjugate.md) [Solutions](Equation.md)
 
-[^1]: Precalculus - Mathematics for Calculus, pp. 46, 50-51
+[^1]: Precalculus: Mathematics for Calculus, pp. 46, 50-51

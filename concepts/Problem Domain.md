@@ -20,4 +20,4 @@ flowchart LR
 	SG1 --> SG2
 ```
 
-[^1]: Data Structures, Session 1.1, p. 2
+[^1]: Data Structures (Quiwa), Session 1.1, p. 2

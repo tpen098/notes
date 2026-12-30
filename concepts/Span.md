@@ -21,4 +21,4 @@ $$
 V = span[A]=span[x_1, \ldots, x_k]
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.2, p. 44
+[^1]: Mathematics for Machine Learning, Ch. 2, p. 44

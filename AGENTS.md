@@ -20,7 +20,7 @@ Start from [Concept](templates/Concept.md), or [Theorem](templates/Theorem.md) f
 - Open with a one or two sentence definition, then the formula, properties and a short example where they help.
 - Use LaTeX for mathematics, `$...$` inline and `$$` blocks, and Obsidian callouts such as `> [!NOTE]`.
 - Link the first mention of other concepts with relative Markdown links, such as `[Square Matrix](Square%20Matrix.md)`. No wiki links.
-- Write in your own words. Cite with footnotes at the end of the note, as `[^1]: Book Title, Ch. X.Y, p. N`. Leave out a References heading, because the site and GitHub label footnotes themselves. Use a link for papers and documentation.
+- Write in your own words. Cite with footnotes at the end of the note, as `[^1]: Book Title, 4th ed., Ch. X.Y, p. N`. Take the title and edition from `references/references.bib` when it exists, and leave out the edition when it has none. A short title such as `Data Structures (Quiwa)` replaces a title that several books share. Leave out a References heading, because the site and GitHub label footnotes themselves. Use a link for papers and documentation.
 - Put images in `attachments/`, only when they are original or licensed for reuse, with the source named.
 
 ## Finish

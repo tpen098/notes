@@ -40,4 +40,4 @@ $$
 \end{CD}
 $$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 50-58
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 50-58

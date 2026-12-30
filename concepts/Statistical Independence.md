@@ -45,4 +45,4 @@ $$
 $$
 
 [^1]: Mathematics for Machine Learning, pp. 194-195
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1188; C.3, p. 1192
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.2, p. 1188; C.3, p. 1192

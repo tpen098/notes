@@ -36,4 +36,4 @@ $$
 > [!note] Terminology
 > Mathematics for Machine Learning calls this set of all solutions the "general solution" of $Ax = b$.
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 27-33

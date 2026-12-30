@@ -18,4 +18,4 @@ $$ dim(V) $$
 
 If $U$ is a [Vector Subspace](Vector%20Subspace.md) of $V$ then $dim(U) \leq dim(V)$ and $dim(U) = dim(V)$ if and only if $U = V$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 45-46
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 45-46

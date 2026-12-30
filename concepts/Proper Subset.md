@@ -18,4 +18,4 @@ $$
 A \subset \mathcal{S}: A \subseteq \mathcal{S} \text{ and } A \neq \mathcal{S}
 $$
 
-[^1]: Introduction to Algorithms, p. 1154
+[^1]: Introduction to Algorithms, 4th ed., p. 1154

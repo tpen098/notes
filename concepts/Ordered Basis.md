@@ -42,4 +42,4 @@ $$
 > [!NOTE] Coordinate System
 > A basis effectively defines a coordinate system
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 44-47, 50-51
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 44-47, 50-51

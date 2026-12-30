@@ -20,5 +20,5 @@ $$
 
 The point $\theta x + (1 - \theta)y$ is a convex combination of $x$ and $y$. Intuitively, a [Set](Set.md) is convex if, for any two points in it, every point on the line segment between them also lies in the [Set](Set.md) [^1] [^2]
 
-[^1]: Introduction to Algorithms, Ch. 33.3, p. 1032
-[^2]: Introduction to Algorithms, Ch. 29.1, p. 855
+[^1]: Introduction to Algorithms, 4th ed., Ch. 33.3, p. 1032
+[^2]: Introduction to Algorithms, 4th ed., Ch. 29.1, p. 855

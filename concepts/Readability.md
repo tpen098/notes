@@ -15,4 +15,4 @@ date modified: 2026-09-30T16:56:10
 
 These criteria can be divided into four sections: [Simplicity](Simplicity.md), [Orthogonality](Orthogonality.md), [Data Types](Data%20Type.md), and [Syntax](Syntax.md) Design.
 
-[^1]: Concepts of Programming Languages, Ch. 1.3.1, pp. 31 - 36
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 1.3.1, pp. 31-36

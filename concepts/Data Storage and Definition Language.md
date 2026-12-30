@@ -17,4 +17,4 @@ date modified: 2026-08-21T20:40:10
 
 The [Data Storage and Definition Language](Data%20Storage%20and%20Definition%20Language.md) is a special type of [Data-Definition Language](Data-Definition%20Language.md) that define the implementation details of the [Database Schemas](Schema.md) normally hidden from users. [^1]
 
-[^1]: Database System Concepts, Ch. 1.4.1, p. 13
+[^1]: Database System Concepts, 7th ed., Ch. 1.4.1, p. 13

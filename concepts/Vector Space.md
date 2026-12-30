@@ -57,4 +57,4 @@ $$
 1. $\mathcal{V} = \mathbb{R}^n, n\in \mathbb{N}$ is a vector space with component wise addition and scaling
 2. $\mathcal{V} = \mathbb{R}^{(m \times n)}, m, n \in \mathbb{N}$ is a vector space with [Matrix Addition](Matrix%20Addition.md) and [Matrix Scaling](Matrix%20Scaling.md)
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 37-38
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 37-38

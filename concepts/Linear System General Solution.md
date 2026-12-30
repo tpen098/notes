@@ -24,4 +24,4 @@ $$
 > [!tip] Common Shortcut
 > The [Minus 1 Trick](Minus%201%20Trick.md) is often used to determine the vectors.
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 27-33

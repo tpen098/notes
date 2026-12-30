@@ -24,4 +24,4 @@ All [Symmetric Matrices](Symmetric%20Matrix.md) are [Diagonalizable](Diagonaliza
 
 A [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ is [Diagonalizable](Diagonalizable.md) if and only if it is not [Defective](Defective.md), i.e. if and only if its [Eigenvectors](Eigenvalue%20Equation.md) form a [Basis](Basis.md) of $\mathbb{R}^n$.
 
-[^1]: Mathematics for Machine Learning, Ch.4, pp. 116-117
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 116-117

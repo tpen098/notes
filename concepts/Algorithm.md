@@ -31,6 +31,6 @@ An [Algorithm](Algorithm.md) has five important properties to consider [^2]
 - **Definiteness:** An [Algorithm](Algorithm.md)'s steps are precisely defined
 - **Effectiveness:** All operations performed must be sufficiently basic that they can be done exactly and in finite time by a person, at least in principle.
 
-[^1]: Introduction to the Design and Analysis of Algorithms, Ch. 1.1, p. 3
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed., Ch. 1.1, p. 3
 
-[^2]: Data Structures, Session 1.3, p. 5
+[^2]: Data Structures (Quiwa), Session 1.3, p. 5

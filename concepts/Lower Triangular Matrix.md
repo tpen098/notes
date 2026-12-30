@@ -31,4 +31,4 @@ A_{n \times n} = \begin{bmatrix}
 	\end{bmatrix}
 $$
 
-[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1216
+[^1]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1216

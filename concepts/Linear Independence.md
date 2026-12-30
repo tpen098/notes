@@ -19,6 +19,6 @@ If only the trivial solution exists $\lambda_1 = \ldots = \lambda_k = 0$, then t
 > [!tip]
 > A practical way to check if vectors are linearly independent is to use [Gaussian Elimination](Elementary%20Transformations.md#Gaussian%20Elimination). Write all the vectors as columns of a new matrix. All the vectors are linearly independent if and only if all columns are [pivot columns](Matrix.md#Pivot). [^1]
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 40-44
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 40-44
 
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1220
+[^2]: Introduction to Algorithms, 4th ed., Appendix D.2, p. 1220

@@ -24,7 +24,7 @@ Every [Subprogram](Subprogram.md) is a process abstraction: a call specifies a p
 
 A data abstraction is an [Abstract Data Type](Abstract%20Data%20Type.md): an enclosure that includes only the data representation of one specific [Data Type](Data%20Type.md) and the [Subprograms](Subprogram.md) that provide the operations for that type, with unnecessary details hidden from units that use it [^4]. Because its operations are themselves process abstractions, data abstraction necessarily followed process abstraction [^3]
 
-[^1]: Concepts of Programming Languages, Ch. 11.1, p. 472
-[^2]: Concepts of Programming Languages, Ch. 9.1, p. 390
-[^3]: Concepts of Programming Languages, Ch. 11.1, p. 473
-[^4]: Concepts of Programming Languages, Ch. 11.2, p. 473
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 11.1, p. 472
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 9.1, p. 390
+[^3]: Concepts of Programming Languages, 11th ed., Ch. 11.1, p. 473
+[^4]: Concepts of Programming Languages, 11th ed., Ch. 11.2, p. 473

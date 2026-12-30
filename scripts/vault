@@ -79,6 +79,10 @@ case "${1:-help}" in
       fail "private folders are tracked in a public repository"
     fi
     python3 -I "$scripts/check-links.py" "$vault" || fail "fix the broken links above"
+    if [ -f "$scripts/check-sources.py" ] && [ -f references/references.bib ]; then
+      python3 -I "$scripts/check-sources.py" "$vault" references/references.bib ||
+        echo "Add the sources above in Zotero, or correct their names"
+    fi
     echo "OK: remote, privacy and links" ;;
 
   site)

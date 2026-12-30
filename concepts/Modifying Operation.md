@@ -12,4 +12,4 @@ date modified: 2026-08-23T11:54:15
 
 A [Modifying Operation](Modifying%20Operation.md) is an operation that changes a given [Data Structure](Data%20Structure.md) [^1]
 
-[^1]: Introduction to Algorithms, Part III Introduction, p. 250
+[^1]: Introduction to Algorithms, 4th ed., Part III Introduction, p. 250

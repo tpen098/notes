@@ -46,4 +46,4 @@ y_{1} & y_{2} & \;\;\;\; \dots & y_{n} \\
 $$
 
 [^1]: Mathematics for Machine Learning, Ch. 6.2.1, p. 179
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.3, p. 1192

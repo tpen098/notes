@@ -30,9 +30,9 @@ Where $\varphi'(a) \approx 0$ (saturation), gradient flow stalls; this is why no
 - [Sigmoid Activation Function](Sigmoid%20Activation%20Function.md)
 - [Hyperbolic Tangent Activation Function](Hyperbolic%20Tangent%20Activation%20Function.md)
 
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.2, p. 428
-[^2]: Dive into Deep Learning, Ch. 4.1.4, pp. 201-202
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.3, pp. 428-429
-[^4]: Dive into Deep Learning, Ch. 4.1.2.2, pp. 198-199
-[^5]: Dive into Deep Learning, Ch. 4.1.3.1, pp. 200-201
-[^6]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.3, p. 429
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 13.2.2, p. 428
+[^2]: Dive into Deep Learning, 2nd ed., Ch. 4.1.4, pp. 201-202
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 13.2.3, pp. 428-429
+[^4]: Dive into Deep Learning, 2nd ed., Ch. 4.1.2.2, pp. 198-199
+[^5]: Dive into Deep Learning, 2nd ed., Ch. 4.1.3.1, pp. 200-201
+[^6]: Probabilistic Machine Learning: An Introduction, Ch. 13.2.3, p. 429

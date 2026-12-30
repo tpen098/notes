@@ -35,8 +35,8 @@ Return the operation of all the children of the current node while applying this
 
 **Space :** $O(n)$ from the function stack, which holds the nodes along the current root-to-node path; a skewed tree on $n$ nodes has height $n - 1$ [^2] [^5]
 
-[^1]: Data Structures, Session 6.4.1, p. 154
-[^2]: Data Structures, Session 6.4.2, p. 156
-[^3]: Data Structures, Session 6.4.2, p. 157
-[^4]: Introduction to Algorithms, Ch. 12.1, p. 314
-[^5]: Data Structures, Session 6.1, p. 147
+[^1]: Data Structures (Quiwa), Session 6.4.1, p. 154
+[^2]: Data Structures (Quiwa), Session 6.4.2, p. 156
+[^3]: Data Structures (Quiwa), Session 6.4.2, p. 157
+[^4]: Introduction to Algorithms, 4th ed., Ch. 12.1, p. 314
+[^5]: Data Structures (Quiwa), Session 6.1, p. 147

@@ -56,6 +56,6 @@ $$1 A = A$$
 
 [^1]: Elementary Linear Algebra, Ch. 2, pp. 48-49, 61
 
-[^2]: Mathematics for Machine Learning, Ch.2, pp. 25-26
+[^2]: Mathematics for Machine Learning, Ch. 2, pp. 25-26
 
-[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1217
+[^3]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1217

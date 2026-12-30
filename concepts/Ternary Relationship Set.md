@@ -12,4 +12,4 @@ date modified: 2026-08-31T22:36:27
 
 A [Ternary Relationship Set](Ternary%20Relationship%20Set.md) is a [Relationship Set](Relationship%20Set.md) involving only three [Entity Sets](Entity%20Set.md) [^1]
 
-[^1]: Database System Concepts, Ch. 6.2.2, p. 249
+[^1]: Database System Concepts, 7th ed., Ch. 6.2.2, p. 249

@@ -86,4 +86,4 @@ $$
 
 From the resulting [Matrix](Matrix.md), column [Vectors](Vector%20Space.md) $x_1, x_2, x_4$ are a [Basis](Basis.md) of $U$
 
-[^1]: Mathematics for Machine Learning, ch.2, pp. 44-47, 50-51
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 44-47, 50-51

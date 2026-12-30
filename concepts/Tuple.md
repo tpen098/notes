@@ -21,5 +21,5 @@ $$
 
 A [Tuple](Tuple.md) is similar to a [Record](Record.md) except the elements are not named. [^2]
 
-[^1]: Introduction to Algorithms, pp. 1156-1157
-[^2]: Concepts of Programming Languages, Ch. 6, pp. 292-293
+[^1]: Introduction to Algorithms, 4th ed., pp. 1156-1157
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 6, pp. 292-293

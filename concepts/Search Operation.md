@@ -15,4 +15,4 @@ A [Search Operation](Search%20Operation.md) $SEARCH(S, k)$ is a [Query Operation
 > [!NOTE]
 > A variation of the [Search Operation](Search%20Operation.md) for a [Data Structure](Data%20Structure.md) $S$ that contains general [Elements](Set%20Membership.md) $x$ would search for the [Element](Set%20Membership.md) itself by value $x.value = k$ or the [Element](Set%20Membership.md) itself $x = k$
 
-[^1]: Introduction to Algorithms, Part III Introduction, p. 250
+[^1]: Introduction to Algorithms, 4th ed., Part III Introduction, p. 250

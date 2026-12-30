@@ -14,4 +14,4 @@ date modified: 2026-08-18T21:30:41
 
 The [Codomain](Codomain.md) $\mathbb{R}^C$ is the set that contains all possible [Function](Function.md) [Values](Function.md) or [Targets](Model%20Label.md) $f(x) \in \mathbb{R}^C$ [^1]
 
-[^1]: Mathematics for Machine Learning, ch. 5, pp. 139-140
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 139-140

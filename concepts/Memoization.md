@@ -24,7 +24,7 @@ The term comes from "memo", since the technique consists of recording a value to
 > [!NOTE] Top-Down Dynamic Programming
 > [Memoization](Memoization.md) gives the top-down approach to dynamic programming. It exploits overlapping subproblems: each distinct subproblem is solved only once, whereas the natural [Recursive](Recursion.md) [Algorithm](Algorithm.md) re-solves them repeatedly and can take exponential time. A bottom-up approach has the same asymptotic running time but usually better constant factors, since it has no overhead for recursion [^1] [^4]
 
-[^1]: Introduction to Algorithms, Ch. 14.1, p. 368
-[^2]: Introduction to Algorithms, Ch. 14.3, p. 390
-[^3]: Introduction to Algorithms, Ch. 14.3, p. 391
-[^4]: Introduction to Algorithms, Ch. 14.3, p. 392
+[^1]: Introduction to Algorithms, 4th ed., Ch. 14.1, p. 368
+[^2]: Introduction to Algorithms, 4th ed., Ch. 14.3, p. 390
+[^3]: Introduction to Algorithms, 4th ed., Ch. 14.3, p. 391
+[^4]: Introduction to Algorithms, 4th ed., Ch. 14.3, p. 392

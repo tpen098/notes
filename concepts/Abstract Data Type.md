@@ -15,4 +15,4 @@ An [Abstract Data Type](Abstract%20Data%20Type.md) is a [Set](Set.md) of Data [E
 > [!TLDR] TLDR
 > It is the conceptual model of a [Data Type](Data%20Type.md) that allows the discussion of data handling without directly considering the implementation, which is a [Data Structure](Data%20Structure.md).
 
-[^1]: Data Structures, Session 1.2, p. 4
+[^1]: Data Structures (Quiwa), Session 1.2, p. 4

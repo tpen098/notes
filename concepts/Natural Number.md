@@ -24,6 +24,6 @@ $$
 > [!warning] Convention
 > Some authors, including Introduction to Algorithms, start the natural numbers at zero, $\mathbb{N} = \{ 0, 1, 2, \dots \}$ [^1]
 
-[^1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, 4th ed., p. 1153
 
-[^2]: Precalculus - Mathematics for Calculus, p. 2
+[^2]: Precalculus: Mathematics for Calculus, p. 2

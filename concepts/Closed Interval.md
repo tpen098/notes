@@ -16,4 +16,4 @@ $$
 [a, b] = \{ x \in \mathbb{R}: a \leq x \leq b \}
 $$
 
-[^1]: Introduction to Algorithms, p. 1157
+[^1]: Introduction to Algorithms, 4th ed., p. 1157

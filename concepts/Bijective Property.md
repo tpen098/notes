@@ -14,4 +14,4 @@ A [Linear Mapping](Linear%20Mapping.md) $\Phi: V \to W$ has the [Bijective Prope
 
 $$\Psi = \Phi^{-1}$$
 
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

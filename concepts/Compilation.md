@@ -40,5 +40,5 @@ flowchart TD
 	J --> H
 ```
 
-[^1]: Concepts of Programming Languages, Ch. 1.7.1, p. 47
-[^2]: Concepts of Programming Languages, Ch. 1.7.1, Figure 1.3, pp. 48-49
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 1.7.1, p. 47
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 1.7.1, Figure 1.3, pp. 48-49
