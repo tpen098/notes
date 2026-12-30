@@ -100,7 +100,7 @@ case "${1:-help}" in
     echo "Backed up and verified: $copy" ;;
 
   setup)
-    if [ -d "$HOME/references" ] && [ ! -e references ]; then ln -s "$HOME/references" references; fi
+    if [ -d "$HOME/References" ] && [ ! -e references ]; then ln -s "$HOME/References" references; fi
     link="$HOME/.local/bin/$name"
     if [ -e "$link" ] && [ ! -L "$link" ]; then fail "$link already exists and is not this command"; fi
     mkdir -p "$HOME/.local/bin"; ln -sfn "$scripts/vault" "$link"
