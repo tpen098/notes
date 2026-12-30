@@ -68,7 +68,5 @@ $$
 = A E_{X}[x] + b
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, pp. 187-189, 194
 [^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, pp. 1192-1193

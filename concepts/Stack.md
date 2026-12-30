@@ -195,8 +195,6 @@ state "Element 2" as block02 {
 top --> 1
 ```
 
-## References
-
 [^1]: The Algorithm Design Manual, Ch. 3.2, p. 75
 [^2]: Data Structures, Session 4.2, p. 83
 [^3]: The Algorithm Design Manual, Ch. 3.1.2, p. 73

@@ -15,6 +15,4 @@ An [Implicit Heap-Dynamic Variable](Implicit%20Heap-Dynamic%20Variable.md) is bo
 > [!Example] Example
 > An example of an [Implicit Heap-Dynamic Variable](Implicit%20Heap-Dynamic%20Variable.md) is the array assignment `high = [1, 2, 3, 4]` that [Allocates](Allocation.md) memory without explicit instructions.
 
-## References
-
 [^1]: Concepts of Programming Languages, Ch. 5.4.3.4, p. 234

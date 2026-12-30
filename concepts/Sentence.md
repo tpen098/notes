@@ -14,6 +14,4 @@ date modified: 2026-08-16T17:31:47
 
 A [Sentence](Sentence.md) is a [String](String.md) $s$ of a [Language](Language.md) $L$. [^1]
 
-## References
-
 [^1]: Concepts of Programming Languages, Ch. 3, p. 135

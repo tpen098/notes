@@ -33,8 +33,6 @@ $$
 
 Assigning each point to its most probable cluster $\hat{z}_{n} = \arg\max_{k} r_{nk}$ is called hard clustering. [^3]
 
-## References
-
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 3.5.1, p. 97
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 3.5, p. 96
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 3.5.1, p. 98

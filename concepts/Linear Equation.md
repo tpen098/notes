@@ -18,6 +18,4 @@ $$
 a x + b = 0
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 46

@@ -50,8 +50,6 @@ $$
 
 Where the integrations are all over points in the range $X = \{ X_1,\dots, X_{n} \} \setminus \{ X_{i} \}$ where $X_{i} = x_{i}$
 
-## References
-
 [^1]: Mathematics for Machine Learning, p. 184
 [^2]: Applied Statistics and Probability for Engineers, p. 108
 [^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1192

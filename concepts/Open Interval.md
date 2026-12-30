@@ -16,6 +16,4 @@ $$
 (a, b) = \{ x \in \mathbb{R}: a \lt x \lt b \}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1157

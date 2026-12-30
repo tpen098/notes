@@ -25,8 +25,6 @@ where $F$ is any antiderivative of $f$ and $C$ is an arbitrary constant [^2]. Th
 
 An indefinite [Integral](Integral.md) is a family of [Functions](Function.md), whereas a [Definite Integral](Definite%20Integral.md) is a number [^4]
 
-## References
-
 [^1]: Calculus Volume 1, Ch. 4.10, p. 420
 [^2]: Calculus Volume 1, Ch. 4.10, p. 421
 [^3]: Calculus Volume 1, Ch. 4.10, p. 422

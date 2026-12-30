@@ -25,6 +25,4 @@ f(\theta) &
 \end{align}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, pp. 231-233

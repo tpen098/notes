@@ -36,6 +36,4 @@ $$
 f: m \lt n \implies f(m) \gt f(n)
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 63

@@ -22,7 +22,5 @@ P(a \leq X \leq b)
 f(x_{1}, \dots, x_{D}) \; dx_1 \dots dx_D
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, pp. 181-182
 [^2]: Applied Statistics and Probability for Engineers, p. 98

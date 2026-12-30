@@ -23,6 +23,4 @@ $$
 z \cdot \bar{z} = a^{2} + b^{2}
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 61

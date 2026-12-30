@@ -16,8 +16,6 @@ A [Data Type](Data%20Type.md) is a kind of data that [Variables](Variable.md) in
 
 In the C [Programming Language](Language.md), examples of [Data Types](Data%20Type.md) include `character`, `integer`, `floating point`, and `double floating point`. [^1]
 
-## References
-
 [^1]: Data Structures, Session 1.2, p. 3
 [^2]: Concepts of Programming Languages, Ch. 6.1, p. 260
 [^3]: Concepts of Programming Languages, Ch. 1.3.1.3, p. 35

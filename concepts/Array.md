@@ -51,8 +51,6 @@ Given the corresponding [Index](Pointer.md) of a [Record](Record.md), direct acc
 
 Rather than sequential integer [Indices](Pointer.md), values of other [Data Types](Data%20Type.md), called [Keys](Record.md), can be used to access an [Element](Set%20Membership.md). Such an [Associative Array](Associative%20Array.md) is an unordered collection of [Elements](Set%20Membership.md) indexed by an equal number of [Keys](Record.md), which must be stored with the values. Examples of this include hash maps or dictionaries [^4]
 
-## References
-
 [^1]: The Algorithm Design Manual, Ch. 3.1.1, p. 70
 [^2]: Introduction to Algorithms, Ch. 10.1.1, p. 252
 [^3]: Concepts of Programming Languages, Ch. 6.5, p. 274

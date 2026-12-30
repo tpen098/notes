@@ -85,8 +85,6 @@ $$
 \log_{b} a = \dfrac{1}{\log_{a} b}
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 334
 
 [^2]: Precalculus - Mathematics for Calculus, p. 348

@@ -16,6 +16,4 @@ $$
 \min_{\theta \in \mathbb{R}^d} c^{\top}\theta, A\theta \leq b
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, p. 239

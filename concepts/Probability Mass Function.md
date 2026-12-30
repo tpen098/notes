@@ -23,8 +23,6 @@ $$
 \end{align}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, p. 178
 [^2]: Applied Statistics and Probability for Engineers, p. 46
 [^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1191

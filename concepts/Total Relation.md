@@ -18,6 +18,4 @@ $$
 \forall a, b \in A: (a, b) \in R \text{ or } (b, a) \in R
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1160

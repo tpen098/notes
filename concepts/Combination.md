@@ -32,6 +32,4 @@ $$
 s = \frac{n!}{k!(n - k)!} = {n \choose k} = {n \choose n - k}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1180

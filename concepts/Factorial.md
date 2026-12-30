@@ -21,6 +21,4 @@ n \cdot (n-1)! & n \gt 0
 \end{cases}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 67

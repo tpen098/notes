@@ -24,8 +24,6 @@ A [Set](Set.md) with addition and multiplication operations that are both commut
 > [!NOTE] Non-commutative Operations
 > Not every operation is commutative. Products of [Linear Mappings](Linear%20Mapping.md) need not satisfy $ST = TS$ [^5], and [Matrix Multiplication](Matrix%20Multiplication.md) is not commutative: $AB$ is not necessarily equal to $BA$ even if both products are defined [^6]
 
-## References
-
 [^1]: Linear Algebra Done Right, Ch. 1A, p. 3
 [^2]: Linear Algebra Done Right, Ch. 1B, p. 12
 [^3]: Mathematics for Computer Science, Ch. 3.4, p. 59

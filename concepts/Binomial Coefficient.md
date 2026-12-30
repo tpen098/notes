@@ -18,6 +18,4 @@ $$
 {n \choose k} = {n \choose n - k} = \frac{n!}{k!(n - k)!}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, App. C.1, pp. 1180-1181

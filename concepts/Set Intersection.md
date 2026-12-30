@@ -84,6 +84,4 @@ $$
 \overline{B \cap C} = \bar{B} \cup \bar{C}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, pp. 1154-1156

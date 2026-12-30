@@ -90,6 +90,4 @@ $$
 - The [Inner Product](Inner%20Product.md) induces a [Norm](Norm.md) (but not vice versa)
 - Not all [Norms](Norm.md) can be written as an [Inner Product](Inner%20Product.md) (e.g. [Manhattan Norm](Manhattan%20Norm.md))
 
-## References
-
 [^1]: Mathematics for Machine Learning, Ch. 3, pp. 72-73

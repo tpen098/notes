@@ -18,6 +18,4 @@ $$
 r \to \frac{1}{r}
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 46

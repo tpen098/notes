@@ -21,6 +21,4 @@ $$
 > [!NOTE] Similarity with the Taylor Polynomial
 > The [Taylor Series](Taylor%20Series.md) has the same form as the [Taylor Polynomial](Taylor%20Polynomial.md) except it spans from $0$ to $\infty$ instead of up to only $n$.
 
-## References
-
 [^1]: Mathematics for Machine Learning, Ch. 5, pp. 142-143

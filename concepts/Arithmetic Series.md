@@ -22,6 +22,4 @@ S
 \end{align}
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 855

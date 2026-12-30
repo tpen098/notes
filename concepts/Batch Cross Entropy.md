@@ -33,8 +33,6 @@ $$
 > [!NOTE] Maximum Likelihood
 > Minimizing the batch cross entropy is therefore equivalent to [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) of the model's parameters. [^1] [^4]
 
-## References
-
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 10.3.2.1, p. 351
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 10.2.3.1, p. 342
 [^3]: Dive into Deep Learning, Ch. 25.1.3, p. 2560

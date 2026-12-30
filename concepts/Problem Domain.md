@@ -20,6 +20,4 @@ flowchart LR
 	SG1 --> SG2
 ```
 
-## References
-
 [^1]: Data Structures, Session 1.1, p. 2

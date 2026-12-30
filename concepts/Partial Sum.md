@@ -19,6 +19,4 @@ $$
 S_{n} = \sum_{i=1}^{n} f(i)
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 847
