@@ -11,9 +11,6 @@ configuration:
     - .obsidian
     # Repo tooling, not notes
     - lychee.toml
-    # Obsidian-only writing workflow; journal/ and reports/ are not in the repo
-    - maps/Writing Guide.md
-    - maps/Writing.base
   links:
     # Notes link with relative Markdown paths, which also work on GitHub
     markdownLinkResolution: relative
