@@ -30,4 +30,4 @@ Start from [Concept](templates/Concept.md), or [Theorem](templates/Theorem.md) f
 3. Check that every relative link points to a file. For larger changes, run `bash .publish/build.sh`.
 4. Open a pull request with one topic and one to three notes. Use commits such as `docs: add gradient clipping`, and list the sources in the description.
 
-Do not push to `master` or merge. Do not use a `maint/` branch, because those merge by themselves. Leave no AI attribution in commits, branches, pull requests or notes.
+Do not push to `master` or merge. Do not use a `maint/` branch, because those merge by themselves.
