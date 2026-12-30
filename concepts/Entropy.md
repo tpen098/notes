@@ -30,7 +30,7 @@ $$I(X, X) = H(X)$$
 
 ## Bounds in Variable Change
 
-Given a mapping of a discrete [Random Variable](Random%20Variable.md) $X$ to another [Random Variable](Random%20Variable.md) $Y = g(X)$, the [Entropy](Entropy.md) of $X$ is bound to be greater or equal to the [Entropy](Entropy.md) of $Y$
+Given a mapping of a discrete [Random Variable](Random%20Variable.md) $X$ to another [Random Variable](Random%20Variable.md) $Y = g(X)$, the [Entropy](Entropy.md) of $X$ is bound to be greater than or equal to the [Entropy](Entropy.md) of $Y$
 
 $$Y = g(X): H(Y) \leq H(X)$$
 

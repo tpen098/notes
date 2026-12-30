@@ -10,7 +10,7 @@ date modified: 2026-08-20T15:41:58
 
 ## Statement
 
-The [Gibbs’ Inequality](Gibbs%E2%80%99%20Inequality.md) notes that the [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) is always greater or equal to zero, with equality if and only if $P = Q$ [^1]
+The [Gibbs’ Inequality](Gibbs%E2%80%99%20Inequality.md) notes that the [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) is always greater than or equal to zero, with equality if and only if $P = Q$ [^1]
 
 $$
 D_{KL}(P \mid\mid Q) \geq 0
