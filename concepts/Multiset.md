@@ -14,6 +14,4 @@ date modified: 2026-08-16T16:29:45
 
 A [Multiset](Multiset.md) $\mathcal{M}$ is a variation of the [Set](Set.md) wherein [Elements](Set%20Membership.md) need not be distinct [^1]
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1153
+[^1]: Introduction to Algorithms, 4th ed., p. 1153

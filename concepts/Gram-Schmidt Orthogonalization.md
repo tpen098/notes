@@ -10,7 +10,7 @@ date modified: 2026-08-20T19:01:24
 
 ## Statement
 
-The [Gram-Schmidt Orthogonalization](Gram-Schmidt%20Orthogonalization.md) transforms any [Basis](Basis.md) $B = (b_1, \ldots, b_n)$ of an $n$-dimensional [Vector Space](Vector%20Space.md) $V$ into an [Orthogonal Basis](Orthogonal%20Basis.md) $U = (u_1, \ldots, u_n)$, which can be normalized into an [Orthonormal Basis](Orthonormal%20Basis.md), that [spans](Span.md) the same [Vector Space](Vector%20Space.md) $V$.
+The [Gram-Schmidt Orthogonalization](Gram-Schmidt%20Orthogonalization.md) transforms any [Basis](Basis.md) $B = (b_1, \ldots, b_n)$ of an $n$-dimensional [Vector Space](Vector%20Space.md) $V$ into an [Orthogonal Basis](Orthogonal%20Basis.md) $U = (u_1, \ldots, u_n)$, which can be normalized into an [Orthonormal Basis](Orthonormal%20Basis.md), that [spans](Span.md) the same [Vector Space](Vector%20Space.md) $V$. [^1]
 
 Each [Basis](Basis.md) vector $u_k$ is derived iteratively by subtracting from $b_k$ its [Projections](Projection.md) onto all previously established $u_1, \ldots, u_{k-1}$ (the sum of these projections equals the projection onto $span[u_1, \ldots, u_{k-1}]$ because the $u_i$ are [Orthogonal](Orthogonal.md)).
 
@@ -34,6 +34,4 @@ b_k - \sum_{i = 1}^{k-1}
 {u_i^{\top} u_i} u_i
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 89-90
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 89-90

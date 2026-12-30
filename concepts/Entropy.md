@@ -10,13 +10,13 @@ date modified: 2026-08-20T22:15:58
 
 ## Definition
 
-The [Shannon Information Content](Entropy.md) or [Measure of Uncertainty](Entropy.md) from an outcome $x$ of a [Random Variable](Random%20Variable.md) $X$ is defined as the following
+The [Shannon Information Content](Entropy.md) or [Measure of Uncertainty](Entropy.md) from an outcome $x$ of a [Random Variable](Random%20Variable.md) $X$ is defined as the following [^1]
 
 $$
 h(x) = -\log(P(x))
 $$
 
-The [Entropy](Entropy.md) of a discrete [Random Variable](Random%20Variable.md) $X$ is defined as the [Expected Value](Expected%20Value.md) of the information content over all outcomes $x \in X$ as shown in the following
+The [Entropy](Entropy.md) of a discrete [Random Variable](Random%20Variable.md) $X$ is defined as the [Expected Value](Expected%20Value.md) of the information content over all outcomes $x \in X$ as shown in the following [^2] [^1]
 
 $$
 H(X) = -\sum_{x \in X} P(x) \log{P(x)}
@@ -50,7 +50,6 @@ $$
 P(x) = \dfrac{1}{c(\bar{X})} \forall x \in \bar{X}: H(X) = \log{(c(\bar{X}))}
 $$
 
-## References
+[^1]: Information Theory, Inference, and Learning Algorithms, Ch. 2.4, p. 32
 
-1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. Information Theory, Inference, and Learning Algorithms, Ch. 2.4, p. 32
+[^2]: [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)

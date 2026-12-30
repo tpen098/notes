@@ -24,10 +24,8 @@ $$
 > [!NOTE] Nonlinear Encoders
 > Autoencoders replace the linear map with a nonlinear one, e.g. a neural network; a model with nonlinear encoder and decoder is strictly more powerful than PCA. [^2] [^5]
 
-## References
-
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2, p. 659
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 20.3, p. 679
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 20.1, p. 657
-[^4]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2.1, p. 660
-[^5]: Probabilistic Machine Learning - An Introduction, Ch. 20.3.1, p. 680
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2, p. 659
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 20.3, p. 679
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 20.1, p. 657
+[^4]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2.1, p. 660
+[^5]: Probabilistic Machine Learning: An Introduction, Ch. 20.3.1, p. 680

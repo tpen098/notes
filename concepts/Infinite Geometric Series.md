@@ -19,7 +19,5 @@ $$
 = \frac{a}{1 - r}
 $$
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, p. 863
-[^2]: Introduction to Algorithms, App. A.1, p. 1142
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 863
+[^2]: Introduction to Algorithms, 4th ed., App. A.1, p. 1142

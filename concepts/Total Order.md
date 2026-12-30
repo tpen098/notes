@@ -16,6 +16,4 @@ date modified: 2024-03-13T10:57:35
 
 A [Partial Order](Partial%20Order.md) that is a [Total Relation](Total%20Relation.md) is considered a [Total Order](Total%20Order.md) [^1]
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1160
+[^1]: Introduction to Algorithms, 4th ed., p. 1160

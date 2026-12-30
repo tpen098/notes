@@ -20,6 +20,4 @@ $$
 
 The [Powers](Exponent.md) must differ (and $a_{1}, a_{0} \neq 0$), otherwise the terms combine into a single [Monomial](Monomial.md)
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, p. 25
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 25

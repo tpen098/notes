@@ -79,6 +79,10 @@ case "${1:-help}" in
       fail "private folders are tracked in a public repository"
     fi
     python3 -I "$scripts/check-links.py" "$vault" || fail "fix the broken links above"
+    if [ -f "$scripts/check-sources.py" ] && [ -f references/references.bib ]; then
+      python3 -I "$scripts/check-sources.py" "$vault" references/references.bib ||
+        echo "Add the sources above in Zotero, or correct their names"
+    fi
     echo "OK: remote, privacy and links" ;;
 
   site)
@@ -90,12 +94,19 @@ case "${1:-help}" in
     target="$(cd "$target" && pwd -P)"
     case "$target/" in "$vault"/*) fail "choose a folder outside the vault" ;; esac
     copy="$target/$name-$(date +%Y-%m-%d-%H%M%S)"
-    rsync -a --exclude /references "$vault/" "$copy/"
-    [ -z "$(rsync -rcn --delete --exclude /references --out-format='%n' "$vault/" "$copy/")" ] || fail "copy differs from the vault, run it again: $copy"
+    if [ -d "$HOME/Zotero" ] && pgrep -xq zotero; then fail "quit Zotero first, its database is in use"; fi
+    # leave out the site build, which can be made again
+    skip=(--exclude /references --exclude /.publish/.cache --exclude /.publish/public)
+    rsync -a "${skip[@]}" "$vault/" "$copy/"
+    [ -z "$(rsync -rcn --delete "${skip[@]}" --out-format='%n' "$vault/" "$copy/")" ] || fail "copy differs from the vault, run it again: $copy"
     # references is a link to a shared folder, so copy the files behind it
     if [ -d references ]; then
       rsync -a references/ "$copy/references/"
       [ -z "$(rsync -rcn --delete --out-format='%n' references/ "$copy/references/")" ] || fail "references differ, run it again: $copy"
+    fi
+    if [ -d "$HOME/Zotero" ]; then
+      rsync -a "$HOME/Zotero/" "$copy-zotero/"
+      [ -z "$(rsync -rcn --delete --out-format='%n' "$HOME/Zotero/" "$copy-zotero/")" ] || fail "Zotero copy differs, run it again: $copy-zotero"
     fi
     echo "Backed up and verified: $copy" ;;
 

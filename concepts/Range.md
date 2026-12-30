@@ -21,6 +21,4 @@ f&: A \to B \\
 \end{align}
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1162
+[^1]: Introduction to Algorithms, 4th ed., p. 1162

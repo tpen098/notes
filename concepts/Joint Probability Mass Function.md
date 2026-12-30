@@ -50,7 +50,5 @@ y_{1} & y_{2} & \;\;\;\; \dots & y_{n} \\
 \end{matrix}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, pp. 177-178
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1191
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.3, p. 1191

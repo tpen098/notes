@@ -10,13 +10,13 @@ date modified: 2026-08-21T14:15:47
 
 ## Definition
 
-Given two [Random Variables](Random%20Variable.md) $X, Y$, the [Mutual Information](Mutual%20Information.md) measures the [Average](Mean.md) reduction in [Uncertainty](Entropy.md) about one of the [Random Variables](Random%20Variable.md) if the other is given. It is defined using the individual [Entropy](Entropy.md) of the first [Random Variable](Random%20Variable.md) minus the [Conditional Entropy](Conditional%20Entropy.md) given the second [Random Variable](Random%20Variable.md), defined as the following
+Given two [Random Variables](Random%20Variable.md) $X, Y$, the [Mutual Information](Mutual%20Information.md) measures the [Average](Mean.md) reduction in [Uncertainty](Entropy.md) about one of the [Random Variables](Random%20Variable.md) if the other is given. It is defined using the individual [Entropy](Entropy.md) of the first [Random Variable](Random%20Variable.md) minus the [Conditional Entropy](Conditional%20Entropy.md) given the second [Random Variable](Random%20Variable.md), defined as the following [^1] [^2] [^3]
 
 $$
 I(X;Y) = H(X) - H(X|Y) = H(Y) - H(Y|X) = I(Y;X)
 $$
 
-The symmetry $I(X;Y) = I(Y;X)$ follows from the chain rule of [Joint Entropy](Joint%20Entropy.md), $H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)$
+The symmetry $I(X;Y) = I(Y;X)$ follows from the chain rule of [Joint Entropy](Joint%20Entropy.md), $H(X, Y) = H(X) + H(Y|X) = H(Y) + H(X|Y)$ [^3]
 
 ## General Bounds
 
@@ -39,8 +39,8 @@ I(X;Y) = I(Y;X)
 \end{align}
 $$
 
-## References
+[^1]: [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
 
-1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. [_Introduction to Information Theory Part 2_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=twzLpppO6ug)
-3. Information Theory, Inference, and Learning Algorithms, Ch. 8.1, p. 139
+[^2]: [_Introduction to Information Theory Part 2_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=twzLpppO6ug)
+
+[^3]: Information Theory, Inference, and Learning Algorithms, Ch. 8.1, p. 139

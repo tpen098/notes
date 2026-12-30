@@ -18,6 +18,4 @@ $$
 A \subseteq \mathcal{S} \iff \forall a \in A: a \in \mathcal{S}
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1154
+[^1]: Introduction to Algorithms, 4th ed., p. 1154

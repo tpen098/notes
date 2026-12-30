@@ -16,6 +16,4 @@ $$
 \sin(x) = \sum_{k=0}^\infty(-1)^k \frac{1}{(2k+1)!}x^{2k+1}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, Ch. 5, p. 145

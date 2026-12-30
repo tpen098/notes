@@ -12,7 +12,7 @@ date modified: 2026-08-21T15:46:33
 
 ## Motivation
 
-The [Principal Component Analysis](Principal%20Component%20Analysis.md) is an [Algorithm](Algorithm.md) for determining a [Low-Dimensional Encoding](Low-Dimensional%20Encoding.md) and [Low-Dimensional Decoding](Low-Dimensional%20Decoding.md) of a given [Dataset](Dataset.md) mainly focusing on the [Model Input](Model%20Input.md) $\mathcal{X} = \{ x_{1}, \dots, x_{N} \}, x_{n} \in \mathbb{R}^{D}$, with zero [Mean](Mean.md) $\mu = 0$ and a [Covariance Matrix](Covariance.md) as shown
+The [Principal Component Analysis](Principal%20Component%20Analysis.md) is an [Algorithm](Algorithm.md) for determining a [Low-Dimensional Encoding](Low-Dimensional%20Encoding.md) and [Low-Dimensional Decoding](Low-Dimensional%20Decoding.md) of a given [Dataset](Dataset.md) mainly focusing on the [Model Input](Model%20Input.md) $\mathcal{X} = \{ x_{1}, \dots, x_{N} \}, x_{n} \in \mathbb{R}^{D}$, with zero [Mean](Mean.md) $\mu = 0$ and a [Covariance Matrix](Covariance.md) as shown [^1]
 
 $$
 S
@@ -63,6 +63,4 @@ $$
 \tilde{x}_{n} = \tilde{x}_{norm}\sigma + \mu
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 10, pp. 336-337
+[^1]: Mathematics for Machine Learning, Ch. 10, pp. 336-337

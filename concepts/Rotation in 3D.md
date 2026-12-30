@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:45:14
 
 ## Statement
 
-With respect to the following standard [Basis](Basis.md)
+With respect to the following standard [Basis](Basis.md) [^1]
 
 $$
 \left \{
@@ -83,6 +83,4 @@ $$
 > [!warning]
 > Unlike rotations in $\mathbb{R}^2$, rotations about different axes in $\mathbb{R}^3$ do not commute, so mind the order of operation.
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 91-93
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 91-93

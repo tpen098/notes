@@ -19,6 +19,4 @@ The [Numeric Type](Numeric%20Type.md) is a [Primitive Data Type](Primitive%20Dat
 > [!NOTE]
 > The most common primitive numeric [Data Type](Data%20Type.md) is the [Integer](Integer.md) type
 
-## References
-
-[^1]: Concepts of Programming Languages, Ch. 6.2.1, pp. 262 - 264
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 6.2.1, pp. 262-264

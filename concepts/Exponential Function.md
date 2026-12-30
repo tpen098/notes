@@ -23,6 +23,4 @@ $$
 > f(x) = e^{x}
 > $$
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, pp. 331, 339
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 331, 339

@@ -12,7 +12,7 @@ date modified: 2026-08-16T15:55:47
 
 ## Automorphism
 
-An [Automorphism](Automorphism.md) is an [Endomorphism](Endomorphism.md) that has the [Bijective Property](Bijective%20Property.md)
+An [Automorphism](Automorphism.md) is an [Endomorphism](Endomorphism.md) that has the [Bijective Property](Bijective%20Property.md) [^1]
 
 $$
 \Phi: V \rightarrow V
@@ -24,6 +24,4 @@ $$
 V \rightarrow V, x \mapsto x
 $$
 
-## References
-
-1. Mathematics for Machine Learning, ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

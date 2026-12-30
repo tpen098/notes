@@ -20,6 +20,4 @@ $$
 \lim_{ n \to \infty } S_{n} = c
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, App. A.1, p. 1140
+[^1]: Introduction to Algorithms, 4th ed., App. A.1, p. 1140

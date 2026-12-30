@@ -28,7 +28,7 @@ Run these from any folder. `notes setup` installs the command, and `scripts/vaul
 | `notes sync` | Pulls and pushes without committing |
 | `notes pr "title" ["details"]` | Puts the changes on a branch and opens a pull request |
 | `notes prs` | Lists open pull requests |
-| `notes check` | Checks the remote, privacy and links |
+| `notes check` | Checks the remote, privacy, links and source names |
 | `notes links` | Lists broken links between notes |
 | `notes site` | Builds the site locally |
 | `notes backup /Volumes/Drive` | Copies the vault to a drive and verifies it |

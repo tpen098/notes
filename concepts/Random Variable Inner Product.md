@@ -10,12 +10,10 @@ date modified: 2026-08-21T14:40:14
 
 ## Definition
 
-Given two [Random Variables](Random%20Variable.md), $X, Y$ both having zero [Means](Mean.md), the [Inner Product](Inner%20Product.md) of the two [Random Variables](Random%20Variable.md) can be defined as their [Covariance](Covariance.md)
+Given two [Random Variables](Random%20Variable.md), $X, Y$ both having zero [Means](Mean.md), the [Inner Product](Inner%20Product.md) of the two [Random Variables](Random%20Variable.md) can be defined as their [Covariance](Covariance.md) [^1]
 
 $$
 \langle X, Y \rangle := Cov[x, y]
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 195-196
+[^1]: Mathematics for Machine Learning, pp. 195-196

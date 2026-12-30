@@ -16,8 +16,6 @@ A [Contiguous Data Structure](Contiguous%20Data%20Structure.md) is a [Data Struc
 | --------- | --------- | --------- | --------- | --------- | ---- |
 | Address 1 | Address 2 | Address 3 | Address 4 | Address 5 | ...  |
 
-## References
+[^1]: The Algorithm Design Manual, 3rd ed., Ch. 3.1, pp. 69-70
 
-[^1]: The Algorithm Design Manual, Ch. 3.1, pp. 69-70
-
-[^2]: Data Structures, Session 1.4.1, p. 8
+[^2]: Data Structures (Quiwa), Session 1.4.1, p. 8

@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:34:59
 
 ## Definition
 
-The [Partial Derivative](Partial%20Derivative.md) of the composition of two differentiable [Functions](Function.md) is defined as the following.
+The [Partial Derivative](Partial%20Derivative.md) of the composition of two differentiable [Functions](Function.md) is defined as the following. [^1]
 
 $$
 \frac{ \partial g(f(x)) }{ \partial x }
@@ -28,6 +28,4 @@ $$
 > = g'(f(x)) f'(x)
 > $$
 
-## References
-
-1. Mathematics for Machine Learning, ch. 5, pp. 143-145
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 143-145

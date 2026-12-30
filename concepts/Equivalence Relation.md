@@ -17,6 +17,4 @@ A [Binary Relation](Binary%20Relation.md) is an [Equivalence Relation](Equivalen
 > [!example]
 > An example of an [Equivalence Relation](Equivalence%20Relation.md) is the operator $=$ (by elimination from the [Symmetric Relation](Symmetric%20Relation.md))
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1159
+[^1]: Introduction to Algorithms, 4th ed., p. 1159

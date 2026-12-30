@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:17:56
 
 ## Definition
 
-Consider a [Basis](Basis.md) $\{ b_1, \ldots, b_n \}$ of an $n$-dimensional [Vector Space](Vector%20Space.md) $V$. If the order of the [Basis](Basis.md) is important then it can be written as an $n$-tuple called the [Ordered Bases](Ordered%20Basis.md) of $V$
+Consider a [Basis](Basis.md) $\{ b_1, \ldots, b_n \}$ of an $n$-dimensional [Vector Space](Vector%20Space.md) $V$. If the order of the [Basis](Basis.md) is important then it can be written as an $n$-tuple called the [Ordered Bases](Ordered%20Basis.md) of $V$ [^1]
 
 $$
 B = ( b_1, \ldots, b_n )
@@ -42,6 +42,4 @@ $$
 > [!NOTE] Coordinate System
 > A basis effectively defines a coordinate system
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 44-47, 50-51
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 44-47, 50-51

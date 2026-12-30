@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:20:19
 
 ## Condition
 
-A [Square Matrix](Square%20Matrix.md) is an [Orthogonal Matrix](Orthogonal%20Matrix.md) if and only if its columns are [Orthonormal](Orthonormal.md)
+A [Square Matrix](Square%20Matrix.md) is an [Orthogonal Matrix](Orthogonal%20Matrix.md) if and only if its columns are [Orthonormal](Orthonormal.md) [^1]
 
 $$
 A A^{\top} = I = A^{\top} A
@@ -63,6 +63,4 @@ $$
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.3, p. 78
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 78

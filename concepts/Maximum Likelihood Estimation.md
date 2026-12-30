@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:06:01
 
 ## Definition
 
-Given the [Conditional Probability Mass Function](Conditional%20Probability%20Mass%20Function.md) or the likelihood function $p(x|\theta)$ that represents the probability of $x$ in an [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md) given parameters $\theta$, the [Negative-Log Likelihood Function](Maximum%20Likelihood%20Estimation.md) is given by
+Given the [Conditional Probability Mass Function](Conditional%20Probability%20Mass%20Function.md) or the likelihood function $p(x|\theta)$ that represents the probability of $x$ in an [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md) given parameters $\theta$, the [Negative-Log Likelihood Function](Maximum%20Likelihood%20Estimation.md) is given by [^1]
 
 $$
 \mathcal{L}_{x}(\theta) = - \log(p(x|\theta))
@@ -33,6 +33,4 @@ The likelihood of parameters $\theta$ fitting data $x$ is at its peak when the [
 
 Conversely, the likelihood is at its worst when the negative-log is at its maximum $\mathcal{L} = -\log(p(x|\theta) = 0) \to \infty$.
 
-## References
-
-1. Mathematics for Machine Learning, pp. 265-266
+[^1]: Mathematics for Machine Learning, pp. 265-266

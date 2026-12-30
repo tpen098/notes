@@ -12,6 +12,4 @@ date modified: 2026-09-30T23:08:21
 
 A [Subrange](Subrange.md) is a contiguous subsequence of an [Ordinal Type](User-Defined%20Ordinal%20Type.md), specified by giving its least and greatest element, e.g. the Ada declaration `type Digit_Type is range 0..9;` [^1]
 
-## References
-
-[^1]: Programming Languages- Principles and Practice, Ch. 8.2, pp. 333-334
+[^1]: Programming Languages: Principles and Practice, 3rd ed., Ch. 8.2, pp. 333-334

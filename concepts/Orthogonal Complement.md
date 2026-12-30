@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:19:35
 
 ## Statement
 
-Consider a $D$-dimensional [Vector Space](Vector%20Space.md) $V$ and an $M$-dimensional [Vector Subspace](Vector%20Subspace.md) $U \subseteq V$.
+Consider a $D$-dimensional [Vector Space](Vector%20Space.md) $V$ and an $M$-dimensional [Vector Subspace](Vector%20Subspace.md) $U \subseteq V$. [^1]
 
 The [Orthogonal Complement](Orthogonal%20Complement.md) of $U$, denoted as $U^{\perp}$ is a $(D-M)$-dimensional subspace of $V$ that contains all vectors in $V$ that are [Orthogonal](Orthogonal.md) to every vector in $U$.
 
@@ -26,6 +26,4 @@ x
 \lambda_m, \psi_j \in \mathbb{R}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 79-80
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 79-80

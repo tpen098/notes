@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:43:23
 
 ## Statement
 
-[Regularization](Regularization.md) can be applied to the [Least-Squares Problem](Least-Squares%20Problem.md) by adding a [Penalty Term](Regularization.md) as shown in the following
+[Regularization](Regularization.md) can be applied to the [Least-Squares Problem](Least-Squares%20Problem.md) by adding a [Penalty Term](Regularization.md) as shown in the following [^1]
 
 $$
 \min_{\theta \in \mathbb{R}^D}
@@ -20,6 +20,4 @@ $$
 
 This [weight penalty](Weight%20Penalty%20Regularization.md) penalizes large parameter values which often increase during overfitting
 
-## References
-
-1. Mathematics for Machine Learning, pp. 262-263
+[^1]: Mathematics for Machine Learning, pp. 262-263

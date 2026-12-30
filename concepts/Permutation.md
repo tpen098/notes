@@ -38,6 +38,4 @@ $$
 p = \frac{n!}{(n - k)!}
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, pp. 1179-1180
+[^1]: Introduction to Algorithms, 4th ed., pp. 1179-1180

@@ -18,6 +18,4 @@ $$
 
 Meaning any [Vector](Vector%20Space.md) in $\mathcal{W}$ can be reached from $\mathcal{V}$ [^1]
 
-## References
-
-[^1]: Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

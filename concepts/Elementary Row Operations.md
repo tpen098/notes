@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:25:05
 
 ## Matrix Invariance
 
-Applying an [Elementary Row Operation](Elementary%20Row%20Operations.md) to the augmented [matrix](Matrix.md) of a [Linear System](Linear%20System.md) produces an equivalent system, i.e. one with the same solution set as the original system of equations
+Applying an [Elementary Row Operation](Elementary%20Row%20Operations.md) to the augmented [matrix](Matrix.md) of a [Linear System](Linear%20System.md) produces an equivalent system, i.e. one with the same solution set as the original system of equations [^1]
 
 ## Interchange Any Rows
 
@@ -69,6 +69,4 @@ $$
 \end{align*}
 $$
 
-## References
-
-1. Elementary Linear Algebra, Ch. 1 pp. 15-18
+[^1]: Elementary Linear Algebra, Ch. 1, pp. 15-18

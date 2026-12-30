@@ -10,7 +10,7 @@ date modified: 2026-08-23T11:50:31
 
 ## Definition
 
-The [Dimension](Dimension.md) is the number of [basis](Basis.md) vectors of a finite-dimensional [Vector Space](Vector%20Space.md) $V$
+The [Dimension](Dimension.md) is the number of [basis](Basis.md) vectors of a finite-dimensional [Vector Space](Vector%20Space.md) $V$ [^1]
 
 $$ dim(V) $$
 
@@ -18,6 +18,4 @@ $$ dim(V) $$
 
 If $U$ is a [Vector Subspace](Vector%20Subspace.md) of $V$ then $dim(U) \leq dim(V)$ and $dim(U) = dim(V)$ if and only if $U = V$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 45-46
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 45-46

@@ -27,6 +27,4 @@ Writes specialized [Database Applications](Database%20Application.md) that do no
 > [!NOTE]
 > This category comes from earlier editions of Database System Concepts; the 7th edition (p. 24) says there are four types but lists only the three above.
 
-## References
-
-[^1]: Database System Concepts, Ch. 1.8.1, p. 24
+[^1]: Database System Concepts, 7th ed., Ch. 1.8.1, p. 24

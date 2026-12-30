@@ -13,7 +13,7 @@ date modified: 2026-08-16T23:02:43
 
 ## Definition
 
-Considering [Bayes' Theorem](Bayes%27%20Theorem.md). The _posterior_ is the component $p(y|x)$, the _likelihood_ is the component $p(x|y)$, the _prior_ is the component $p(y)$, and the component $p(x)$ is the evidence
+Considering [Bayes' Theorem](Bayes%27%20Theorem.md). The _posterior_ is the component $p(y|x)$, the _likelihood_ is the component $p(x|y)$, the _prior_ is the component $p(y)$, and the component $p(x)$ is the evidence [^1]
 
 $$
 p(y|x) = \dfrac{p(x|y)p(y)}{p(x)}
@@ -32,6 +32,4 @@ A _prior_ is a [Conjugate](Conjugate%20Prior.md) for the _likelihood_ if it has 
 | [Binomial Distribution](Binomial%20Distribution.md)  | [Beta Distribution](Beta%20Distribution.md)     | [Beta Distribution](Beta%20Distribution.md) ([derivation](Beta-Binomial%20Conjugacy.md))     |
 | [Gaussian Distribution](Gaussian%20Distribution.md) (known variance)  | [Gaussian Distribution](Gaussian%20Distribution.md) (on the mean) | [Gaussian Distribution](Gaussian%20Distribution.md) |
 
-## References
-
-1. Mathematics for Machine Learning, pp. 208-210
+[^1]: Mathematics for Machine Learning, pp. 208-210

@@ -23,6 +23,4 @@ $$
 > [!warning] Not Associative
 > Unlike [Set Union](Set%20Union.md) and [Set Intersection](Set%20Intersection.md), the [Set Difference](Set%20Difference.md) is neither commutative nor associative. For example, with $A = B = C = \{ 1 \}$, $(A - B) - C = \emptyset$ but $A - (B - C) = \{ 1 \}$
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1154
+[^1]: Introduction to Algorithms, 4th ed., p. 1154

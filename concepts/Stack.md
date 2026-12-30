@@ -195,10 +195,8 @@ state "Element 2" as block02 {
 top --> 1
 ```
 
-## References
-
-[^1]: The Algorithm Design Manual, Ch. 3.2, p. 75
-[^2]: Data Structures, Session 4.2, p. 83
-[^3]: The Algorithm Design Manual, Ch. 3.1.2, p. 73
-[^4]: The Algorithm Design Manual, Ch. 3.2, p. 76
-[^5]: Introduction to Algorithms, Ch. 10.1.3, pp. 254-255
+[^1]: The Algorithm Design Manual, 3rd ed., Ch. 3.2, p. 75
+[^2]: Data Structures (Quiwa), Session 4.2, p. 83
+[^3]: The Algorithm Design Manual, 3rd ed., Ch. 3.1.2, p. 73
+[^4]: The Algorithm Design Manual, 3rd ed., Ch. 3.2, p. 76
+[^5]: Introduction to Algorithms, 4th ed., Ch. 10.1.3, pp. 254-255

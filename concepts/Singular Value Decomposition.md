@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:54:56
 
 ## Statement
 
-Let $A \in \mathbb{R}^{m \times n}$ be a [Matrix](Matrix.md) of [Rank](Rank.md) $r \in [0, min(m, n)]$. The [Singular Value Decomposition](Singular%20Value%20Decomposition.md) is a decomposition with an [Orthogonal Matrix](Orthogonal%20Matrix.md) $U \in \mathbb{R}^{m \times m}$, [Orthogonal Matrix](Orthogonal%20Matrix.md) $V \in \mathbb{R}^{n \times n}$ and [Singular Value Matrix](Singular%20Value%20Matrix.md) $\Sigma \in \mathbb{R}^{m \times n}$,
+Let $A \in \mathbb{R}^{m \times n}$ be a [Matrix](Matrix.md) of [Rank](Rank.md) $r \in [0, min(m, n)]$. The [Singular Value Decomposition](Singular%20Value%20Decomposition.md) is a decomposition with an [Orthogonal Matrix](Orthogonal%20Matrix.md) $U \in \mathbb{R}^{m \times m}$, [Orthogonal Matrix](Orthogonal%20Matrix.md) $V \in \mathbb{R}^{n \times n}$ and [Singular Value Matrix](Singular%20Value%20Matrix.md) $\Sigma \in \mathbb{R}^{m \times n}$, [^1]
 
 $$
 A = U \Sigma V^{\top}
@@ -35,6 +35,4 @@ For $m \geq n$, a variant to the [Singular Value Decomposition](Singular%20Value
 - This alters [Solving for Singular Value Decomposition](Solving%20for%20Singular%20Value%20Decomposition.md) but the mathematical structure is the same for the normal form
 - This makes the [Singular Value Matrix](Singular%20Value%20Matrix.md) a [Diagonal Matrix](Diagonal%20Matrix.md) for convenience.
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, pp. 119-129
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 119-129

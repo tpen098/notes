@@ -12,6 +12,4 @@ date modified: 2026-09-30T23:18:15
 
 The [Reference Data Type](Reference%20Data%20Type.md) is a [Data Type](Data%20Type.md) that refers to an object or value directly in memory (whereas the [Pointer](Pointer.md) purely points to an address) [^1]
 
-## References
-
-[^1]: Concepts of Programming Languages, Ch. 6.11.5, p. 304
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 6.11.5, p. 304

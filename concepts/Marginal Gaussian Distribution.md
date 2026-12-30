@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:23:20
 
 ## Definition
 
-Given a [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) of two [Random Variables](Random%20Variable.md) $X, Y$, the [Marginal Gaussian Distribution](Marginal%20Gaussian%20Distribution.md) can be computed by applying the [Sum Rule](Sum%20Rule.md) as shown in the following
+Given a [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) of two [Random Variables](Random%20Variable.md) $X, Y$, the [Marginal Gaussian Distribution](Marginal%20Gaussian%20Distribution.md) can be computed by applying the [Sum Rule](Sum%20Rule.md) as shown in the following [^1]
 
 $$
 \begin{align}
@@ -24,6 +24,4 @@ p(y) &
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 199-200
+[^1]: Mathematics for Machine Learning, pp. 199-200

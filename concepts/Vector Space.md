@@ -10,7 +10,7 @@ date modified: 2026-08-21T15:43:07
 
 ## Conditions
 
-A real-valued vector space $V = (\mathcal{V}, +, \cdot)$ is a set $\mathcal{V}$ with two operations (inner and outer operations respectively)
+A real-valued vector space $V = (\mathcal{V}, +, \cdot)$ is a set $\mathcal{V}$ with two operations (inner and outer operations respectively) [^1]
 
 $$
 \begin{align}
@@ -57,6 +57,4 @@ $$
 1. $\mathcal{V} = \mathbb{R}^n, n\in \mathbb{N}$ is a vector space with component wise addition and scaling
 2. $\mathcal{V} = \mathbb{R}^{(m \times n)}, m, n \in \mathbb{N}$ is a vector space with [Matrix Addition](Matrix%20Addition.md) and [Matrix Scaling](Matrix%20Scaling.md)
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 37-38
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 37-38

@@ -97,7 +97,5 @@ $$
 n \in \mathbb{Z}^+
 $$
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, pp. 898, 903
-[^2]: Precalculus - Mathematics for Calculus, pp. 906-907
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 898, 903
+[^2]: Precalculus: Mathematics for Calculus, 8th ed., pp. 906-907

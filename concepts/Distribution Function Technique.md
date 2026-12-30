@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:45:49
 
 ## Algorithm
 
-1. Establish the definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) for the [Random Variable](Random%20Variable.md) of interest $Y$ related to the initial [Random Variable](Random%20Variable.md) $X$
+1. Establish the definition of the [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md) for the [Random Variable](Random%20Variable.md) of interest $Y$ related to the initial [Random Variable](Random%20Variable.md) $X$ [^1]
 
 $$
 F_{Y}(y) = P(Y \leq y)
@@ -66,6 +66,4 @@ f(y)
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 215-221
+[^1]: Mathematics for Machine Learning, pp. 215-221

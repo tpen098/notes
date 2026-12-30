@@ -30,10 +30,8 @@ It can be thought of as a "soft" version of the Heaviside step function $H(x) = 
 > [!NOTE] Use in Machine Learning
 > In binary classification, the sigmoid turns an unconstrained score (logit) $a$ into the parameter $\sigma(a)$ of a [Bernoulli Distribution](Bernoulli%20Distribution.md), and as the [Sigmoid Activation Function](Sigmoid%20Activation%20Function.md) it is used as an [Activation Function](Activation%20Function.md). [^1] [^5]
 
-## References
-
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, pp. 51-52
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, p. 52
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 2.4.2, p. 51
-[^4]: Probabilistic Machine Learning - An Introduction, Ch. 13.4.3, p. 448
-[^5]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.3, p. 429
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 2.4.2, pp. 51-52
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 2.4.2, p. 52
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 2.4.2, p. 51
+[^4]: Probabilistic Machine Learning: An Introduction, Ch. 13.4.3, p. 448
+[^5]: Probabilistic Machine Learning: An Introduction, Ch. 13.2.3, p. 429

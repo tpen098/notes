@@ -16,6 +16,4 @@ $$
 \min_{\theta} f(\theta)
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, pp. 227, 233

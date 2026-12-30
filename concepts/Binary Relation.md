@@ -17,6 +17,4 @@ A [Binary Relation](Binary%20Relation.md) $R$ on two [Sets](Set.md) $A, B$ is a 
 > [!NOTE] Notation
 > Given a [Tuple](Tuple.md) $(a, b)$ and [Binary Relation](Binary%20Relation.md) $R$, the [Set Containment](Set%20Membership.md) $(a, b) \in R$ can also be written as $a \; R \; b$
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1158
+[^1]: Introduction to Algorithms, 4th ed., p. 1158

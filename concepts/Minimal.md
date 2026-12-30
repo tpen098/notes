@@ -10,8 +10,6 @@ date modified: 2026-08-21T14:08:51
 
 ## Definition
 
-Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a [Generating Set](Generating%20Set.md) $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The generating set is considered [Minimal](Minimal.md) if there exists no smaller set $\tilde{\mathcal{A}} \subsetneq \mathcal{A} \subseteq \mathcal{V}$ that spans $V$
+Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a [Generating Set](Generating%20Set.md) $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The generating set is considered [Minimal](Minimal.md) if there exists no smaller set $\tilde{\mathcal{A}} \subsetneq \mathcal{A} \subseteq \mathcal{V}$ that spans $V$ [^1]
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, p. 44
+[^1]: Mathematics for Machine Learning, Ch. 2, p. 44

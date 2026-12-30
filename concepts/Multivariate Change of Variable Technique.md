@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:13:57
 
 ## Probability Density Function
 
-Let $f(x)$ be the [Probability Density Function](Probability%20Density%20Function.md) of a multivariate, continuous [Random Variable](Random%20Variable.md) $X$. If the vector-valued [Function](Function.md) $y=U(x)$ is differentiable and invertible for all values of $x$, then for corresponding values of $y$, the [Probability Density Function](Probability%20Density%20Function.md) $Y = U(X)$ is given as the following
+Let $f(x)$ be the [Probability Density Function](Probability%20Density%20Function.md) of a multivariate, continuous [Random Variable](Random%20Variable.md) $X$. If the vector-valued [Function](Function.md) $y=U(x)$ is differentiable and invertible for all values of $x$, then for corresponding values of $y$, the [Probability Density Function](Probability%20Density%20Function.md) $Y = U(X)$ is given as the following [^1]
 
 $$
 f(y) =
@@ -96,6 +96,4 @@ f(y)
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 219-221
+[^1]: Mathematics for Machine Learning, pp. 219-221

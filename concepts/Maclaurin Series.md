@@ -10,12 +10,10 @@ date modified: 2026-08-21T10:21:54
 
 ## Definition
 
-The [Maclaurin Series](Maclaurin%20Series.md) is a special instance of the [Taylor Series](Taylor%20Series.md) wherein $x_0 = 0$.
+The [Maclaurin Series](Maclaurin%20Series.md) is a special instance of the [Taylor Series](Taylor%20Series.md) wherein $x_0 = 0$. [^1]
 
 $$
 M_{{\infty}}(x) := \sum_{k=0}^{\infty}\frac{f^{(k)}(0)}{k!}(x)^k
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, p. 143
+[^1]: Mathematics for Machine Learning, Ch. 5, p. 143

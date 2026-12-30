@@ -10,7 +10,7 @@ date modified: 2026-08-16T22:58:52
 
 ## Definition
 
-Given [Random Variables](Random%20Variable.md) $X, Y$, the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) $F_{X|Y}(x|y)$ is the [Probability](Probability.md) of $X \le x$ given that $Y = y$ is observed. For continuous $X, Y$ it is obtained by integrating the [Conditional Probability Density Function](Conditional%20Probability%20Density%20Function.md) $p(x|y) = \frac{p(x, y)}{p(y)}$ (for $p(y) > 0$)
+Given [Random Variables](Random%20Variable.md) $X, Y$, the [Conditional Cumulative Distribution Function](Conditional%20Cumulative%20Distribution%20Function.md) $F_{X|Y}(x|y)$ is the [Probability](Probability.md) of $X \le x$ given that $Y = y$ is observed. For continuous $X, Y$ it is obtained by integrating the [Conditional Probability Density Function](Conditional%20Probability%20Density%20Function.md) $p(x|y) = \frac{p(x, y)}{p(y)}$ (for $p(y) > 0$) [^1]
 
 $$
 F_{X|Y}(x|y) = P(X \leq x | Y = y) = \int_{-\infty}^{x} p(t|y) \, dt
@@ -21,6 +21,4 @@ $$
 >
 > $$P(X \leq x | Y \leq y) = \frac{F_{X, Y}(x, y)}{F_{Y}(y)} \neq F_{X|Y}(x|y) \text{ in general}$$
 
-## References
-
-1. Introduction to Mathematical Statistics, pp. 94-95
+[^1]: Introduction to Mathematical Statistics, pp. 94-95

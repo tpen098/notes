@@ -15,6 +15,4 @@ The [Data-Definition Language](Data-Definition%20Language.md) is provided by the
 > [!note]
 > Often, the [Data-Definition Language](Data-Definition%20Language.md) and [Data-Manipulation Language](Data-Manipulation%20Language.md) are not two separate [Languages](Language.md). They instead form a single [Database](Database.md) [Language](Language.md). [^1]
 
-## References
-
-[^1]: Database System Concepts, Ch. 1.4.1, p. 13
+[^1]: Database System Concepts, 7th ed., Ch. 1.4.1, p. 13

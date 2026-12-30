@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:22:37
 
 ## Non-Featured Model Representation
 
-The goal of [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) is to find parameters $\theta$ of a [Function](Function.md) [Model](Machine%20Learning%20Model.md) $f$ that maps the [Domain](Domain.md) $x \in \mathbb{R}^D$ to [Codomain](Codomain.md) $f(x) \in \mathbb{R}$ assuming a [Dataset](Dataset.md) wherein $y_{n} = f(x_{n}) + \epsilon$. The $\epsilon$ term is a [IID](Independent%20and%20Identically%20Distributed.md) [Random Variable](Random%20Variable.md) that describes the measurement noise and potentially unmodelled processes.
+The goal of [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) is to find parameters $\theta$ of a [Function](Function.md) [Model](Machine%20Learning%20Model.md) $f$ that maps the [Domain](Domain.md) $x \in \mathbb{R}^D$ to [Codomain](Codomain.md) $f(x) \in \mathbb{R}$ assuming a [Dataset](Dataset.md) wherein $y_{n} = f(x_{n}) + \epsilon$. The $\epsilon$ term is a [IID](Independent%20and%20Identically%20Distributed.md) [Random Variable](Random%20Variable.md) that describes the measurement noise and potentially unmodelled processes. [^1]
 
 $$
 y = f(x) + \epsilon
@@ -87,6 +87,4 @@ $$
 
 The parameter vector $\theta$ that best approximates the [Model](Machine%20Learning%20Model.md) or provides the [Model](Machine%20Learning%20Model.md) [Codomain](Codomain.md) with minimal [Loss](Loss%20Function.md) is determined via [Unconstrained Optimization](Unconstrained%20Optimization.md) or [Constrained Optimization](Constrained%20Optimization.md) techniques on Statistical Learning Theories
 
-## References
-
-1. Mathematics for Machine Learning, pp. 289-315
+[^1]: Mathematics for Machine Learning, pp. 289-315

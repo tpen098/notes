@@ -53,6 +53,4 @@ flowchart TD
 	app1 -- network --- app2	
 ```
 
-## References
-
-[^1]: Database System Concepts, Ch. 1.7, p. 23
+[^1]: Database System Concepts, 7th ed., Ch. 1.7, p. 23

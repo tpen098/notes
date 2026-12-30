@@ -10,7 +10,7 @@ date modified: 2026-08-21T13:24:12
 
 ## Recursive Definition Using Cofactor or Laplace Expansion
 
-Let $A$ be a [Square Matrix](Square%20Matrix.md). The [Matrix Determinant](Matrix%20Determinant.md) of $A$ is recursively defined as the following
+Let $A$ be a [Square Matrix](Square%20Matrix.md). The [Matrix Determinant](Matrix%20Determinant.md) of $A$ is recursively defined as the following [^1] [^2] [^3]
 
 $$
 		det(A) = |A| = \sum_{j=1}^n (-1)^{(1+j)} a_{1j} M_{1j}
@@ -110,7 +110,7 @@ $$ det(B) = det(A) $$
 
 ## Laplace Expansion Theorem
 
-The [Determinant](Matrix%20Determinant.md) can be computed using any row or column (as opposed to just using the first row in the previous examples)
+The [Determinant](Matrix%20Determinant.md) can be computed using any row or column (as opposed to just using the first row in the previous examples) [^2]
 
 $$
 \begin{align}
@@ -204,14 +204,14 @@ $$
 
 ## Definition Using Eigenvalues
 
-The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following.
+The [Determinant](Matrix%20Determinant.md) of a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ equals the product of its [Eigenvalues](Eigenvalue%20Equation.md) $\lambda_i \in \mathbb{C}$, repeated according to their algebraic multiplicity, as shown in the following. [^2]
 
 $$
 det(A) = \prod_{i=1}^{n}\lambda_i
 $$
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 3, pp. 122-148
 
-1. Elementary Linear Algebra, Ch. 3, pp. 122-148
-2. Mathematics for Machine Learning, Ch. 4.1, pp. 99, 102, 112
-3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1221
+[^2]: Mathematics for Machine Learning, Ch. 4.1, pp. 99, 102, 112
+
+[^3]: Introduction to Algorithms, 4th ed., Appendix D.2, p. 1221

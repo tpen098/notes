@@ -25,6 +25,4 @@ A = \begin{bmatrix}
 	\in \mathbb{R}^{n \times n}
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1215
+[^1]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1215

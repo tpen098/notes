@@ -12,7 +12,7 @@ date modified: 2026-08-21T14:01:02
 
 ---
 
-For $x \in \mathbb{R}^n \setminus \{ 0 \}$, the [Spectral Norm](Matrix%20Spectral%20Norm.md) of a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$ is defined as follows
+For $x \in \mathbb{R}^n \setminus \{ 0 \}$, the [Spectral Norm](Matrix%20Spectral%20Norm.md) of a [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times n}$ is defined as follows [^1]
 
 $$
 \lVert A \rVert_2
@@ -23,6 +23,4 @@ $$
 
 The [Matrix Spectral Norm](Matrix%20Spectral%20Norm.md) of a [Matrix](Matrix.md) $A$ is the largest _singular value_ $\sigma_1$ (see [Singular Value Decomposition](Singular%20Value%20Decomposition.md)) of its [Singular Value Matrix](Singular%20Value%20Matrix.md).
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, p. 131
+[^1]: Mathematics for Machine Learning, Ch. 4, p. 131

@@ -38,9 +38,7 @@ Recursive algorithms typically follow the divide-and-conquer method, whose recur
 
 When an [Algorithm](Algorithm.md) contains a recursive call, its running time can often be described by a recurrence, which expresses the running time on a problem of size $n$ in terms of the running time on smaller inputs [^3]. A recurrence likewise has recursive cases, which invoke the function on smaller inputs, and base cases, which do not [^4]
 
-## References
-
-[^1]: Introduction to Algorithms, Ch. 2.3.1, p. 34
-[^2]: Introduction to Algorithms, Ch. 2.3.1, p. 35
-[^3]: Introduction to Algorithms, Ch. 2.3.2, p. 39
-[^4]: Introduction to Algorithms, Ch. 4, p. 77
+[^1]: Introduction to Algorithms, 4th ed., Ch. 2.3.1, p. 34
+[^2]: Introduction to Algorithms, 4th ed., Ch. 2.3.1, p. 35
+[^3]: Introduction to Algorithms, 4th ed., Ch. 2.3.2, p. 39
+[^4]: Introduction to Algorithms, 4th ed., Ch. 4, p. 77

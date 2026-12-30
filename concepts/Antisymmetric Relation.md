@@ -15,6 +15,4 @@ A [Binary Relation](Binary%20Relation.md) $R \subseteq A \times A$ is [Antisymme
 > [!example]
 > Examples of an [Antisymmetric Relation](Antisymmetric%20Relation.md) is the operators that include equality $\leq, \geq, =$ since if both $(a, b), (b, a)$ being included in the [Binary Relation](Binary%20Relation.md) here implies equality
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1160
+[^1]: Introduction to Algorithms, 4th ed., p. 1160

@@ -15,6 +15,4 @@ A [Coroutine](Coroutine.md) is a special kind of [Subprogram](Subprogram.md) whe
 > [!Trivia] Invocation
 > The invocation of a [Coroutine](Coroutine.md) is called **Resume** rather than call due to it often starting at points other than its beginning
 
-## References
-
-[^1]: Concepts of Programming Languages, Ch. 9.13, p. 432
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 9.13, p. 432

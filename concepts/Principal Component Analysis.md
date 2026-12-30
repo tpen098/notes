@@ -30,11 +30,9 @@ Minimizing the reconstruction error is equivalent to maximizing the [Variance](V
 
 The step-by-step procedure is described in [Deterministic Principal Component Analysis](Deterministic%20Principal%20Component%20Analysis.md).
 
-## References
-
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 20.1, p. 657
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2, p. 659
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2.1, p. 660
-[^4]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2.2, p. 661
-[^5]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.3.1, p. 662
-[^6]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.3.3, p. 663
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 20.1, p. 657
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2, p. 659
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2.1, p. 660
+[^4]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2.2, p. 661
+[^5]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.3.1, p. 662
+[^6]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.3.3, p. 663

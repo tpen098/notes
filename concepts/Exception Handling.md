@@ -22,8 +22,6 @@ An exception is raised when its associated event occurs; in some C-based languag
 > [!NOTE] Without Language Support
 > A language without exception-handling facilities can still handle software-detected exceptions, for example by returning a status value that the caller tests immediately after the [Subprogram Call](Subprogram%20Call.md), as many C standard library functions do with their return values [^2]
 
-## References
-
-[^1]: Concepts of Programming Languages, Ch. 14.1.1, p. 623
-[^2]: Concepts of Programming Languages, Ch. 14.1.1, p. 624
-[^3]: Concepts of Programming Languages, Ch. 14.1.1, p. 625
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 14.1.1, p. 623
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 14.1.1, p. 624
+[^3]: Concepts of Programming Languages, 11th ed., Ch. 14.1.1, p. 625

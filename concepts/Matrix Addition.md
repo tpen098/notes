@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:25:33
 
 ## Statement
 
-Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The sum of $A$ and $B$ is the [Matrix](Matrix.md) $C = [c_{ij} = a_{ij} + b_{ij}]$
+Let $A = [a_{ij}], B = [b_{ij}] \in M_{m \times n} (\mathbb{R})$. The sum of $A$ and $B$ is the [Matrix](Matrix.md) $C = [c_{ij} = a_{ij} + b_{ij}]$ [^1] [^2] [^3]
 
 $$
 A = \begin{bmatrix}
@@ -57,8 +57,8 @@ $$A + 0 = 0 + A = A$$
 
 $$ A + (-A) = 0$$
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 2, pp. 48-49, 61-63
 
-1. Elementary Linear Algebra, Ch. 2, pp. 48-49, 61-63
-2. Mathematics for Machine Learning, Ch.2, p. 22
-3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1217
+[^2]: Mathematics for Machine Learning, Ch. 2, p. 22
+
+[^3]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1217

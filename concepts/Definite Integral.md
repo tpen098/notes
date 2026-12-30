@@ -34,8 +34,6 @@ $$
 \int_a^b f(x)\,dx = F(b) - F(a)
 $$
 
-## References
-
 [^1]: Calculus Volume 1, Ch. 5.2, p. 456
 [^2]: Calculus Volume 1, Ch. 5.2, p. 457
 [^3]: Calculus Volume 1, Ch. 5.2, p. 460

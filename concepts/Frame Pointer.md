@@ -12,6 +12,4 @@ date modified: 2026-08-21T09:37:07
 
 The [Frame Pointer](Frame%20Pointer.md) is a special [CPU](Central%20Processing%20Unit.md) [Register](Register.md) that holds a fixed [Memory Address](Memory%20Address.md) for the current [Stack Frame](Stack%20Frame.md). [^1]
 
-## References
-
-[^1]: Operating Systems - Three Easy Pieces, Ch. 4.1, p. 3
+[^1]: Operating Systems: Three Easy Pieces, Ch. 4.1, p. 3

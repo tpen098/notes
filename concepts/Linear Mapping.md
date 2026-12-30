@@ -10,13 +10,11 @@ date modified: 2026-08-20T19:25:15
 
 ## Statement
 
-For [vector spaces](Vector%20Space.md) $V, W$, a mapping $\Phi: V \rightarrow W$ is called a [Linear Mapping](Linear%20Mapping.md) if the following holds:
+For [vector spaces](Vector%20Space.md) $V, W$, a mapping $\Phi: V \rightarrow W$ is called a [Linear Mapping](Linear%20Mapping.md) if the following holds: [^1]
 
 $$
 \forall x, y \in V, \forall \lambda, \psi \in \mathbb{R}:
 \Phi(\lambda x + \psi y) = \lambda \Phi(x) + \psi \Phi(y)
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

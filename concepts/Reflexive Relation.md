@@ -22,6 +22,4 @@ $$
 > [!example]
 > An example of a [Reflexive](Reflexive%20Relation.md) [Binary Relation](Binary%20Relation.md) is the equality related operators $=, \leq, \geq$ but not the strict operators $\lt, \gt$.
 
-## References
-
-[^1]: Introduction to Algorithms, pp. 1158-1159
+[^1]: Introduction to Algorithms, 4th ed., pp. 1158-1159

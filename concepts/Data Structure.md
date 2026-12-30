@@ -17,7 +17,5 @@ A [Data Structure](Data%20Structure.md) is the implementation or realization of 
 
 A [Data Structure](Data%20Structure.md) is a way to store and organize a [Collection](Set%20Collection.md) of data for facilitating [Query Operations](Query%20Operation.md) and [Modifying Operations](Modifying%20Operation.md) [^2]
 
-## References
-
-[^1]: Data Structures, Session 1.2, p. 4
-[^2]: Introduction to Algorithms, Ch. 1.1, p. 9
+[^1]: Data Structures (Quiwa), Session 1.2, p. 4
+[^2]: Introduction to Algorithms, 4th ed., Ch. 1.1, p. 9

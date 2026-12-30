@@ -33,8 +33,6 @@ $$
 \operatorname{corr}(x) = \operatorname{diag}(K_{xx})^{-\frac{1}{2}} \, K_{xx} \, \operatorname{diag}(K_{xx})^{-\frac{1}{2}}
 $$
 
-## References
-
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 3.1.2, p. 78
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 3.1.3-3.1.4, p. 79
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 3.1.2, pp. 78-79
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 3.1.2, p. 78
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 3.1.3-3.1.4, p. 79
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 3.1.2, pp. 78-79

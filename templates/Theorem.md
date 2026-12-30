@@ -14,6 +14,4 @@ $$
 
 $$
 
-## References
-
 [^1]: Book Title, Ch. X.Y, p. N

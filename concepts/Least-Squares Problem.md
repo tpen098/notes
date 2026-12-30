@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:05:51
 
 ## Definition
 
-Given an [Empirical Risk](Empirical%20Risk.md) of a [Predictor](Machine%20Learning%20Model.md) $f(x_{n}, \theta) = \theta ^{\top} x_{n}$, and [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md) $\mathcal{D} = \{ (x_n, y_n) \}$, the [Loss Function](Loss%20Function.md) can be defined using the [L2 Loss](Least%20Squares%20Error.md) to form the [Mean Squared Error](Mean%20Squared%20Error.md). Minimizing this risk or loss leads to the [Model](Machine%20Learning%20Model.md) fitting the [Dataset](Dataset.md)
+Given an [Empirical Risk](Empirical%20Risk.md) of a [Predictor](Machine%20Learning%20Model.md) $f(x_{n}, \theta) = \theta ^{\top} x_{n}$, and [IID](Independent%20and%20Identically%20Distributed.md) [Dataset](Dataset.md) $\mathcal{D} = \{ (x_n, y_n) \}$, the [Loss Function](Loss%20Function.md) can be defined using the [L2 Loss](Least%20Squares%20Error.md) to form the [Mean Squared Error](Mean%20Squared%20Error.md). Minimizing this risk or loss leads to the [Model](Machine%20Learning%20Model.md) fitting the [Dataset](Dataset.md) [^1]
 
 $$
 \min_{\theta \in \mathbb{R}^D}
@@ -26,6 +26,4 @@ $$
 \frac{1}{N} \lVert y - X \theta \rVert_{2}^2
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 260-261
+[^1]: Mathematics for Machine Learning, pp. 260-261

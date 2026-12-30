@@ -32,11 +32,9 @@ In the scalar case, $\mathbb{V}[cX + d] = c^{2}\,\mathbb{V}[X]$: the shift drops
 
 Adding a constant coordinate turns an affine transformation into a linear one: $w^{\top}x + b = \tilde{w}^{\top}\tilde{x}$ with $\tilde{w} = [b, w]$ and $\tilde{x} = [1, x]$. [^4] Likewise, an affine transformation of the plane acts on homogeneous coordinates $(x, y, 1)$ as a $3 \times 3$ [Matrix](Matrix.md) whose last row is $(0, 0, 1)$. [^6]
 
-## References
-
-[^1]: Dive into Deep Learning, Ch. 2.1.1.2, pp. 74-75
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 2.8.4, pp. 69-70
-[^3]: Linear Algebra (Hefferon), Topic: Computer Graphics, p. 394
-[^4]: Probabilistic Machine Learning - An Introduction, Ch. 1.2.1.5, p. 8
-[^5]: Dive into Deep Learning, Ch. 24.1.2.2, p. 2313
-[^6]: Linear Algebra (Hefferon), Topic: Computer Graphics, p. 396
+[^1]: Dive into Deep Learning, 2nd ed., Ch. 2.1.1.2, pp. 74-75
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 2.8.4, pp. 69-70
+[^3]: Linear Algebra (Hefferon), 4th ed., Topic: Computer Graphics, p. 394
+[^4]: Probabilistic Machine Learning: An Introduction, Ch. 1.2.1.5, p. 8
+[^5]: Dive into Deep Learning, 2nd ed., Ch. 24.1.2.2, p. 2313
+[^6]: Linear Algebra (Hefferon), 4th ed., Topic: Computer Graphics, p. 396

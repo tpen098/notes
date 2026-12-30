@@ -44,6 +44,4 @@ state "Element 2" as block02 {
 }
 ```
 
-## References
-
-[^1]: Concepts of Programming Languages, Ch. 6.6, p. 285
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 6.6, p. 285

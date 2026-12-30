@@ -34,7 +34,5 @@ In this case, $(e_{1}, e_{2}, \dots, e_{n})$ is a [Relationship Instance](Relati
 - [One-to-many](One-to-many%20Mapping%20Cardinality.md) and [Many-to-one](Many-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) use the [Primary Key](Primary%20Key.md) of the [Entity Set](Entity%20Set.md) on the "Many" side. [^2]
 - [One-to-one](One-to-one%20Mapping%20Cardinality.md) [Relationships](Relationship.md) can use any of the [Primary Keys](Primary%20Key.md) of the involved [Entities](Entity.md) as [Primary Key](Primary%20Key.md). [^2]
 
-## References
-
-[^1]: Database System Concepts, Ch. 6.2.2, pp. 246-247
-[^2]: Database System Concepts, Ch. 6.5.2, pp. 257-258
+[^1]: Database System Concepts, 7th ed., Ch. 6.2.2, pp. 246-247
+[^2]: Database System Concepts, 7th ed., Ch. 6.5.2, pp. 257-258

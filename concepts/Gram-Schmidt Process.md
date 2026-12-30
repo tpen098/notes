@@ -10,7 +10,7 @@ date modified: 2026-08-20T19:01:45
 
 ## Statement
 
-Given a non-[Orthogonal](Orthogonal.md) [Basis](Basis.md) $b_1, \ldots, b_k$ collected as the columns of a [Matrix](Matrix.md) $B = [b_1, \ldots, b_k]$, [Gaussian Elimination](Elementary%20Transformations.md#Gaussian%20Elimination) (without row swaps) can be applied to the following [Augmented Matrix](Linear%20System.md#Augmented%20Matrix%20Form) until the left block is upper triangular.
+Given a non-[Orthogonal](Orthogonal.md) [Basis](Basis.md) $b_1, \ldots, b_k$ collected as the columns of a [Matrix](Matrix.md) $B = [b_1, \ldots, b_k]$, [Gaussian Elimination](Elementary%20Transformations.md#Gaussian%20Elimination) (without row swaps) can be applied to the following [Augmented Matrix](Linear%20System.md#Augmented%20Matrix%20Form) until the left block is upper triangular. [^1]
 
 $$
 [B^{\top} B|B^{\top}]
@@ -21,6 +21,4 @@ The rows of the resulting right block are the mutually [Orthogonal](Orthogonal.m
 > [!warning]
 > MML writes this as $[\tilde{B}\tilde{B}^{\top}|\tilde{B}]$, which only works if the basis vectors are the **rows** of $\tilde{B}$. With the basis vectors as columns, the elimination orthogonalises the rows of $B$ instead, which in general do not span the same space. The output is also only orthogonal, not yet orthonormal.
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, p. 79
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 79

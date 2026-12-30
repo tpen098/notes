@@ -30,6 +30,4 @@ A = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1217
+[^1]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1217

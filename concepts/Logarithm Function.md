@@ -85,15 +85,13 @@ $$
 \log_{b} a = \dfrac{1}{\log_{a} b}
 $$
 
-## References
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 334
 
-[^1]: Precalculus - Mathematics for Calculus, p. 334
+[^2]: Precalculus: Mathematics for Calculus, 8th ed., p. 348
 
-[^2]: Precalculus - Mathematics for Calculus, p. 348
+[^3]: Precalculus: Mathematics for Calculus, 8th ed., p. 349
 
-[^3]: Precalculus - Mathematics for Calculus, p. 349
-
-[^4]: Precalculus - Mathematics for Calculus, pp. 354, 357
+[^4]: Precalculus: Mathematics for Calculus, 8th ed., pp. 354, 357
 
 [^5]: Calculus Volume 1, Ch. 1.5, p. 85
 

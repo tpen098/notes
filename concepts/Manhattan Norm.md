@@ -10,12 +10,10 @@ date modified: 2026-08-21T10:22:18
 
 ## Definition
 
-The [Manhattan Norm](Manhattan%20Norm.md) is a [Norm](Norm.md) on $\mathbb{R}^n$ defined for $x \in \mathbb{R}^n$ as the following
+The [Manhattan Norm](Manhattan%20Norm.md) is a [Norm](Norm.md) on $\mathbb{R}^n$ defined for $x \in \mathbb{R}^n$ as the following [^1]
 
 $$
 \lVert x \rVert_1 = \sum_{i=1}^n \lvert x_i \rvert
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, p. 71
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 71

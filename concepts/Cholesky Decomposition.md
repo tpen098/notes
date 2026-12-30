@@ -10,7 +10,7 @@ date modified: 2026-08-16T21:39:52
 
 ## Definition
 
-A [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) $A$ can be factorized into a [Matrix Multiplication](Matrix%20Multiplication.md) of [Lower Triangular Matrix](Lower%20Triangular%20Matrix.md) $L$ (that has positive diagonal elements) with the [Matrix Transpose](Matrix%20Transpose.md) of itself $L^{\top}$.
+A [Symmetric Positive Definite Matrix](Symmetric%20Positive%20Definite.md) $A$ can be factorized into a [Matrix Multiplication](Matrix%20Multiplication.md) of [Lower Triangular Matrix](Lower%20Triangular%20Matrix.md) $L$ (that has positive diagonal elements) with the [Matrix Transpose](Matrix%20Transpose.md) of itself $L^{\top}$. [^1]
 
 $$
 A = \begin{bmatrix}
@@ -114,6 +114,4 @@ $$
 det(A) = det(L)det(L^{\top})=det(L)^2 = \prod_il_{ii}^2
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 4, pp. 114-115
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 114-115

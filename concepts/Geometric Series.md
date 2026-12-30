@@ -44,6 +44,4 @@ $$
 	\sum_{k=0}^{\infty} a_1 r^{k} = \dfrac{a_1}{1-r}, |r| < 1
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, App. A.1, p. 1142
+[^1]: Introduction to Algorithms, 4th ed., App. A.1, p. 1142

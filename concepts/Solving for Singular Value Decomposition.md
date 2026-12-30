@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:58:41
 
 ## Conversion to a Symmetric, Positive Semidefinite Matrix
 
-Convert the given [Matrix](Matrix.md) $A$ to a [Symmetric Positive Semidefinite Matrix](Symmetric%2C%20Positive%20Semidefinite.md) $S$.
+Convert the given [Matrix](Matrix.md) $A$ to a [Symmetric Positive Semidefinite Matrix](Symmetric%2C%20Positive%20Semidefinite.md) $S$. [^1]
 
 $$
 S = A^{\top}A
@@ -162,6 +162,4 @@ U &=
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, pp. 122-127
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 122-127

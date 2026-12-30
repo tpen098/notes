@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:23:00
 
 ## Motivation
 
-For a known [Dataset](Dataset.md), the [Posterior](Bayes%27%20Theorem.md) $p(\theta|\mathcal{X,Y})$ can be determined using [Bayes' Theorem](Bayes%27%20Theorem.md)
+For a known [Dataset](Dataset.md), the [Posterior](Bayes%27%20Theorem.md) $p(\theta|\mathcal{X,Y})$ can be determined using [Bayes' Theorem](Bayes%27%20Theorem.md) [^1]
 
 $$
 p(\theta|\mathcal{X,Y}) = \frac{
@@ -53,6 +53,4 @@ $$
 
 The [Negative-Log](Maximum%20Likelihood%20Estimation.md) of the [Prior Knowledge](Bayes%27%20Theorem.md) functions as a [Regularizer](Regularization.md). The term $\dfrac{\sigma^2}{b^2}I$ is the only difference of the [Parameter-Based Linear Regression (MAP)](Parameter-Based%20Linear%20Regression%20%28MAP%29.md) with [Parameter-Based Linear Regression (MLE)](Parameter-Based%20Linear%20Regression%20%28MLE%29.md). It serves to adjust the [Model](Machine%20Learning%20Model.md) such that it generalizes and minimizes [Overfitting](Model%20Fitting.md).
 
-## References
-
-1. Mathematics for Machine Learning, pp. 300-303
+[^1]: Mathematics for Machine Learning, pp. 300-303

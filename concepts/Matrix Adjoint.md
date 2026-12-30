@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:26:08
 
 ## Statement
 
-The [Adjoint](Matrix%20Adjoint.md) of a [Square Matrix](Square%20Matrix.md) $A_n$ is the [Matrix Transpose](Matrix%20Transpose.md) of the cofactor matrix $C = [c_{ij} = A_{ij}]$ (as defined in [Matrix Determinant](Matrix%20Determinant.md))
+The [Adjoint](Matrix%20Adjoint.md) of a [Square Matrix](Square%20Matrix.md) $A_n$ is the [Matrix Transpose](Matrix%20Transpose.md) of the cofactor matrix $C = [c_{ij} = A_{ij}]$ (as defined in [Matrix Determinant](Matrix%20Determinant.md)) [^1]
 
 > [!note] Terminology
 > This matrix is also called the **adjugate**. In other contexts "adjoint" means the conjugate transpose $A^{*}$, which is a different matrix.
@@ -47,6 +47,4 @@ adj(A) = C^{\top} =
 	\end{bmatrix}
 $$
 
-## References
-
-1. Elementary Linear Algebra, Ch.3, pp. 158-160
+[^1]: Elementary Linear Algebra, Ch. 3, pp. 158-160

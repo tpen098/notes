@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:09:06
 
 ## Derivation
 
-The [Lagrangian](Lagrange%20Multiplier.md) of a [Linear Program](Linear%20Program.md) is given as the following
+The [Lagrangian](Lagrange%20Multiplier.md) of a [Linear Program](Linear%20Program.md) is given as the following [^1]
 
 $$
 \begin{align}
@@ -41,6 +41,4 @@ c + A^{\top}\lambda
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 239-240
+[^1]: Mathematics for Machine Learning, pp. 239-240

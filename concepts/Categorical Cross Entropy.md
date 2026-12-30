@@ -34,10 +34,8 @@ $$
 
 The loss is always positive, approaches $0$ as $\hat{y}_{c} \to 1$ and diverges as $\hat{y}_{c} \to 0$, heavily penalizing confident mistakes. [^4] Averaging it over a dataset gives the [Batch Cross Entropy](Batch%20Cross%20Entropy.md), the negative log likelihood of multinomial logistic regression. [^5]
 
-## References
-
-[^1]: Dive into Deep Learning, Ch. 3.1.2.3, p. 147
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.6.1, p. 178
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 6.1.2, p. 209
-[^4]: Dive into Deep Learning, Ch. 3.1.2.1, pp. 145-146
-[^5]: Probabilistic Machine Learning - An Introduction, Ch. 10.3.2.1, pp. 351-352
+[^1]: Dive into Deep Learning, 2nd ed., Ch. 3.1.2.3, p. 147
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 5.1.6.1, p. 178
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 6.1.2, p. 209
+[^4]: Dive into Deep Learning, 2nd ed., Ch. 3.1.2.1, pp. 145-146
+[^5]: Probabilistic Machine Learning: An Introduction, Ch. 10.3.2.1, pp. 351-352

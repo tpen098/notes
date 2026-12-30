@@ -10,7 +10,7 @@ date modified: 2026-08-23T11:53:56
 
 ## Definition
 
-The [Total Solution](Linear%20System%20Total%20Solution.md) of a [Linear System](Linear%20System.md) is the sum of its [Linear System Particular Solution](Linear%20System%20Particular%20Solution.md) and [Linear System General Solution](Linear%20System%20General%20Solution.md).
+The [Total Solution](Linear%20System%20Total%20Solution.md) of a [Linear System](Linear%20System.md) is the sum of its [Linear System Particular Solution](Linear%20System%20Particular%20Solution.md) and [Linear System General Solution](Linear%20System%20General%20Solution.md). [^1]
 
 $$
 x \in \mathbb{R}^n,
@@ -36,6 +36,4 @@ $$
 > [!note] Terminology
 > Mathematics for Machine Learning calls this set of all solutions the "general solution" of $Ax = b$.
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 27-33

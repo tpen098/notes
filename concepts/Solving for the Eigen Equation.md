@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:59:21
 
 ## Solving for the Eigen Spectrum
 
-To obtain the [Eigen Spectrum](Eigen%20Spectrum.md) of a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$, simply find the roots of the [Characteristic Polynomial](Characteristic%20Polynomial.md).
+To obtain the [Eigen Spectrum](Eigen%20Spectrum.md) of a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$, simply find the roots of the [Characteristic Polynomial](Characteristic%20Polynomial.md). [^1] [^2]
 
 $$
 \begin{align}
@@ -25,7 +25,7 @@ $$
 
 ## Solving for the Eigen Spaces
 
-To solve for the [Eigen Space](Eigen%20Space.md) of each [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$ in the [Eigen Spectrum](Eigen%20Spectrum.md) solve for the [Linear System General Solution](Linear%20System%20General%20Solution.md).
+To solve for the [Eigen Space](Eigen%20Space.md) of each [Eigenvalue](Eigenvalue%20Equation.md) $\lambda_i$ in the [Eigen Spectrum](Eigen%20Spectrum.md) solve for the [Linear System General Solution](Linear%20System%20General%20Solution.md). [^1]
 
 $$E_{\lambda_i}:(A-\lambda_i I)x = 0$$
 
@@ -161,9 +161,6 @@ $$p_2 =
 \begin{bmatrix} 1 \\ 1\end{bmatrix}
 $$
 
-## References
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 105-107, 117-118
 
----
-
-1. Mathematics for Machine Learning, Ch. 4, pp. 105-107, 117-118
-2. [Eigenvectors and eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3Blue1Brown
+[^2]: [Eigenvectors and Eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3Blue1Brown

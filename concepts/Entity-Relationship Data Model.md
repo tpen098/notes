@@ -21,7 +21,5 @@ date modified: 2026-08-31T21:49:27
 
 An [Entity-Relationship Data Model](Entity-Relationship%20Data%20Model.md) is a [Data Model](Data%20Model.md) and collection of objects, called [Entities](Entity.md) and their [Relationships](Relationship.md) with one another. [^1][^2]
 
-## References
-
-[^1]: Database System Concepts, Ch. 1.3.1, p. 8
-[^2]: Database System Concepts, Ch. 6.2, p. 244
+[^1]: Database System Concepts, 7th ed., Ch. 1.3.1, p. 8
+[^2]: Database System Concepts, 7th ed., Ch. 6.2, p. 244

@@ -10,7 +10,7 @@ date modified: 2026-08-18T21:19:58
 
 ## Definition
 
-The [Beta Distribution](Beta%20Distribution.md) is a [Probability Density Function](Probability%20Density%20Function.md) of a continuous [Random Variable](Random%20Variable.md) on a finite interval $\mu \in [0, 1]$, with shape parameters $\alpha, \beta > 0$. The definition uses the [Gamma Function](Gamma%20Function.md) as shown:
+The [Beta Distribution](Beta%20Distribution.md) is a [Probability Density Function](Probability%20Density%20Function.md) of a continuous [Random Variable](Random%20Variable.md) on a finite interval $\mu \in [0, 1]$, with shape parameters $\alpha, \beta > 0$. The definition uses the [Gamma Function](Gamma%20Function.md) as shown: [^1]
 
 $$
 p(\mu|\alpha, \beta) =
@@ -101,6 +101,4 @@ p(\mu|\alpha, \beta) \propto
 \mu^{\alpha-1} (1-\mu)^{\beta-1}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 206-207, 213-214
+[^1]: Mathematics for Machine Learning, pp. 206-207, 213-214

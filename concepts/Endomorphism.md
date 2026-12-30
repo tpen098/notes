@@ -10,12 +10,10 @@ date modified: 2026-08-20T18:28:37
 
 ## Definition
 
-An [Endomorphism](Endomorphism.md) is a [Linear Mapping](Linear%20Mapping.md) from a [Vector Space](Vector%20Space.md) to itself
+An [Endomorphism](Endomorphism.md) is a [Linear Mapping](Linear%20Mapping.md) from a [Vector Space](Vector%20Space.md) to itself [^1]
 
 $$
 \Phi: V \rightarrow V
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

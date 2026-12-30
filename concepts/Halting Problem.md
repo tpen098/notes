@@ -26,7 +26,5 @@ Using [Proof by Contradiction](Proof%20by%20Contradiction.md):
 	- If $A$ predicts $B$ will halt such that $A(P_{b}, P_{b}) = A(B, B)$ is True, then $B$ actually does not halt by its definition
 	- If $A$ predicts $B$ will not halt such that $A(P_{b}, P_{b}) = A(B, B)$ is False, then $B$ actually halts by its definition
 
-## References
-
-[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed. (Levitin), Ch. 11.3, p. 403
+[^1]: Introduction to the Design and Analysis of Algorithms, 3rd ed., Ch. 11.3, p. 403
 [^2]: Data Structures (Quiwa), Session 1, p. 1

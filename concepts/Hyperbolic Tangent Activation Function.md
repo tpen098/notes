@@ -30,8 +30,6 @@ $$
 
 Like the sigmoid, $\tanh$ saturates (at $-1$ and $+1$) for inputs of large magnitude, where its gradient approaches zero, which causes vanishing gradients in deep networks. [^1] [^2]
 
-## References
-
-[^1]: Dive into Deep Learning, Ch. 4.1.4, pp. 202-203
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.3, p. 429
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 13.4.3, p. 448
+[^1]: Dive into Deep Learning, 2nd ed., Ch. 4.1.4, pp. 202-203
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 13.2.3, p. 429
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 13.4.3, p. 448

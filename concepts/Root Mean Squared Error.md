@@ -20,6 +20,4 @@ f(y, \hat{y})
 = \sqrt{ \frac{1}{N} \sum_{n=1}^N (y_{n} - \hat{y}_{n})^2 }
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, p. 298

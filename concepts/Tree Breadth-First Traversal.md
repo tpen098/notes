@@ -47,6 +47,4 @@ While the queue is not empty:
 **Time :** $O(n)$
 **Space :** $O(n)$
 
-## References
-
 [^1]: Data Structures (Quiwa), Session 6.2, p. 149 ("level order traversal")

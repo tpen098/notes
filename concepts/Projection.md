@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:36:16
 
 ## Statement
 
-Let $V$ be a [Vector Space](Vector%20Space.md) and $U \subseteq V$ a [Vector Subspace](Vector%20Subspace.md) of $V$.
+Let $V$ be a [Vector Space](Vector%20Space.md) and $U \subseteq V$ a [Vector Subspace](Vector%20Subspace.md) of $V$. [^1]
 
 A [Linear Mapping](Linear%20Mapping.md) $\pi: V \rightarrow U$ is called a [Projection](Projection.md) if the following holds
 
@@ -45,6 +45,4 @@ $$
 \pi_U(x) = BB^{\top} x
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 81-88
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 81-88

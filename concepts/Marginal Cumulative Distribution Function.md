@@ -10,12 +10,10 @@ date modified: 2026-08-21T10:23:02
 
 ## Definition
 
-Given [Random Variables](Random%20Variable.md) $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a Continuous [Target Space](Target%20Space.md), the _Marginal [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md)_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [Probability](Probability.md) of $X_{i} \leq x_{i}$ irrespective of the other [Random Variables](Random%20Variable.md)
+Given [Random Variables](Random%20Variable.md) $X = \{ X_{1}, \dots, X_{D} \} \in \mathbb{R}^D$, of a Continuous [Target Space](Target%20Space.md), the _Marginal [Cumulative Distribution Function](Cumulative%20Distribution%20Function.md)_ of $X_{i}$ with state $x_i \in \mathcal{T}_{i}$ is defined as the [Probability](Probability.md) of $X_{i} \leq x_{i}$ irrespective of the other [Random Variables](Random%20Variable.md) [^1]
 
 $$
 F_{X_{i}}(x_{i}) = P(X_{i} \leq x_{i})
 $$
 
-## References
-
-1. Applied Statistics and Probability for Engineers, p. 100
+[^1]: Applied Statistics and Probability for Engineers, p. 100

@@ -18,6 +18,4 @@ $$
 \lim_{ x \to a^{-} } f(x) = L
 $$
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, p. 903
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 903

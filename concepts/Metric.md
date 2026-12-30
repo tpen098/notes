@@ -12,7 +12,7 @@ date modified: 2026-08-21T14:08:09
 
 ## Statement
 
-The following mapping on a [Vector Space](Vector%20Space.md) $V$ is called a [Metric](Metric.md) if it satisfies the properties below
+The following mapping on a [Vector Space](Vector%20Space.md) $V$ is called a [Metric](Metric.md) if it satisfies the properties below [^1]
 
 $$
 \begin{align}
@@ -48,6 +48,4 @@ d(x, z) \leq d(x, y) + d(y, z),
 \forall x, y, z \in V
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 75-76
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 75-76

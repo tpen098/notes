@@ -20,6 +20,4 @@ $$
 
 The [Powers](Exponent.md) $k_{2}, k_{1}, k_{0}$ must be distinct (and the coefficients nonzero), otherwise like terms combine into fewer [Monomials](Monomial.md)
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, p. 25
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 25

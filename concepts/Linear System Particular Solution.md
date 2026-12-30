@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:12:07
 
 ## Definition
 
-The [Particular Solution](Linear%20System%20Particular%20Solution.md) or [Special Solutions](Linear%20System%20Particular%20Solution.md) of a [Linear System](Linear%20System.md) is any one column [Vector](Vector%20Space.md) $x_p$ that solves $Ax = b$
+The [Particular Solution](Linear%20System%20Particular%20Solution.md) or [Special Solutions](Linear%20System%20Particular%20Solution.md) of a [Linear System](Linear%20System.md) is any one column [Vector](Vector%20Space.md) $x_p$ that solves $Ax = b$ [^1]
 
 ## Example
 
@@ -45,6 +45,4 @@ $$
 > [!tip] Free Variables
 > Set the free variables (those of the non-pivot columns, here $x_3, x_4$) to zero; the pivot variables can then be read off the right-hand side
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 27-33

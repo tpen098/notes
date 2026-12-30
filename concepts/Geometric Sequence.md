@@ -29,6 +29,4 @@ $$
 a_{n} = a_{1} \cdot r^{n-1}
 $$
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, p. 859
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 859

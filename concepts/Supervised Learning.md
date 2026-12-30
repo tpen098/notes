@@ -10,7 +10,7 @@ date modified: 2026-08-21T15:32:05
 
 ## Conditional Probability
 
-Given a [Dataset](Dataset.md) $\mathcal{D} = \{ (x_{n}, y_{n}) \}$, the target [Model](Machine%20Learning%20Model.md), assuming a linear model $x_{n}^{\top} \theta$, is the conditional [Probability](Probability.md) of each [Label](Model%20Label.md) given its [Example](Model%20Input.md) and the parameters
+Given a [Dataset](Dataset.md) $\mathcal{D} = \{ (x_{n}, y_{n}) \}$, the target [Model](Machine%20Learning%20Model.md), assuming a linear model $x_{n}^{\top} \theta$, is the conditional [Probability](Probability.md) of each [Label](Model%20Label.md) given its [Example](Model%20Input.md) and the parameters [^1]
 
 $$
 p(y_{n}|x_{n}, \theta)
@@ -69,6 +69,4 @@ $$
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 266-268
+[^1]: Mathematics for Machine Learning, pp. 266-268

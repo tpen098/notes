@@ -10,7 +10,7 @@ date modified: 2026-08-16T23:00:04
 
 ## Definition
 
-Two [Random Variables](Random%20Variable.md) $X, Y$ are [Conditionally Independent](Conditional%20Independence.md) given $Z$, written as $X \perp\!\!\!\perp Y | Z$, if and only if the following holds
+Two [Random Variables](Random%20Variable.md) $X, Y$ are [Conditionally Independent](Conditional%20Independence.md) given $Z$, written as $X \perp\!\!\!\perp Y | Z$, if and only if the following holds [^1]
 
 $$
 p(x, y|z) = p(x|z)p(y|z) \forall z \in \mathcal{Z}
@@ -32,6 +32,4 @@ $$
 
 The standard [Statistical Independence](Statistical%20Independence.md) is a special case of [Conditional Independence](Conditional%20Independence.md) wherein nothing is conditioned on (equivalently, $Z$ is a constant with a single state). In general, neither form of independence implies the other.
 
-## References
-
-1. Mathematics for Machine Learning, p. 195
+[^1]: Mathematics for Machine Learning, p. 195

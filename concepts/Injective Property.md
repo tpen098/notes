@@ -10,12 +10,10 @@ date modified: 2026-08-21T09:46:26
 
 ## Requirement
 
-A [Linear Mapping](Linear%20Mapping.md) has the [Injective Property](Injective%20Property.md) if it satisfies the following requirement
+A [Linear Mapping](Linear%20Mapping.md) has the [Injective Property](Injective%20Property.md) if it satisfies the following requirement [^1]
 
 $$
 \forall x, y \in \mathcal{V}: \Phi(x) = \Phi(y) \rightarrow x = y
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 48-50
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 48-50

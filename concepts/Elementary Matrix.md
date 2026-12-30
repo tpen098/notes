@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:24:27
 
 ## Definition
 
-An [Elementary Matrix](Elementary%20Matrix.md) is an [Identity Matrix](Identity%20Matrix.md) with one applied [Elementary Row Operation](Elementary%20Row%20Operations.md)
+An [Elementary Matrix](Elementary%20Matrix.md) is an [Identity Matrix](Identity%20Matrix.md) with one applied [Elementary Row Operation](Elementary%20Row%20Operations.md) [^1]
 
 > [!info]
 > The [Identity Matrix](Identity%20Matrix.md) is, by definition, an [Elementary Matrix](Elementary%20Matrix.md).
@@ -56,6 +56,4 @@ Let $A \in \mathbb{R}^{m \times n}$ and let $E$ be the $m \times m$ [Elementary 
 
 $$B = EA$$
 
-## References
-
-1. Elementary Linear Algebra, Ch. 2, pp. 87-88
+[^1]: Elementary Linear Algebra, Ch. 2, pp. 87-88

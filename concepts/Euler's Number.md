@@ -21,6 +21,4 @@ e
 \approx 2.71828182845904523536
 $$
 
-## References
-
-[^1]: Precalculus - Mathematics for Calculus, p. 338
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 338

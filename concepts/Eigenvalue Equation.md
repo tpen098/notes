@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:23:37
 
 ## Definition
 
-Let $A \in \mathbb{R}^{n \times n}$ be a [Square Matrix](Square%20Matrix.md), then $\lambda \in \mathbb{R}$ is an [Eigenvalue](Eigenvalue%20Equation.md) of $A$ and $x \in \mathbb{R}^n \setminus \{ 0 \}$ is the corresponding [Eigenvector](Eigenvalue%20Equation.md) of $A$ if the following holds:
+Let $A \in \mathbb{R}^{n \times n}$ be a [Square Matrix](Square%20Matrix.md), then $\lambda \in \mathbb{R}$ is an [Eigenvalue](Eigenvalue%20Equation.md) of $A$ and $x \in \mathbb{R}^n \setminus \{ 0 \}$ is the corresponding [Eigenvector](Eigenvalue%20Equation.md) of $A$ if the following holds: [^1] [^2]
 
 $$
 Ax = \lambda x
@@ -51,7 +51,6 @@ The [Eigenvectors](Eigenvalue%20Equation.md) $x_1, x_2, \ldots, x_n$ of a [Squar
 > [!NOTE]
 > [Eigenvectors](Eigenvalue%20Equation.md) of a [Matrix](Matrix.md) with $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) form a [Basis](Basis.md) for $\mathbb{R}^n$
 
-## References
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 105-107
 
-1. Mathematics for Machine Learning, Ch.4, pp. 105-107
-2. [Eigenvectors & Eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3blue1brown
+[^2]: [Eigenvectors and Eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g&t=164s) by 3Blue1Brown

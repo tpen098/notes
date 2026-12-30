@@ -20,6 +20,4 @@ $$
 f(x) = \lceil x \rceil
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, pp. 63-64
+[^1]: Introduction to Algorithms, 4th ed., pp. 63-64

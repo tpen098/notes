@@ -25,8 +25,6 @@ where $\sinh x = \frac{e^x - e^{-x}}{2}$ and $\cosh x = \frac{e^x + e^{-x}}{2}$ 
 - $\tanh x \to 1$ as $x \to \infty$ and $\tanh x \to -1$ as $x \to -\infty$ [^2]
 - $1 - \tanh^2 x = \operatorname{sech}^2 x$, which, like most hyperbolic identities, is analogous to a trigonometric identity except for differences in sign [^3]
 
-## References
-
 [^1]: Calculus Volume 1, Ch. 1.5, p. 90
 [^2]: Calculus Volume 1, Ch. 1.5, p. 91
 [^3]: Calculus Volume 1, Ch. 1.5, p. 92

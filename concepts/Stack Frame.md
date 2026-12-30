@@ -16,6 +16,4 @@ date modified: 2026-08-21T09:38:41
 
 A [Stack Frame](Stack%20Frame.md) is a temporary block of [Memory](Memory.md) allocated on the [Call Stack](Call%20Stack.md) whenever a [Function](Subprogram.md) is called. [^1]
 
-## References
-
-[^1]: Concepts of Programming Languages, 11th ed. (Sebesta), Ch. 10.2-10.3, pp. 444, 447 ("activation record instance")
+[^1]: Concepts of Programming Languages, 11th ed., Ch. 10.2-10.3, pp. 444, 447 ("activation record instance")

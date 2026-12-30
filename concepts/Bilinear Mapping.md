@@ -13,7 +13,7 @@ date modified: 2026-08-18T21:22:16
 
 ## Statement
 
-Let $V$ be a [Vector Space](Vector%20Space.md) and $\Omega: V \times V \rightarrow \mathbb{R}$ be a [Bilinear Mapping](Bilinear%20Mapping.md) that takes two [Vectors](Vector%20Space.md) and maps them to a real number.
+Let $V$ be a [Vector Space](Vector%20Space.md) and $\Omega: V \times V \rightarrow \mathbb{R}$ be a [Bilinear Mapping](Bilinear%20Mapping.md) that takes two [Vectors](Vector%20Space.md) and maps them to a real number. [^1]
 
 ## Properties
 
@@ -46,6 +46,4 @@ $$
 \Omega(x, x) > 0, \Omega(0, 0) = 0
 $$
 
-## References
-
-1. Mathematics for Machine Learning, ch.3, pp. 72-73
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 72-73

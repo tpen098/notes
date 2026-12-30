@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:18:46
 
 ## Statement
 
-Two [Vectors](Vector%20Space.md), $x, y$ are [Orthogonal](Orthogonal.md) if and only if their [Inner Product](Inner%20Product.md) is zero.
+Two [Vectors](Vector%20Space.md), $x, y$ are [Orthogonal](Orthogonal.md) if and only if their [Inner Product](Inner%20Product.md) is zero. [^1]
 
 $$
 x \bot y:\langle x, y \rangle = 0
@@ -29,6 +29,4 @@ $$
 = \int_{-\pi}^{+\pi} \sin{x} \cos{x} \, dx = 0
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 77, 80-81
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 77, 80-81

@@ -19,6 +19,4 @@ $$
 \{ 0, 1, 2, \dots \} \to \langle f(0), f(1), f(2), \dots \rangle
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1162
+[^1]: Introduction to Algorithms, 4th ed., p. 1162

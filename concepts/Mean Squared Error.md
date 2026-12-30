@@ -40,10 +40,8 @@ $$
 
 Its square root is the [Root Mean Squared Error](Root%20Mean%20Squared%20Error.md).
 
-## References
-
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 1.2.2, p. 9
-[^2]: Dive into Deep Learning, Ch. 2.1.1.3, pp. 75-76
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.5, p. 176
-[^4]: Dive into Deep Learning, Ch. 2.1.3.2, p. 84
-[^5]: Dive into Deep Learning, Ch. 2.1.3.3, p. 84
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 1.2.2, p. 9
+[^2]: Dive into Deep Learning, 2nd ed., Ch. 2.1.1.3, pp. 75-76
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 5.1.5, p. 176
+[^4]: Dive into Deep Learning, 2nd ed., Ch. 2.1.3.2, p. 84
+[^5]: Dive into Deep Learning, 2nd ed., Ch. 2.1.3.3, p. 84

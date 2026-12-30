@@ -20,7 +20,5 @@ $$
 \Omega = \{ hh, tt, ht, th \}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, p. 175
-[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.2, p. 1185
+[^2]: Introduction to Algorithms, 4th ed., Appendix C.2, p. 1185

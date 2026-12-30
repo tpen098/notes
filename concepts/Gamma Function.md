@@ -12,7 +12,7 @@ date modified: 2026-08-23T11:51:34
 
 ## Definition
 
-The [Gamma Function](Gamma%20Function.md) $\Gamma(\cdot)$ is a [Function](Function.md) defined by the following [Integral](Integral.md):
+The [Gamma Function](Gamma%20Function.md) $\Gamma(\cdot)$ is a [Function](Function.md) defined by the following [Integral](Integral.md): [^1]
 
 $$
 \begin{align}
@@ -23,6 +23,4 @@ t > 0 \\
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 206-207, 213-214
+[^1]: Mathematics for Machine Learning, pp. 206-207, 213-214

@@ -12,7 +12,7 @@ date modified: 2026-08-20T18:16:30
 
 ## Definition
 
-Consider a [Binomial Distribution](Binomial%20Distribution.md) $x \sim Bin(N, \mu)$, defined as follows
+Consider a [Binomial Distribution](Binomial%20Distribution.md) $x \sim Bin(N, \mu)$, defined as follows [^1]
 
 $$
 p(x|N, \mu) = {N \choose x} \mu^{x} (1-\mu)^{N-x}
@@ -44,6 +44,4 @@ p(x|N, \mu)p(\mu| \alpha, \beta) \\
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 208-209
+[^1]: Mathematics for Machine Learning, pp. 208-209

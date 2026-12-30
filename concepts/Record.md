@@ -15,7 +15,5 @@ A [Record](Record.md) is a collection of data consisting of a [Key](Record.md), 
 > [!tip] Similar Data Type
 > You can think of a [Record](Record.md) as a small [Associative Array](Associative%20Array.md) from [Field](Record.md) names to values, except that its set of [Fields](Record.md) is fixed and each value can have a different [Data Type](Data%20Type.md).
 
-## References
-
-[^1]: Introduction to Algorithms, Ch. 2.1, p. 17
-[^2]: Concepts of Programming Languages, Ch. 6.7, pp. 289-292
+[^1]: Introduction to Algorithms, 4th ed., Ch. 2.1, p. 17
+[^2]: Concepts of Programming Languages, 11th ed., Ch. 6.7, pp. 289-292

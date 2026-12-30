@@ -10,7 +10,7 @@ date modified: 2026-08-21T13:26:57
 
 ## Row Reduced Echelon Form Method
 
-The [Matrix Inverse](Matrix%20Inverse.md) of a [Square Matrix](Square%20Matrix.md) can be obtained by treating its [Identity Matrix](Identity%20Matrix.md) as the solution in an [augmented matrix](Linear%20System.md#Augmented%20Matrix%20Form), and then converting the left side into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md).
+The [Matrix Inverse](Matrix%20Inverse.md) of a [Square Matrix](Square%20Matrix.md) can be obtained by treating its [Identity Matrix](Identity%20Matrix.md) as the solution in an [augmented matrix](Linear%20System.md#Augmented%20Matrix%20Form), and then converting the left side into [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md). [^1] [^2]
 
 $$
 \begin{align}
@@ -29,7 +29,7 @@ $$
 $$
 
 > [!note]
-> If the inverse of a matrix exists, the matrix is called **regular**, **invertible**, or **nonsingular**
+> If the inverse of a matrix exists, the matrix is called **regular**, **invertible**, or **nonsingular** [^2] [^3]
 
 > [!warning]
 > If the left side matrix cannot be converted into the identity matrix using row operations, then it is singular (or it's not invertible)
@@ -137,13 +137,14 @@ $$
 
 ## Using Adjoint and Determinant
 
-Assuming $A$ is an invertible square matrix, the inverse can be solved by taking the [Matrix Adjoint](Matrix%20Adjoint.md) and scaling it with the inverse of the matrix's [determinant](Matrix%20Determinant.md)
+Assuming $A$ is an invertible square matrix, the inverse can be solved by taking the [Matrix Adjoint](Matrix%20Adjoint.md) and scaling it with the inverse of the matrix's [determinant](Matrix%20Determinant.md) [^4]
 
 $$A^{-1} = \dfrac{1}{det(A)} Adj(A)$$
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 2, pp. 73-82
 
-1. Elementary Linear Algebra, Ch. 2, pp. 73-82
-2. Elementary Linear Algebra, Ch. 3, pp. 159-160
-3. Mathematics for Machine Learning, Ch. 2.2.2, pp. 24-25, 34
-4. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.2, p. 1220
+[^2]: Mathematics for Machine Learning, Ch. 2.2.2, pp. 24-25, 34
+
+[^3]: Introduction to Algorithms, 4th ed., Appendix D.2, p. 1220
+
+[^4]: Elementary Linear Algebra, Ch. 3, pp. 159-160

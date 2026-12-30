@@ -40,6 +40,4 @@ $$
 		LINK(\alpha) \gets \Lambda
 $$
 
-## References
-
-[^1]: Data Structures, Session 1.4.2, pp. 9-10
+[^1]: Data Structures (Quiwa), Session 1.4.2, pp. 9-10

@@ -10,12 +10,10 @@ date modified: 2026-08-20T18:18:52
 
 ## Definition
 
-The [Scalar Product](Dot%20Product.md) or [Dot Product](Dot%20Product.md) in $\mathbb{R}^n$ is a particular [Inner Product](Inner%20Product.md), given by the following
+The [Scalar Product](Dot%20Product.md) or [Dot Product](Dot%20Product.md) in $\mathbb{R}^n$ is a particular [Inner Product](Inner%20Product.md), given by the following [^1]
 
 $$
 x^{\top}y = \sum_{i=1}^n x_i y_i = x \cdot y
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, p. 72
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 72

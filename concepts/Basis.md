@@ -12,7 +12,7 @@ date modified: 2026-08-18T21:16:03
 
 ## Definition
 
-A [Linearly Independent](Linear%20Independence.md) [Generating Set](Generating%20Set.md) of $V$ is called a [Basis](Basis.md) of $V$. Equivalently, a [Basis](Basis.md) is a minimal [Generating Set](Generating%20Set.md) (no proper subset still spans $V$), or a maximal [Linearly Independent](Linear%20Independence.md) set of [Vectors](Vector%20Space.md) in $V$.
+A [Linearly Independent](Linear%20Independence.md) [Generating Set](Generating%20Set.md) of $V$ is called a [Basis](Basis.md) of $V$. Equivalently, a [Basis](Basis.md) is a minimal [Generating Set](Generating%20Set.md) (no proper subset still spans $V$), or a maximal [Linearly Independent](Linear%20Independence.md) set of [Vectors](Vector%20Space.md) in $V$. [^1]
 
 Every [Vector](Vector%20Space.md) of $V$ is a [Linear Combination](Linear%20Combination.md) of the [Basis](Basis.md) [Vectors](Vector%20Space.md), and this representation is unique: the coefficients of the [Linear Combination](Linear%20Combination.md) are uniquely determined by the vector.
 
@@ -86,6 +86,4 @@ $$
 
 From the resulting [Matrix](Matrix.md), column [Vectors](Vector%20Space.md) $x_1, x_2, x_4$ are a [Basis](Basis.md) of $U$
 
-## References
-
-1. Mathematics for Machine Learning, ch.2, pp. 44-47, 50-51
+[^1]: Mathematics for Machine Learning, Ch. 2, pp. 44-47, 50-51

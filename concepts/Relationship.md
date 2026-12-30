@@ -12,6 +12,4 @@ date modified: 2026-09-02T13:42:27
 
 A [Relationship](Relationship.md) is an association among [Entities](Entity.md). [^1]
 
-## References
-
-[^1]: Database System Concepts, Ch. 6.2.2, p. 246
+[^1]: Database System Concepts, 7th ed., Ch. 6.2.2, p. 246

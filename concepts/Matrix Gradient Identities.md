@@ -11,7 +11,7 @@ date modified: 2026-08-21T13:25:33
 
 # Matrix Gradient Identities
 
-Useful identities for computing a [Matrix Gradient](Matrix%20Gradient.md), involving the [Matrix Transpose](Matrix%20Transpose.md), [Matrix Trace](Matrix%20Trace.md), [Matrix Determinant](Matrix%20Determinant.md), [Matrix Inverse](Matrix%20Inverse.md) and the [Dot Product](Dot%20Product.md).
+Useful identities for computing a [Matrix Gradient](Matrix%20Gradient.md), involving the [Matrix Transpose](Matrix%20Transpose.md), [Matrix Trace](Matrix%20Trace.md), [Matrix Determinant](Matrix%20Determinant.md), [Matrix Inverse](Matrix%20Inverse.md) and the [Dot Product](Dot%20Product.md). [^1]
 
 ## Transpose of a Matrix Gradient
 
@@ -58,6 +58,4 @@ $$
 x^{\top} (B + B^{\top})
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, pp. 158-159
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 158-159

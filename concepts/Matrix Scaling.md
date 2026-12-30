@@ -14,7 +14,7 @@ date modified: 2026-08-21T14:00:11
 
 ## Statement
 
-Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R}), r \in \mathbb{R}$. The [Scalar Multiple](Matrix%20Scaling.md) of $A$ and $r$ is the [Matrix](Matrix.md) $rA = [r a_{ij}]$
+Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R}), r \in \mathbb{R}$. The [Scalar Multiple](Matrix%20Scaling.md) of $A$ and $r$ is the [Matrix](Matrix.md) $rA = [r a_{ij}]$ [^1] [^2] [^3]
 
 $$
 A = \begin{bmatrix}
@@ -54,8 +54,8 @@ $$r(A+B) = rA + rB$$
 
 $$1 A = A$$
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 2, pp. 48-49, 61
 
-1. Elementary Linear Algebra, Ch. 2, pp. 48-49, 61
-2. Mathematics for Machine Learning, Ch.2, pp. 25-26
-3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1217
+[^2]: Mathematics for Machine Learning, Ch. 2, pp. 25-26
+
+[^3]: Introduction to Algorithms, 4th ed., Appendix D.1, p. 1217

@@ -10,7 +10,7 @@ date modified: 2026-08-21T13:24:56
 
 ## Definition via Projection
 
-Given two [Matrices](Matrix.md) $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, where the entries of $A$ are differentiable [Functions](Function.md) of the entries of $B$
+Given two [Matrices](Matrix.md) $A \in \mathbb{R}^{m \times n}, B \in \mathbb{R}^{p \times q}$, where the entries of $A$ are differentiable [Functions](Function.md) of the entries of $B$ [^1]
 
 $$
 A =
@@ -97,6 +97,4 @@ $$
 \end{bmatrix}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, pp. 155-157
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 155-157

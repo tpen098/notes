@@ -15,6 +15,4 @@ The [Relationship Set Degree](Relationship%20Set%20Degree.md) is the number of [
 > [!INFO] Common Degrees
 > An example would be [Binary Relationship Sets](Binary%20Relationship%20Set.md) that have a degree of 2 and [Ternary Relationship Sets](Ternary%20Relationship%20Set.md) that have a degree of 3.
 
-## References
-
-[^1]: Database System Concepts, Ch. 6.2.2, p. 249
+[^1]: Database System Concepts, 7th ed., Ch. 6.2.2, p. 249

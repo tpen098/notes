@@ -23,9 +23,7 @@ $$
 
 Encoding and decoding in succession gives $\hat{x} = W W^{\top} x$, the orthogonal [Projection](Projection.md) of $x$ onto the principal subspace, and PCA chooses $W$ to minimize the average reconstruction error $\frac{1}{N} \sum_{n} \lVert x_{n} - W W^{\top} x_{n} \rVert_{2}^{2}$. [^2] [^4]
 
-## References
-
-[^1]: Probabilistic Machine Learning - An Introduction, Ch. 20.3, p. 679
-[^2]: Probabilistic Machine Learning - An Introduction, Ch. 20.1, p. 657
-[^3]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2, p. 659
-[^4]: Probabilistic Machine Learning - An Introduction, Ch. 20.1.2.1, p. 660
+[^1]: Probabilistic Machine Learning: An Introduction, Ch. 20.3, p. 679
+[^2]: Probabilistic Machine Learning: An Introduction, Ch. 20.1, p. 657
+[^3]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2, p. 659
+[^4]: Probabilistic Machine Learning: An Introduction, Ch. 20.1.2.1, p. 660

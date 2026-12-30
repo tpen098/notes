@@ -10,8 +10,6 @@ date modified: 2026-08-21T14:57:41
 
 ## Definition
 
-A [Function](Function.md) is considered [Smooth](Smooth.md) $f \in \mathcal{C}^{\infty}$ if $f$ is continuously [differentiable](Derivative.md) infinitely many times (see [Higher Order Derivatives](Higher%20Order%20Derivatives.md)).
+A [Function](Function.md) is considered [Smooth](Smooth.md) $f \in \mathcal{C}^{\infty}$ if $f$ is continuously [differentiable](Derivative.md) infinitely many times (see [Higher Order Derivatives](Higher%20Order%20Derivatives.md)). [^1]
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, pp. 142-143
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 142-143

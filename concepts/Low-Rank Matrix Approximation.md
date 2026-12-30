@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:18:25
 
 ## Definition
 
-Consider a [Singular Value Decomposition](Singular%20Value%20Decomposition.md) of a [Matrix](Matrix.md) $A$ wherein _singular values_ in the [Singular Value Matrix](Singular%20Value%20Matrix.md) are in descending order.
+Consider a [Singular Value Decomposition](Singular%20Value%20Decomposition.md) of a [Matrix](Matrix.md) $A$ wherein _singular values_ in the [Singular Value Matrix](Singular%20Value%20Matrix.md) are in descending order. [^1]
 
 The [Rank](Rank.md) $k$ approximation of $A$ is defined as the following
 
@@ -26,6 +26,4 @@ $$
 m \times n > k(m+n+1)
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, pp. 129-131
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 129-131

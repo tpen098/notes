@@ -19,6 +19,4 @@ $$
 = \{ (s_{1}, s_{2}, \dots, s_{n}) | s_{1} \in \mathcal{S}_{1}, s_{2} \in\mathcal{S}_{2}, \dots, s_{n} \in \mathcal{S}_{n}  \}
 $$
 
-## References
-
-[^1]: Introduction to Algorithms, p. 1157
+[^1]: Introduction to Algorithms, 4th ed., p. 1157
