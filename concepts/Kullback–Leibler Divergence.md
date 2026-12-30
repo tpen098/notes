@@ -18,6 +18,6 @@ D_{KL}(P\mid\mid Q)
 $$
 
 > [!NOTE] Lower Bounds
-> The [Gibbs’ Inequality](Gibbs%E2%80%99%20Inequality.md) states that the [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) is always greater or equal to zero.
+> The [Gibbs’ Inequality](Gibbs%E2%80%99%20Inequality.md) states that the [Relative Entropy](Kullback%E2%80%93Leibler%20Divergence.md) is always greater than or equal to zero.
 
 [^1]: Information Theory, Inference, and Learning Algorithms, Ch. 2.6, p. 34
