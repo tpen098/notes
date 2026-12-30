@@ -13,6 +13,7 @@ configuration:
     - lychee.toml
     - README.md
     - AGENTS.md
+    - scripts
   links:
     # Notes link with relative Markdown paths, which also work on GitHub
     markdownLinkResolution: relative

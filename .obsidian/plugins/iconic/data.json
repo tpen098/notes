@@ -35,20 +35,6 @@
   "ribbonIcons": {},
   "fileRules": [
     {
-      "id": "V1KRg",
-      "name": "Mathematics",
-      "match": "any",
-      "conditions": [
-        {
-          "source": "tags",
-          "operator": "includes",
-          "value": "mathematics"
-        }
-      ],
-      "enabled": true,
-      "icon": "math-function"
-    },
-    {
       "id": "3TtVD",
       "name": "Statistics and Probability",
       "match": "all",
@@ -201,6 +187,109 @@
       ],
       "enabled": true,
       "icon": "lucide-send"
+    },
+    {
+      "id": "Fil01",
+      "name": "Data Types",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "tags",
+          "operator": "includes",
+          "value": "data-type"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-braces"
+    },
+    {
+      "id": "Fil02",
+      "name": "Information Theory",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "tags",
+          "operator": "includes",
+          "value": "information-theory"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-radio"
+    },
+    {
+      "id": "V1KRg",
+      "name": "Mathematics",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "tags",
+          "operator": "anyStartWith",
+          "value": "mathematics"
+        }
+      ],
+      "enabled": true,
+      "icon": "math-function"
+    },
+    {
+      "id": "Fil10",
+      "name": "Maps",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "tree",
+          "operator": "startsWith",
+          "value": "maps"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-map"
+    },
+    {
+      "id": "Fil11",
+      "name": "Templates",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "tree",
+          "operator": "startsWith",
+          "value": "templates"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-layout-template"
+    },
+    {
+      "id": "Fil12",
+      "name": "Attachments",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "tree",
+          "operator": "startsWith",
+          "value": "attachments"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-image"
+    },
+    {
+      "id": "Fil20",
+      "name": "Guides",
+      "match": "any",
+      "conditions": [
+        {
+          "source": "filename",
+          "operator": "is",
+          "value": "README.md"
+        },
+        {
+          "source": "filename",
+          "operator": "is",
+          "value": "AGENTS.md"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-book-open"
     }
   ],
   "folderRules": [
@@ -334,6 +423,20 @@
       ],
       "enabled": true,
       "icon": "lucide-layout-template"
+    },
+    {
+      "id": "Fld08",
+      "name": "Scripts",
+      "match": "all",
+      "conditions": [
+        {
+          "source": "name",
+          "operator": "is",
+          "value": "scripts"
+        }
+      ],
+      "enabled": true,
+      "icon": "lucide-terminal"
     }
   ]
 }
