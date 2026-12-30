@@ -1,3 +1,11 @@
 {
-  "obsidian-advanced-slides:reload-advanced-slides-preview": []
+  "obsidian-advanced-slides:reload-advanced-slides-preview": [],
+  "terminal:open-terminal.integrated.root": [
+    {
+      "modifiers": [
+        "Ctrl"
+      ],
+      "key": "`"
+    }
+  ]
 }
