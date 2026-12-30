@@ -5,7 +5,7 @@ This is a public wiki. See [README.md](README.md) for the folders and site build
 ## Before adding a note
 
 - Search `concepts/` by title, `aliases` and tags. Extend an existing note rather than add a near duplicate.
-- Check the claim in a textbook, original paper or official documentation. Do not add anything you could not check.
+- Check the claim in a textbook, original paper or official documentation. Do not add anything you could not check. Textbook PDFs are in the local `references/` folder when it exists. Never commit or publish them.
 - Keep out personal information, employer material, links to private files, and assignment or exam answers.
 
 ## Note format

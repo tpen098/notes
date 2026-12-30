@@ -90,11 +90,17 @@ case "${1:-help}" in
     target="$(cd "$target" && pwd -P)"
     case "$target/" in "$vault"/*) fail "choose a folder outside the vault" ;; esac
     copy="$target/$name-$(date +%Y-%m-%d-%H%M%S)"
-    rsync -a "$vault/" "$copy/"
-    [ -z "$(rsync -rcn --delete --out-format='%n' "$vault/" "$copy/")" ] || fail "copy differs from the vault, run it again: $copy"
+    rsync -a --exclude /references "$vault/" "$copy/"
+    [ -z "$(rsync -rcn --delete --exclude /references --out-format='%n' "$vault/" "$copy/")" ] || fail "copy differs from the vault, run it again: $copy"
+    # references is a link to a shared folder, so copy the files behind it
+    if [ -d references ]; then
+      rsync -a references/ "$copy/references/"
+      [ -z "$(rsync -rcn --delete --out-format='%n' references/ "$copy/references/")" ] || fail "references differ, run it again: $copy"
+    fi
     echo "Backed up and verified: $copy" ;;
 
   setup)
+    if [ -d "$HOME/References" ] && [ ! -e references ]; then ln -s "$HOME/References" references; fi
     link="$HOME/.local/bin/$name"
     if [ -e "$link" ] && [ ! -L "$link" ]; then fail "$link already exists and is not this command"; fi
     mkdir -p "$HOME/.local/bin"; ln -sfn "$scripts/vault" "$link"
@@ -112,7 +118,7 @@ $name check                   check the remote, privacy and links
 $name links                   list broken links between notes
 $name site                    build the site locally (notes only)
 $name backup /Volumes/Drive   copy the vault to a drive and verify it
-$name setup                   install this command
+$name setup                   install this command and link the shared references
 HELP
     ;;
 
