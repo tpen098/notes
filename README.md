@@ -32,7 +32,7 @@ Run these from any folder. `notes setup` installs the command, and `scripts/vaul
 | `notes links` | Lists broken links between notes |
 | `notes site` | Builds the site locally |
 | `notes backup /Volumes/Drive` | Copies the vault to a drive and verifies it |
-| `notes setup` | Installs the command |
+| `notes setup` | Installs the command and links the shared references |
 
 ## Build the site
 

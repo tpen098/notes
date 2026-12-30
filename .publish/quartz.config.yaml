@@ -14,6 +14,7 @@ configuration:
     - README.md
     - AGENTS.md
     - scripts
+    - references
   links:
     # Notes link with relative Markdown paths, which also work on GitHub
     markdownLinkResolution: relative
