@@ -41,7 +41,6 @@ if [ ! -e "$home" ]; then
     printf 'Concept notes, grouped into maps by subject.\n\n## Maps\n\n'
     for map in "$vault"/maps/*.md; do
       name="$(basename "$map" .md)"
-      [ "$name" = "Writing Guide" ] && continue
       printf -- '- [%s](maps/%s.md)\n' "$name" "${name// /%20}"
     done
   } > "$home"
