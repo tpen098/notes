@@ -4,7 +4,7 @@ The vault builds into a static site with [Quartz](https://quartz.jzhao.xyz) 5. N
 
 ## What gets published
 
-Everything in the repo except `.obsidian/`, `templates/`, dot folders, files in `.gitignore` (`journal/`, `reports/`), `lychee.toml` and `README.md`. Change `ignorePatterns` in `quartz.config.yaml` to adjust.
+Everything in the repo except `.obsidian/`, `templates/`, dot folders, files in `.gitignore` (`journal/`, `reports/`), `lychee.toml`, `README.md` and `AGENTS.md`. Change `ignorePatterns` in `quartz.config.yaml` to adjust.
 
 The home page lists the maps. `build.sh` writes it to `index.md` during the build and removes it afterwards.
 
