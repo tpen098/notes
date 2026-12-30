@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:33:47
 
 ## Statement
 
-Let $V = (\mathcal{V}, +, \cdot)$ be a [Vector Space](Vector%20Space.md) and $\mathcal{U} \subseteq \mathcal{V}, \mathcal{U} \neq \emptyset$, then $U = (\mathcal{U}, +, \cdot)$ is a [Vector Subspace](Vector%20Subspace.md) of $V$ with vector space operations $(+, \cdot)$ restricted to $\mathcal{U} \times \mathcal{U}$ and $\mathbb{R} \times \mathcal{U}$
+Let $V = (\mathcal{V}, +, \cdot)$ be a [Vector Space](Vector%20Space.md) and $\mathcal{U} \subseteq \mathcal{V}, \mathcal{U} \neq \emptyset$, then $U = (\mathcal{U}, +, \cdot)$ is a [Vector Subspace](Vector%20Subspace.md) of $V$ with vector space operations $(+, \cdot)$ restricted to $\mathcal{U} \times \mathcal{U}$ and $\mathbb{R} \times \mathcal{U}$ [^1]
 
 ### Not Null
 
@@ -42,6 +42,4 @@ The vector subspace naturally inherits many properties directly from the vector 
 - Associativity
 - Neutral Element
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 39-40
+[^1]: Mathematics for Machine Learning, Ch.2, pp. 39-40

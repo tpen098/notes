@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:10:12
 
 ## Description
 
-A convenient method to generate all column vectors of the [Linear System General Solution](Linear%20System%20General%20Solution.md).
+A convenient method to generate all column vectors of the [Linear System General Solution](Linear%20System%20General%20Solution.md). [^1]
 
 > [!note] Preliminary Step
 > Make sure the matrix is in [Matrix Row Reduced Row Echelon Form](Matrix%20Row%20Reduced%20Row%20Echelon%20Form.md) (leading entries equal to one, zeros elsewhere in the pivot columns)
@@ -89,6 +89,4 @@ $$
 > [!warning]
 > Again, only take the column vectors that have a $-1$ leading entry because of step 2.
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 27-33
+[^1]: Mathematics for Machine Learning, Ch.2, pp. 27-33

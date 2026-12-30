@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:03:36
 
 ## Statement
 
-Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R})$. The [Matrix Transpose](Matrix%20Transpose.md) of $A$ is the $n \times m$ [matrix](Matrix.md) $A^{\top}=[a_{ij}^{\top} = a_{ji}]$
+Let $A = [a_{ij}] \in M_{m \times n} (\mathbb{R})$. The [Matrix Transpose](Matrix%20Transpose.md) of $A$ is the $n \times m$ [matrix](Matrix.md) $A^{\top}=[a_{ij}^{\top} = a_{ji}]$ [^1] [^2] [^3]
 
 $$
 A = \begin{bmatrix}
@@ -48,11 +48,12 @@ $$(AB)^{\top} = B^{\top}A^{\top}$$
 
 ## Eigenvalue Consistency
 
-A [Matrix](Matrix.md) and its [Transpose](Matrix%20Transpose.md) have the same [Eigenvalues](Eigenvalue%20Equation.md), but not necessarily the same [Eigenvectors](Eigenvalue%20Equation.md)
+A [Matrix](Matrix.md) and its [Transpose](Matrix%20Transpose.md) have the same [Eigenvalues](Eigenvalue%20Equation.md), but not necessarily the same [Eigenvectors](Eigenvalue%20Equation.md) [^4]
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 2, pp. 67-70
 
-1. Elementary Linear Algebra, Ch. 2, pp. 67-70
-2. Mathematics for Machine Learning, Ch.2, p. 25
-3. Mathematics for Machine Learning, Ch.4, p. 106
-4. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1214
+[^2]: Mathematics for Machine Learning, Ch.2, p. 25
+
+[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1214
+
+[^4]: Mathematics for Machine Learning, Ch.4, p. 106

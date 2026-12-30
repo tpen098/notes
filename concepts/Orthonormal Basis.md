@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:21:36
 
 ## Statement
 
-Consider an $n$-dimensional [Vector Space](Vector%20Space.md) $V$ and [Basis](Basis.md) $B = \{ b_1, \ldots, b_n \}$ of $V$.
+Consider an $n$-dimensional [Vector Space](Vector%20Space.md) $V$ and [Basis](Basis.md) $B = \{ b_1, \ldots, b_n \}$ of $V$. [^1]
 
 If the following holds (the basis vectors are pairwise [Orthogonal](Orthogonal.md) and each has unit [Norm](Norm.md), i.e. they are [Orthonormal](Orthonormal.md)) then the basis is an [Orthonormal Basis](Orthonormal%20Basis.md)
 
@@ -21,6 +21,4 @@ $$
 \end{cases}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, p. 79
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 79

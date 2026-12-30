@@ -10,7 +10,7 @@ date modified: 2026-08-23T10:34:33
 
 ## Definition
 
-Two [Square Matrices](Square%20Matrix.md) $A, \tilde{A}$ are considered [Similar Matrices](Similar.md) if there exists an invertible [Matrix](Matrix.md) $S$ such that $\tilde{A} = S^{-1}AS$. Similar matrices share the same [Matrix Determinant](Matrix%20Determinant.md), but the converse does not hold.
+Two [Square Matrices](Square%20Matrix.md) $A, \tilde{A}$ are considered [Similar Matrices](Similar.md) if there exists an invertible [Matrix](Matrix.md) $S$ such that $\tilde{A} = S^{-1}AS$. Similar matrices share the same [Matrix Determinant](Matrix%20Determinant.md), but the converse does not hold. [^1]
 
 ## Property
 
@@ -28,6 +28,4 @@ $$
 
 Similar matrices possess the same [Eigenvalues](Eigenvalue%20Equation.md).
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 2.7.2, p. 56; Ch. 4, pp. 103, 106
+[^1]: Mathematics for Machine Learning, Ch. 2.7.2, p. 56; Ch. 4, pp. 103, 106

@@ -15,12 +15,10 @@ date modified: 2026-08-21T15:13:26
 
 ## Definition
 
-Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a [Set](Set.md) of [Vectors](Vector%20Space.md) $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The [Set](Set.md) of all [Linear Combinations](Linear%20Combination.md) of [Vectors](Vector%20Space.md) in $\mathcal{A}$ is called the [Span](Span.md) of $\mathcal{A}$. If $\mathcal{A}$ is a [Generating Set](Generating%20Set.md) of $V$ (it spans $V$), we write
+Consider a [Vector Space](Vector%20Space.md) $V = (\mathcal{V}, +, \cdot)$ and a [Set](Set.md) of [Vectors](Vector%20Space.md) $\mathcal{A} = \{x_1, \ldots, x_k\} \subseteq \mathcal{V}$. The [Set](Set.md) of all [Linear Combinations](Linear%20Combination.md) of [Vectors](Vector%20Space.md) in $\mathcal{A}$ is called the [Span](Span.md) of $\mathcal{A}$. If $\mathcal{A}$ is a [Generating Set](Generating%20Set.md) of $V$ (it spans $V$), we write [^1]
 
 $$
 V = span[A]=span[x_1, \ldots, x_k]
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, p. 44
+[^1]: Mathematics for Machine Learning, Ch.2, p. 44

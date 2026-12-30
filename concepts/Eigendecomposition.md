@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:22:34
 
 ## Statement
 
-A [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ can be factored into the following if and only if it is [Diagonalizable](Diagonalizable.md) (i.e. not [Defective](Defective.md))
+A [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$ can be factored into the following if and only if it is [Diagonalizable](Diagonalizable.md) (i.e. not [Defective](Defective.md)) [^1]
 
 $$
 A = PDP^{-1}
@@ -80,6 +80,4 @@ $$
 > [!note] Inverse Powers
 > This also works for finding the Inverse of the Eigendecomposition, $A^{-1} = PD^{-1}P^{-1}$, provided all [Eigenvalues](Eigenvalue%20Equation.md) are nonzero (see [Diagonal Matrix > Inverse of a Diagonal Matrix](Diagonal%20Matrix.md#Inverse%20of%20a%20Diagonal%20Matrix))
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, pp. 116-119
+[^1]: Mathematics for Machine Learning, Ch.4, pp. 116-119

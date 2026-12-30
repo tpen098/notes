@@ -16,7 +16,7 @@ date modified: 2026-08-23T11:54:27
 
 ## General Definition
 
-Given the following definition of a general vector-valued [Function](Function.md)
+Given the following definition of a general vector-valued [Function](Function.md) [^1]
 
 $$
 f: \mathbb{R}^n \to \mathbb{R}^m \atop
@@ -92,6 +92,4 @@ The layout established is called the _numerator layout_. The transpose of the cu
 > [!NOTE] Function with multiple inputs but singular output
 > If the Jacobian is $1 \times n$ in _numerator layout_, then it becomes a column vector $n \times 1$ in _denominator layout_,
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, pp. 146-151
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 146-151

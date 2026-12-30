@@ -10,7 +10,7 @@ date modified: 2026-08-23T11:56:25
 
 ## Definition
 
-The [Target Space](Target%20Space.md) $\mathcal{T}$ is the set of all possible outcomes of a quantity of interest. The components of the [Target Space](Target%20Space.md) are often called [States](Target%20Space.md).
+The [Target Space](Target%20Space.md) $\mathcal{T}$ is the set of all possible outcomes of a quantity of interest. The components of the [Target Space](Target%20Space.md) are often called [States](Target%20Space.md). [^1]
 
 ## Example
 
@@ -24,6 +24,4 @@ $$
 
 For any subset $S \subseteq \mathcal{T}$, a [Probability](Probability.md) $P_{X}(S)$ is associated to a particular event occurring that corresponds to the [Random Variable](Random%20Variable.md) $X$
 
-## References
-
-1. Mathematics for Machine Learning, p. 175
+[^1]: Mathematics for Machine Learning, p. 175

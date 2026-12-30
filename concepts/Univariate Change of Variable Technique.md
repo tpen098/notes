@@ -10,7 +10,7 @@ date modified: 2026-08-21T15:41:26
 
 ## Intuition Using Substitution Rule
 
-The idea _change of variables_ comes from the idea of changing the variable of integration when faced with a difficult [Integral](Integral.md). For univariate functions, the [Substitution Rule](Substitution%20Rule.md) is used
+The idea _change of variables_ comes from the idea of changing the variable of integration when faced with a difficult [Integral](Integral.md). For univariate functions, the [Substitution Rule](Substitution%20Rule.md) is used [^1]
 
 $$
 \begin{align}
@@ -85,6 +85,4 @@ $$
 > [!note] Change in Unit Volume
 > The [Jacobian](Partial%20Derivative.md) term measures the change in unit volume when applying [Function](Function.md) $U$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 217-219
+[^1]: Mathematics for Machine Learning, pp. 217-219

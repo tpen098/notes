@@ -10,7 +10,7 @@ date modified: 2026-08-16T23:28:42
 
 ## Mathematical Model
 
-A [Deep Neural Network](Deep%20Neural%20Network.md) can be modelled as a composition of [Functions](Function.md) as shown
+A [Deep Neural Network](Deep%20Neural%20Network.md) can be modelled as a composition of [Functions](Function.md) as shown [^1]
 
 $$
 \begin{align}
@@ -34,6 +34,4 @@ $$
 
 The [Gradients](Partial%20Derivative.md) of a [Loss Function](Loss%20Function.md) with respect to $A_{i}, b_{i}$ are computed with [Backpropagation](Backpropagation.md).
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5.6, pp. 159-165
+[^1]: Mathematics for Machine Learning, Ch. 5.6, pp. 159-165

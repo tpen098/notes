@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:02:30
 
 ## Definition
 
-The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](Square%20Matrix.md) $A$ is defined as the sum of the [Matrix](Matrix.md)'s diagonal elements.
+The [Matrix Trace](Matrix%20Trace.md) of a [Square Matrix](Square%20Matrix.md) $A$ is defined as the sum of the [Matrix](Matrix.md)'s diagonal elements. [^1]
 
 $$
 tr(A) := \sum_{i=1}^{n} a_{ii}
@@ -59,6 +59,4 @@ $$
 > [!note] Independent from Basis
 > Matrix representations of [Linear Mappings](Linear%20Mapping.md) are [Basis](Basis.md) dependent but the [Trace](Matrix%20Trace.md) of a [Linear Mapping](Linear%20Mapping.md) is independent of the [Basis](Basis.md).
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, pp. 103-104, 113
+[^1]: Mathematics for Machine Learning, Ch.4, pp. 103-104, 113

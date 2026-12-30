@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:11:12
 
 ## Statement
 
-The [Capacity](Model%20Fitting.md) or ability of a [Model](Machine%20Learning%20Model.md) to fit a wide variety of [Functions](Function.md) results to the type of [Fitting](Model%20Fitting.md) that occurs with the [Model](Machine%20Learning%20Model.md).
+The [Capacity](Model%20Fitting.md) or ability of a [Model](Machine%20Learning%20Model.md) to fit a wide variety of [Functions](Function.md) results to the type of [Fitting](Model%20Fitting.md) that occurs with the [Model](Machine%20Learning%20Model.md). [^1]
 
 | Capacity          | Fitting Type    | Error (Train) | Error (Test) |
 | ----------------- | --------------- | ------------- | ------------ |
@@ -38,6 +38,4 @@ The [Predictor](Machine%20Learning%20Model.md) can reach a point wherein it fits
 
 The [Predictor](Machine%20Learning%20Model.md) doesn't suffer from either [Underfitting](Model%20Fitting.md) nor [Overfitting](Model%20Fitting.md). The [Capacity](Model%20Fitting.md) is not too specific to the training [Dataset](Dataset.md) nor too general for other similar [Datasets](Dataset.md). Ideally yields good predictions or low values of the [Loss Function](Loss%20Function.md) or [Empirical Risk](Empirical%20Risk.md).
 
-## References
-
-1. Mathematics for Machine Learning, pp. 270-272
+[^1]: Mathematics for Machine Learning, pp. 270-272

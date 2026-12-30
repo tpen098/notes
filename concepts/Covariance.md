@@ -10,7 +10,7 @@ date modified: 2026-08-16T23:20:58
 
 ## Univariate Definition
 
-The [Covariance](Covariance.md) between two univariate [Random Variables](Random%20Variable.md) $X, Y \in \mathbb{R}$ is given by the expected product of their deviations from their respective means as shown
+The [Covariance](Covariance.md) between two univariate [Random Variables](Random%20Variable.md) $X, Y \in \mathbb{R}$ is given by the expected product of their deviations from their respective means as shown [^1]
 
 $$
 Cov_{X, Y}[x, y] := \mathbb{E}_{X, Y}
@@ -75,6 +75,4 @@ $$
 > [!NOTE] Bias
 > The Bias of the Affine Transformation doesn't affect the final [Covariance](Covariance.md)
 
-## References
-
-1. Mathematics for Machine Learning, pp. 187-191, 194
+[^1]: Mathematics for Machine Learning, pp. 187-191, 194

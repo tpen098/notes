@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:10:11
 
 ## Definition
 
-A system of $m$ [Linear Equations](Linear%20Equation.md) in $n$ variables is defined as the following:
+A system of $m$ [Linear Equations](Linear%20Equation.md) in $n$ variables is defined as the following: [^1] [^2] [^3]
 
 $$
 \begin{cases}
@@ -64,8 +64,8 @@ $$
   \end{array}\right]
 $$
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
 
-1. Elementary Linear Algebra, Ch. 1, pp. 1-10, 14-15, 19-24
-2. Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
-3. Mathematics for Machine Learning, Ch. 2.1-2.2, pp. 20, 22, 26-27
+[^2]: Elementary Linear Algebra, Ch. 2, pp. 53-56, 83-84
+
+[^3]: Mathematics for Machine Learning, Ch. 2.1-2.2, pp. 20, 22, 26-27

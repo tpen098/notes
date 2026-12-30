@@ -10,7 +10,7 @@ date modified: 2026-08-20T19:04:57
 
 ## Conditions
 
-Consider a [Set](Set.md) $\mathscr{G}$, and an operation $\otimes: \mathscr{G} \times \mathscr{G} \rightarrow \mathscr{G}$ defined on $\mathscr{G}$, then $G := (\mathscr{G}, \otimes)$ is called a [Group](Group.md) if the following hold:
+Consider a [Set](Set.md) $\mathscr{G}$, and an operation $\otimes: \mathscr{G} \times \mathscr{G} \rightarrow \mathscr{G}$ defined on $\mathscr{G}$, then $G := (\mathscr{G}, \otimes)$ is called a [Group](Group.md) if the following hold: [^1]
 
 ### Closure
 
@@ -51,6 +51,4 @@ $$
 7. $(\mathbb{R}^{(m \times n)}, +)$ is an [Abelian Group](Abelian%20Group.md) with component wise addition
 8. $(\mathbb{R}^{(n \times n)}, \cdot)$ is not a [Group](Group.md) since not every matrix has an inverse. Restricting it to the invertible (regular) matrices gives a [Group](Group.md), specifically the [General Linear Group](General%20Linear%20Group.md) $GL(n, \mathbb{R})$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 36-37
+[^1]: Mathematics for Machine Learning, Ch.2, pp. 36-37

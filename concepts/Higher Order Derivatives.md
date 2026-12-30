@@ -10,7 +10,7 @@ date modified: 2026-08-20T19:14:03
 
 ## Definition
 
-[Derivatives](Derivative.md) or [Partial Derivatives](Partial%20Derivative.md) may be applied repeatedly or in cascade as long as the [Function](Function.md) is _differentiable_
+[Derivatives](Derivative.md) or [Partial Derivatives](Partial%20Derivative.md) may be applied repeatedly or in cascade as long as the [Function](Function.md) is _differentiable_ [^1]
 
 $$
 \frac{ \partial^{a_{1} + \dots + a_{n}} f}{ \partial x_n^{a_{n}} \partial x_{n-1}^{a_{n-1}} \dots \partial x_{1}^{a_{1}} }
@@ -30,6 +30,4 @@ $$
 
 Here $a_{i}$ is the number of times the [Partial Derivative](Partial%20Derivative.md) with respect to $x_{i}$ is applied, so the total order of the [Derivative](Derivative.md) is $a_{1} + \dots + a_{n}$.
 
-## References
-
-1. Mathematics for Machine Learning, pp. 164-165
+[^1]: Mathematics for Machine Learning, pp. 164-165

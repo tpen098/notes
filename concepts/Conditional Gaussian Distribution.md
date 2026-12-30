@@ -10,7 +10,7 @@ date modified: 2026-08-16T22:59:43
 
 ## Definition
 
-Given a [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) of $x$ and $y$, the [Conditional Gaussian Distribution](Conditional%20Gaussian%20Distribution.md) $p(x|y)$ is a [Gaussian Distribution](Gaussian%20Distribution.md) given as the following
+Given a [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) of $x$ and $y$, the [Conditional Gaussian Distribution](Conditional%20Gaussian%20Distribution.md) $p(x|y)$ is a [Gaussian Distribution](Gaussian%20Distribution.md) given as the following [^1]
 
 $$
 \begin{align}
@@ -25,6 +25,4 @@ $$
 
 Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [Covariance Matrices](Covariance.md) for the [Variance](Variance.md) of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[Covariance Matrices](Covariance.md) between $x$ and $y$.
 
-## References
-
-1. Mathematics for Machine Learning, p. 199
+[^1]: Mathematics for Machine Learning, p. 199

@@ -13,7 +13,7 @@ date modified: 2026-08-21T14:16:50
 
 ## Statement
 
-The [Norm](Norm.md) of a [Vector Space](Vector%20Space.md) $V$ is a [Function](Function.md) which assigns each [Vector](Vector%20Space.md) $x$ its length $||x|| \in \mathbb{R}$
+The [Norm](Norm.md) of a [Vector Space](Vector%20Space.md) $V$ is a [Function](Function.md) which assigns each [Vector](Vector%20Space.md) $x$ its length $||x|| \in \mathbb{R}$ [^1]
 
 $$
 \begin{align}
@@ -46,6 +46,4 @@ $$
 \lVert x \rVert = 0 \Longleftrightarrow x = 0
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, p. 71
+[^1]: Mathematics for Machine Learning, Ch. 3, p. 71

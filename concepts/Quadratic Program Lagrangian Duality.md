@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:37:51
 
 ## Derivation
 
-The [Lagrangian](Lagrange%20Multiplier.md) of a [Quadratic Program](Quadratic%20Program.md) is given as the following
+The [Lagrangian](Lagrange%20Multiplier.md) of a [Quadratic Program](Quadratic%20Program.md) is given as the following [^1]
 
 $$
 \begin{align}
@@ -52,6 +52,4 @@ Q^{-1}(c+A^{\top}\lambda)
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 241-242
+[^1]: Mathematics for Machine Learning, pp. 241-242

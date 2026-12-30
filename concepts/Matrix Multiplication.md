@@ -16,7 +16,7 @@ date modified: 2026-08-21T13:27:58
 
 ## Statement
 
-Let $A = [a_{ij}] \in M_{m \times p} (\mathbb{R}), B = [b_{ij}] \in M_{p \times n} (\mathbb{R})$. The [Matrix](Matrix.md) Product $AB$ is $C = [c_{ij}] \in M_{m \times n} (\mathbb{R})$ defined as the following
+Let $A = [a_{ij}] \in M_{m \times p} (\mathbb{R}), B = [b_{ij}] \in M_{p \times n} (\mathbb{R})$. The [Matrix](Matrix.md) Product $AB$ is $C = [c_{ij}] \in M_{m \times n} (\mathbb{R})$ defined as the following [^1] [^2] [^3]
 
 $$ c_{ij} = \sum_{k=1}^p a_{ik} b_{kj}$$
 
@@ -84,7 +84,7 @@ $$A(BC) = (AB)C$$
 
 ## Noncommutativity
 
-In general (for $n > 1$, even for [Square Matrices](Square%20Matrix.md)) the product is not commutative:
+In general (for $n > 1$, even for [Square Matrices](Square%20Matrix.md)) the product is not commutative: [^2] [^3]
 
 $$AB \neq BA$$
 
@@ -100,8 +100,8 @@ $$(A + B)C = AC + BC$$
 
 $$C(A + B) = CA + CB$$
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 2, pp. 49-53, 63-67
 
-1. Elementary Linear Algebra, Ch. 2, pp. 49-53, 63-67
-2. Mathematics for Machine Learning, Ch.2, pp. 22-23
-3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1218
+[^2]: Mathematics for Machine Learning, Ch.2, pp. 22-23
+
+[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1218

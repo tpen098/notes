@@ -10,7 +10,7 @@ date modified: 2026-08-23T11:55:13
 
 ## Definition
 
-The [Angle](Angle.md) between two [Random Variables](Random%20Variable.md) $X, Y$, can be determined using the [Random Variable Inner Product](Random%20Variable%20Inner%20Product.md) of the two over the product of their [Random Variable Length](Random%20Variable%20Length.md). This ends up being the [Correlation](Correlation.md) of the two [Random Variables](Random%20Variable.md) as shown in the following
+The [Angle](Angle.md) between two [Random Variables](Random%20Variable.md) $X, Y$, can be determined using the [Random Variable Inner Product](Random%20Variable%20Inner%20Product.md) of the two over the product of their [Random Variable Length](Random%20Variable%20Length.md). This ends up being the [Correlation](Correlation.md) of the two [Random Variables](Random%20Variable.md) as shown in the following [^1]
 
 $$
 \cos\theta
@@ -21,6 +21,4 @@ $$
 = corr[x, y]
 $$
 
-## References
-
-1. Mathematics for Machine Learning, p. 196
+[^1]: Mathematics for Machine Learning, p. 196

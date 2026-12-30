@@ -10,7 +10,7 @@ date modified: 2026-08-23T11:56:55
 
 ## Unique Representation of Mapping
 
-Consider [vector spaces](Vector%20Space.md) $V, W$ with corresponding [ordered bases](Ordered%20Basis.md) $B, C$. Moreover, we consider a [Linear Mapping](Linear%20Mapping.md) $\Phi: V \rightarrow W$. For $j \in \{ 1, \ldots, n \}$, the following is a unique representation of $\Phi(b_j)$ with respect to $C$.
+Consider [vector spaces](Vector%20Space.md) $V, W$ with corresponding [ordered bases](Ordered%20Basis.md) $B, C$. Moreover, we consider a [Linear Mapping](Linear%20Mapping.md) $\Phi: V \rightarrow W$. For $j \in \{ 1, \ldots, n \}$, the following is a unique representation of $\Phi(b_j)$ with respect to $C$. [^1]
 
 $$
 \Phi(b_j) =
@@ -63,6 +63,4 @@ A_{\Phi}
 \end{bmatrix}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 50-58
+[^1]: Mathematics for Machine Learning, Ch.2, pp. 50-58

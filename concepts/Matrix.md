@@ -10,7 +10,7 @@ date modified: 2026-08-21T10:24:56
 
 ## Definition
 
-An $m \times n$ [Matrix](Matrix.md) $A$ over a number system $\mathbb{X}$ (here the real numbers $\mathbb{R}$) is a rectangular array of numbers from $\mathbb{X}$ arranged in $m$ rows (horizontal) and $n$ columns (vertical). Each entry or element in the matrix is denoted by its row and column indices $(i, j)$.
+An $m \times n$ [Matrix](Matrix.md) $A$ over a number system $\mathbb{X}$ (here the real numbers $\mathbb{R}$) is a rectangular array of numbers from $\mathbb{X}$ arranged in $m$ rows (horizontal) and $n$ columns (vertical). Each entry or element in the matrix is denoted by its row and column indices $(i, j)$. [^1] [^2] [^3]
 
 $$
 A = \begin{bmatrix}
@@ -34,8 +34,8 @@ Entries with the equal row and column indices ($a_{11}, a_{22}, \ldots$)
 
 The leading (first nonzero) entry of a row in [Matrix Row Echelon Form](Matrix%20Row%20Echelon%20Form.md) is called the pivot; its column is a pivot column
 
-## References
+[^1]: Elementary Linear Algebra, Ch. 1, pp. 14-15
 
-1. Elementary Linear Algebra, Ch. 1, pp. 14-15
-2. Elementary Linear Algebra, Ch. 2, pp. 46-47
-3. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1214
+[^2]: Elementary Linear Algebra, Ch. 2, pp. 46-47
+
+[^3]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1214

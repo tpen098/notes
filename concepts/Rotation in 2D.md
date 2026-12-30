@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:44:47
 
 ## Statement
 
-With respect to the following standard [Basis](Basis.md)
+With respect to the following standard [Basis](Basis.md) [^1]
 
 $$
 \left \{
@@ -39,6 +39,4 @@ R(\theta)
 \end{bmatrix}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 91-92
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 91-92

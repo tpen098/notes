@@ -10,7 +10,7 @@ date modified: 2026-08-21T09:58:02
 
 ## Definition
 
-For the [Linear Mapping](Linear%20Mapping.md) $\Phi: V \rightarrow W$, the [Kernel](Kernel.md) or [null space](Kernel.md) is the [Set](Set.md) of [Vectors](Vector%20Space.md) $v \in V$ that $\Phi$ maps onto the neutral element $\bf{0}_W \in W$
+For the [Linear Mapping](Linear%20Mapping.md) $\Phi: V \rightarrow W$, the [Kernel](Kernel.md) or [null space](Kernel.md) is the [Set](Set.md) of [Vectors](Vector%20Space.md) $v \in V$ that $\Phi$ maps onto the neutral element $\bf{0}_W \in W$ [^1]
 
 $$
 ker(\Phi) := \Phi^{-1}(0_W)
@@ -26,6 +26,4 @@ $$
 - It's always true that $\Phi(0_V) = 0_W$ so $0_V \in ker(\Phi)$. The [Null Space](Kernel.md) is never empty
 - $ker(\Phi) \subseteq V$ is a [Vector Subspace](Vector%20Subspace.md) of $V$
 
-## References
-
-1. Mathematics for Machine Learning, Ch.2, pp. 58-59
+[^1]: Mathematics for Machine Learning, Ch.2, pp. 58-59

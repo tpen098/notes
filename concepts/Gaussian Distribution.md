@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:55:24
 
 ## Univariate Probability Density Function
 
-A continuous, univariate [Random Variable](Random%20Variable.md) with a [Gaussian Distribution](Gaussian%20Distribution.md) has the following [Probability Density Function](Probability%20Density%20Function.md)
+A continuous, univariate [Random Variable](Random%20Variable.md) with a [Gaussian Distribution](Gaussian%20Distribution.md) has the following [Probability Density Function](Probability%20Density%20Function.md) [^1]
 
 $$
 p(x|\mu, \sigma^2)
@@ -75,6 +75,4 @@ p(x|\theta)
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 198-204, 212
+[^1]: Mathematics for Machine Learning, pp. 198-204, 212

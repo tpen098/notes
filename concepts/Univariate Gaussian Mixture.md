@@ -10,7 +10,7 @@ date modified: 2026-08-21T15:41:52
 
 ## Univariate Gaussian Mixture Form
 
-Consider the following [mixture](Mixture%20Model.md) of two, univariate [Gaussian Distributions](Gaussian%20Distribution.md) with different parameters $(\mu_{1}, \sigma_{1}^2) \neq (\mu_{2}, \sigma_{2}^2)$, but using the same scalar $0 < \alpha < 1$
+Consider the following [mixture](Mixture%20Model.md) of two, univariate [Gaussian Distributions](Gaussian%20Distribution.md) with different parameters $(\mu_{1}, \sigma_{1}^2) \neq (\mu_{2}, \sigma_{2}^2)$, but using the same scalar $0 < \alpha < 1$ [^1]
 
 $$
 p(x) = \alpha p_{1} (x) + (1 - \alpha)p_{2}(x)
@@ -42,6 +42,4 @@ $$
 -[\alpha \mu_{1} + (1 - \alpha)\mu_{2}]^2)
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 202-203
+[^1]: Mathematics for Machine Learning, pp. 202-203

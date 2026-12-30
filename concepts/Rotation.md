@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:44:27
 
 ## Definition
 
-A [Rotation](Rotation.md) is a [Linear Mapping](Linear%20Mapping.md) that rotates a plane by an [Angle](Angle.md) $\theta$ about the origin.
+A [Rotation](Rotation.md) is a [Linear Mapping](Linear%20Mapping.md) that rotates a plane by an [Angle](Angle.md) $\theta$ about the origin. [^1]
 
 ## Convention
 
@@ -41,6 +41,4 @@ $$
 
 [Rotation](Rotation.md) in three dimensions or more are generally not [Commutative](Commutative.md). The order of application matters
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 3, pp. 91, 93-94
+[^1]: Mathematics for Machine Learning, Ch. 3, pp. 91, 93-94

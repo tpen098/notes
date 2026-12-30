@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:57:26
 
 ## Definition
 
-The sum of two, [Independent](Statistical%20Independence.md), [Gaussian](Gaussian%20Distribution.md) [Random Variables](Random%20Variable.md) $X, Y$ is also a [Gaussian Distribution](Gaussian%20Distribution.md) given by the following
+The sum of two, [Independent](Statistical%20Independence.md), [Gaussian](Gaussian%20Distribution.md) [Random Variables](Random%20Variable.md) $X, Y$ is also a [Gaussian Distribution](Gaussian%20Distribution.md) given by the following [^1]
 
 $$
 p(x+y) =
@@ -28,6 +28,4 @@ p(ax+by) =
 a^2 \Sigma_{x} + b^2 \Sigma_{y})
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 201-202
+[^1]: Mathematics for Machine Learning, pp. 201-202

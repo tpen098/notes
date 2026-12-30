@@ -10,7 +10,7 @@ date modified: 2026-08-21T15:17:30
 
 ## Definition
 
-The [Derivative](Derivative.md) or [Partial Derivative](Partial%20Derivative.md) of the sum of differentiable [Functions](Function.md) $f_i(x)$ is defined as the following.
+The [Derivative](Derivative.md) or [Partial Derivative](Partial%20Derivative.md) of the sum of differentiable [Functions](Function.md) $f_i(x)$ is defined as the following. [^1]
 
 $$
 \frac{ \partial \left(\sum f_{i}(x) \right) }{ \partial x }
@@ -20,6 +20,4 @@ $$
 + \dots
 $$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, p. 145
+[^1]: Mathematics for Machine Learning, Ch. 5, p. 145

@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:55:52
 
 ## Linear Transformation
 
-Given a [Gaussian](Gaussian%20Distribution.md) [Random Variable](Random%20Variable.md) $X \sim \mathcal{N}(\mu, \Sigma)$ and a [Matrix](Matrix.md) $A$, the [Random Variable](Random%20Variable.md) $Y$ defined by the transformation $y = Ax$, the [Mean](Mean.md) and [Covariance Matrix](Covariance.md) can be computed as shown in the following
+Given a [Gaussian](Gaussian%20Distribution.md) [Random Variable](Random%20Variable.md) $X \sim \mathcal{N}(\mu, \Sigma)$ and a [Matrix](Matrix.md) $A$, the [Random Variable](Random%20Variable.md) $Y$ defined by the transformation $y = Ax$, the [Mean](Mean.md) and [Covariance Matrix](Covariance.md) can be computed as shown in the following [^1]
 
 $$
 \mathbb{E}[y]
@@ -48,6 +48,4 @@ p(x) = \mathcal{N}
 (A^{\top}A)^{-1}A^{\top} \Sigma A (A^{\top}A)^{-1})
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 198-204
+[^1]: Mathematics for Machine Learning, pp. 198-204

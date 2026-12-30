@@ -12,7 +12,7 @@ date modified: 2026-08-21T14:37:18
 
 ---
 
-A [Quadratic Program](Quadratic%20Program.md) is a special case of the [Constrained Optimization](Constrained%20Optimization.md) wherein a quadratic [Function](Function.md) $\dfrac{1}{2}\theta ^{\top}Q\theta+c^{\top}\theta$, [Convex](Convex.md) because $Q \in \mathbb{R}^{d \times d}$ is [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md), is minimized, with the constraint that the [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times d}$ [Multiplied](Matrix%20Multiplication.md) by $\theta$ must be less than or equal to the [Vector](Vector%20Space.md) $b\in \mathbb{R}^m$, as shown below. Its dual is derived in [Quadratic Program Lagrangian Duality](Quadratic%20Program%20Lagrangian%20Duality.md)
+A [Quadratic Program](Quadratic%20Program.md) is a special case of the [Constrained Optimization](Constrained%20Optimization.md) wherein a quadratic [Function](Function.md) $\dfrac{1}{2}\theta ^{\top}Q\theta+c^{\top}\theta$, [Convex](Convex.md) because $Q \in \mathbb{R}^{d \times d}$ is [Symmetric Positive Definite](Symmetric%20Positive%20Definite.md), is minimized, with the constraint that the [Matrix](Matrix.md) $A \in \mathbb{R}^{m \times d}$ [Multiplied](Matrix%20Multiplication.md) by $\theta$ must be less than or equal to the [Vector](Vector%20Space.md) $b\in \mathbb{R}^m$, as shown below. Its dual is derived in [Quadratic Program Lagrangian Duality](Quadratic%20Program%20Lagrangian%20Duality.md) [^1]
 
 $$
 \begin{align}
@@ -21,6 +21,4 @@ $$
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, p. 241
+[^1]: Mathematics for Machine Learning, p. 241

@@ -12,7 +12,7 @@ date modified: 2026-08-23T11:51:09
 
 ---
 
-The [Exponential Family](Exponential%20Family.md) is a family of [Probability Distribution](Probability.md), parameterized by $\theta \in \mathbb{R}^D$ of the following form
+The [Exponential Family](Exponential%20Family.md) is a family of [Probability Distribution](Probability.md), parameterized by $\theta \in \mathbb{R}^D$ of the following form [^1]
 
 $$
 p(x|\theta)
@@ -74,8 +74,4 @@ h_{c}(\theta)
 \right)
 $$
 
-## References
-
----
-
-1. Mathematics for Machine Learning, pp. 211-214
+[^1]: Mathematics for Machine Learning, pp. 211-214

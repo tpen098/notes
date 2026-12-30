@@ -12,7 +12,7 @@ date modified: 2026-08-23T11:52:51
 
 ---
 
-An [Identity Matrix](Identity%20Matrix.md) is a [Square Matrix](Square%20Matrix.md) wherein all diagonal elements of the [Matrix](Matrix.md) have a value of 1 and all other entries are 0
+An [Identity Matrix](Identity%20Matrix.md) is a [Square Matrix](Square%20Matrix.md) wherein all diagonal elements of the [Matrix](Matrix.md) have a value of 1 and all other entries are 0 [^1] [^2]
 
 $$
 I_n = [\delta_{ij}]:
@@ -38,7 +38,6 @@ The [Matrix Trace](Matrix%20Trace.md) of the Identity Matrix is equal to its dim
 
 $$tr(I_n)=n$$
 
-## References
+[^1]: Mathematics for Machine Learning, Ch. 2.2.1, p. 23
 
-1. Mathematics for Machine Learning, Ch. 2.2.1, p. 23
-2. Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1215
+[^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix D.1, p. 1215

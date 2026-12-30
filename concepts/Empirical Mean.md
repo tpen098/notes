@@ -10,12 +10,10 @@ date modified: 2026-08-20T18:27:20
 
 ## Definition
 
-The [Empirical Mean](Empirical%20Mean.md) is a [Vector](Vector%20Space.md) representing the arithmetic [Average](Mean.md) of the $N$ observations $x_{1}, \dots, x_{N}$ in a finite [Dataset](Dataset.md), where each observation $x_{n} = [x_{n1}, \dots, x_{nD}]^{\top} \in \mathbb{R}^D$ (so the average is taken for each variable separately), defined as the following
+The [Empirical Mean](Empirical%20Mean.md) is a [Vector](Vector%20Space.md) representing the arithmetic [Average](Mean.md) of the $N$ observations $x_{1}, \dots, x_{N}$ in a finite [Dataset](Dataset.md), where each observation $x_{n} = [x_{n1}, \dots, x_{nD}]^{\top} \in \mathbb{R}^D$ (so the average is taken for each variable separately), defined as the following [^1]
 
 $$
 \bar{x} := \frac{1}{N} \sum_{n=1}^Nx_{n}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 192-193
+[^1]: Mathematics for Machine Learning, pp. 192-193

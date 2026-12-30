@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:26:46
 
 ## Model Definition
 
-A [Parameter-Based Polynomial Regression](Parameter-Based%20Polynomial%20Regression.md) is a special case of a Featured [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) $y = \phi ^{\top}(x)\theta+\epsilon$ with [Feature](Model%20Input.md) $x \in \mathbb{R}$ and parameters $\theta \in \mathbb{R}^K$. The transformation $\phi(x)$ often defined as the following
+A [Parameter-Based Polynomial Regression](Parameter-Based%20Polynomial%20Regression.md) is a special case of a Featured [Parameter-Based Linear Regression](Parameter-Based%20Linear%20Regression.md) $y = \phi ^{\top}(x)\theta+\epsilon$ with [Feature](Model%20Input.md) $x \in \mathbb{R}$ and parameters $\theta \in \mathbb{R}^K$. The transformation $\phi(x)$ often defined as the following [^1]
 
 $$
 \phi(x)
@@ -76,6 +76,4 @@ f_{MAP}
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 295-299, 302
+[^1]: Mathematics for Machine Learning, pp. 295-299, 302

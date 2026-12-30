@@ -12,7 +12,7 @@ date modified: 2026-08-18T21:20:43
 
 ## Definition
 
-Let $x \in \{ 0, 1 \}$ be distributed according to the [Bernoulli Distribution](Bernoulli%20Distribution.md)
+Let $x \in \{ 0, 1 \}$ be distributed according to the [Bernoulli Distribution](Bernoulli%20Distribution.md) [^1]
 
 $$
 p(x| \theta) = \theta^x(1-\theta)^{1-x},
@@ -44,6 +44,4 @@ Beta (\alpha + x, \beta + (1-x))
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, p. 209
+[^1]: Mathematics for Machine Learning, p. 209

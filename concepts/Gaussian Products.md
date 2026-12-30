@@ -10,7 +10,7 @@ date modified: 2026-08-20T18:56:50
 
 ## Definition
 
-The product of two [Gaussian](Gaussian%20Distribution.md) densities $\mathcal{N}(x|a, A) \mathcal{N}(x|b, B)$ in the same variable $x$ is a [Gaussian Distribution](Gaussian%20Distribution.md) scaled by a constant $k$, i.e. $k \mathcal{N}(x|c, C)$ (unnormalized), with the following term definitions. Note that $k = \mathcal{N}(a|b, A+B)$. This is a product of density functions, not the distribution of a product of [Random Variables](Random%20Variable.md)
+The product of two [Gaussian](Gaussian%20Distribution.md) densities $\mathcal{N}(x|a, A) \mathcal{N}(x|b, B)$ in the same variable $x$ is a [Gaussian Distribution](Gaussian%20Distribution.md) scaled by a constant $k$, i.e. $k \mathcal{N}(x|c, C)$ (unnormalized), with the following term definitions. Note that $k = \mathcal{N}(a|b, A+B)$. This is a product of density functions, not the distribution of a product of [Random Variables](Random%20Variable.md) [^1]
 
 $$
 \begin{align}
@@ -22,6 +22,4 @@ k &= (2\pi)^{-D/2}|A+B|^{-1/2}
 \end{align}
 $$
 
-## References
-
-1. Mathematics for Machine Learning, p. 201
+[^1]: Mathematics for Machine Learning, p. 201

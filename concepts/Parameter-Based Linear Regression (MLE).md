@@ -10,7 +10,7 @@ date modified: 2026-08-21T14:26:21
 
 ## Loss Function Derivation
 
-Given a [Parameter-Based Linear Regression Problem](Parameter-Based%20Linear%20Regression.md) with [Dataset](Dataset.md) $\mathcal{D}$ and [IID](Independent%20and%20Identically%20Distributed.md) [Normal Distribution](Gaussian%20Distribution.md) noise $\epsilon \sim \mathcal{N}(0, \sigma^2)$, the [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) can be seen as a [Loss Function](Loss%20Function.md) $\mathcal{L}(\theta)$ to be minimized. The constant $C$ in the derivation is often ignored.
+Given a [Parameter-Based Linear Regression Problem](Parameter-Based%20Linear%20Regression.md) with [Dataset](Dataset.md) $\mathcal{D}$ and [IID](Independent%20and%20Identically%20Distributed.md) [Normal Distribution](Gaussian%20Distribution.md) noise $\epsilon \sim \mathcal{N}(0, \sigma^2)$, the [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) can be seen as a [Loss Function](Loss%20Function.md) $\mathcal{L}(\theta)$ to be minimized. The constant $C$ in the derivation is often ignored. [^1]
 
 $$
 \begin{align}
@@ -103,6 +103,4 @@ $$
 = \sqrt{ \frac{1}{N} \sum_{n=1}^N (y_{n}-\phi ^{\top}(x_{n})\theta)^2 }
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 292-300
+[^1]: Mathematics for Machine Learning, pp. 292-300

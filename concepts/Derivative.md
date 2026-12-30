@@ -10,7 +10,7 @@ date modified: 2026-08-16T23:31:47
 
 ## Definition
 
-Given a Univariate [Function](Function.md) $y = f(x), x, y, h \in \mathbb{R}, h \neq 0$, the [Derivative](Derivative.md) of $f$ at $x$ is defined as the following [Limit](Limit.md) (with $h$ approaching $0$ from both sides, see [Left-Hand Limit](Left-Hand%20Limit.md) and [Right-Hand Limit](Right-Hand%20Limit.md))
+Given a Univariate [Function](Function.md) $y = f(x), x, y, h \in \mathbb{R}, h \neq 0$, the [Derivative](Derivative.md) of $f$ at $x$ is defined as the following [Limit](Limit.md) (with $h$ approaching $0$ from both sides, see [Left-Hand Limit](Left-Hand%20Limit.md) and [Right-Hand Limit](Right-Hand%20Limit.md)) [^1]
 
 $$
 \frac{ df }{ dx } := \lim_{ h \to 0 } \frac{{f(x+h)-f(x)}}{h}
@@ -20,6 +20,4 @@ $$
 
 For a multivariate [Function](Function.md), the [Partial Derivative](Partial%20Derivative.md) is used instead
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, pp. 139-142
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 139-142

@@ -17,8 +17,6 @@ date modified: 2026-08-20T18:20:31
 
 ## Definition
 
-The [Domain](Domain.md) $\mathbb{R}^D$ is the set of all possible [Function](Function.md) Inputs $x \in \mathbb{R}^D$
+The [Domain](Domain.md) $\mathbb{R}^D$ is the set of all possible [Function](Function.md) Inputs $x \in \mathbb{R}^D$ [^1]
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 5, pp. 139-140
+[^1]: Mathematics for Machine Learning, Ch. 5, pp. 139-140

@@ -10,7 +10,7 @@ date modified: 2026-08-21T09:59:07
 
 ## Definition
 
-Given a [Constrained Optimization](Constrained%20Optimization.md) or [Primal Problem](Constrained%20Optimization.md), with _primal variables_ $\theta$, the [Lagrangian Dual Problem](Lagrangian%20Duality.md) is given as the following
+Given a [Constrained Optimization](Constrained%20Optimization.md) or [Primal Problem](Constrained%20Optimization.md), with _primal variables_ $\theta$, the [Lagrangian Dual Problem](Lagrangian%20Duality.md) is given as the following [^1]
 
 $$
 \max_{\lambda\in \mathbb{R}^m} \mathfrak{D}(\lambda),
@@ -24,6 +24,4 @@ $$
 = \min_{\theta \in \mathbb{R}^D} \mathfrak{L}(\theta, \lambda)
 $$
 
-## References
-
-1. Mathematics for Machine Learning, p. 234
+[^1]: Mathematics for Machine Learning, p. 234

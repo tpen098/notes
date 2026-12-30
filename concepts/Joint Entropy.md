@@ -10,7 +10,7 @@ date modified: 2026-08-23T11:53:32
 
 ## Definition
 
-For [Random Variables](Random%20Variable.md) $X_1, X_2, \ldots, X_n$, with [Joint Probability Mass Function](Joint%20Probability%20Mass%20Function.md) $P(X_1 \cap X_2 \cap \ldots \cap X_n) = P(X_1, X_2, \ldots, X_n)$, the _Joint [Entropy](Entropy.md)_ is defined by the following
+For [Random Variables](Random%20Variable.md) $X_1, X_2, \ldots, X_n$, with [Joint Probability Mass Function](Joint%20Probability%20Mass%20Function.md) $P(X_1 \cap X_2 \cap \ldots \cap X_n) = P(X_1, X_2, \ldots, X_n)$, the _Joint [Entropy](Entropy.md)_ is defined by the following [^1] [^2]
 
 $$
 H(X_1, \ldots, X_n) =
@@ -45,7 +45,6 @@ H(X, Y)
 \end{align}
 $$
 
-## References
+[^1]: [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
 
-1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. Information Theory, Inference, and Learning Algorithms, Ch. 2.5, p. 33
+[^2]: Information Theory, Inference, and Learning Algorithms, Ch. 2.5, p. 33

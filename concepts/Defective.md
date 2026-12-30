@@ -10,7 +10,7 @@ date modified: 2026-08-16T23:29:59
 
 ## Definition
 
-A [Square Matrix](Square%20Matrix.md) is [Defective](Defective.md) if it possesses fewer than $n$ [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md).
+A [Square Matrix](Square%20Matrix.md) is [Defective](Defective.md) if it possesses fewer than $n$ [Linearly Independent](Linear%20Independence.md) [Eigenvectors](Eigenvalue%20Equation.md). [^1]
 
 > [!warning]
 > A non-defective matrix does not necessarily require $n$ distinct [Eigenvalues](Eigenvalue%20Equation.md) but it does require that the [Eigenvectors](Eigenvalue%20Equation.md) form a basis of $\mathbb{R}^n$.
@@ -23,6 +23,4 @@ A [Defective](Defective.md) [Square Matrix](Square%20Matrix.md) has at least one
 
 For such an eigenvalue $\lambda_i$, the [Geometric Multiplicity](Geometric%20Multiplicity.md) of $\lambda_i$ is less than its algebraic multiplicity $m$, so the dimensions of the eigenspaces sum to less than $n$.
 
-## References
-
-1. Mathematics for Machine Learning, Ch.4, p. 111
+[^1]: Mathematics for Machine Learning, Ch.4, p. 111

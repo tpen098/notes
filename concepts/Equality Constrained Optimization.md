@@ -10,7 +10,7 @@ date modified: 2026-08-21T15:46:46
 
 ## Definition
 
-Given a real-valued [Function](Function.md) $f: \mathbb{R}^D \to \mathbb{R}$, [Equality Constrained Optimization](Equality%20Constrained%20Optimization.md) is the [Constrained Optimization](Constrained%20Optimization.md) defined as the minimization of the [Function](Function.md) $f$ with respect to its arguments $\theta$ while satisfying the condition $g_{i}(\theta) \leq 0, \forall i$ and $h_{j}(\theta) = 0, \forall j$
+Given a real-valued [Function](Function.md) $f: \mathbb{R}^D \to \mathbb{R}$, [Equality Constrained Optimization](Equality%20Constrained%20Optimization.md) is the [Constrained Optimization](Constrained%20Optimization.md) defined as the minimization of the [Function](Function.md) $f$ with respect to its arguments $\theta$ while satisfying the condition $g_{i}(\theta) \leq 0, \forall i$ and $h_{j}(\theta) = 0, \forall j$ [^1]
 
 $$
 \min_{\theta} f(\theta)
@@ -18,6 +18,4 @@ $$
 , h_{j}(\theta) = 0, \forall j
 $$
 
-## References
-
-1. Mathematics for Machine Learning, pp. 235-236
+[^1]: Mathematics for Machine Learning, pp. 235-236

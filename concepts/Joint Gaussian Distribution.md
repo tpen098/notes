@@ -12,7 +12,7 @@ date modified: 2026-08-23T11:53:38
 
 ---
 
-Given two continuous, multivariate [Random Variables](Random%20Variable.md) $X, Y$ that are jointly Gaussian with marginals $p(X) \sim \mathcal{N}(\mu_{X}, \Sigma_{X}), p(Y) \sim \mathcal{N}(\mu_{Y}, \Sigma_{Y})$, the [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) is written in the following notation
+Given two continuous, multivariate [Random Variables](Random%20Variable.md) $X, Y$ that are jointly Gaussian with marginals $p(X) \sim \mathcal{N}(\mu_{X}, \Sigma_{X}), p(Y) \sim \mathcal{N}(\mu_{Y}, \Sigma_{Y})$, the [Joint Gaussian Distribution](Joint%20Gaussian%20Distribution.md) is written in the following notation [^1]
 
 $$
 p(x, y) = \mathcal{N}
@@ -29,6 +29,4 @@ $$
 
 Where the diagonal components $\Sigma_{xx}, \Sigma_{yy}$ are marginal [Covariance Matrices](Covariance.md) for the [Variance](Variance.md) of $x$ and $y$ respectively, and $\Sigma_{xy}, \Sigma_{yx}$ are the cross-[Covariance Matrices](Covariance.md) between $x$ and $y$.
 
-## References
-
-1. Mathematics for Machine Learning, pp. 198-199
+[^1]: Mathematics for Machine Learning, pp. 198-199

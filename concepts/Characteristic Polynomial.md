@@ -10,7 +10,7 @@ date modified: 2026-08-16T21:38:37
 
 ## Definition
 
-For $\lambda \in \mathbb{R}$ and a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$, the [Characteristic Polynomial](Characteristic%20Polynomial.md) is defined as the following.
+For $\lambda \in \mathbb{R}$ and a [Square Matrix](Square%20Matrix.md) $A \in \mathbb{R}^{n \times n}$, the [Characteristic Polynomial](Characteristic%20Polynomial.md) is defined as the following. [^1]
 
 $$
 \begin{align}
@@ -27,6 +27,4 @@ $$
 - $c_0 = det(A)$
 - $c_{n-1} = (-1)^{n-1}tr(A)$
 
-## References
-
-1. Mathematics for Machine Learning, Ch. 4, pp. 104-105
+[^1]: Mathematics for Machine Learning, Ch. 4, pp. 104-105

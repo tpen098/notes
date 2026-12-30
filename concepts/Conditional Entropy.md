@@ -10,14 +10,14 @@ date modified: 2026-08-16T22:59:28
 
 ## Definition
 
-Given that a [Random Variable](Random%20Variable.md) $X$ takes a specific value $X=x$, then the [Entropy](Entropy.md) of a [Random Variable](Random%20Variable.md) $Y$ that's assumed to be dependent on $X$ is defined as the following
+Given that a [Random Variable](Random%20Variable.md) $X$ takes a specific value $X=x$, then the [Entropy](Entropy.md) of a [Random Variable](Random%20Variable.md) $Y$ that's assumed to be dependent on $X$ is defined as the following [^1] [^2]
 
 $$
 H(Y|X = x)
 	= - \sum_{y \in Y} P(Y = y| X = x) \log{P(Y = y| X = x)}
 $$
 
-The [Average](Mean.md) for all possible values $x \in X$, the [Conditional Entropy](Conditional%20Entropy.md) of $Y$ given $X$ is defined as the following
+The [Average](Mean.md) for all possible values $x \in X$, the [Conditional Entropy](Conditional%20Entropy.md) of $Y$ given $X$ is defined as the following [^2]
 
 $$
 H(Y|X)
@@ -33,7 +33,6 @@ $$
 0 \leq H(X|Y) \leq H(X)
 $$
 
-## References
+[^1]: [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
 
-1. [_Introduction to Information Theory Part 1_ by Charleston Dale Ambatali](https://www.youtube.com/watch?v=T6FUNttz2Ss)
-2. Information Theory, Inference, and Learning Algorithms, Ch. 8.1, p. 138
+[^2]: Information Theory, Inference, and Learning Algorithms, Ch. 8.1, p. 138
