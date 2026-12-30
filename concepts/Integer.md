@@ -16,7 +16,5 @@ $$
 \mathbb{Z} = \{ \dots, -2, -1, 0, +1, +2, \dots \}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1153
 [^2]: Precalculus - Mathematics for Calculus, p. 2

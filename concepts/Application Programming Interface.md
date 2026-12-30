@@ -21,8 +21,6 @@ To use an interface, a caller needs to see only its name and protocol, not the d
 - A process API includes interfaces to create, destroy, wait for, control, and get the status of a [Process](Process.md) [^4]
 - JDBC and ODBC are APIs through which programs written in Java, C and other languages connect to a [Database](Database.md) server and perform queries and updates [^2]
 
-## References
-
 [^1]: Operating Systems - Three Easy Pieces, Ch. 2, p. 2
 [^2]: Database System Concepts, Ch. 5.1, p. 184
 [^3]: Concepts of Programming Languages, Ch. 11.1, p. 473

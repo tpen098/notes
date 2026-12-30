@@ -36,8 +36,6 @@ $$
 > [!NOTE] Loss Function
 > Minimizing the cross entropy from the empirical data distribution to a model is the same as minimizing the average negative log likelihood, i.e. [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md); this is why it is used as a [Loss Function](Loss%20Function.md) for classification. [^1] [^5]
 
-## References
-
 [^1]: Dive into Deep Learning, Ch. 25.1.2.3, p. 2558
 [^2]: Dive into Deep Learning, Ch. 25.1.2.1, p. 2556
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 6.1.2, p. 209

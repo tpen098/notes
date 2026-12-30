@@ -12,6 +12,4 @@ date modified: 2026-08-21T20:39:45
 
 A [Query](Query.md) is a [Statement](Statement.md) requesting the retrieval of information. [^1]
 
-## References
-
 [^1]: Database System Concepts, Ch. 1.4.3, p. 15

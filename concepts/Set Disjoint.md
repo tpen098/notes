@@ -20,6 +20,4 @@ $$
 A \cap B = \emptyset
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1156

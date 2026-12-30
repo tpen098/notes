@@ -50,8 +50,6 @@ The [L2 Loss](Least%20Squares%20Error.md) penalizes deviations quadratically and
 
 Minimizing the sum of absolute residuals is the [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) of a regression model with Laplace-distributed noise, and for a linear model it can be solved as a [Linear Program](Linear%20Program.md). [^3] [^5]
 
-## References
-
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.5.2, p. 176
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.5, p. 176
 [^3]: Dive into Deep Learning, Ch. 2.1.3.3, p. 84

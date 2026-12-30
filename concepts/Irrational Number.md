@@ -20,6 +20,4 @@ $$
 \mathbb{I} =  \left\{  r \in \mathbb{R}: r \neq \frac{m}{n} \text{ for all } m, n \in \mathbb{Z}, n \neq 0 \right\} = \mathbb{R} - \mathbb{Q}
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 2

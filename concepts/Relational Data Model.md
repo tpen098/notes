@@ -32,7 +32,5 @@ Here is another example of a [Relation](Relational%20Data%20Model.md) for Depart
 
 Notice that the two [Relations](Relational%20Data%20Model.md) have a common column `department_name` that relates the two [Relations](Relational%20Data%20Model.md) or table.
 
-## References
-
 [^1]: Database System Concepts, Ch. 1.3.1, p. 8
 [^2]: Database System Concepts, Ch. 1.3.2, pp. 9-10

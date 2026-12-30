@@ -34,6 +34,4 @@ $$
 \end{align}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1181

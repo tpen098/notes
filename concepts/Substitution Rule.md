@@ -34,8 +34,6 @@ $$
 3. Evaluate the [Integral](Integral.md) with respect to $u$; if it cannot be evaluated, choose a different $u$
 4. Write the result in terms of $x$ [^4]
 
-## References
-
 [^1]: Calculus Volume 1, Ch. 5.5, p. 506
 [^2]: Calculus Volume 1, Ch. 5.5, p. 507
 [^3]: Calculus Volume 1, Ch. 5.5, p. 511

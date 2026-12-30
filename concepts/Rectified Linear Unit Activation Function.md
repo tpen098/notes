@@ -31,8 +31,6 @@ $$
 
 Because its slope is exactly $1$ on the whole positive half-line, active ReLU units do not attenuate gradients, which is why ReLU is the most common non-saturating activation for deep networks. [^1] [^2] A unit whose input is negative for every training example receives zero gradient permanently (a dead ReLU); the leaky ReLU $\max(x, \alpha x)$ with small $\alpha \approx 0.01$ avoids this. [^2]
 
-## References
-
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.3, p. 429
 [^2]: Dive into Deep Learning, Ch. 4.1.4, p. 202
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 13.4.3.1, p. 449

@@ -35,8 +35,6 @@ $$
 - The constant that minimizes the expected absolute error is the (conditional) median of $y$ rather than its mean [^5] [^6]
 - Minimizing it gives the [Maximum Likelihood Estimation](Maximum%20Likelihood%20Estimation.md) under Laplace-distributed noise [^5]
 
-## References
-
 [^1]: Dive into Deep Learning, Ch. 2.1.1.3, p. 77
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 12.5, p. 420
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 5.1.5, p. 176

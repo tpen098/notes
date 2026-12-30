@@ -22,6 +22,4 @@ $$
 \mathcal{S} = \{ s_1, s_2, s_3, \dots, s_{n}\}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1153

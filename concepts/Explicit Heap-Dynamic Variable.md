@@ -16,7 +16,4 @@ An [Explicit Heap-Dynamic Variable](Explicit%20Heap-Dynamic%20Variable.md) is a 
 > [!Example] Example
 > An example of an [Explicit Heap-Dynamic Variable](Explicit%20Heap-Dynamic%20Variable.md) is the nameless heap cell created in C by `malloc` (or in C++ by `new int`) and accessed through the pointer that receives its address; the pointer itself is an ordinary variable.
 
-
-## References
-
 [^1]: Concepts of Programming Languages, Ch. 5, pp. 233-234

@@ -34,6 +34,4 @@ $$
 \lceil n+x \rceil = n + \lceil x \rceil
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, pp. 63-64

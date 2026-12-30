@@ -14,6 +14,4 @@ A depth-first traversal fully explores one subtree of a [Node](Node.md) before m
 
 [Tree Pre-Order Traversal](Tree%20Pre-Order%20Traversal.md)
 
-## References
-
 [^1]: Data Structures (Quiwa), Session 6.2, p. 149

@@ -30,6 +30,4 @@ $$
 
 Two [Functions](Function.md) $f, g$ are considered equal if they have the same [Domain](Domain.md) and [Codomain](Codomain.md) such that $\forall a, f(a) = g(a)$
 
-## References
-
 [^1]: Introduction to Algorithms, pp. 1161-1162

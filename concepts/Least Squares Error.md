@@ -50,6 +50,4 @@ f(y_{n}, \hat{y}_{n})
 \end{align}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, pp. 260-261

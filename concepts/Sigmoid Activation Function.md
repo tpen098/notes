@@ -31,8 +31,6 @@ $$
 
 The sigmoid saturates at $1$ for large positive inputs and at $0$ for large negative inputs, where its gradient is close to zero. [^1] Since $\sigma' \leq \frac{1}{4}$, multiplying it across $K$ layers shrinks gradients by at least $4^{-K}$ (the vanishing gradient problem), so sigmoids are now mostly used as bounded gates rather than as hidden-layer activations. [^2] [^4]
 
-## References
-
 [^1]: Probabilistic Machine Learning - An Introduction, Ch. 13.2.3, p. 429
 [^2]: Dive into Deep Learning, Ch. 4.1.4, pp. 202-203
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 13.4.3, p. 449

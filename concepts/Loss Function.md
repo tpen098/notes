@@ -33,8 +33,6 @@ Averaging the loss of a [Predictor](Machine%20Learning%20Model.md) over the trai
 > [!NOTE] Choosing a Loss
 > The choice of loss determines which statistic of $y$ the model predicts: the squared loss is minimized by the conditional [Mean](Mean.md) and the absolute loss by the conditional median. [^7]
 
-## References
-
 [^1]: Dive into Deep Learning, Ch. 2.1.1.3, p. 75
 [^2]: Probabilistic Machine Learning - An Introduction, Ch. 1.2.1.4, p. 6
 [^3]: Probabilistic Machine Learning - An Introduction, Ch. 1.2.1.4, p. 7

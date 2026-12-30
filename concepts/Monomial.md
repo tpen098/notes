@@ -18,6 +18,4 @@ $$
 a x^{k}
 $$
 
-## References
-
 [^1]: Precalculus - Mathematics for Calculus, p. 25

@@ -18,6 +18,4 @@ $$
 S_1 = S_2 = \dots = S_n
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1153

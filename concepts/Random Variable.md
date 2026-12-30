@@ -16,7 +16,5 @@ $$
 X: \Omega \to \mathcal{T}
 $$
 
-## References
-
 [^1]: Mathematics for Machine Learning, p. 175
 [^2]: Introduction to Algorithms, 4th ed. (Cormen et al.), Appendix C.3, p. 1191

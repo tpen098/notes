@@ -35,8 +35,6 @@ In graph terms, a free tree is a connected, acyclic, undirected graph, and an ac
 
 [Tree Running Operation](Tree%20Running%20Operation.md)
 
-## References
-
 [^1]: Data Structures, Session 1.4, p. 8
 [^2]: Data Structures, Session 6, p. 143
 [^3]: Data Structures, Session 8.1, p. 212

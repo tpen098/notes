@@ -19,6 +19,4 @@ $$
 \{ 0, 1, \dots, n-1 \} \to \langle f(0), f(1), \dots, f(n-1) \rangle
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1162

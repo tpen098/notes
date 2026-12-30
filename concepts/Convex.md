@@ -35,8 +35,6 @@ $$
 
 A [Convex](Convex.md) [Function](Function.md) has the property that any local minimum is also a global minimum [^4]
 
-## References
-
 [^1]: Introduction to Algorithms, Ch. 33.3, p. 1025
 [^2]: Introduction to Algorithms, App. C.3, p. 1194
 [^3]: Introduction to Algorithms, Ch. 33.3, p. 1027

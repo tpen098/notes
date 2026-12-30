@@ -17,6 +17,4 @@ A [Binary Relation](Binary%20Relation.md) is a [Partial Order](Partial%20Order.m
 > [!example]
 > An example of a [Partial Order](Partial%20Order.md) is the operation "is a descendant of" assuming an [Element](Set%20Membership.md) can be a descendant of itself.
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1160

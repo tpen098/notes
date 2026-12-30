@@ -63,6 +63,4 @@ A [Recursive](Recursion.md) version follows the definition directly.
 **Time :** $O(nodes)$
 **Space :** $O(nodes)$ from the function stack
 
-## References
-
 [^1]: Data Structures (Quiwa), Session 6.2, p. 149

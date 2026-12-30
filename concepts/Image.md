@@ -18,6 +18,4 @@ $$
 f(A') = \{ b \in B: b = f(a) \text{ for some } a \in A' \}
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1162

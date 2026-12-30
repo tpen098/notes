@@ -98,7 +98,5 @@ prev3 --> Node2
 next3 --> [*]
 ```
 
-## References
-
 [^1]: The Algorithm Design Manual, Ch. 3.1.2, p. 72
 [^2]: Introduction to Algorithms, Ch. 10.2, pp. 258-259

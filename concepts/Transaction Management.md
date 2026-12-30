@@ -22,6 +22,4 @@ This is responsible for controlling the interaction among concurrent [Transactio
 
 This is responsible for performing failure recovery, ensuring both [Atomicity](Atomicity.md) and [Database Durability](Durability.md). [^1]
 
-## References
-
 [^1]: Database System Concepts, Ch. 1.6.3, pp. 20-21

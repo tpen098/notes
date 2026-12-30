@@ -32,6 +32,4 @@ $$
 s \not\in S
 $$
 
-## References
-
 [^1]: Introduction to Algorithms, p. 1153
