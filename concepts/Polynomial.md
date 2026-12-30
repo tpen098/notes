@@ -20,5 +20,5 @@ $$
 a_{n} x^{n} + a_{n-1} x^{n-1} + \dots + a_{1} x^{1} + a_{0} x^{0}, \quad a_{n} \neq 0
 $$
 
-[^1]: Precalculus: Mathematics for Calculus, p. 25
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., p. 25
 [^2]: Introduction to Algorithms, 4th ed., Ch. 3.3, p. 65

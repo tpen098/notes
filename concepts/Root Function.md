@@ -22,4 +22,4 @@ $$
 f(x) = \sqrt[n]{ x  }
 $$
 
-[^1]: Precalculus: Mathematics for Calculus, pp. 18-19
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 18-19

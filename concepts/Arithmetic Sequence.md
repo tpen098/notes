@@ -25,4 +25,4 @@ $$
 a_{n} = a_{1} + (n-1)d
 $$
 
-[^1]: Precalculus: Mathematics for Calculus, pp. 853-854
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 853-854

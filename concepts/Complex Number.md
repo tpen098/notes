@@ -55,4 +55,4 @@ $$
 \frac{(ac + bd) + (bc - ad)i}{c^2 + d^2}
 $$
 
-[^1]: Precalculus: Mathematics for Calculus, pp. 59-61
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 59-61

@@ -69,4 +69,4 @@ $$
 \left( \frac{a}{b} \right)^{-n} = \left( \frac{b}{a} \right)^{n}
 $$
 
-[^1]: Precalculus: Mathematics for Calculus, pp. 13-14
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 13-14

@@ -68,4 +68,4 @@ $$
 \lvert z \rvert = \sqrt{ a^{2} + b^{2} }
 $$
 
-[^1]: Precalculus: Mathematics for Calculus, pp. 8-9
+[^1]: Precalculus: Mathematics for Calculus, 8th ed., pp. 8-9

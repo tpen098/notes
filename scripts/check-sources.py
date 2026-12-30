@@ -20,17 +20,27 @@ def edition(text):
     return f", {n}{suffix} ed." if n > 1 else ""
 
 
-names, urls = [], []
+names, urls, titles = set(), [], []
 with open(bib, encoding="utf-8") as f:
     for entry in re.split(r"^@", f.read(), flags=re.M)[1:]:
         fields = {k.lower(): v for k, v in re.findall(r"^\s*(\w+)\s*=\s*(.+?),?\s*$", entry, re.M)}
-        # A short title such as "Data Structures (Quiwa)" replaces a title that several books share.
-        short = clean(fields.get("shorttitle", ""))
-        title = short if short.endswith(")") else clean(fields.get("title", ""))
-        if title:
-            names.append((title + edition(fields.get("edition", ""))).lower())
         if "url" in fields:
             urls.append(clean(fields["url"]))
+        if entry.lower().startswith(("incollection", "inbook")):
+            continue  # chapters are cited by their book
+        title = clean(fields.get("title", "")).lower()
+        short = clean(fields.get("shorttitle", "")).lower()
+        author = clean(fields.get("author", "")).lower().split(" and ")[0].split(",")[0]
+        ed = edition(fields.get("edition", ""))
+        names.add(f"{title} ({author}){ed}")
+        if short.endswith(")"):
+            names.add(short + ed)
+        else:
+            titles.append((title, ed))
+
+# A title that several books share needs its author, as in "Precalculus (OpenStax)".
+shared = [title for title, _ in titles]
+names |= {title + ed for title, ed in titles if title and shared.count(title) == 1}
 
 total, unknown = 0, 0
 for folder in ("concepts", "maps"):
